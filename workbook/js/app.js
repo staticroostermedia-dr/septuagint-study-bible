@@ -225,10 +225,10 @@
       if (progress.view === "eimi") return step === 4 ? "s0" : null;
       const les = builtLesson();
       if (les && les.quizAtStep) return les.quizAtStep[String(step)] || null;
-      if (step === 4) return "c0";
-      if (step === 5) return "c1";
-      if (step === 6) return "w0";
-      if (step === 7) return "w1";
+      if (step === 2) return "c0";
+      if (step === 3) return "c1";
+      if (step === 4) return "w0";
+      if (step === 5) return "w1";
       return null;
     }
 
@@ -558,25 +558,10 @@
           ],
         });
       }
-      if (step === 2) {
-        return section({
-          heading: built.patternHeading,
-          children: [text(built.patternText), table(["Greek", "What it is doing"], built.patternRows)],
-        });
-      }
-      if (step === 3) {
-        return section({
-          heading: "Grammar & Rules",
-          children: [
-            built.whyIntro ? text(built.whyIntro) : null,
-            ...renderRules(built.rules || []),
-          ],
-        });
-      }
-      if (step === 4) return choiceScreen(built.choices[0]);
-      if (step === 5) return choiceScreen(built.choices[1]);
-      if (step === 6) return writeScreen(built.writes[0]);
-      if (step === 7) return writeScreen(built.writes[1]);
+      if (step === 2) return choiceScreen(built.choices[0]);
+      if (step === 3) return choiceScreen(built.choices[1]);
+      if (step === 4) return writeScreen(built.writes[0]);
+      if (step === 5) return writeScreen(built.writes[1]);
       return section({
         heading: "Read it again",
         children: [
