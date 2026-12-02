@@ -162,7 +162,7 @@
       render();
     };
 
-    const FREE_MAX_LESSON = 10;
+    const FREE_MAX_LESSON = 50;
     const PASS_RATE = 0.7;
 
     function lessonPassed(id) {
@@ -756,6 +756,10 @@
       return section({
         heading: "Contents",
         children: [
+          callout(
+            "Beta Preview · All 50 lessons unlocked",
+            "Every lesson is open during beta so you can help us test and polish them (score 70% on Practice to unlock the next lesson). When the App Store & Google Play version launches, Lessons I–X will remain free and XI–L will be part of the full version.",
+          ),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
         ],
@@ -1121,7 +1125,7 @@
               : status("warning", `${score} of ${list.length} (${pct}%). Score at least 70% to unlock the next lesson.`),
             properties(recordRows),
             passedEver && key === String(FREE_MAX_LESSON)
-              ? callout("All 10 free lessons complete", "Lessons XI–L are locked in the current free version.")
+              ? callout("All 50 lessons complete!", "You’ve finished the entire Gospel of John Greek Workbook.")
               : null,
             wrap(
               canGoNext

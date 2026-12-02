@@ -93,7 +93,7 @@ harper_practice = {
     en_gk('h3_16', 'Exercise 2.8', 'All believe through him.', ['πάντες', 'πιστεύουσιν', 'διʼ', 'αὐτοῦ']),
   ],
 
-  # LESSON 4: 8 Greek->English + 6 English->Greek (14 total — ALL of Harper Lesson IV)
+  # LESSON 4: 8 Greek->English + 5 verb chains (2a) + 6 English->Greek (2b) (19 total — ALL of Harper Lesson IV)
   '4': [
     gk_en('h4_1', 'Exercise 1.1', 'Ὃ γέγονεν ζωὴ ἦν.', 'That which has been made was life.', ['All things were made through life.', 'In him was the light.', 'That which came was the Word.']),
     gk_en('h4_2', 'Exercise 1.2', 'Οὗτος ὁ ἄνθρωπος εἰς μαρτυρίαν ἦλθεν.', 'This man came for a witness.', ['That man was not the light.', 'John came to bear witness.', 'This man believed through him.']),
@@ -103,12 +103,17 @@ harper_practice = {
     gk_en('h4_6', 'Exercise 1.6', 'Ἰωάννης ἦλθεν εἰς μαρτυρίαν, ἵνα πᾶς ἄνθρωπος πιστεύσῃ διʼ αὐτοῦ.', 'John came for a witness, that every man might believe through him.', ['John came that he might bear witness concerning the light.', 'All men believed through John.', 'That one was not the light, but came for a witness.']),
     gk_en('h4_7', 'Exercise 1.7', 'Γινώσκω, γινώσκει, πιστεύομεν, πιστεύουσι(ν), γίνομαι, γίνεται, ἔρχομαι, ἔρχεται.', 'I know, he knows, we believe, they believe, I become, he becomes, I come, he comes.', ['I knew, he knew, we believed, they believed.', 'I believe, he believes, we know, they know.', 'I came, he came, I became, he became.']),
     gk_en('h4_8', 'Exercise 1.8', 'Ἐγένετο, γέγονα, γέγονε(ν), ἔλαβον, ἦλθον, ἔλαβε(ν), ἦλθε(ν), ἐμαρτύρησα, μαρτυρήσῃ, πιστεύσῃ, πιστεύσωσιν.', 'was made, I have become, has become, I took, I came, he took, he came, I witnessed, he may witness, he may believe, they may believe.', ['I am made, he is made, I take, I come, I witness, I believe.', 'they were made, they took, they came, they witnessed.', 'he witnesses, he believes, they witness, they believe.']),
-    en_gk('h4_9', 'Exercise 2.1', 'In the beginning the Word was with God.', ['ἐν', 'ἀρχῇ', 'ὁ', 'λόγος', 'ἦν', 'πρὸς', 'τὸν', 'θεόν']),
-    en_gk('h4_10', 'Exercise 2.2', 'All things were made through God.', ['πάντα', 'διὰ', 'θεοῦ', 'ἐγένετο']),
-    en_gk('h4_11', 'Exercise 2.3', 'Not one thing was made without him.', ['χωρὶς', 'αὐτοῦ', 'ἐγένετο', 'οὐδὲ', 'ἕν']),
-    en_gk('h4_12', 'Exercise 2.4', 'He was the life of men.', ['οὗτος', 'ἦν', 'ἡ', 'ζωὴ', 'τῶν', 'ἀνθρώπων']),
-    en_gk('h4_13', 'Exercise 2.5', 'The darkness apprehended not the light.', ['ἡ', 'σκοτία', 'τὸ', 'φῶς', 'οὐ', 'κατέλαβεν']),
-    en_gk('h4_14', 'Exercise 2.6', 'John came that he might bear witness concerning the light, and that all might believe.', ['Ἰωάννης', 'ἦλθεν', 'ἵνα', 'μαρτυρήσῃ', 'περὶ', 'τοῦ', 'φωτός,', 'καὶ', 'ἵνα', 'πάντες', 'πιστεύσωσιν']),
+    en_gk('h4_2a1', 'Exercise 2(a).1', 'I am made, I was made, I have been made.', ['γίνομαι,', 'ἐγενόμην,', 'γέγονα']),
+    en_gk('h4_2a2', 'Exercise 2(a).2', 'I believe, I believed, I may believe.', ['πιστεύω,', 'ἐπίστευσα,', 'πιστεύσω']),
+    en_gk('h4_2a3', 'Exercise 2(a).3', 'I take, I took.', ['λαμβάνω,', 'ἔλαβον']),
+    en_gk('h4_2a4', 'Exercise 2(a).4', 'I come, I came.', ['ἔρχομαι,', 'ἦλθον']),
+    en_gk('h4_2a5', 'Exercise 2(a).5', 'I shine, I send forth, I apprehend, I witness, I send.', ['φαίνω,', 'ἀποστέλλω,', 'καταλαμβάνω,', 'μαρτυρῶ,', 'πέμπω']),
+    en_gk('h4_9', 'Exercise 2(b).1', 'In the beginning the Word was with God.', ['ἐν', 'ἀρχῇ', 'ὁ', 'λόγος', 'ἦν', 'πρὸς', 'τὸν', 'θεόν']),
+    en_gk('h4_10', 'Exercise 2(b).2', 'All things were made through God.', ['πάντα', 'διὰ', 'θεοῦ', 'ἐγένετο']),
+    en_gk('h4_11', 'Exercise 2(b).3', 'Not one thing was made without him.', ['χωρὶς', 'αὐτοῦ', 'ἐγένετο', 'οὐδὲ', 'ἕν']),
+    en_gk('h4_12', 'Exercise 2(b).4', 'He was the life of men.', ['οὗτος', 'ἦν', 'ἡ', 'ζωὴ', 'τῶν', 'ἀνθρώπων']),
+    en_gk('h4_13', 'Exercise 2(b).5', 'The darkness apprehended not the light.', ['ἡ', 'σκοτία', 'τὸ', 'φῶς', 'οὐ', 'κατέλαβεν']),
+    en_gk('h4_14', 'Exercise 2(b).6', 'John came that he might bear witness concerning the light, and that all might believe.', ['Ἰωάννης', 'ἦλθεν', 'ἵνα', 'μαρτυρήσῃ', 'περὶ', 'τοῦ', 'φωτός,', 'καὶ', 'ἵνα', 'πάντες', 'πιστεύσωσιν']),
   ],
 
   # LESSON 5: 9 Greek->English + 6 English->Greek (15 total — ALL of Harper Lesson V)
@@ -184,9 +189,10 @@ harper_practice = {
     en_gk('h8_13', 'Exercise 2.5', 'I see him, but I do not know him.', ['αὐτὸν', 'ὁρῶ,', 'ἀλλʼ', 'αὐτὸν', 'οὐ', 'γινώσκω']),
     en_gk('h8_14', 'Exercise 2.6', 'John bears witness concerning the truth.', ['Ἰωάννης', 'μαρτυρεῖ', 'περὶ', 'τῆς', 'ἀληθείας']),
     en_gk('h8_15', 'Exercise 2.7', 'He who comes after me has been before me.', ['ὁ', 'ὀπίσω', 'μου', 'ἐρχόμενος', 'ἔμπροσθέν', 'μου', 'γέγονεν']),
+    en_gk('h8_16', 'Exercise 2.8', 'He came, he was, he became, he received; he shines, he lighteth, he bears witness; he dwelt, we beheld, we received.', ['ἦλθεν,', 'ἦν,', 'ἐγένετο,', 'ἔλαβεν·', 'φαίνει,', 'φωτίζει,', 'μαρτυρεῖ·', 'ἐσκήνωσεν,', 'ἐθεασάμεθα,', 'ἐλάβομεν']),
   ],
 
-  # LESSON 9: All 9 Harper Greek->English + 4 English->Greek (13 total)
+  # LESSON 9: All 9 Harper Greek->English + All 9 Harper English->Greek (18 total — ALL of Harper Lesson IX)
   '9': [
     gk_en('h9_1', 'Exercise 1.1', 'Τὸν ἄνθρωπον οὐδεὶς ἑώρακεν.', 'No one has seen the man.', ['No one has ever seen God.', 'The man has seen no one.', 'No one knew the man.']),
     gk_en('h9_2', 'Exercise 1.2', 'Ὁ Χριστὸς μονογενὴς θεός ἐστιν.', 'The Christ is the only-begotten God.', ['The Christ declared the Father.', 'The only-begotten Son is in the world.', 'John is not the Christ.']),
@@ -197,10 +203,30 @@ harper_practice = {
     gk_en('h9_7', 'Exercise 1.7', 'Σὺ τίς εἶ; σὺ Ἰωάννης εἶ; οὐκ εἰμί.', 'Who are you? Are you John? I am not.', ['Who is he? Is he John? He is not.', 'What do you say? I am John.', 'Are you the Christ? I am not.']),
     gk_en('h9_8', 'Exercise 1.8', 'Ὁ προφήτης εἶ σύ; λέγει· Οὐκ εἰμί.', 'Are you the prophet? He says: I am not.', ['Are you the Christ? He says: I am.', 'Who is the prophet? I do not know.', 'He says: You are the prophet.']),
     gk_en('h9_9', 'Exercise 1.9', 'Ἐσκήνωσεν, ἀπέστειλαν· ἐθεασάμεθα, ἐξηγήσατο· ἐδόθη, ἐγεννήθησαν· μαρτυρήσῃ, πιστεύσῃ· πιστεύσωσιν, ἐρωτήσωσιν.', 'he dwelt, they sent; we beheld, he declared; was given, were born; he may witness, he may believe; they may believe, they may ask.', ['he dwells, they send; we behold, he declares; is given, are born.', 'they dwelt, he sent; he beheld, they declared.', 'to dwell, to send, to behold, to ask.']),
-    en_gk('h9_10', 'Exercise 2.1', 'No one has seen God at any time.', ['θεὸν', 'οὐδεὶς', 'ἑώρακεν', 'πώποτε']),
-    en_gk('h9_11', 'Exercise 2.2', 'Who are you?', ['σὺ', 'τίς', 'εἶ;']),
-    en_gk('h9_12', 'Exercise 2.3', 'This is the witness of John.', ['αὕτη', 'ἐστὶν', 'ἡ', 'μαρτυρία', 'τοῦ', 'Ἰωάννου']),
-    en_gk('h9_13', 'Exercise 2.4', 'That they might ask him.', ['ἵνα', 'ἐρωτήσωσιν', 'αὐτόν']),
+    en_gk('h9_10', 'Exercise 2(b).1', 'He sent men from Jerusalem that they might ask him, Who art thou?', ['ἀπέστειλεν', 'ἀνθρώπους', 'ἐξ', 'Ἱεροσολύμων', 'ἵνα', 'ἐρωτήσωσιν', 'αὐτόν,', 'Σὺ', 'τίς', 'εἶ;']),
+    en_gk('h9_11', 'Exercise 2(b).2', 'He has seen the man.', ['τὸν', 'ἄνθρωπον', 'ἑώρακεν']),
+    en_gk('h9_12', 'Exercise 2(b).3', 'The law was not given through John.', ['ὁ', 'νόμος', 'διὰ', 'Ἰωάννου', 'οὐκ', 'ἐδόθη']),
+    en_gk('h9_13', 'Exercise 2(b).4', 'This man; this is the man; this witness; this is the witness.', ['οὗτος', 'ὁ', 'ἄνθρωπος·', 'οὗτός', 'ἐστιν', 'ὁ', 'ἄνθρωπος·', 'αὕτη', 'ἡ', 'μαρτυρία·', 'αὕτη', 'ἐστὶν', 'ἡ', 'μαρτυρία']),
+    en_gk('h9_14', 'Exercise 2(b).5', 'Art thou the man?', ['σὺ', 'ὁ', 'ἄνθρωπος', 'εἶ;']),
+    en_gk('h9_15', 'Exercise 2(b).6', 'I am not the man.', ['ἐγὼ', 'οὐκ', 'εἰμὶ', 'ὁ', 'ἄνθρωπος']),
+    en_gk('h9_16', 'Exercise 2(b).7', 'The Jews did not receive Christ when he came into the world.', ['οἱ', 'Ἰουδαῖοι', 'τὸν', 'Χριστὸν', 'οὐκ', 'ἔλαβον', 'ὅτε', 'εἰς', 'τὸν', 'κόσμον', 'ἦλθεν']),
+    en_gk('h9_17', 'Exercise 2(b).8', 'He came that all might believe through him.', ['ἦλθεν', 'ἵνα', 'πάντες', 'πιστεύσωσιν', 'διʼ', 'αὐτοῦ']),
+    en_gk('h9_18', 'Exercise 2(b).9', 'I send, I sent, he sent, they sent; I come, he came, they came; he bears witness, he believes, he says.', ['ἀποστέλλω,', 'ἀπέστειλα,', 'ἀπέστειλεν,', 'ἀπέστειλαν·', 'ἔρχομαι,', 'ἦλθεν,', 'ἦλθον·', 'μαρτυρεῖ,', 'πιστεύει,', 'λέγει']),
+  ],
+
+  # LESSON 10 (Unit Review): ALL 3 Greek->English (Ex 4) + ALL 8 English->Greek (Ex 5) from Harper Lesson X Review
+  '10': [
+    gk_en('h10_1', 'Review 4.1', 'Οὗτος ὁ ἄνθρωπος εἰς μαρτυρίαν ἦλθεν, ἵνα πάντες εἰς τὸ ὄνομα μονογενοῦς υἱοῦ θεοῦ πιστεύσωσιν.', 'This man came for a witness, that all might believe on the name of the only-begotten Son of God.', ['John came that all might believe on the light of God.', 'This man bore witness to the only-begotten Son of God.', 'All men came to believe on the name of the Son of God.']),
+    gk_en('h10_2', 'Review 4.2', 'Τὰ τέκνα τῶν ἀνθρώπων ἐκ θελήματος τῆς σαρκὸς ἐγεννήθη.', 'The children of men were born of the will of the flesh.', ['The children of God were not born of the will of the flesh.', 'Men became children of God by the will of God.', 'The children of men were born of the will of man.']),
+    gk_en('h10_3', 'Review 4.3', 'Ἰωάννης περὶ αὐτοῦ ἐμαρτύρησεν, ἀλλὰ τὸ τῆς ἀληθείας πλήρωμα οὐκ ἔγνω.', 'John bore witness concerning him, but did not know the fullness of the truth.', ['John bore witness to the truth, and knew his fullness.', 'John was not the light, but bore witness to the truth.', 'The world did not know him, though John bore witness.']),
+    en_gk('h10_4', 'Review 5.1', 'All things have been made through the Son of God.', ['πάντα', 'διὰ', 'τοῦ', 'υἱοῦ', 'τοῦ', 'θεοῦ', 'γέγονεν']),
+    en_gk('h10_5', 'Review 5.2', 'The Son of God became man.', ['ὁ', 'υἱὸς', 'τοῦ', 'θεοῦ', 'ἄνθρωπος', 'ἐγένετο']),
+    en_gk('h10_6', 'Review 5.3', 'He receives the testimony of the man because he knows him.', ['λαμβάνει', 'τὴν', 'μαρτυρίαν', 'τοῦ', 'ἀνθρώπου', 'ὅτι', 'γινώσκει', 'αὐτόν']),
+    en_gk('h10_7', 'Review 5.4', 'The true light, coming into the world, lighteth every man.', ['τὸ', 'ἀληθινὸν', 'φῶς,', 'ἐρχόμενον', 'εἰς', 'τὸν', 'κόσμον,', 'φωτίζει', 'πάντα', 'ἄνθρωπον']),
+    en_gk('h10_8', 'Review 5.5', 'The Son of man came into the world, and the world was made through him, but the world received him not.', ['ὁ', 'υἱὸς', 'τοῦ', 'ἀνθρώπου', 'εἰς', 'τὸν', 'κόσμον', 'ἦλθεν,', 'καὶ', 'ὁ', 'κόσμος', 'διʼ', 'αὐτοῦ', 'ἐγένετο,', 'ὁ', 'δὲ', 'κόσμος', 'αὐτὸν', 'οὐκ', 'ἔλαβεν']),
+    en_gk('h10_9', 'Review 5.6', 'We all received his witness, and we beheld the glory of the only-begotten Son of the Father.', ['ἡμεῖς', 'πάντες', 'ἐλάβομεν', 'τὴν', 'μαρτυρίαν', 'αὐτοῦ,', 'καὶ', 'ἐθεασάμεθα', 'τὴν', 'δόξαν', 'τοῦ', 'μονογενοῦς', 'υἱοῦ', 'τοῦ', 'πατρός']),
+    en_gk('h10_10', 'Review 5.7', 'The law was given to them through Moses, but grace and life came through Jesus Christ.', ['ὁ', 'νόμος', 'διὰ', 'Μωϋσέως', 'αὐτοῖς', 'ἐδόθη,', 'ἡ', 'δὲ', 'χάρις', 'καὶ', 'ἡ', 'ζωὴ', 'διὰ', 'Ἰησοῦ', 'Χριστοῦ', 'ἐγένετο']),
+    en_gk('h10_11', 'Review 5.8', 'The Jews and the Levites did not receive the witness of John, because they were born of the will of the flesh.', ['οἱ', 'Ἰουδαῖοι', 'καὶ', 'οἱ', 'Λευεῖται', 'τὴν', 'μαρτυρίαν', 'τοῦ', 'Ἰωάννου', 'οὐκ', 'ἔλαβον,', 'ὅτι', 'ἐκ', 'θελήματος', 'σαρκὸς', 'ἐγεννήθησαν']),
   ],
 }
 
@@ -216,14 +242,6 @@ for lid, items in harper_practice.items():
         {'key': 'w0' if idx == 0 else 'w1', 'english': x['english'].strip('“”'), 'tiles': x['tiles'], 'target': x['target'], 'yes': x['yes'], 'no': x['no']}
         for idx, x in enumerate(wr)
     ]
-
-# Lesson 10 (Unit Review): pulls fresh Harper exercises from across Lessons 1-9
-d['lessons']['10']['practice'] = [
-    harper_practice['1'][3], harper_practice['2'][0], harper_practice['3'][1], harper_practice['4'][5],
-    harper_practice['5'][2], harper_practice['6'][4], harper_practice['7'][4], harper_practice['8'][6],
-    harper_practice['9'][0], harper_practice['2'][11], harper_practice['3'][11], harper_practice['5'][11],
-    harper_practice['7'][10], harper_practice['8'][10], harper_practice['9'][11],
-]
 
 json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 with open(os.path.join(W, 'js', 'data.js'), 'w', encoding='utf-8') as f:

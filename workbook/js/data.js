@@ -3581,47 +3581,35 @@ window.GALLICANTUS_DATA = {
       "writes": [
         {
           "key": "w0",
-          "english": "In the beginning the Word was with God.",
+          "english": "I am made, I was made, I have been made.",
           "tiles": [
-            "ἐν",
-            "ἀρχῇ",
-            "ὁ",
-            "λόγος",
-            "ἦν",
-            "πρὸς",
-            "τὸν",
-            "θεόν"
+            "γίνομαι,",
+            "ἐγενόμην,",
+            "γέγονα"
           ],
           "target": [
-            "ἐν",
-            "ἀρχῇ",
-            "ὁ",
-            "λόγος",
-            "ἦν",
-            "πρὸς",
-            "τὸν",
-            "θεόν"
+            "γίνομαι,",
+            "ἐγενόμην,",
+            "γέγονα"
           ],
-          "yes": "Yes. ἐν ἀρχῇ ὁ λόγος ἦν πρὸς τὸν θεόν.",
-          "no": "Order: ἐν ἀρχῇ ὁ λόγος ἦν πρὸς τὸν θεόν."
+          "yes": "Yes. γίνομαι, ἐγενόμην, γέγονα.",
+          "no": "Order: γίνομαι, ἐγενόμην, γέγονα."
         },
         {
           "key": "w1",
-          "english": "All things were made through God.",
+          "english": "I believe, I believed, I may believe.",
           "tiles": [
-            "πάντα",
-            "διὰ",
-            "θεοῦ",
-            "ἐγένετο"
+            "πιστεύω,",
+            "ἐπίστευσα,",
+            "πιστεύσω"
           ],
           "target": [
-            "πάντα",
-            "διὰ",
-            "θεοῦ",
-            "ἐγένετο"
+            "πιστεύω,",
+            "ἐπίστευσα,",
+            "πιστεύσω"
           ],
-          "yes": "Yes. πάντα διὰ θεοῦ ἐγένετο.",
-          "no": "Order: πάντα διὰ θεοῦ ἐγένετο."
+          "yes": "Yes. πιστεύω, ἐπίστευσα, πιστεύσω.",
+          "no": "Order: πιστεύω, ἐπίστευσα, πιστεύσω."
         }
       ],
       "rereadGreek": [
@@ -3806,9 +3794,104 @@ window.GALLICANTUS_DATA = {
           "no": "Check the Greek: Ἐγένετο, γέγονα, γέγονε(ν), ἔλαβον, ἦλθον, ἔλαβε(ν), ἦλθε(ν), ἐμαρτύρησα, μαρτυρήσῃ, πιστεύσῃ, πιστεύσωσιν. = was made, I have become, has become, I took, I came, he took, he came, I witnessed, he may witness, he may believe, they may believe."
         },
         {
+          "id": "h4_2a1",
+          "kind": "tiles",
+          "ref": "Exercise 2(a).1",
+          "english": "“I am made, I was made, I have been made.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "γίνομαι,",
+            "ἐγενόμην,",
+            "γέγονα"
+          ],
+          "target": [
+            "γίνομαι,",
+            "ἐγενόμην,",
+            "γέγονα"
+          ],
+          "yes": "Yes. γίνομαι, ἐγενόμην, γέγονα.",
+          "no": "Order: γίνομαι, ἐγενόμην, γέγονα."
+        },
+        {
+          "id": "h4_2a2",
+          "kind": "tiles",
+          "ref": "Exercise 2(a).2",
+          "english": "“I believe, I believed, I may believe.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "πιστεύω,",
+            "ἐπίστευσα,",
+            "πιστεύσω"
+          ],
+          "target": [
+            "πιστεύω,",
+            "ἐπίστευσα,",
+            "πιστεύσω"
+          ],
+          "yes": "Yes. πιστεύω, ἐπίστευσα, πιστεύσω.",
+          "no": "Order: πιστεύω, ἐπίστευσα, πιστεύσω."
+        },
+        {
+          "id": "h4_2a3",
+          "kind": "tiles",
+          "ref": "Exercise 2(a).3",
+          "english": "“I take, I took.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "λαμβάνω,",
+            "ἔλαβον"
+          ],
+          "target": [
+            "λαμβάνω,",
+            "ἔλαβον"
+          ],
+          "yes": "Yes. λαμβάνω, ἔλαβον.",
+          "no": "Order: λαμβάνω, ἔλαβον."
+        },
+        {
+          "id": "h4_2a4",
+          "kind": "tiles",
+          "ref": "Exercise 2(a).4",
+          "english": "“I come, I came.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἔρχομαι,",
+            "ἦλθον"
+          ],
+          "target": [
+            "ἔρχομαι,",
+            "ἦλθον"
+          ],
+          "yes": "Yes. ἔρχομαι, ἦλθον.",
+          "no": "Order: ἔρχομαι, ἦλθον."
+        },
+        {
+          "id": "h4_2a5",
+          "kind": "tiles",
+          "ref": "Exercise 2(a).5",
+          "english": "“I shine, I send forth, I apprehend, I witness, I send.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "φαίνω,",
+            "ἀποστέλλω,",
+            "καταλαμβάνω,",
+            "μαρτυρῶ,",
+            "πέμπω"
+          ],
+          "target": [
+            "φαίνω,",
+            "ἀποστέλλω,",
+            "καταλαμβάνω,",
+            "μαρτυρῶ,",
+            "πέμπω"
+          ],
+          "yes": "Yes. φαίνω, ἀποστέλλω, καταλαμβάνω, μαρτυρῶ, πέμπω.",
+          "no": "Order: φαίνω, ἀποστέλλω, καταλαμβάνω, μαρτυρῶ, πέμπω."
+        },
+        {
           "id": "h4_9",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
+          "ref": "Exercise 2(b).1",
           "english": "“In the beginning the Word was with God.”",
           "prompt": "Translate into Greek:",
           "tiles": [
@@ -3857,7 +3940,7 @@ window.GALLICANTUS_DATA = {
         {
           "id": "h4_10",
           "kind": "tiles",
-          "ref": "Exercise 2.2",
+          "ref": "Exercise 2(b).2",
           "english": "“All things were made through God.”",
           "prompt": "Translate into Greek:",
           "tiles": [
@@ -3892,7 +3975,7 @@ window.GALLICANTUS_DATA = {
         {
           "id": "h4_11",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
+          "ref": "Exercise 2(b).3",
           "english": "“Not one thing was made without him.”",
           "prompt": "Translate into Greek:",
           "tiles": [
@@ -3930,7 +4013,7 @@ window.GALLICANTUS_DATA = {
         {
           "id": "h4_12",
           "kind": "tiles",
-          "ref": "Exercise 2.4",
+          "ref": "Exercise 2(b).4",
           "english": "“He was the life of men.”",
           "prompt": "Translate into Greek:",
           "tiles": [
@@ -3971,7 +4054,7 @@ window.GALLICANTUS_DATA = {
         {
           "id": "h4_13",
           "kind": "tiles",
-          "ref": "Exercise 2.5",
+          "ref": "Exercise 2(b).5",
           "english": "“The darkness apprehended not the light.”",
           "prompt": "Translate into Greek:",
           "tiles": [
@@ -4012,7 +4095,7 @@ window.GALLICANTUS_DATA = {
         {
           "id": "h4_14",
           "kind": "tiles",
-          "ref": "Exercise 2.6",
+          "ref": "Exercise 2(b).6",
           "english": "“John came that he might bear witness concerning the light, and that all might believe.”",
           "prompt": "Translate into Greek:",
           "tiles": [
@@ -7344,6 +7427,39 @@ window.GALLICANTUS_DATA = {
               ]
             ]
           ]
+        },
+        {
+          "id": "h8_16",
+          "kind": "tiles",
+          "ref": "Exercise 2.8",
+          "english": "“He came, he was, he became, he received; he shines, he lighteth, he bears witness; he dwelt, we beheld, we received.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἦλθεν,",
+            "ἦν,",
+            "ἐγένετο,",
+            "ἔλαβεν·",
+            "φαίνει,",
+            "φωτίζει,",
+            "μαρτυρεῖ·",
+            "ἐσκήνωσεν,",
+            "ἐθεασάμεθα,",
+            "ἐλάβομεν"
+          ],
+          "target": [
+            "ἦλθεν,",
+            "ἦν,",
+            "ἐγένετο,",
+            "ἔλαβεν·",
+            "φαίνει,",
+            "φωτίζει,",
+            "μαρτυρεῖ·",
+            "ἐσκήνωσεν,",
+            "ἐθεασάμεθα,",
+            "ἐλάβομεν"
+          ],
+          "yes": "Yes. ἦλθεν, ἦν, ἐγένετο, ἔλαβεν· φαίνει, φωτίζει, μαρτυρεῖ· ἐσκήνωσεν, ἐθεασάμεθα, ἐλάβομεν.",
+          "no": "Order: ἦλθεν, ἦν, ἐγένετο, ἔλαβεν· φαίνει, φωτίζει, μαρτυρεῖ· ἐσκήνωσεν, ἐθεασάμεθα, ἐλάβομεν."
         }
       ]
     },
@@ -7660,37 +7776,49 @@ window.GALLICANTUS_DATA = {
       "writes": [
         {
           "key": "w0",
-          "english": "No one has seen God at any time.",
+          "english": "He sent men from Jerusalem that they might ask him, Who art thou?",
           "tiles": [
-            "θεὸν",
-            "οὐδεὶς",
-            "ἑώρακεν",
-            "πώποτε"
+            "ἀπέστειλεν",
+            "ἀνθρώπους",
+            "ἐξ",
+            "Ἱεροσολύμων",
+            "ἵνα",
+            "ἐρωτήσωσιν",
+            "αὐτόν,",
+            "Σὺ",
+            "τίς",
+            "εἶ;"
           ],
           "target": [
-            "θεὸν",
-            "οὐδεὶς",
-            "ἑώρακεν",
-            "πώποτε"
+            "ἀπέστειλεν",
+            "ἀνθρώπους",
+            "ἐξ",
+            "Ἱεροσολύμων",
+            "ἵνα",
+            "ἐρωτήσωσιν",
+            "αὐτόν,",
+            "Σὺ",
+            "τίς",
+            "εἶ;"
           ],
-          "yes": "Yes. θεὸν οὐδεὶς ἑώρακεν πώποτε.",
-          "no": "Order: θεὸν οὐδεὶς ἑώρακεν πώποτε."
+          "yes": "Yes. ἀπέστειλεν ἀνθρώπους ἐξ Ἱεροσολύμων ἵνα ἐρωτήσωσιν αὐτόν, Σὺ τίς εἶ;.",
+          "no": "Order: ἀπέστειλεν ἀνθρώπους ἐξ Ἱεροσολύμων ἵνα ἐρωτήσωσιν αὐτόν, Σὺ τίς εἶ;."
         },
         {
           "key": "w1",
-          "english": "Who are you?",
+          "english": "He has seen the man.",
           "tiles": [
-            "σὺ",
-            "τίς",
-            "εἶ;"
+            "τὸν",
+            "ἄνθρωπον",
+            "ἑώρακεν"
           ],
           "target": [
-            "σὺ",
-            "τίς",
-            "εἶ;"
+            "τὸν",
+            "ἄνθρωπον",
+            "ἑώρακεν"
           ],
-          "yes": "Yes. σὺ τίς εἶ;.",
-          "no": "Order: σὺ τίς εἶ;."
+          "yes": "Yes. τὸν ἄνθρωπον ἑώρακεν.",
+          "no": "Order: τὸν ἄνθρωπον ἑώρακεν."
         }
       ],
       "rereadGreek": [
@@ -7888,62 +8016,64 @@ window.GALLICANTUS_DATA = {
         {
           "id": "h9_10",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“No one has seen God at any time.”",
+          "ref": "Exercise 2(b).1",
+          "english": "“He sent men from Jerusalem that they might ask him, Who art thou?”",
           "prompt": "Translate into Greek:",
           "tiles": [
-            "θεὸν",
-            "οὐδεὶς",
-            "ἑώρακεν",
-            "πώποτε"
+            "ἀπέστειλεν",
+            "ἀνθρώπους",
+            "ἐξ",
+            "Ἱεροσολύμων",
+            "ἵνα",
+            "ἐρωτήσωσιν",
+            "αὐτόν,",
+            "Σὺ",
+            "τίς",
+            "εἶ;"
           ],
           "target": [
-            "θεὸν",
-            "οὐδεὶς",
-            "ἑώρακεν",
-            "πώποτε"
+            "ἀπέστειλεν",
+            "ἀνθρώπους",
+            "ἐξ",
+            "Ἱεροσολύμων",
+            "ἵνα",
+            "ἐρωτήσωσιν",
+            "αὐτόν,",
+            "Σὺ",
+            "τίς",
+            "εἶ;"
           ],
-          "yes": "Yes. θεὸν οὐδεὶς ἑώρακεν πώποτε.",
-          "no": "Order: θεὸν οὐδεὶς ἑώρακεν πώποτε.",
+          "yes": "Yes. ἀπέστειλεν ἀνθρώπους ἐξ Ἱεροσολύμων ἵνα ἐρωτήσωσιν αὐτόν, Σὺ τίς εἶ;.",
+          "no": "Order: ἀπέστειλεν ἀνθρώπους ἐξ Ἱεροσολύμων ἵνα ἐρωτήσωσιν αὐτόν, Σὺ τίς εἶ;.",
           "clauses": [
             [
               [
-                "θεὸν"
+                "ἀπέστειλεν"
               ],
               [
-                "οὐδεὶς"
+                "ἀνθρώπους"
               ],
               [
-                "ἑώρακεν"
-              ],
-              [
-                "πώποτε"
+                "ἐξ",
+                "Ἱεροσολύμων"
               ]
-            ]
-          ]
-        },
-        {
-          "id": "h9_11",
-          "kind": "tiles",
-          "ref": "Exercise 2.2",
-          "english": "“Who are you?”",
-          "prompt": "Translate into Greek:",
-          "tiles": [
-            "σὺ",
-            "τίς",
-            "εἶ;"
-          ],
-          "target": [
-            "σὺ",
-            "τίς",
-            "εἶ;"
-          ],
-          "yes": "Yes. σὺ τίς εἶ;.",
-          "no": "Order: σὺ τίς εἶ;.",
-          "clauses": [
+            ],
             [
               [
-                "σὺ"
+                "ἵνα"
+              ]
+            ],
+            [
+              [
+                "ἐρωτήσωσιν"
+              ],
+              [
+                "αὐτόν,"
+              ]
+            ],
+            [
+              [
+                "Σὺ"
               ],
               [
                 "τίς"
@@ -7955,42 +8085,72 @@ window.GALLICANTUS_DATA = {
           ]
         },
         {
-          "id": "h9_12",
+          "id": "h9_11",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
-          "english": "“This is the witness of John.”",
+          "ref": "Exercise 2(b).2",
+          "english": "“He has seen the man.”",
           "prompt": "Translate into Greek:",
           "tiles": [
-            "αὕτη",
-            "ἐστὶν",
-            "ἡ",
-            "μαρτυρία",
-            "τοῦ",
-            "Ἰωάννου"
+            "τὸν",
+            "ἄνθρωπον",
+            "ἑώρακεν"
           ],
           "target": [
-            "αὕτη",
-            "ἐστὶν",
-            "ἡ",
-            "μαρτυρία",
-            "τοῦ",
-            "Ἰωάννου"
+            "τὸν",
+            "ἄνθρωπον",
+            "ἑώρακεν"
           ],
-          "yes": "Yes. αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάννου.",
-          "no": "Order: αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάννου.",
+          "yes": "Yes. τὸν ἄνθρωπον ἑώρακεν.",
+          "no": "Order: τὸν ἄνθρωπον ἑώρακεν.",
           "clauses": [
             [
               [
-                "αὕτη"
+                "τὸν",
+                "ἄνθρωπον"
               ],
               [
-                "ἐστὶν"
+                "ἑώρακεν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "h9_12",
+          "kind": "tiles",
+          "ref": "Exercise 2(b).3",
+          "english": "“The law was not given through John.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ὁ",
+            "νόμος",
+            "διὰ",
+            "Ἰωάννου",
+            "οὐκ",
+            "ἐδόθη"
+          ],
+          "target": [
+            "ὁ",
+            "νόμος",
+            "διὰ",
+            "Ἰωάννου",
+            "οὐκ",
+            "ἐδόθη"
+          ],
+          "yes": "Yes. ὁ νόμος διὰ Ἰωάννου οὐκ ἐδόθη.",
+          "no": "Order: ὁ νόμος διὰ Ἰωάννου οὐκ ἐδόθη.",
+          "clauses": [
+            [
+              [
+                "ὁ",
+                "νόμος"
               ],
               [
-                "ἡ",
-                "μαρτυρία",
-                "τοῦ",
+                "διὰ",
                 "Ἰωάννου"
+              ],
+              [
+                "οὐκ",
+                "ἐδόθη"
               ]
             ]
           ]
@@ -7998,22 +8158,213 @@ window.GALLICANTUS_DATA = {
         {
           "id": "h9_13",
           "kind": "tiles",
-          "ref": "Exercise 2.4",
-          "english": "“That they might ask him.”",
+          "ref": "Exercise 2(b).4",
+          "english": "“This man; this is the man; this witness; this is the witness.”",
           "prompt": "Translate into Greek:",
           "tiles": [
-            "ἵνα",
-            "ἐρωτήσωσιν",
-            "αὐτόν"
+            "οὗτος",
+            "ὁ",
+            "ἄνθρωπος·",
+            "οὗτός",
+            "ἐστιν",
+            "ὁ",
+            "ἄνθρωπος·",
+            "αὕτη",
+            "ἡ",
+            "μαρτυρία·",
+            "αὕτη",
+            "ἐστὶν",
+            "ἡ",
+            "μαρτυρία"
           ],
           "target": [
-            "ἵνα",
-            "ἐρωτήσωσιν",
-            "αὐτόν"
+            "οὗτος",
+            "ὁ",
+            "ἄνθρωπος·",
+            "οὗτός",
+            "ἐστιν",
+            "ὁ",
+            "ἄνθρωπος·",
+            "αὕτη",
+            "ἡ",
+            "μαρτυρία·",
+            "αὕτη",
+            "ἐστὶν",
+            "ἡ",
+            "μαρτυρία"
           ],
-          "yes": "Yes. ἵνα ἐρωτήσωσιν αὐτόν.",
-          "no": "Order: ἵνα ἐρωτήσωσιν αὐτόν.",
+          "yes": "Yes. οὗτος ὁ ἄνθρωπος· οὗτός ἐστιν ὁ ἄνθρωπος· αὕτη ἡ μαρτυρία· αὕτη ἐστὶν ἡ μαρτυρία.",
+          "no": "Order: οὗτος ὁ ἄνθρωπος· οὗτός ἐστιν ὁ ἄνθρωπος· αὕτη ἡ μαρτυρία· αὕτη ἐστὶν ἡ μαρτυρία."
+        },
+        {
+          "id": "h9_14",
+          "kind": "tiles",
+          "ref": "Exercise 2(b).5",
+          "english": "“Art thou the man?”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "σὺ",
+            "ὁ",
+            "ἄνθρωπος",
+            "εἶ;"
+          ],
+          "target": [
+            "σὺ",
+            "ὁ",
+            "ἄνθρωπος",
+            "εἶ;"
+          ],
+          "yes": "Yes. σὺ ὁ ἄνθρωπος εἶ;.",
+          "no": "Order: σὺ ὁ ἄνθρωπος εἶ;.",
           "clauses": [
+            [
+              [
+                "σὺ"
+              ],
+              [
+                "ὁ",
+                "ἄνθρωπος"
+              ],
+              [
+                "εἶ;"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "h9_15",
+          "kind": "tiles",
+          "ref": "Exercise 2(b).6",
+          "english": "“I am not the man.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐγὼ",
+            "οὐκ",
+            "εἰμὶ",
+            "ὁ",
+            "ἄνθρωπος"
+          ],
+          "target": [
+            "ἐγὼ",
+            "οὐκ",
+            "εἰμὶ",
+            "ὁ",
+            "ἄνθρωπος"
+          ],
+          "yes": "Yes. ἐγὼ οὐκ εἰμὶ ὁ ἄνθρωπος.",
+          "no": "Order: ἐγὼ οὐκ εἰμὶ ὁ ἄνθρωπος.",
+          "clauses": [
+            [
+              [
+                "ἐγὼ"
+              ],
+              [
+                "οὐκ",
+                "εἰμὶ"
+              ],
+              [
+                "ὁ",
+                "ἄνθρωπος"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "h9_16",
+          "kind": "tiles",
+          "ref": "Exercise 2(b).7",
+          "english": "“The Jews did not receive Christ when he came into the world.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "οἱ",
+            "Ἰουδαῖοι",
+            "τὸν",
+            "Χριστὸν",
+            "οὐκ",
+            "ἔλαβον",
+            "ὅτε",
+            "εἰς",
+            "τὸν",
+            "κόσμον",
+            "ἦλθεν"
+          ],
+          "target": [
+            "οἱ",
+            "Ἰουδαῖοι",
+            "τὸν",
+            "Χριστὸν",
+            "οὐκ",
+            "ἔλαβον",
+            "ὅτε",
+            "εἰς",
+            "τὸν",
+            "κόσμον",
+            "ἦλθεν"
+          ],
+          "yes": "Yes. οἱ Ἰουδαῖοι τὸν Χριστὸν οὐκ ἔλαβον ὅτε εἰς τὸν κόσμον ἦλθεν.",
+          "no": "Order: οἱ Ἰουδαῖοι τὸν Χριστὸν οὐκ ἔλαβον ὅτε εἰς τὸν κόσμον ἦλθεν.",
+          "clauses": [
+            [
+              [
+                "οἱ",
+                "Ἰουδαῖοι"
+              ],
+              [
+                "τὸν",
+                "Χριστὸν"
+              ],
+              [
+                "οὐκ",
+                "ἔλαβον"
+              ]
+            ],
+            [
+              [
+                "ὅτε"
+              ]
+            ],
+            [
+              [
+                "εἰς",
+                "τὸν",
+                "κόσμον"
+              ],
+              [
+                "ἦλθεν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "h9_17",
+          "kind": "tiles",
+          "ref": "Exercise 2(b).8",
+          "english": "“He came that all might believe through him.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἦλθεν",
+            "ἵνα",
+            "πάντες",
+            "πιστεύσωσιν",
+            "διʼ",
+            "αὐτοῦ"
+          ],
+          "target": [
+            "ἦλθεν",
+            "ἵνα",
+            "πάντες",
+            "πιστεύσωσιν",
+            "διʼ",
+            "αὐτοῦ"
+          ],
+          "yes": "Yes. ἦλθεν ἵνα πάντες πιστεύσωσιν διʼ αὐτοῦ.",
+          "no": "Order: ἦλθεν ἵνα πάντες πιστεύσωσιν διʼ αὐτοῦ.",
+          "clauses": [
+            [
+              [
+                "ἦλθεν"
+              ]
+            ],
             [
               [
                 "ἵνα"
@@ -8021,13 +8372,50 @@ window.GALLICANTUS_DATA = {
             ],
             [
               [
-                "ἐρωτήσωσιν"
+                "πάντες"
               ],
               [
-                "αὐτόν"
+                "πιστεύσωσιν"
+              ],
+              [
+                "διʼ",
+                "αὐτοῦ"
               ]
             ]
           ]
+        },
+        {
+          "id": "h9_18",
+          "kind": "tiles",
+          "ref": "Exercise 2(b).9",
+          "english": "“I send, I sent, he sent, they sent; I come, he came, they came; he bears witness, he believes, he says.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἀποστέλλω,",
+            "ἀπέστειλα,",
+            "ἀπέστειλεν,",
+            "ἀπέστειλαν·",
+            "ἔρχομαι,",
+            "ἦλθεν,",
+            "ἦλθον·",
+            "μαρτυρεῖ,",
+            "πιστεύει,",
+            "λέγει"
+          ],
+          "target": [
+            "ἀποστέλλω,",
+            "ἀπέστειλα,",
+            "ἀπέστειλεν,",
+            "ἀπέστειλαν·",
+            "ἔρχομαι,",
+            "ἦλθεν,",
+            "ἦλθον·",
+            "μαρτυρεῖ,",
+            "πιστεύει,",
+            "λέγει"
+          ],
+          "yes": "Yes. ἀποστέλλω, ἀπέστειλα, ἀπέστειλεν, ἀπέστειλαν· ἔρχομαι, ἦλθεν, ἦλθον· μαρτυρεῖ, πιστεύει, λέγει.",
+          "no": "Order: ἀποστέλλω, ἀπέστειλα, ἀπέστειλεν, ἀπέστειλαν· ἔρχομαι, ἦλθεν, ἦλθον· μαρτυρεῖ, πιστεύει, λέγει."
         }
       ]
     },
@@ -9899,75 +10287,79 @@ window.GALLICANTUS_DATA = {
       "choices": [
         {
           "key": "c0",
-          "greek": "ὁ λόγος σὰρξ ἐγένετο.",
-          "prompt": "Choose the English.",
+          "prompt": "Translate into English:",
+          "greek": "Οὗτος ὁ ἄνθρωπος εἰς μαρτυρίαν ἦλθεν, ἵνα πάντες εἰς τὸ ὄνομα μονογενοῦς υἱοῦ θεοῦ πιστεύσωσιν.",
           "options": [
-            "The Word became flesh.",
-            "The flesh became the Word.",
-            "The Word was the law."
+            "This man came for a witness, that all might believe on the name of the only-begotten Son of God.",
+            "John came that all might believe on the light of God.",
+            "This man bore witness to the only-begotten Son of God.",
+            "All men came to believe on the name of the Son of God."
           ],
-          "answer": "The Word became flesh.",
-          "yes": "Yes. ὁ λόγος σὰρξ ἐγένετο: the Word became flesh. This was the opening of Lesson VII.",
-          "no": "The line means “The Word became flesh.”"
+          "answer": "This man came for a witness, that all might believe on the name of the only-begotten Son of God.",
+          "yes": "Yes. Οὗτος ὁ ἄνθρωπος εἰς μαρτυρίαν ἦλθεν, ἵνα πάντες εἰς τὸ ὄνομα μονογενοῦς υἱοῦ θεοῦ πιστεύσωσιν. = This man came for a witness, that all might believe on the name of the only-begotten Son of God.",
+          "no": "Check the Greek: Οὗτος ὁ ἄνθρωπος εἰς μαρτυρίαν ἦλθεν, ἵνα πάντες εἰς τὸ ὄνομα μονογενοῦς υἱοῦ θεοῦ πιστεύσωσιν. = This man came for a witness, that all might believe on the name of the only-begotten Son of God."
         },
         {
           "key": "c1",
-          "greek": "Ὁ νόμος διὰ Μωϋσέως ἐδόθη.",
-          "prompt": "Choose the English.",
+          "prompt": "Translate into English:",
+          "greek": "Τὰ τέκνα τῶν ἀνθρώπων ἐκ θελήματος τῆς σαρκὸς ἐγεννήθη.",
           "options": [
-            "The law was given through Moses.",
-            "The law became Moses.",
-            "Grace was given through Moses."
+            "The children of men were born of the will of the flesh.",
+            "The children of God were not born of the will of the flesh.",
+            "Men became children of God by the will of God.",
+            "The children of men were born of the will of man."
           ],
-          "answer": "The law was given through Moses.",
-          "yes": "Yes. ἐδόθη is was given, a first aorist passive. διὰ Μωϋσέως, through Moses.",
-          "no": "The line means “The law was given through Moses.”"
+          "answer": "The children of men were born of the will of the flesh.",
+          "yes": "Yes. Τὰ τέκνα τῶν ἀνθρώπων ἐκ θελήματος τῆς σαρκὸς ἐγεννήθη. = The children of men were born of the will of the flesh.",
+          "no": "Check the Greek: Τὰ τέκνα τῶν ἀνθρώπων ἐκ θελήματος τῆς σαρκὸς ἐγεννήθη. = The children of men were born of the will of the flesh."
         }
       ],
       "writes": [
         {
           "key": "w0",
-          "english": "The true light lights every man.",
-          "target": [
-            "τὸ",
-            "ἀληθινὸν",
-            "φῶς",
-            "φωτίζει",
-            "πάντα",
-            "ἄνθρωπον"
-          ],
+          "english": "All things have been made through the Son of God.",
           "tiles": [
-            "τὸ",
-            "ἀληθινὸν",
-            "φῶς",
-            "φωτίζει",
             "πάντα",
-            "ἄνθρωπον",
-            "κόσμον",
-            "ἴδιοι"
-          ]
+            "διὰ",
+            "τοῦ",
+            "υἱοῦ",
+            "τοῦ",
+            "θεοῦ",
+            "γέγονεν"
+          ],
+          "target": [
+            "πάντα",
+            "διὰ",
+            "τοῦ",
+            "υἱοῦ",
+            "τοῦ",
+            "θεοῦ",
+            "γέγονεν"
+          ],
+          "yes": "Yes. πάντα διὰ τοῦ υἱοῦ τοῦ θεοῦ γέγονεν.",
+          "no": "Order: πάντα διὰ τοῦ υἱοῦ τοῦ θεοῦ γέγονεν."
         },
         {
           "key": "w1",
-          "english": "The law was given to them through Moses.",
-          "target": [
-            "Ὁ",
-            "νόμος",
-            "ἐδόθη",
-            "αὐτοῖς",
-            "διὰ",
-            "Μωϋσέως"
-          ],
+          "english": "The Son of God became man.",
           "tiles": [
-            "Ὁ",
-            "νόμος",
-            "ἐδόθη",
-            "αὐτοῖς",
-            "διὰ",
-            "Μωϋσέως",
-            "ἔδωκεν",
-            "Ἰησοῦ"
-          ]
+            "ὁ",
+            "υἱὸς",
+            "τοῦ",
+            "θεοῦ",
+            "ἄνθρωπος",
+            "ἐγένετο"
+          ],
+          "target": [
+            "ὁ",
+            "υἱὸς",
+            "τοῦ",
+            "θεοῦ",
+            "ἄνθρωπος",
+            "ἐγένετο"
+          ],
+          "yes": "Yes. ὁ υἱὸς τοῦ θεοῦ ἄνθρωπος ἐγένετο.",
+          "no": "Order: ὁ υἱὸς τοῦ θεοῦ ἄνθρωπος ἐγένετο."
         }
       ],
       "rereadGreek": [
@@ -9999,177 +10391,131 @@ window.GALLICANTUS_DATA = {
       ],
       "practice": [
         {
-          "id": "h1_4",
+          "id": "h10_1",
           "kind": "choose",
-          "ref": "Exercise 1.4",
-          "greek": "Καὶ ὁ λόγος ἦν θεός.",
+          "ref": "Review 4.1",
+          "greek": "Οὗτος ὁ ἄνθρωπος εἰς μαρτυρίαν ἦλθεν, ἵνα πάντες εἰς τὸ ὄνομα μονογενοῦς υἱοῦ θεοῦ πιστεύσωσιν.",
           "prompt": "Translate into English:",
           "options": [
-            "And the Word was God.",
-            "And God was with the Word.",
-            "And this was the Word.",
-            "And in the beginning was God."
+            "This man came for a witness, that all might believe on the name of the only-begotten Son of God.",
+            "John came that all might believe on the light of God.",
+            "This man bore witness to the only-begotten Son of God.",
+            "All men came to believe on the name of the Son of God."
           ],
-          "answer": "And the Word was God.",
-          "yes": "Yes. Καὶ ὁ λόγος ἦν θεός. = And the Word was God.",
-          "no": "Check the Greek: Καὶ ὁ λόγος ἦν θεός. = And the Word was God."
+          "answer": "This man came for a witness, that all might believe on the name of the only-begotten Son of God.",
+          "yes": "Yes. Οὗτος ὁ ἄνθρωπος εἰς μαρτυρίαν ἦλθεν, ἵνα πάντες εἰς τὸ ὄνομα μονογενοῦς υἱοῦ θεοῦ πιστεύσωσιν. = This man came for a witness, that all might believe on the name of the only-begotten Son of God.",
+          "no": "Check the Greek: Οὗτος ὁ ἄνθρωπος εἰς μαρτυρίαν ἦλθεν, ἵνα πάντες εἰς τὸ ὄνομα μονογενοῦς υἱοῦ θεοῦ πιστεύσωσιν. = This man came for a witness, that all might believe on the name of the only-begotten Son of God."
         },
         {
-          "id": "h2_1",
+          "id": "h10_2",
           "kind": "choose",
-          "ref": "Exercise 1.1",
-          "greek": "Πάντα ἐν ἀρχῇ ἐγένετο.",
+          "ref": "Review 4.2",
+          "greek": "Τὰ τέκνα τῶν ἀνθρώπων ἐκ θελήματος τῆς σαρκὸς ἐγεννήθη.",
           "prompt": "Translate into English:",
           "options": [
-            "All things were made in the beginning.",
-            "All things were made through him.",
-            "Not one thing was made in the beginning.",
-            "The Word was in the beginning."
+            "The children of men were born of the will of the flesh.",
+            "The children of God were not born of the will of the flesh.",
+            "Men became children of God by the will of God.",
+            "The children of men were born of the will of man."
           ],
-          "answer": "All things were made in the beginning.",
-          "yes": "Yes. Πάντα ἐν ἀρχῇ ἐγένετο. = All things were made in the beginning.",
-          "no": "Check the Greek: Πάντα ἐν ἀρχῇ ἐγένετο. = All things were made in the beginning."
+          "answer": "The children of men were born of the will of the flesh.",
+          "yes": "Yes. Τὰ τέκνα τῶν ἀνθρώπων ἐκ θελήματος τῆς σαρκὸς ἐγεννήθη. = The children of men were born of the will of the flesh.",
+          "no": "Check the Greek: Τὰ τέκνα τῶν ἀνθρώπων ἐκ θελήματος τῆς σαρκὸς ἐγεννήθη. = The children of men were born of the will of the flesh."
         },
         {
-          "id": "h3_2",
+          "id": "h10_3",
           "kind": "choose",
-          "ref": "Exercise 1.2",
-          "greek": "Ὁ ἄνθρωπος τὸ φῶς οὐ κατέλαβεν.",
+          "ref": "Review 4.3",
+          "greek": "Ἰωάννης περὶ αὐτοῦ ἐμαρτύρησεν, ἀλλὰ τὸ τῆς ἀληθείας πλήρωμα οὐκ ἔγνω.",
           "prompt": "Translate into English:",
           "options": [
-            "The man did not apprehend the light.",
-            "The darkness did not apprehend the light.",
-            "The man saw the light.",
-            "The light did not shine on the man."
+            "John bore witness concerning him, but did not know the fullness of the truth.",
+            "John bore witness to the truth, and knew his fullness.",
+            "John was not the light, but bore witness to the truth.",
+            "The world did not know him, though John bore witness."
           ],
-          "answer": "The man did not apprehend the light.",
-          "yes": "Yes. Ὁ ἄνθρωπος τὸ φῶς οὐ κατέλαβεν. = The man did not apprehend the light.",
-          "no": "Check the Greek: Ὁ ἄνθρωπος τὸ φῶς οὐ κατέλαβεν. = The man did not apprehend the light."
+          "answer": "John bore witness concerning him, but did not know the fullness of the truth.",
+          "yes": "Yes. Ἰωάννης περὶ αὐτοῦ ἐμαρτύρησεν, ἀλλὰ τὸ τῆς ἀληθείας πλήρωμα οὐκ ἔγνω. = John bore witness concerning him, but did not know the fullness of the truth.",
+          "no": "Check the Greek: Ἰωάννης περὶ αὐτοῦ ἐμαρτύρησεν, ἀλλὰ τὸ τῆς ἀληθείας πλήρωμα οὐκ ἔγνω. = John bore witness concerning him, but did not know the fullness of the truth."
         },
         {
-          "id": "h4_6",
-          "kind": "choose",
-          "ref": "Exercise 1.6",
-          "greek": "Ἰωάννης ἦλθεν εἰς μαρτυρίαν, ἵνα πᾶς ἄνθρωπος πιστεύσῃ διʼ αὐτοῦ.",
-          "prompt": "Translate into English:",
-          "options": [
-            "John came for a witness, that every man might believe through him.",
-            "John came that he might bear witness concerning the light.",
-            "All men believed through John.",
-            "That one was not the light, but came for a witness."
-          ],
-          "answer": "John came for a witness, that every man might believe through him.",
-          "yes": "Yes. Ἰωάννης ἦλθεν εἰς μαρτυρίαν, ἵνα πᾶς ἄνθρωπος πιστεύσῃ διʼ αὐτοῦ. = John came for a witness, that every man might believe through him.",
-          "no": "Check the Greek: Ἰωάννης ἦλθεν εἰς μαρτυρίαν, ἵνα πᾶς ἄνθρωπος πιστεύσῃ διʼ αὐτοῦ. = John came for a witness, that every man might believe through him."
-        },
-        {
-          "id": "h5_3",
-          "kind": "choose",
-          "ref": "Exercise 1.3",
-          "greek": "Πάντα ἄνθρωπον φωτίζει.",
-          "prompt": "Translate into English:",
-          "options": [
-            "It lightens every man.",
-            "Every man knows the light.",
-            "All men came to the light.",
-            "He received every man."
-          ],
-          "answer": "It lightens every man.",
-          "yes": "Yes. Πάντα ἄνθρωπον φωτίζει. = It lightens every man.",
-          "no": "Check the Greek: Πάντα ἄνθρωπον φωτίζει. = It lightens every man."
-        },
-        {
-          "id": "h6_5",
-          "kind": "choose",
-          "ref": "Exercise 1.5",
-          "greek": "Ἔδωκε τοῖς πιστεύουσιν εἰς τὸ ὄνομα αὐτοῦ ἐξουσίαν τέκνα θεοῦ γενέσθαι.",
-          "prompt": "Translate into English:",
-          "options": [
-            "He gave to those believing on his name authority to become children of God.",
-            "Those who believe on his name were born of God.",
-            "I give to those who believe authority to become children of God.",
-            "As many as received him believed on his name."
-          ],
-          "answer": "He gave to those believing on his name authority to become children of God.",
-          "yes": "Yes. Ἔδωκε τοῖς πιστεύουσιν εἰς τὸ ὄνομα αὐτοῦ ἐξουσίαν τέκνα θεοῦ γενέσθαι. = He gave to those believing on his name authority to become children of God.",
-          "no": "Check the Greek: Ἔδωκε τοῖς πιστεύουσιν εἰς τὸ ὄνομα αὐτοῦ ἐξουσίαν τέκνα θεοῦ γενέσθαι. = He gave to those believing on his name authority to become children of God."
-        },
-        {
-          "id": "h7_5",
-          "kind": "choose",
-          "ref": "Exercise 1.5",
-          "greek": "Ἦν μονογενὴς παρὰ θεοῦ, πλήρης φωτὸς καὶ χάριτος.",
-          "prompt": "Translate into English:",
-          "options": [
-            "He was an only-begotten from God, full of light and grace.",
-            "He was full of grace and truth.",
-            "We beheld the glory of the only-begotten.",
-            "John bore witness concerning the light and grace."
-          ],
-          "answer": "He was an only-begotten from God, full of light and grace.",
-          "yes": "Yes. Ἦν μονογενὴς παρὰ θεοῦ, πλήρης φωτὸς καὶ χάριτος. = He was an only-begotten from God, full of light and grace.",
-          "no": "Check the Greek: Ἦν μονογενὴς παρὰ θεοῦ, πλήρης φωτὸς καὶ χάριτος. = He was an only-begotten from God, full of light and grace."
-        },
-        {
-          "id": "h8_7",
-          "kind": "choose",
-          "ref": "Exercise 1.7",
-          "greek": "Τὸ φῶς καὶ ἡ ζωὴ καὶ ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐδόθησαν.",
-          "prompt": "Translate into English:",
-          "options": [
-            "The light and the life and the grace and the truth were given through Jesus Christ.",
-            "The law was given through Moses, but grace through Jesus Christ.",
-            "Jesus Christ gave light and life to the world.",
-            "Grace and truth came through Moses."
-          ],
-          "answer": "The light and the life and the grace and the truth were given through Jesus Christ.",
-          "yes": "Yes. Τὸ φῶς καὶ ἡ ζωὴ καὶ ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐδόθησαν. = The light and the life and the grace and the truth were given through Jesus Christ.",
-          "no": "Check the Greek: Τὸ φῶς καὶ ἡ ζωὴ καὶ ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐδόθησαν. = The light and the life and the grace and the truth were given through Jesus Christ."
-        },
-        {
-          "id": "h9_1",
-          "kind": "choose",
-          "ref": "Exercise 1.1",
-          "greek": "Τὸν ἄνθρωπον οὐδεὶς ἑώρακεν.",
-          "prompt": "Translate into English:",
-          "options": [
-            "No one has seen the man.",
-            "No one has ever seen God.",
-            "The man has seen no one.",
-            "No one knew the man."
-          ],
-          "answer": "No one has seen the man.",
-          "yes": "Yes. Τὸν ἄνθρωπον οὐδεὶς ἑώρακεν. = No one has seen the man.",
-          "no": "Check the Greek: Τὸν ἄνθρωπον οὐδεὶς ἑώρακεν. = No one has seen the man."
-        },
-        {
-          "id": "h2_12",
+          "id": "h10_4",
           "kind": "tiles",
-          "ref": "Exercise 2.2",
-          "english": "“All things were made through him.”",
+          "ref": "Review 5.1",
+          "english": "“All things have been made through the Son of God.”",
           "prompt": "Translate into Greek:",
           "tiles": [
             "πάντα",
-            "διʼ",
-            "αὐτοῦ",
-            "ἐγένετο"
+            "διὰ",
+            "τοῦ",
+            "υἱοῦ",
+            "τοῦ",
+            "θεοῦ",
+            "γέγονεν"
           ],
           "target": [
             "πάντα",
-            "διʼ",
-            "αὐτοῦ",
-            "ἐγένετο"
+            "διὰ",
+            "τοῦ",
+            "υἱοῦ",
+            "τοῦ",
+            "θεοῦ",
+            "γέγονεν"
           ],
-          "yes": "Yes. πάντα διʼ αὐτοῦ ἐγένετο.",
-          "no": "Order: πάντα διʼ αὐτοῦ ἐγένετο.",
+          "yes": "Yes. πάντα διὰ τοῦ υἱοῦ τοῦ θεοῦ γέγονεν.",
+          "no": "Order: πάντα διὰ τοῦ υἱοῦ τοῦ θεοῦ γέγονεν.",
           "clauses": [
             [
               [
                 "πάντα"
               ],
               [
-                "διʼ",
-                "αὐτοῦ"
+                "διὰ",
+                "τοῦ",
+                "υἱοῦ",
+                "τοῦ",
+                "θεοῦ"
+              ],
+              [
+                "γέγονεν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "h10_5",
+          "kind": "tiles",
+          "ref": "Review 5.2",
+          "english": "“The Son of God became man.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ὁ",
+            "υἱὸς",
+            "τοῦ",
+            "θεοῦ",
+            "ἄνθρωπος",
+            "ἐγένετο"
+          ],
+          "target": [
+            "ὁ",
+            "υἱὸς",
+            "τοῦ",
+            "θεοῦ",
+            "ἄνθρωπος",
+            "ἐγένετο"
+          ],
+          "yes": "Yes. ὁ υἱὸς τοῦ θεοῦ ἄνθρωπος ἐγένετο.",
+          "no": "Order: ὁ υἱὸς τοῦ θεοῦ ἄνθρωπος ἐγένετο.",
+          "clauses": [
+            [
+              [
+                "ὁ",
+                "υἱὸς",
+                "τοῦ",
+                "θεοῦ"
+              ],
+              [
+                "ἄνθρωπος"
               ],
               [
                 "ἐγένετο"
@@ -10178,149 +10524,266 @@ window.GALLICANTUS_DATA = {
           ]
         },
         {
-          "id": "h3_12",
+          "id": "h10_6",
           "kind": "tiles",
-          "ref": "Exercise 2.4",
-          "english": "“He apprehended the word of the men.”",
+          "ref": "Review 5.3",
+          "english": "“He receives the testimony of the man because he knows him.”",
           "prompt": "Translate into Greek:",
           "tiles": [
-            "κατέλαβεν",
-            "τὸν",
-            "λόγον",
-            "τῶν",
-            "ἀνθρώπων"
+            "λαμβάνει",
+            "τὴν",
+            "μαρτυρίαν",
+            "τοῦ",
+            "ἀνθρώπου",
+            "ὅτι",
+            "γινώσκει",
+            "αὐτόν"
           ],
           "target": [
-            "κατέλαβεν",
-            "τὸν",
-            "λόγον",
-            "τῶν",
-            "ἀνθρώπων"
+            "λαμβάνει",
+            "τὴν",
+            "μαρτυρίαν",
+            "τοῦ",
+            "ἀνθρώπου",
+            "ὅτι",
+            "γινώσκει",
+            "αὐτόν"
           ],
-          "yes": "Yes. κατέλαβεν τὸν λόγον τῶν ἀνθρώπων.",
-          "no": "Order: κατέλαβεν τὸν λόγον τῶν ἀνθρώπων.",
+          "yes": "Yes. λαμβάνει τὴν μαρτυρίαν τοῦ ἀνθρώπου ὅτι γινώσκει αὐτόν.",
+          "no": "Order: λαμβάνει τὴν μαρτυρίαν τοῦ ἀνθρώπου ὅτι γινώσκει αὐτόν.",
           "clauses": [
             [
               [
-                "κατέλαβεν"
+                "λαμβάνει"
               ],
               [
-                "τὸν",
-                "λόγον",
-                "τῶν",
-                "ἀνθρώπων"
+                "τὴν",
+                "μαρτυρίαν",
+                "τοῦ",
+                "ἀνθρώπου"
+              ]
+            ],
+            [
+              [
+                "ὅτι"
+              ]
+            ],
+            [
+              [
+                "γινώσκει"
+              ],
+              [
+                "αὐτόν"
               ]
             ]
           ]
         },
         {
-          "id": "h5_12",
+          "id": "h10_7",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
-          "english": "“The light came unto his own.”",
+          "ref": "Review 5.4",
+          "english": "“The true light, coming into the world, lighteth every man.”",
           "prompt": "Translate into Greek:",
           "tiles": [
             "τὸ",
-            "φῶς",
+            "ἀληθινὸν",
+            "φῶς,",
+            "ἐρχόμενον",
             "εἰς",
-            "τὰ",
-            "ἴδια",
-            "ἦλθεν"
+            "τὸν",
+            "κόσμον,",
+            "φωτίζει",
+            "πάντα",
+            "ἄνθρωπον"
           ],
           "target": [
             "τὸ",
-            "φῶς",
+            "ἀληθινὸν",
+            "φῶς,",
+            "ἐρχόμενον",
             "εἰς",
-            "τὰ",
-            "ἴδια",
-            "ἦλθεν"
+            "τὸν",
+            "κόσμον,",
+            "φωτίζει",
+            "πάντα",
+            "ἄνθρωπον"
           ],
-          "yes": "Yes. τὸ φῶς εἰς τὰ ἴδια ἦλθεν.",
-          "no": "Order: τὸ φῶς εἰς τὰ ἴδια ἦλθεν.",
+          "yes": "Yes. τὸ ἀληθινὸν φῶς, ἐρχόμενον εἰς τὸν κόσμον, φωτίζει πάντα ἄνθρωπον.",
+          "no": "Order: τὸ ἀληθινὸν φῶς, ἐρχόμενον εἰς τὸν κόσμον, φωτίζει πάντα ἄνθρωπον.",
           "clauses": [
             [
               [
                 "τὸ",
-                "φῶς"
+                "ἀληθινὸν",
+                "φῶς,"
+              ]
+            ],
+            [
+              [
+                "ἐρχόμενον"
               ],
               [
                 "εἰς",
-                "τὰ",
-                "ἴδια"
+                "τὸν",
+                "κόσμον,"
+              ]
+            ],
+            [
+              [
+                "φωτίζει"
               ],
               [
-                "ἦλθεν"
+                "πάντα",
+                "ἄνθρωπον"
               ]
             ]
           ]
         },
         {
-          "id": "h7_11",
+          "id": "h10_8",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
-          "english": "“He was the only-begotten of the father, full of life and truth.”",
+          "ref": "Review 5.5",
+          "english": "“The Son of man came into the world, and the world was made through him, but the world received him not.”",
           "prompt": "Translate into Greek:",
           "tiles": [
-            "ἦν",
-            "μονογενὴς",
-            "παρὰ",
-            "πατρός,",
-            "πλήρης",
-            "ζωῆς",
+            "ὁ",
+            "υἱὸς",
+            "τοῦ",
+            "ἀνθρώπου",
+            "εἰς",
+            "τὸν",
+            "κόσμον",
+            "ἦλθεν,",
             "καὶ",
-            "ἀληθείας"
+            "ὁ",
+            "κόσμος",
+            "διʼ",
+            "αὐτοῦ",
+            "ἐγένετο,",
+            "ὁ",
+            "δὲ",
+            "κόσμος",
+            "αὐτὸν",
+            "οὐκ",
+            "ἔλαβεν"
           ],
           "target": [
-            "ἦν",
-            "μονογενὴς",
-            "παρὰ",
-            "πατρός,",
-            "πλήρης",
-            "ζωῆς",
+            "ὁ",
+            "υἱὸς",
+            "τοῦ",
+            "ἀνθρώπου",
+            "εἰς",
+            "τὸν",
+            "κόσμον",
+            "ἦλθεν,",
             "καὶ",
-            "ἀληθείας"
+            "ὁ",
+            "κόσμος",
+            "διʼ",
+            "αὐτοῦ",
+            "ἐγένετο,",
+            "ὁ",
+            "δὲ",
+            "κόσμος",
+            "αὐτὸν",
+            "οὐκ",
+            "ἔλαβεν"
           ],
-          "yes": "Yes. ἦν μονογενὴς παρὰ πατρός, πλήρης ζωῆς καὶ ἀληθείας.",
-          "no": "Order: ἦν μονογενὴς παρὰ πατρός, πλήρης ζωῆς καὶ ἀληθείας.",
+          "yes": "Yes. ὁ υἱὸς τοῦ ἀνθρώπου εἰς τὸν κόσμον ἦλθεν, καὶ ὁ κόσμος διʼ αὐτοῦ ἐγένετο, ὁ δὲ κόσμος αὐτὸν οὐκ ἔλαβεν.",
+          "no": "Order: ὁ υἱὸς τοῦ ἀνθρώπου εἰς τὸν κόσμον ἦλθεν, καὶ ὁ κόσμος διʼ αὐτοῦ ἐγένετο, ὁ δὲ κόσμος αὐτὸν οὐκ ἔλαβεν.",
           "clauses": [
             [
               [
-                "ἦν"
+                "ὁ",
+                "υἱὸς",
+                "τοῦ",
+                "ἀνθρώπου"
               ],
               [
-                "μονογενὴς",
-                "παρὰ",
-                "πατρός,"
+                "εἰς",
+                "τὸν",
+                "κόσμον"
               ],
               [
-                "πλήρης",
-                "ζωῆς",
-                "καὶ",
-                "ἀληθείας"
+                "ἦλθεν,"
+              ]
+            ],
+            [
+              [
+                "καὶ"
+              ]
+            ],
+            [
+              [
+                "ὁ",
+                "κόσμος"
+              ],
+              [
+                "διʼ",
+                "αὐτοῦ"
+              ],
+              [
+                "ἐγένετο,"
+              ]
+            ],
+            [
+              [
+                "ὁ",
+                "δὲ",
+                "κόσμος"
+              ],
+              [
+                "αὐτὸν"
+              ],
+              [
+                "οὐκ",
+                "ἔλαβεν"
               ]
             ]
           ]
         },
         {
-          "id": "h8_11",
+          "id": "h10_9",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
-          "english": "“We all received grace.”",
+          "ref": "Review 5.6",
+          "english": "“We all received his witness, and we beheld the glory of the only-begotten Son of the Father.”",
           "prompt": "Translate into Greek:",
           "tiles": [
             "ἡμεῖς",
             "πάντες",
             "ἐλάβομεν",
-            "χάριν"
+            "τὴν",
+            "μαρτυρίαν",
+            "αὐτοῦ,",
+            "καὶ",
+            "ἐθεασάμεθα",
+            "τὴν",
+            "δόξαν",
+            "τοῦ",
+            "μονογενοῦς",
+            "υἱοῦ",
+            "τοῦ",
+            "πατρός"
           ],
           "target": [
             "ἡμεῖς",
             "πάντες",
             "ἐλάβομεν",
-            "χάριν"
+            "τὴν",
+            "μαρτυρίαν",
+            "αὐτοῦ,",
+            "καὶ",
+            "ἐθεασάμεθα",
+            "τὴν",
+            "δόξαν",
+            "τοῦ",
+            "μονογενοῦς",
+            "υἱοῦ",
+            "τοῦ",
+            "πατρός"
           ],
-          "yes": "Yes. ἡμεῖς πάντες ἐλάβομεν χάριν.",
-          "no": "Order: ἡμεῖς πάντες ἐλάβομεν χάριν.",
+          "yes": "Yes. ἡμεῖς πάντες ἐλάβομεν τὴν μαρτυρίαν αὐτοῦ, καὶ ἐθεασάμεθα τὴν δόξαν τοῦ μονογενοῦς υἱοῦ τοῦ πατρός.",
+          "no": "Order: ἡμεῖς πάντες ἐλάβομεν τὴν μαρτυρίαν αὐτοῦ, καὶ ἐθεασάμεθα τὴν δόξαν τοῦ μονογενοῦς υἱοῦ τοῦ πατρός.",
           "clauses": [
             [
               [
@@ -10331,48 +10794,190 @@ window.GALLICANTUS_DATA = {
                 "ἐλάβομεν"
               ],
               [
-                "χάριν"
+                "τὴν",
+                "μαρτυρίαν",
+                "αὐτοῦ,"
+              ]
+            ],
+            [
+              [
+                "καὶ"
+              ]
+            ],
+            [
+              [
+                "ἐθεασάμεθα"
+              ],
+              [
+                "τὴν",
+                "δόξαν",
+                "τοῦ",
+                "μονογενοῦς",
+                "υἱοῦ",
+                "τοῦ",
+                "πατρός"
               ]
             ]
           ]
         },
         {
-          "id": "h9_12",
+          "id": "h10_10",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
-          "english": "“This is the witness of John.”",
+          "ref": "Review 5.7",
+          "english": "“The law was given to them through Moses, but grace and life came through Jesus Christ.”",
           "prompt": "Translate into Greek:",
           "tiles": [
-            "αὕτη",
-            "ἐστὶν",
+            "ὁ",
+            "νόμος",
+            "διὰ",
+            "Μωϋσέως",
+            "αὐτοῖς",
+            "ἐδόθη,",
             "ἡ",
-            "μαρτυρία",
-            "τοῦ",
-            "Ἰωάννου"
+            "δὲ",
+            "χάρις",
+            "καὶ",
+            "ἡ",
+            "ζωὴ",
+            "διὰ",
+            "Ἰησοῦ",
+            "Χριστοῦ",
+            "ἐγένετο"
           ],
           "target": [
-            "αὕτη",
-            "ἐστὶν",
+            "ὁ",
+            "νόμος",
+            "διὰ",
+            "Μωϋσέως",
+            "αὐτοῖς",
+            "ἐδόθη,",
             "ἡ",
-            "μαρτυρία",
-            "τοῦ",
-            "Ἰωάννου"
+            "δὲ",
+            "χάρις",
+            "καὶ",
+            "ἡ",
+            "ζωὴ",
+            "διὰ",
+            "Ἰησοῦ",
+            "Χριστοῦ",
+            "ἐγένετο"
           ],
-          "yes": "Yes. αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάννου.",
-          "no": "Order: αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάννου.",
+          "yes": "Yes. ὁ νόμος διὰ Μωϋσέως αὐτοῖς ἐδόθη, ἡ δὲ χάρις καὶ ἡ ζωὴ διὰ Ἰησοῦ Χριστοῦ ἐγένετο.",
+          "no": "Order: ὁ νόμος διὰ Μωϋσέως αὐτοῖς ἐδόθη, ἡ δὲ χάρις καὶ ἡ ζωὴ διὰ Ἰησοῦ Χριστοῦ ἐγένετο.",
           "clauses": [
             [
               [
-                "αὕτη"
+                "ὁ",
+                "νόμος"
               ],
               [
-                "ἐστὶν"
+                "διὰ",
+                "Μωϋσέως"
               ],
+              [
+                "αὐτοῖς"
+              ],
+              [
+                "ἐδόθη,"
+              ]
+            ],
+            [
               [
                 "ἡ",
-                "μαρτυρία",
+                "δὲ",
+                "χάρις",
+                "καὶ",
+                "ἡ",
+                "ζωὴ"
+              ],
+              [
+                "διὰ",
+                "Ἰησοῦ",
+                "Χριστοῦ"
+              ],
+              [
+                "ἐγένετο"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "h10_11",
+          "kind": "tiles",
+          "ref": "Review 5.8",
+          "english": "“The Jews and the Levites did not receive the witness of John, because they were born of the will of the flesh.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "οἱ",
+            "Ἰουδαῖοι",
+            "καὶ",
+            "οἱ",
+            "Λευεῖται",
+            "τὴν",
+            "μαρτυρίαν",
+            "τοῦ",
+            "Ἰωάννου",
+            "οὐκ",
+            "ἔλαβον,",
+            "ὅτι",
+            "ἐκ",
+            "θελήματος",
+            "σαρκὸς",
+            "ἐγεννήθησαν"
+          ],
+          "target": [
+            "οἱ",
+            "Ἰουδαῖοι",
+            "καὶ",
+            "οἱ",
+            "Λευεῖται",
+            "τὴν",
+            "μαρτυρίαν",
+            "τοῦ",
+            "Ἰωάννου",
+            "οὐκ",
+            "ἔλαβον,",
+            "ὅτι",
+            "ἐκ",
+            "θελήματος",
+            "σαρκὸς",
+            "ἐγεννήθησαν"
+          ],
+          "yes": "Yes. οἱ Ἰουδαῖοι καὶ οἱ Λευεῖται τὴν μαρτυρίαν τοῦ Ἰωάννου οὐκ ἔλαβον, ὅτι ἐκ θελήματος σαρκὸς ἐγεννήθησαν.",
+          "no": "Order: οἱ Ἰουδαῖοι καὶ οἱ Λευεῖται τὴν μαρτυρίαν τοῦ Ἰωάννου οὐκ ἔλαβον, ὅτι ἐκ θελήματος σαρκὸς ἐγεννήθησαν.",
+          "clauses": [
+            [
+              [
+                "οἱ",
+                "Ἰουδαῖοι",
+                "καὶ",
+                "οἱ",
+                "Λευεῖται"
+              ],
+              [
+                "τὴν",
+                "μαρτυρίαν",
                 "τοῦ",
                 "Ἰωάννου"
+              ],
+              [
+                "οὐκ",
+                "ἔλαβον,"
+              ]
+            ],
+            [
+              [
+                "ὅτι"
+              ]
+            ],
+            [
+              [
+                "ἐκ",
+                "θελήματος",
+                "σαρκὸς"
+              ],
+              [
+                "ἐγεννήθησαν"
               ]
             ]
           ]
