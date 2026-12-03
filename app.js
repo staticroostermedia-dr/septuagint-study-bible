@@ -633,7 +633,7 @@
       var pref = load('lxx-tab'), i0 = 0; TABS.forEach(function (t, i) { if (t.key === pref) i0 = i; });
       showTab(i0);
     });
-    bucket('etym', lid).then(function (e) { if (alive()) etymRow($('#etyRow'), e); });
+    onceGet('data/etym/' + Math.floor(lid / 500) + '.json').then(function (d) { if (alive()) etymRow($('#etyRow'), d && d[lid]); });
     bucket('desc', lid).then(function (d) { if (alive()) descRow($('#descRow'), d); });
     function addRef() {}
     var nk = cur.book + '|' + cur.ch + '|' + ref;
