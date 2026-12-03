@@ -286,7 +286,7 @@
         const opts = chartOptions();
         if (opts.length) {
           chart = opts[0].value;
-          setProgress((current) => ({ ...current, tab: "Charts" }));
+          setProgress((current) => ({ ...current, tab: "Forms" }));
         } else {
           setProgress((current) => ({ ...current, tab: "Words" }));
         }
@@ -783,9 +783,10 @@
       const chartValue = opts.some((o) => o.value === chart) ? chart : opts[0].value;
       const extra = extras.find((item) => item.value === chartValue);
       const standing = !extra ? data.standingChartTables[chartValue] : null;
+      const heading = opts.length === 1 ? opts[0].label : "Forms";
       return [
         section({
-          heading: "Charts",
+          heading,
           children: [
             opts.length > 1
               ? segmented(opts, chartValue, (v) => {
@@ -1237,17 +1238,18 @@
       const list = items();
 
       const hasCharts = inLesson && chartOptions().length > 0;
-      const activeTab = tab === "Charts" && !hasCharts ? "Lesson" : tab;
+      const normTab = tab === "Charts" ? "Forms" : tab;
+      const activeTab = normTab === "Forms" && !hasCharts ? "Lesson" : normTab;
 
       const body = [];
       if (inLesson) {
-        const tabs = hasCharts ? ["Lesson", "Charts", "Words", "Practice"] : ["Lesson", "Words", "Practice"];
+        const tabs = hasCharts ? ["Lesson", "Forms", "Words", "Practice"] : ["Lesson", "Words", "Practice"];
         body.push(segmented(tabs, activeTab, setTab));
       }
       if (activeTab === "Lesson" && view === "map") body.push(mapBody());
       if (activeTab === "Lesson" && view === "lesson") body.push(header(), johnBody());
       if (activeTab === "Lesson" && view === "eimi") body.push(header(), eimiBody());
-      if (activeTab === "Charts" && hasCharts) body.push(...chartsBody());
+      if (activeTab === "Forms" && hasCharts) body.push(...chartsBody());
       if (activeTab === "Words") body.push(wordsBody());
       if (activeTab === "Practice") body.push(practiceBody());
       if (inLesson) body.push(el("div", { class: "stepper-space", "aria-hidden": "true" }));
@@ -1275,7 +1277,7 @@
             ),
           ),
         );
-      } else if (inLesson && activeTab === "Charts" && hasCharts) {
+      } else if (inLesson && activeTab === "Forms" && hasCharts) {
         const opts = chartOptions();
         const curIdx = Math.max(0, opts.findIndex((o) => o.value === chart));
         const curOpt = opts[curIdx] || opts[0];
@@ -1286,9 +1288,9 @@
             el(
               "div",
               { class: "floating-inner" },
-              el("div", { class: "step-label" }, `Charts · ${curOpt ? curOpt.label : ""}`),
+              el("div", { class: "step-label" }, `Forms · ${curOpt ? curOpt.label : ""}`),
               stepper(
-                `Chart ${curIdx + 1} of ${opts.length}`,
+                opts.length > 1 ? `Form ${curIdx + 1} of ${opts.length}` : "Forms",
                 () => {
                   if (curIdx > 0) {
                     chart = opts[curIdx - 1].value;
@@ -1327,7 +1329,7 @@
                 () => {
                   if (opts.length) {
                     chart = opts[opts.length - 1].value;
-                    setTab("Charts");
+                    setTab("Forms");
                   } else {
                     setLessonState((c) => ({ ...c, step: lessonSteps() }));
                     setTab("Lesson");
