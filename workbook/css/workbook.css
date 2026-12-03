@@ -149,7 +149,8 @@ body {
 .page-header-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
+  flex-wrap: wrap;
   gap: 12px;
   margin: 0 0 12px;
 }

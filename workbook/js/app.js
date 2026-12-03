@@ -163,11 +163,8 @@
     };
 
     const FREE_MAX_LESSON = 50;
+    const BETA_OPEN_ALL = true;
     const PASS_RATE = 0.7;
-    // BETA SWITCH: true = every lesson is open from the start (skip ahead freely).
-    // false = sequential gating: a lesson opens only after the previous one is passed (70% on Practice).
-    // Scores and progress are recorded either way. Flip this and bump VERSION in /sw.js to ship the change.
-    const BETA_ALL_LESSONS_OPEN = true;
 
     function lessonPassed(id) {
       if (id === "eimi") return !!progress.eimi?.finalized;
@@ -179,16 +176,8 @@
     function lessonUnlocked(id) {
       const n = Number(id);
       if (!data.lessons[id] || !Number.isFinite(n) || n < 1 || n > FREE_MAX_LESSON) return false;
-      if (n === 1 || BETA_ALL_LESSONS_OPEN) return true;
+      if (BETA_OPEN_ALL || n === 1) return true;
       return lessonPassed(String(n - 1));
-    }
-
-    // Can the learner move from lesson `key` on to the next one from the score/next controls?
-    function canAdvanceFrom(key) {
-      if (key === "eimi") return false;
-      const nextId = String(Number(key) + 1);
-      if (BETA_ALL_LESSONS_OPEN) return lessonUnlocked(nextId);
-      return lessonPassed(key) && lessonUnlocked(nextId);
     }
 
     function chartOptions() {
@@ -324,7 +313,7 @@
       if (next > screens) {
         const key = practiceKey();
         const nextId = String(Number(key) + 1);
-        if (canAdvanceFrom(key)) {
+        if (key !== "eimi" && (BETA_OPEN_ALL || lessonPassed(key)) && lessonUnlocked(nextId)) {
           openLesson(nextId);
         }
         return;
@@ -427,7 +416,6 @@
       const extra = data.lessons[id].chartExtra || [];
       chart = extra[0]?.value ?? "present";
       setProgress((current) => ({ ...current, tab: "Lesson", view: "lesson", lessonId: id }));
-      window.scrollTo(0, 0); // start at the top, even when opened from far down the contents list
     }
 
     function openEimi() {
@@ -769,17 +757,10 @@
       return section({
         heading: "Contents",
         children: [
-          BETA_ALL_LESSONS_OPEN
-            ? el(
-                "div",
-                { class: "callout info" },
-                el(
-                  "div",
-                  null,
-                  "Beta preview: every lesson is unlocked, so you can start anywhere and skip ahead. The lessons build on each other, so later ones use words and grammar from earlier ones. Your scores are still saved.",
-                ),
-              )
-            : null,
+          callout(
+            "Beta Preview · All 50 lessons open",
+            "Every lesson is open during beta so you can jump into any level and help us test and polish it. When the App Store & Google Play version launches, Lessons I–X will remain free and XI–L will be part of the full version.",
+          ),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
         ],
@@ -1136,7 +1117,7 @@
         const passedEver = lessonPassed(key);
         const nextId = String(Number(key) + 1);
         const hasNextFree = key !== "eimi" && Number(nextId) <= FREE_MAX_LESSON && !!data.lessons[nextId];
-        const canGoNext = BETA_ALL_LESSONS_OPEN ? hasNextFree : passedEver && hasNextFree;
+        const canGoNext = (BETA_OPEN_ALL || passedEver) && hasNextFree;
         return section({
           heading,
           children: [
@@ -1144,8 +1125,8 @@
               ? status("success", `Passed! ${score} of ${list.length} (${pct}%).`)
               : status(
                   "warning",
-                  BETA_ALL_LESSONS_OPEN
-                    ? `${score} of ${list.length} (${pct}%). Score at least 70% to pass this lesson.`
+                  BETA_OPEN_ALL
+                    ? `${score} of ${list.length} (${pct}%). Aim for 70%+ to master this lesson.`
                     : `${score} of ${list.length} (${pct}%). Score at least 70% to unlock the next lesson.`,
                 ),
             properties(recordRows),
@@ -1346,7 +1327,8 @@
       } else if (inLesson && tab === "Practice") {
         const screens = list.length + 1;
         const key = practiceKey();
-        const canNextLesson = p.step >= screens && canAdvanceFrom(key);
+        const nextId = String(Number(key) + 1);
+        const canNextLesson = p.step >= screens && key !== "eimi" && lessonPassed(key) && lessonUnlocked(nextId);
         float.push(
           el(
             "div",
@@ -1381,8 +1363,8 @@
           el(
             "div",
             { class: "page-header-row" },
-            el("h1", null, pageTitle),
             view !== "map" ? button({ label: "‹ Contents", variant: "quiet toc-back", onClick: openMap }) : null,
+            el("h1", null, pageTitle),
           ),
         ),
         ...body,
