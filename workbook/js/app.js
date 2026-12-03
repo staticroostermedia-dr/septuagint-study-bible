@@ -185,9 +185,6 @@
       if (inEimi) {
         return data.standingCharts.filter((c) => c.value === "present" || c.value === "imperfect");
       }
-      if (progress.lessonId === "1") {
-        return [...data.standingCharts];
-      }
       const built = builtLesson();
       const extras = built?.chartExtra || [];
       return extras.map((x) => ({ value: x.value, label: x.label }));
