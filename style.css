@@ -11,6 +11,8 @@ button{font:inherit;color:inherit}
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:.4rem;padding:.4rem .6rem;padding-top:max(.4rem,env(safe-area-inset-top));background:var(--bg);border-bottom:1px solid var(--line)}
 .brand{font-family:var(--greek);font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--accent);white-space:nowrap}
 .nav{display:flex;align-items:center;gap:.2rem;margin-left:auto}
+.nav[hidden]{display:none}
+.nav[hidden]+.tools{margin-left:auto}
 .tools{display:flex;gap:.1rem}
 .iconbtn{background:none;border:0;min-width:2.4rem;height:2.4rem;border-radius:.5rem;font-size:1.3rem;cursor:pointer;line-height:1}
 .iconbtn.txt{font-size:.85rem;font-weight:700}
