@@ -2038,28 +2038,29 @@
       "chartExtra": [
         {
           "value": "ginomai",
-          "label": "γίνομαι",
+          "label": "γίνομαι (Vocabulary B)",
           "columns": [
-            "",
-            "Present",
-            "Aorist",
-            "Perfect"
+            "Tense",
+            "1st Person Sing.",
+            "3rd Person Sing."
           ],
           "rows": [
             [
-              "I",
-              "γίνομαι",
-              "ἐγενόμην",
-              "γέγονα"
+              "Present Mid. & Pass.",
+              "γίν-ομαι — I am, become, am made",
+              "γίν-εται — he is, becomes, is made"
             ],
             [
-              "he / it",
-              "γίνεται",
-              "ἐγένετο",
-              "γέγονε"
+              "2 Aorist Mid.",
+              "ἐγεν-όμην — I became, was made",
+              "ἐγέν-ετο — he became, was made"
+            ],
+            [
+              "2 Perfect Act.",
+              "γέγον-α — I have become, been made",
+              "γέγον-ε(ν) — he (it) has become, been made"
             ]
-          ],
-          "note": "From Vocabulary B of this lesson: I am / become / am made; I became; I have become."
+          ]
         }
       ],
       "practiceTitle": "All things through him",
@@ -2774,8 +2775,8 @@
       ],
       "chartExtra": [
         {
-          "value": "pisteuo",
-          "label": "πιστεύω",
+          "value": "pisteuo_pres",
+          "label": "Pres. Ind. Active (πιστεύω)",
           "columns": [
             "Person",
             "Singular",
@@ -2784,63 +2785,61 @@
           "rows": [
             [
               "1",
-              "πιστεύω",
-              "πιστεύομεν"
+              "πιστεύ-ω — I believe",
+              "πιστεύ-ομεν — we believe"
             ],
             [
               "2",
-              "πιστεύεις",
-              "πιστεύετε"
+              "πιστεύ-εις — thou believest",
+              "πιστεύ-ετε — you believe"
             ],
             [
               "3",
-              "πιστεύει",
-              "πιστεύουσι(ν)"
+              "πιστεύ-ει — he believes",
+              "πιστεύ-ουσι(ν) — they believe"
             ]
-          ],
-          "note": "Present indicative active, from Vocabulary B of this lesson."
+          ]
         },
         {
-          "value": "aor2",
-          "label": "ἔλαβον / ἐγενόμην",
+          "value": "aor2_elabon_egenomen",
+          "label": "Second Aorist (ἔλαβον / ἐγενόμην)",
           "columns": [
             "Person",
-            "ἔλαβον (I took)",
-            "ἐγενόμην (I became)"
+            "Ind. Active (ἔλαβον)",
+            "Ind. Middle (ἐγενόμην)"
           ],
           "rows": [
             [
-              "1s",
-              "ἔλαβον",
-              "ἐγενόμην"
+              "1 sg.",
+              "ἔλαβ-ον — I took",
+              "ἐγεν-όμην — I was, became"
             ],
             [
-              "2s",
-              "ἔλαβες",
-              "ἐγένου"
+              "2 sg.",
+              "ἔλαβ-ες — thou tookest",
+              "ἐγέν-ου — thou wast"
             ],
             [
-              "3s",
-              "ἔλαβε(ν)",
-              "ἐγένετο"
+              "3 sg.",
+              "ἔλαβ-ε(ν) — he took",
+              "ἐγέν-ετο — he was"
             ],
             [
-              "1p",
-              "ἐλάβομεν",
-              "ἐγενόμεθα"
+              "1 pl.",
+              "ἐλάβ-ομεν — we took",
+              "ἐγεν-όμεθα — we were"
             ],
             [
-              "2p",
-              "ἐλάβετε",
-              "ἐγένεσθε"
+              "2 pl.",
+              "ἐλάβ-ετε — you took",
+              "ἐγέν-εσθε — you were"
             ],
             [
-              "3p",
-              "ἔλαβον",
-              "ἐγένοντο"
+              "3 pl.",
+              "ἔλαβ-ον — they took",
+              "ἐγέν-οντο — they were"
             ]
-          ],
-          "note": "Second aorist indicative, from Vocabulary B of this lesson."
+          ]
         }
       ],
       "practiceTitle": "The light in the darkness",
@@ -3622,8 +3621,8 @@
       ],
       "chartExtra": [
         {
-          "value": "pisteuso",
-          "label": "πιστεύσω",
+          "value": "pisteuso_subj",
+          "label": "1 Aor. Subj. (πιστεύσω)",
           "columns": [
             "Person",
             "Singular",
@@ -3632,21 +3631,20 @@
           "rows": [
             [
               "1",
-              "πιστεύσω",
-              "πιστεύσωμεν"
+              "πιστεύσ-ω — I might believe",
+              "πιστεύσ-ωμεν — we might believe"
             ],
             [
               "2",
-              "πιστεύσῃς",
-              "πιστεύσητε"
+              "πιστεύσ-ῃς — thou mightst believe",
+              "πιστεύσ-ητε — ye might believe"
             ],
             [
               "3",
-              "πιστεύσῃ",
-              "πιστεύσωσι(ν)"
+              "πιστεύσ-ῃ — he might believe",
+              "πιστεύσ-ωσι(ν) — they might believe"
             ]
-          ],
-          "note": "Aorist subjunctive of πιστεύω, from Vocabulary B. This is the form that follows ἵνα: that I may believe."
+          ]
         }
       ],
       "practiceTitle": "A witness to the light",
@@ -4517,36 +4515,30 @@
       ],
       "chartExtra": [
         {
-          "value": "attrpred",
-          "label": "Attributive and predicate",
+          "value": "attr_pred",
+          "label": "Attributive & Predicate Position",
           "columns": [
-            "Position",
             "Greek",
-            "English"
+            "Meaning & Position"
           ],
           "rows": [
             [
-              "Attributive",
               "τὸ φῶς τὸ ἀληθινόν",
-              "the true light"
+              "the true light (attributive position)"
             ],
             [
-              "Attributive",
               "τὸ ἀληθινὸν φῶς",
-              "the true light"
+              "the true light (attributive position)"
             ],
             [
-              "Predicate",
               "ἀληθινὸν τὸ φῶς",
-              "the light is true"
+              "the light is true (predicate position)"
             ],
             [
-              "Predicate",
               "τὸ φῶς ἀληθινόν",
-              "the light is true"
+              "the light is true (predicate position)"
             ]
-          ],
-          "note": "These are four arrangements as the two positions of the adjective."
+          ]
         }
       ],
       "rules": [
@@ -5275,40 +5267,7 @@
         "But as many as received him, to them he gave the right to become God’s children, to those who believe in his name:",
         "who were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God."
       ],
-      "chartExtra": [
-        {
-          "value": "thirdgen",
-          "label": "Third-declension genitives",
-          "columns": [
-            "Nominative",
-            "Stem",
-            "Genitive in the verse"
-          ],
-          "rows": [
-            [
-              "αἷμα",
-              "αἱματ-",
-              "αἱμάτων, of bloods"
-            ],
-            [
-              "θέλημα",
-              "θεληματ-",
-              "θελήματος, of will"
-            ],
-            [
-              "σάρξ",
-              "σαρκ-",
-              "σαρκός, of flesh"
-            ],
-            [
-              "ἀνήρ",
-              "ἀνερ- / ἀνδρ-",
-              "ἀνδρός, of a man"
-            ]
-          ],
-          "note": "Note the third-declension stem by dropping -ος of the genitive singular (or, in the plural, by the -ων form). ἀνήρ is irregular."
-        }
-      ],
+      "chartExtra": [],
       "rules": [
         {
           "title": "ἐκ / ἐξ with the Genitive",
@@ -6132,30 +6091,7 @@
         "The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.",
         "John testified about him. He cried out, saying,"
       ],
-      "chartExtra": [
-        {
-          "value": "twoend",
-          "label": "Adjectives of two endings",
-          "columns": [
-            "Nominative",
-            "Genitive",
-            "Sense"
-          ],
-          "rows": [
-            [
-              "μονογενής, -ές",
-              "μονογενοῦς (from -έος)",
-              "only-begotten"
-            ],
-            [
-              "πλήρης, -ες",
-              "πλήρους",
-              "full"
-            ]
-          ],
-          "note": "Notice: μονογενής and πλήρης as adjectives of two endings, of the third declension. The genitive μονογενοῦς is a contraction of -έος, with a circumflex."
-        }
-      ],
+      "chartExtra": [],
       "rules": [
         {
           "title": "Predicate Nominative with ἐγένετο",
@@ -6980,31 +6916,7 @@
         "From his fullness we all received grace upon grace.",
         "For the law was given through Moses. Grace and truth were realized through Jesus Christ."
       ],
-      "chartExtra": [
-        {
-          "value": "enclitic",
-          "label": "Before an enclitic",
-          "columns": [
-            "Phrase",
-            "What happens"
-          ],
-          "rows": [
-            [
-              "ὀπίσω μου",
-              "μου loses its accent; ὀπίσω keeps its own"
-            ],
-            [
-              "ἔμπροσθέν μου",
-              "ἔμπροσθεν, a proparoxytone, adds an acute on the last syllable"
-            ],
-            [
-              "πρῶτός μου",
-              "πρῶτος, a properispomenon, adds an acute on the last syllable"
-            ]
-          ],
-          "note": "μου is an enclitic, the genitive of ἐγώ."
-        }
-      ],
+      "chartExtra": [],
       "rules": [
         {
           "title": "First Aorist Passive (-θη)",
@@ -7829,31 +7741,7 @@
         "No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.",
         "This is John’s testimony, when the Jews sent priests and Levites from Jerusalem to ask him, “Who are you?”"
       ],
-      "chartExtra": [
-        {
-          "value": "tis",
-          "label": "τίς and the question mark",
-          "columns": [
-            "Greek",
-            "Sense"
-          ],
-          "rows": [
-            [
-              "τίς, τί",
-              "who? which? what? (interrogative; the acute can mark it)"
-            ],
-            [
-              ";",
-              "the Greek question mark, the same shape as an English semicolon"
-            ],
-            [
-              "Σὺ τίς εἶ;",
-              "Who are you?"
-            ]
-          ],
-          "note": "The acute sometimes marks a special word, as τίς the interrogative, and that the mark of interrogation in Greek is the same as the English semicolon."
-        }
-      ],
+      "chartExtra": [],
       "rules": [
         {
           "title": "Compound Negative οὐδείς & Perfect ἑώρακεν",
@@ -11293,90 +11181,127 @@
       ],
       "chartExtra": [
         {
-          "value": "aor1_voices",
-          "label": "1st Aorist Ind. (Act / Mid / Pass)",
+          "value": "aor1_act",
+          "label": "1 Aor. Ind. Act. (ἐρωτάω)",
           "columns": [
             "Person",
-            "Active (ἐρωτάω)",
-            "Middle (ἀρνέομαι)",
-            "Passive (ἀποκρίνομαι)"
+            "Greek",
+            "Meaning"
           ],
           "rows": [
             [
               "1 sg.",
-              "ἠρώτησα (I asked)",
-              "ἠρνησάμην (I denied)",
-              "ἀπεκρίθην (I answered)"
+              "ἠρώτη-σα",
+              "I asked"
             ],
             [
               "2 sg.",
-              "ἠρώτησας",
-              "ἠρνήσω",
-              "ἀπεκρίθης"
+              "ἠρώτη-σας",
+              "thou didst ask"
             ],
             [
               "3 sg.",
-              "ἠρώτησε(ν)",
-              "ἠρνήσατο",
-              "ἀπεκρίθη"
+              "ἠρώτη-σε(ν)",
+              "he asked"
             ],
             [
               "1 pl.",
-              "ἠρωτήσαμεν",
-              "ἠρνησάμεθα",
-              "ἀπεκρίθημεν"
+              "ἠρωτή-σαμεν",
+              "we asked"
             ],
             [
               "2 pl.",
-              "ἠρωτήσατε",
-              "ἠρνήσασθε",
-              "ἀπεκρίθητε"
+              "ἠρωτή-σατε",
+              "ye asked"
             ],
             [
               "3 pl.",
-              "ἠρώτησαν",
-              "ἠρνήσαντο",
-              "ἀπεκρίθησαν"
+              "ἠρώτη-σαν",
+              "they asked"
             ]
-          ],
-          "note": "First aorist active adds -σα-, middle -σαμην/-σατο, passive -θην/-θη. Compound verbs place the augment after the preposition (ἀπ-ε-κρίθη)."
+          ]
         },
         {
-          "value": "masc_decl1",
-          "label": "1st Declension Masculine (προφήτης)",
+          "value": "aor1_mid",
+          "label": "1 Aor. Ind. Mid. (ἀρνέομαι)",
           "columns": [
-            "Case",
-            "Singular",
-            "Plural"
+            "Person",
+            "Greek",
+            "Meaning"
           ],
           "rows": [
             [
-              "Nom.",
-              "ὁ προφήτης",
-              "οἱ προφῆται"
+              "1 sg.",
+              "ἠρνη-σάμην",
+              "I denied"
             ],
             [
-              "Gen.",
-              "τοῦ προφήτου",
-              "τῶν προφητῶν"
+              "2 sg.",
+              "ἠρνή-σω",
+              "thou deniedst"
             ],
             [
-              "Dat.",
-              "τῷ προφήτῃ",
-              "τοῖς προφήταις"
+              "3 sg.",
+              "ἠρνή-σατο",
+              "he denied"
             ],
             [
-              "Acc.",
-              "τὸν προφήτην",
-              "τοὺς προφήτας"
+              "1 pl.",
+              "ἠρνη-σάμεθα",
+              "we denied"
             ],
             [
-              "Voc.",
-              "προφῆτα",
-              "προφῆται"
+              "2 pl.",
+              "ἠρνή-σασθε",
+              "ye denied"
+            ],
+            [
+              "3 pl.",
+              "ἠρνή-σαντο",
+              "they denied"
             ]
+          ]
+        },
+        {
+          "value": "aor1_pass",
+          "label": "1 Aor. Ind. Pass. (ἀποκρίνομαι)",
+          "columns": [
+            "Person",
+            "Greek",
+            "Meaning"
           ],
-          "note": "Masculines of the 1st declension end in -ης or -ας (προφήτης, Ἰωάννης, Ἠλίας) and take -ου in the genitive singular."
+          "rows": [
+            [
+              "1 sg.",
+              "ἀπεκρί-θην",
+              "I answered"
+            ],
+            [
+              "2 sg.",
+              "ἀπεκρί-θης",
+              "thou didst answer"
+            ],
+            [
+              "3 sg.",
+              "ἀπεκρί-θη",
+              "he answered"
+            ],
+            [
+              "1 pl.",
+              "ἀπεκρί-θημεν",
+              "we answered"
+            ],
+            [
+              "2 pl.",
+              "ἀπεκρί-θητε",
+              "ye answered"
+            ],
+            [
+              "3 pl.",
+              "ἀπεκρί-θησαν",
+              "they answered"
+            ]
+          ]
         }
       ],
       "rules": [
@@ -13017,77 +12942,7 @@
           ]
         }
       ],
-      "chartExtra": [
-        {
-          "value": "fem_decl2",
-          "label": "Feminine 2nd Declension (ὁδός, ἔρημος)",
-          "columns": [
-            "Case",
-            "ὁδός (way)",
-            "ἔρημος (desert)"
-          ],
-          "rows": [
-            [
-              "Nom. sg.",
-              "ἡ ὁδός",
-              "ἡ ἔρημος"
-            ],
-            [
-              "Gen. sg.",
-              "τῆς ὁδοῦ",
-              "τῆς ἐρήμου"
-            ],
-            [
-              "Dat. sg.",
-              "τῇ ὁδῷ",
-              "τῇ ἐρήμῳ"
-            ],
-            [
-              "Acc. sg.",
-              "τὴν ὁδόν",
-              "τὴν ἔρημον"
-            ],
-            [
-              "Nom. pl.",
-              "αἱ ὁδοί",
-              "αἱ ἔρημοι"
-            ]
-          ],
-          "note": "A few nouns in -ος are feminine (ἡ ὁδός, ἡ ἔρημος). Their endings match λόγος, while the article shows the feminine gender."
-        },
-        {
-          "value": "part_endings",
-          "label": "Participle Endings & Periphrastic Pluperfect",
-          "columns": [
-            "Form",
-            "Endings (M / F / N)",
-            "Example in John 1:23–25"
-          ],
-          "rows": [
-            [
-              "Pres. Act. Part.",
-              "-ων, -ουσα, -ον",
-              "βοῶντος (from βοάοντος, crying)"
-            ],
-            [
-              "Pres. Mid./Pass. Part.",
-              "-όμενος, -ομένη, -όμενον",
-              "ἐρχόμενος (coming)"
-            ],
-            [
-              "Perf. Pass. Part.",
-              "-μένος, -μένη, -μένον",
-              "ἀπεσταλμένοι (having been sent)"
-            ],
-            [
-              "Periphrastic Pluperf.",
-              "ἦν / ἦσαν + perf. part.",
-              "ἀπεσταλμένοι ἦσαν (they had been sent)"
-            ]
-          ],
-          "note": "In βοῶντος, α + ο contracts to ω. Combining ἦσαν with the perfect participle ἀπεσταλμένοι expresses a pluperfect state."
-        }
-      ]
+      "chartExtra": []
     },
     "13": {
       "id": "13",
@@ -14196,108 +14051,40 @@
       ],
       "chartExtra": [
         {
-          "value": "rel_pron",
-          "label": "Relative Pronoun (ὅς, ἥ, ὅ)",
+          "value": "forms_13",
+          "label": "Forms for Special Study",
           "columns": [
-            "Case",
-            "Masc. (sg. / pl.)",
-            "Fem. (sg. / pl.)",
-            "Neut. (sg. / pl.)"
+            "Initial ὑ-",
+            "Neuter -ματ- Stems",
+            "Masc. / Fem. 3rd Decl. Stems"
           ],
           "rows": [
             [
-              "Nom.",
-              "ὅς / οἵ",
-              "ἥ / αἵ",
-              "ὅ / ἅ"
+              "ὕδατι (in water)",
+              "αἵματ-ος → αἷμα (blood)",
+              "σαρκ-ός → σάρκς → σάρξ (flesh)"
             ],
             [
-              "Gen.",
-              "οὗ / ὧν",
-              "ἧς / ὧν",
-              "οὗ / ὧν"
+              "υἱός (son)",
+              "θελήματ-ος → θέλημα (will)",
+              "χάριτ-ος → χάριτς → χάρις (grace)"
             ],
             [
-              "Dat.",
-              "ᾧ / οἷς",
-              "ᾗ / αἷς",
-              "ᾧ / οἷς"
+              "ὑμεῖς (ye)",
+              "ὀνόματ-ος → ὄνομα (name)",
+              "ἱμάντ-ος → ἱμάντς → ἱμάς (thong)"
             ],
             [
-              "Acc.",
-              "ὅν / οὕς",
-              "ἥν / ἅς",
-              "ὅ / ἅ"
+              "ὑμῶν (of you)",
+              "πληρώματ-ος → πλήρωμα (fullness)",
+              "πατρ-ός → πατ(έ)ρος → πατήρ (father)"
+            ],
+            [
+              "ὑποδήματος (of sandal)",
+              "ὑποδήματ-ος → ὑπόδημα (sandal)",
+              "ἀν(δ)ρ-ός → ἀν(έ)ρος → ἀνήρ (man)"
             ]
-          ],
-          "note": "Every form of the relative pronoun has a rough breathing and an accent (unlike the article ὁ, ἡ, οἱ, αἱ, which are unaccented proclitics)."
-        },
-        {
-          "value": "decl3_stems",
-          "label": "3rd Declension Noun Stems (Harper Study Table)",
-          "columns": [
-            "Gen. Sing.",
-            "Stem",
-            "Nom. Sing.",
-            "Meaning"
-          ],
-          "rows": [
-            [
-              "αἵματος",
-              "αἱματ-",
-              "αἷμα",
-              "blood (neut.)"
-            ],
-            [
-              "θελήματος",
-              "θεληματ-",
-              "θέλημα",
-              "will (neut.)"
-            ],
-            [
-              "ὀνόματος",
-              "ὀνοματ-",
-              "ὄνομα",
-              "name (neut.)"
-            ],
-            [
-              "ὑποδήματος",
-              "ὑποδηματ-",
-              "ὑπόδημα",
-              "sandal (neut.)"
-            ],
-            [
-              "σαρκός",
-              "σαρκ-",
-              "σάρξ",
-              "flesh (fem.)"
-            ],
-            [
-              "χάριτος",
-              "χαριτ-",
-              "χάρις",
-              "grace (fem.)"
-            ],
-            [
-              "ἱμάντος",
-              "ἱμαντ-",
-              "ἱμάς",
-              "thong (masc.)"
-            ],
-            [
-              "πατρός",
-              "πατερ-",
-              "πατήρ",
-              "father (masc.)"
-            ],
-            [
-              "ἀνδρός",
-              "ἀνερ-",
-              "ἀνήρ",
-              "man (masc.)"
-            ]
-          ],
-          "note": "Drop -ος from the genitive singular to find the 3rd-declension stem. Neuter -ματ- stems drop final τ in the nominative."
+          ]
         }
       ]
     },
@@ -15295,63 +15082,46 @@
       ],
       "chartExtra": [
         {
-          "value": "pres_mp",
-          "label": "Present Ind. Middle & Passive (λύομαι / ἔρχομαι)",
+          "value": "forms_14",
+          "label": "Forms for Special Study",
           "columns": [
-            "Person",
-            "Singular",
-            "Plural"
+            "Elision & Crasis",
+            "ἐκ/ἐξ & οὐ/οὐκ",
+            "Proclitics",
+            "Enclitics"
           ],
           "rows": [
             [
-              "1",
-              "λύομαι / ἔρχομαι",
-              "λυόμεθα / ἐρχόμεθα"
+              "ἀλλʼ (but)",
+              "ἐκ θεοῦ (from God)",
+              "ὁ, ἡ, οἱ, αἱ (the)",
+              "ἔμπροσθέν μου (before me)"
             ],
             [
-              "2",
-              "λύῃ / ἔρχῃ",
-              "λύεσθε / ἔρχεσθε"
+              "ἀλλʼ ἵνα (but that)",
+              "ἐξ αἱμάτων (of bloods)",
+              "εἰς, ἐν, ἐκ (into, in, out of)",
+              "ὀπίσω μου (after me)"
             ],
             [
-              "3",
-              "λύεται / ἔρχεται",
-              "λύονται / ἔρχονται"
+              "διʼ αὐτοῦ (through him)",
+              "οὐ παρέλαβον (received not)",
+              "εἰ, ὡς (if, as)",
+              "πρῶτός μου (before me)"
+            ],
+            [
+              "κἀγώ = καὶ ἐγώ (and I)",
+              "οὐκ εἰμί (I am not)",
+              "οὐ (not)",
+              "οὗτός ἐστιν (this is)"
+            ],
+            [
+              "",
+              "οὐκ οἴδατε (ye know not)",
+              "οὐκ εἰμὶ ἐγώ (I am not)",
+              ""
             ]
-          ],
-          "note": "Deponent verbs like ἔρχομαι (I come) and γίνομαι (I become) use these middle/passive endings with active meaning."
-        },
-        {
-          "value": "enclitics_crasis",
-          "label": "Crasis, Elision & Enclitics (Harper Study Table)",
-          "columns": [
-            "Phenomenon",
-            "Example",
-            "Explanation"
-          ],
-          "rows": [
-            [
-              "Crasis",
-              "κἀγώ = καὶ ἐγώ",
-              "Two words merge into one; marked by a coronis (᾽)."
-            ],
-            [
-              "Elision",
-              "ἀλλʼ ἵνα, διʼ αὐτοῦ",
-              "Short final vowel drops before a following vowel."
-            ],
-            [
-              "Before vowel",
-              "ἐκ → ἐξ, οὐ → οὐκ",
-              "ἐκ θεοῦ vs. ἐξ αἱμάτων; οὐ παρέλαβον vs. οὐκ οἴδατε."
-            ],
-            [
-              "Enclitics",
-              "ἔμπροσθέν μου, οὗτός ἐστιν",
-              "Enclitics throw an extra acute onto a preceding proparoxytone or properispomenon."
-            ]
-          ],
-          "note": "Enclitics (μου, μοι, με; σου, σοι, σε; present of εἰμί except εἶ) lean on the preceding word; in emphasis they keep their own accent."
+          ]
         }
       ]
     },
@@ -16452,88 +16222,45 @@
       ],
       "chartExtra": [
         {
-          "value": "perf_act",
-          "label": "Perfect Active Indicative (λύω / μαρτυρέω / ὁράω)",
+          "value": "forms_15",
+          "label": "Forms for Special Study",
           "columns": [
-            "Person",
-            "λέλυκα (I have loosed)",
-            "Verb in John 1:32–34"
+            "Present",
+            "1st Aorist",
+            "Meaning"
           ],
           "rows": [
             [
-              "1 sg.",
-              "λέλυκα",
-              "ἑώρακα (I have seen), μεμαρτύρηκα (I have witnessed)"
+              "ἐρωτάω, -ῶ",
+              "ἠρώτησαν",
+              "I ask / they asked"
             ],
             [
-              "2 sg.",
-              "λέλυκας",
-              "ἑώρακας, μεμαρτύρηκας"
+              "μαρτυρέω, -ῶ",
+              "ἐμαρτύρησε(ν)",
+              "I witness / he bore witness"
             ],
             [
-              "3 sg.",
-              "λέλυκε(ν)",
-              "ἑώρακε(ν), μεμαρτύρηκε(ν)"
+              "ὁμολογέω, -ῶ",
+              "ὡμολόγησε(ν)",
+              "I confess / he confessed"
             ],
             [
-              "1 pl.",
-              "λελύκαμεν",
-              "ἑωράκαμεν, μεμαρτυρήκαμεν"
+              "σκηνόω, -ῶ",
+              "ἐσκήνωσε(ν)",
+              "I dwell / he dwelt"
             ],
             [
-              "2 pl.",
-              "λελύκατε",
-              "ἑωράκατε, μεμαρτυρήκατε"
+              "ἀποστέλλω",
+              "ἀπέστειλαν",
+              "I send forth / they sent forth"
             ],
             [
-              "3 pl.",
-              "λελύκασι(ν)",
-              "ἑωράκασι(ν), μεμαρτυρήκασι(ν)"
+              "μένω",
+              "ἔμεινεν",
+              "I abide / he abode"
             ]
-          ],
-          "note": "The 1st perfect active combines reduplication (με-, τε-, λε-) with the tense-sign -κα to express completed action with present result."
-        },
-        {
-          "value": "pres_subj_aor",
-          "label": "Subjunctive Active & Vowel/Liquid 1st Aorist",
-          "columns": [
-            "Person",
-            "Pres. Subj. (λύω)",
-            "Vowel / Liquid 1st Aorist"
-          ],
-          "rows": [
-            [
-              "1 sg.",
-              "λύω",
-              "ἐρωτάω → ἠρώτησα (α → η)"
-            ],
-            [
-              "2 sg.",
-              "λύῃς (cf. ἴδῃς)",
-              "μαρτυρέω → ἐμαρτύρησα (ε → η)"
-            ],
-            [
-              "3 sg.",
-              "λύῃ (cf. πιστεύσῃ)",
-              "σκηνόω → ἐσκήνωσα (ο → ω)"
-            ],
-            [
-              "1 pl.",
-              "λύωμεν",
-              "μένω → ἔμεινα (liquid: no σ, ε → ει)"
-            ],
-            [
-              "2 pl.",
-              "λύητε",
-              "ἀποστέλλω → ἀπέστειλα (liquid: ε → ει)"
-            ],
-            [
-              "3 pl.",
-              "λύωσι(ν)",
-              "εὐθύνω → εὔθυνα (liquid: ῠ → ῡ)"
-            ]
-          ],
-          "note": "The subjunctive lengthens the connecting vowel (ο/ε → ω/η). Liquid verbs (λ, μ, ν, ρ) drop σ in the 1st aorist and lengthen the stem vowel."
+          ]
         }
       ]
     },
@@ -17569,114 +17296,45 @@
       ],
       "chartExtra": [
         {
-          "value": "pres_part_act",
-          "label": "Present Active Participle (λέγων, -ουσα, -ον)",
+          "value": "forms_16",
+          "label": "Forms for Special Study",
           "columns": [
-            "Case",
-            "Masculine",
-            "Feminine",
-            "Neuter"
+            "Participle (Nom.)",
+            "Contracted / Euphonic Form",
+            "Uncontracted Form"
           ],
           "rows": [
             [
-              "Nom. sg.",
-              "λέγων",
-              "λέγουσα",
-              "λέγον"
+              "ὤν (being)",
+              "βοῶντος (of one crying)",
+              "for βοάοντος"
             ],
             [
-              "Gen. sg.",
-              "λέγοντος",
-              "λεγούσης",
-              "λέγοντος"
+              "λέγων (saying)",
+              "λαλοῦντος (speaking)",
+              "for λαλέοντος"
             ],
             [
-              "Dat. sg.",
-              "λέγοντι",
-              "λεγούσῃ",
-              "λέγοντι"
+              "βαπτίζων (baptizing)",
+              "περιπατοῦντι (walking)",
+              "for περιπατέοντι"
             ],
             [
-              "Acc. sg.",
-              "λέγοντα",
-              "λέγουσαν",
-              "λέγον"
+              "καταβαῖνον (descending)",
+              "πιστεύουσι(ν) (to those believing)",
+              "for πιστεύοντσι(ν)"
             ],
             [
-              "Nom. pl.",
-              "λέγοντες",
-              "λέγουσαι",
-              "λέγοντα"
+              "πέμψας (having sent)",
+              "ἀκολουθοῦντας (following)",
+              "for ἀκολουθέοντας"
             ],
             [
-              "Gen. pl.",
-              "λεγόντων",
-              "λεγουσῶν",
-              "λεγόντων"
-            ],
-            [
-              "Dat. pl.",
-              "λέγουσι(ν)",
-              "λεγούσαις",
-              "λέγουσι(ν)"
-            ],
-            [
-              "Acc. pl.",
-              "λέγοντας",
-              "λεγούσας",
-              "λέγοντα"
+              "ἐμβλέψας (having looked)",
+              "πέμψασι(ν) (to those who sent)",
+              "for πέμψαντσι(ν)"
             ]
-          ],
-          "note": "Masculine and neuter follow the 3rd declension (stem -οντ-); feminine follows the 1st declension. Contracted -έω stems yield λαλῶν, λαλοῦντος, περιπατοῦντι."
-        },
-        {
-          "value": "aor1_part_act",
-          "label": "1st Aorist Active Participle (πέμψας, -ασα, -αν)",
-          "columns": [
-            "Case",
-            "Masculine",
-            "Feminine",
-            "Neuter"
-          ],
-          "rows": [
-            [
-              "Nom. sg.",
-              "πέμψας",
-              "πέμψασα",
-              "πέμψαν"
-            ],
-            [
-              "Gen. sg.",
-              "πέμψαντος",
-              "πεμψάσης",
-              "πέμψαντος"
-            ],
-            [
-              "Dat. sg.",
-              "πέμψαντι",
-              "πεμψάσῃ",
-              "πέμψαντι"
-            ],
-            [
-              "Acc. sg.",
-              "πέμψαντα",
-              "πέμψασαν",
-              "πέμψαν"
-            ],
-            [
-              "Nom. pl.",
-              "πέμψαντες",
-              "πέμψασαι",
-              "πέμψαντα"
-            ],
-            [
-              "Dat. pl.",
-              "πέμψασι(ν)",
-              "πεμψάσαις",
-              "πέμψασι(ν)"
-            ]
-          ],
-          "note": "Declined like πᾶς, πᾶσα, πᾶν (stem -σαντ-). Examples in John 1: πέμψας, ἐμβλέψας (having looked upon), ἀκούσας (having heard)."
+          ]
         }
       ]
     },
@@ -18576,86 +18234,34 @@
       ],
       "chartExtra": [
         {
-          "value": "fut_opsomai",
-          "label": "Future Middle Indicative (ὄψομαι, I shall see)",
+          "value": "forms_17",
+          "label": "Forms for Special Study",
           "columns": [
-            "Person",
-            "Singular",
-            "Plural"
+            "2nd Aorist (-ον / -αν)",
+            "Meaning",
+            "Present → Perfect",
+            "Meaning"
           ],
           "rows": [
             [
-              "1",
-              "ὄψομαι (I shall see)",
-              "ὀψόμεθα (we shall see)"
+              "εἶπον → εἶπαν",
+              "they said",
+              "μαρτυρέω → μεμαρτύρηκα",
+              "I witness → I have witnessed"
             ],
             [
-              "2",
-              "ὄψῃ (thou shalt see)",
-              "ὄψεσθε (ye shall see)"
+              "εἶδον → εἶδαν",
+              "they saw",
+              "θεάομαι → τεθέαμαι",
+              "I behold → I have beheld"
             ],
             [
-              "3",
-              "ὄψεται (he shall see)",
-              "ὄψονται (they shall see)"
+              "ἦλθον → ἦλθαν",
+              "they came",
+              "εὑρίσκω → εὑρήκαμεν",
+              "I find → we have found"
             ]
-          ],
-          "note": "ὁράω is a mixed-class verb: present ὁράω, future ὄψομαι (stem ὀπ- + σ = ψ), 2nd aorist εἶδον, perfect ἑώρακα."
-        },
-        {
-          "value": "heis_aor2a",
-          "label": "εἷς, μία, ἕν & 2nd Aorists with -α Endings",
-          "columns": [
-            "Case / Verb",
-            "Masculine / 2nd Aor.",
-            "Feminine / -α Form",
-            "Neuter / Meaning"
-          ],
-          "rows": [
-            [
-              "Nom.",
-              "εἷς",
-              "μία",
-              "ἕν (one)"
-            ],
-            [
-              "Gen.",
-              "ἑνός",
-              "μιᾶς",
-              "ἑνός"
-            ],
-            [
-              "Dat.",
-              "ἑνί",
-              "μιᾷ",
-              "ἑνί"
-            ],
-            [
-              "Acc.",
-              "ἕνα",
-              "μίαν",
-              "ἕν"
-            ],
-            [
-              "εἶπον",
-              "εἶπον (3 pl.)",
-              "εἶπαν",
-              "they said"
-            ],
-            [
-              "εἶδον",
-              "εἶδον (3 pl.)",
-              "εἶδαν",
-              "they saw"
-            ],
-            [
-              "ἦλθον",
-              "ἦλθον (3 pl.)",
-              "ἦλθαν",
-              "they came"
-            ]
-          ],
-          "note": "In the New Testament, three common 2nd aorists (εἶπον, εἶδον, ἦλθον) frequently take 1st-aorist -α endings in the plural (εἶπαν, εἶδαν, ἦλθαν)."
+          ]
         }
       ]
     },
@@ -19888,79 +19494,34 @@
       ],
       "chartExtra": [
         {
-          "value": "polis_hydor",
-          "label": "3rd Declension: πόλις (-εως) & ὕδωρ (ὕδατος)",
+          "value": "forms_18",
+          "label": "Forms for Special Study",
           "columns": [
-            "Case",
-            "πόλις (city, sg. / pl.)",
-            "ὕδωρ (water, sg. / pl.)"
-          ],
-          "rows": [
-            [
-              "Nom.",
-              "ἡ πόλις / αἱ πόλεις",
-              "τὸ ὕδωρ / τὰ ὕδατα"
-            ],
-            [
-              "Gen.",
-              "τῆς πόλεως / τῶν πόλεων",
-              "τοῦ ὕδατος / τῶν ὑδάτων"
-            ],
-            [
-              "Dat.",
-              "τῇ πόλει / ταῖς πόλεσι(ν)",
-              "τῷ ὕδατι / τοῖς ὕδασι(ν)"
-            ],
-            [
-              "Acc.",
-              "τὴν πόλιν / τὰς πόλεις",
-              "τὸ ὕδωρ / τὰ ὕδατα"
-            ]
-          ],
-          "note": "Close-vowel ι-stems like πόλις and ἀπόκρισις take -εως in the genitive singular (the accent stays on the antepenult despite the long ω)."
-        },
-        {
-          "value": "syncopated_futpass",
-          "label": "Syncopated Stems (πατήρ, ἀνήρ) & 1st Future Passive",
-          "columns": [
-            "Case / Form",
             "πατήρ (father)",
             "ἀνήρ (man)",
-            "Fut. Pass. (καλέω)"
+            "πόλις (city)",
+            "ὕδωρ (water)"
           ],
           "rows": [
             [
-              "Nom. / 1 sg.",
-              "πατήρ",
-              "ἀνήρ",
-              "κληθήσομαι"
+              "(πατέρ-ος)",
+              "ἀνέρ-ος",
+              "πόλ(ε)ι-ος",
+              "ὕδατ-ος (of water)"
             ],
             [
-              "Gen. / 2 sg.",
-              "πατρός",
-              "ἀνδρός",
-              "κληθήσῃ (thou shalt be called)"
+              "πατρ-ός (of father)",
+              "ἀνρός",
+              "πόλε-ος",
+              "ὕδατ-ι (in water)"
             ],
             [
-              "Dat. / 3 sg.",
-              "πατρί",
-              "ἀνδρί",
-              "κληθήσεται"
-            ],
-            [
-              "Acc. / 1 pl.",
-              "πατέρα",
-              "ἄνδρα",
-              "κληθησόμεθα"
-            ],
-            [
-              "Voc. / 3 pl.",
-              "πάτερ",
-              "ἄνερ",
-              "κληθήσονται"
+              "",
+              "ἀνδρ-ός (of man)",
+              "πόλε-ως (of city)",
+              ""
             ]
-          ],
-          "note": "Syncope drops ε in πατ(έ)ρος → πατρός and ἀν(έ)ρος → ἀνδρός (inserting δ for pronunciation). κληθήσῃ is 1st future passive (-θησ-) of καλέω."
+          ]
         }
       ]
     },
@@ -21403,79 +20964,31 @@
       ],
       "chartExtra": [
         {
-          "value": "pres_imper",
-          "label": "Present Imperative (Active & Middle/Passive)",
+          "value": "forms_19",
+          "label": "Forms for Special Study",
           "columns": [
-            "Person",
-            "Active (λύω)",
-            "Mid./Pass. (λύομαι / ἔρχομαι)"
+            "ἀνοίγω (open)",
+            "ὁράω (see)",
+            "(εἴδω) (know)",
+            "(εἴδω) (see)",
+            "ἔρχου (come!)"
           ],
           "rows": [
             [
-              "2 sg.",
-              "λῦε (loose!)",
-              "λύου / ἔρχου (come!)"
+              "ἀνέῳγα (have opened)",
+              "ἑώρακα (have seen)",
+              "οἶδα (I know)",
+              "εἶδον (I saw)",
+              "ἦλθον (I came)"
             ],
             [
-              "3 sg.",
-              "λυέτω",
-              "λυέσθω / ἐρχέσθω"
-            ],
-            [
-              "2 pl.",
-              "λύετε",
-              "λύεσθε / ἔρχεσθε (come ye!)"
-            ],
-            [
-              "3 pl.",
-              "λυέτωσαν",
-              "λυέσθωσαν / ἐρχέσθωσαν"
+              "",
+              "ὄψεσθε (ye shall see)",
+              "ᾔδειν (I knew)",
+              "ἴδῃς (thou mayst see)",
+              "ἐξ-ελθεῖν (to go forth)"
             ]
-          ],
-          "note": "Note also 2nd aorist imperative ἴδε (see! behold!) and contracted present imperative ἀκολούθει (from ἀκολούθεε, follow!)."
-        },
-        {
-          "value": "tis_meizon",
-          "label": "Indefinite τις vs. Interrogative τίς & μείζων",
-          "columns": [
-            "Case",
-            "Interrogative (who?)",
-            "Indefinite (anyone)",
-            "μείζων (greater)"
-          ],
-          "rows": [
-            [
-              "Nom. sg.",
-              "τίς, τί",
-              "τις, τι (enclitic)",
-              "μείζων, μεῖζον"
-            ],
-            [
-              "Gen. sg.",
-              "τίνος",
-              "τινός",
-              "μείζονος"
-            ],
-            [
-              "Dat. sg.",
-              "τίνι",
-              "τινί",
-              "μείζονι"
-            ],
-            [
-              "Acc. sg.",
-              "τίνα, τί",
-              "τινά, τι",
-              "μείζονα / μείζω"
-            ],
-            [
-              "Neut. pl.",
-              "τίνα",
-              "τινά",
-              "μείζονα / μείζω (greater things)"
-            ]
-          ],
-          "note": "Interrogative τίς always keeps an acute on the first syllable; indefinite τις is an enclitic. μείζω contracts μείζο(ν)α; it takes the genitive of comparison (μείζω τούτων)."
+          ]
         }
       ]
     },
