@@ -246,11 +246,11 @@
           Object.keys(wk[vn]).forEach(function (i) { var w = ws[+i], x = wk[vn][i]; if (w) { w.dataset.l = x[0]; w.dataset.m = x[1]; w.dataset.wk = '1'; } });
         });
       });
-      var back = history.state && history.state.y != null;
+      var keep = to === 'keep', back = !keep && history.state && history.state.y != null;
       if (back) { window.scrollTo(0, history.state.y); wkP.then(function () { if (cur.book === b.id && String(cur.ch) === String(ch)) restoreSpot(); }); }
-      else if (verse) { var el = verseEl(verse); if (el) { el.scrollIntoView({ block: to ? 'start' : 'center' }); if (to) window.scrollBy(0, -topEdge() - 8); el.classList.add('flash'); } }
+      else if (verse) { var el = verseEl(verse); if (el) { el.scrollIntoView({ block: to ? 'start' : 'center' }); if (to) window.scrollBy(0, -topEdge() - 8); if (!keep) el.classList.add('flash'); } }
       else window.scrollTo(0, 0);
-      if (verse && to) markRange(+verse, +to, 'bmhl');
+      if (verse && to && !keep) markRange(+verse, +to, 'bmhl');
       if (lex) { highlight(lex); if (verse) document.querySelectorAll('#v' + verse.replace(/[^\w]/g, '') + ' .w[data-l="' + lex + '"]').forEach(function (x) { x.classList.add('hit'); }); }
       if (NOTES) markNotes(b.id, ch);
     }).catch(fail);
@@ -521,9 +521,10 @@
     if (m === MODE) return;
     var tv = window.scrollY > 10 ? topVerse() : null, re = cur.book && (latinFamily(m) !== latinFamily(MODE) || latinFamily(m));
     MODE = m; store('lxx-mode', m); applyMode();
-    if (re) {   /* Greek <-> Latin texts differ: render again, then return to the same verse when it exists in the new view */
-      var id = tv && tv.el.id; closePanel(); chapter(BYID[cur.book], cur.ch, null, null);
-      if (id) setTimeout(function () { var el = document.getElementById(id) || document.querySelector('[data-gv="' + id.slice(1) + '"]'); if (el) el.scrollIntoView({ block: 'start' }); }, 250);
+    if (re) {   /* Greek <-> Latin texts differ: render again, then return to the same verse at the top of the screen */
+      var v = tv ? verseNo(tv.el) : null;
+      closePanel();
+      chapter(BYID[cur.book], cur.ch, v != null ? String(v) : null, null, null, v != null ? 'keep' : null);
       return;
     }
     if (tv) window.scrollBy(0, tv.el.getBoundingClientRect().top - topEdge() - tv.off);
@@ -772,13 +773,14 @@
         'Latin dictionary forms are tagged automatically (LatinCy, checked against Whitaker’s Words) and hidden where the checks disagree; meanings are hand-checked short meanings linked to Lewis &amp; Short (Perseus, CC BY-SA 4.0), Whitaker’s Words, or chosen from context (marked “meaning from context”). <a href="#/about">Sources &amp; caveats</a></p>';
       var m = $('#main'); m.innerHTML = h;
       m.onclick = function (e) { if (e.target.closest('.lw')) return onLatWord(e); onWord(e); };
-      if (history.state && history.state.y != null) restoreSpot();
+      var keep = to === 'keep';
+      if (!keep && history.state && history.state.y != null) restoreSpot();
       else if (verse) {
         var el = document.getElementById('v' + verse) || verseEls().filter(function (x) { return String(verseNo(x)) === String(verse); })[0] || (/^\d+$/.test(String(verse)) ? verseEl(verse) : null);
         if (!el && /^L/.test(verse)) { var la0 = document.getElementById('v' + verse); el = la0 && la0.closest('.verse'); }
-        if (el) { el.scrollIntoView({ block: to ? 'start' : 'center' }); if (to) window.scrollBy(0, -topEdge() - 8); el.classList.add('flash'); }
+        if (el) { el.scrollIntoView({ block: to ? 'start' : 'center' }); if (to) window.scrollBy(0, -topEdge() - 8); if (!keep) el.classList.add('flash'); }
       } else window.scrollTo(0, 0);
-      if (verse && to) markRange(+verse, +to, 'bmhl');
+      if (verse && to && !keep) markRange(+verse, +to, 'bmhl');
       if (llex) document.querySelectorAll('.lw[data-li="' + llex + '"]').forEach(function (x) { x.classList.add('same'); });
     }).catch(fail);
   }
