@@ -2778,23 +2778,19 @@ window.GALLICANTUS_DATA = {
           "value": "pisteuo_pres",
           "label": "Pres. Ind. Active (πιστεύω)",
           "columns": [
-            "Person",
             "Singular",
             "Plural"
           ],
           "rows": [
             [
-              "1",
               "πιστεύ-ω — I believe",
               "πιστεύ-ομεν — we believe"
             ],
             [
-              "2",
               "πιστεύ-εις — thou believest",
               "πιστεύ-ετε — you believe"
             ],
             [
-              "3",
               "πιστεύ-ει — he believes",
               "πιστεύ-ουσι(ν) — they believe"
             ]
@@ -2804,38 +2800,31 @@ window.GALLICANTUS_DATA = {
           "value": "aor2_elabon_egenomen",
           "label": "Second Aorist (ἔλαβον / ἐγενόμην)",
           "columns": [
-            "Person",
             "Ind. Active (ἔλαβον)",
             "Ind. Middle (ἐγενόμην)"
           ],
           "rows": [
             [
-              "1 sg.",
               "ἔλαβ-ον — I took",
               "ἐγεν-όμην — I was, became"
             ],
             [
-              "2 sg.",
               "ἔλαβ-ες — thou tookest",
               "ἐγέν-ου — thou wast"
             ],
             [
-              "3 sg.",
               "ἔλαβ-ε(ν) — he took",
               "ἐγέν-ετο — he was"
             ],
             [
-              "1 pl.",
               "ἐλάβ-ομεν — we took",
               "ἐγεν-όμεθα — we were"
             ],
             [
-              "2 pl.",
               "ἐλάβ-ετε — you took",
               "ἐγέν-εσθε — you were"
             ],
             [
-              "3 pl.",
               "ἔλαβ-ον — they took",
               "ἐγέν-οντο — they were"
             ]
@@ -3624,23 +3613,19 @@ window.GALLICANTUS_DATA = {
           "value": "pisteuso_subj",
           "label": "1 Aor. Subj. (πιστεύσω)",
           "columns": [
-            "Person",
             "Singular",
             "Plural"
           ],
           "rows": [
             [
-              "1",
               "πιστεύσ-ω — I might believe",
               "πιστεύσ-ωμεν — we might believe"
             ],
             [
-              "2",
               "πιστεύσ-ῃς — thou mightst believe",
               "πιστεύσ-ητε — ye might believe"
             ],
             [
-              "3",
               "πιστεύσ-ῃ — he might believe",
               "πιστεύσ-ωσι(ν) — they might believe"
             ]
@@ -11184,38 +11169,31 @@ window.GALLICANTUS_DATA = {
           "value": "aor1_act",
           "label": "1 Aor. Ind. Act. (ἐρωτάω)",
           "columns": [
-            "Person",
             "Greek",
             "Meaning"
           ],
           "rows": [
             [
-              "1 sg.",
               "ἠρώτη-σα",
               "I asked"
             ],
             [
-              "2 sg.",
               "ἠρώτη-σας",
               "thou didst ask"
             ],
             [
-              "3 sg.",
               "ἠρώτη-σε(ν)",
               "he asked"
             ],
             [
-              "1 pl.",
               "ἠρωτή-σαμεν",
               "we asked"
             ],
             [
-              "2 pl.",
               "ἠρωτή-σατε",
               "ye asked"
             ],
             [
-              "3 pl.",
               "ἠρώτη-σαν",
               "they asked"
             ]
@@ -11225,38 +11203,31 @@ window.GALLICANTUS_DATA = {
           "value": "aor1_mid",
           "label": "1 Aor. Ind. Mid. (ἀρνέομαι)",
           "columns": [
-            "Person",
             "Greek",
             "Meaning"
           ],
           "rows": [
             [
-              "1 sg.",
               "ἠρνη-σάμην",
               "I denied"
             ],
             [
-              "2 sg.",
               "ἠρνή-σω",
               "thou deniedst"
             ],
             [
-              "3 sg.",
               "ἠρνή-σατο",
               "he denied"
             ],
             [
-              "1 pl.",
               "ἠρνη-σάμεθα",
               "we denied"
             ],
             [
-              "2 pl.",
               "ἠρνή-σασθε",
               "ye denied"
             ],
             [
-              "3 pl.",
               "ἠρνή-σαντο",
               "they denied"
             ]
@@ -11266,38 +11237,31 @@ window.GALLICANTUS_DATA = {
           "value": "aor1_pass",
           "label": "1 Aor. Ind. Pass. (ἀποκρίνομαι)",
           "columns": [
-            "Person",
             "Greek",
             "Meaning"
           ],
           "rows": [
             [
-              "1 sg.",
               "ἀπεκρί-θην",
               "I answered"
             ],
             [
-              "2 sg.",
               "ἀπεκρί-θης",
               "thou didst answer"
             ],
             [
-              "3 sg.",
               "ἀπεκρί-θη",
               "he answered"
             ],
             [
-              "1 pl.",
               "ἀπεκρί-θημεν",
               "we answered"
             ],
             [
-              "2 pl.",
               "ἀπεκρί-θητε",
               "ye answered"
             ],
             [
-              "3 pl.",
               "ἀπεκρί-θησαν",
               "they answered"
             ]
