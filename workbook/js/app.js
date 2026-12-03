@@ -1363,8 +1363,8 @@
           el(
             "div",
             { class: "page-header-row" },
-            el("h1", null, pageTitle),
             view !== "map" ? button({ label: "‹ Contents", variant: "quiet toc-back", onClick: openMap }) : null,
+            el("h1", null, pageTitle),
           ),
         ),
         ...body,
