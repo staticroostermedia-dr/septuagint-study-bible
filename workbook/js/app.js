@@ -163,6 +163,7 @@
     };
 
     const FREE_MAX_LESSON = 50;
+    const BETA_OPEN_ALL = true;
     const PASS_RATE = 0.7;
 
     function lessonPassed(id) {
@@ -175,7 +176,7 @@
     function lessonUnlocked(id) {
       const n = Number(id);
       if (!data.lessons[id] || !Number.isFinite(n) || n < 1 || n > FREE_MAX_LESSON) return false;
-      if (n === 1) return true;
+      if (BETA_OPEN_ALL || n === 1) return true;
       return lessonPassed(String(n - 1));
     }
 
@@ -312,7 +313,7 @@
       if (next > screens) {
         const key = practiceKey();
         const nextId = String(Number(key) + 1);
-        if (key !== "eimi" && lessonPassed(key) && lessonUnlocked(nextId)) {
+        if (key !== "eimi" && (BETA_OPEN_ALL || lessonPassed(key)) && lessonUnlocked(nextId)) {
           openLesson(nextId);
         }
         return;
@@ -757,8 +758,8 @@
         heading: "Contents",
         children: [
           callout(
-            "Beta Preview · All 50 lessons unlocked",
-            "Every lesson is open during beta so you can help us test and polish them (score 70% on Practice to unlock the next lesson). When the App Store & Google Play version launches, Lessons I–X will remain free and XI–L will be part of the full version.",
+            "Beta Preview · All 50 lessons open",
+            "Every lesson is open during beta so you can jump into any level and help us test and polish it. When the App Store & Google Play version launches, Lessons I–X will remain free and XI–L will be part of the full version.",
           ),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
@@ -1116,13 +1117,18 @@
         const passedEver = lessonPassed(key);
         const nextId = String(Number(key) + 1);
         const hasNextFree = key !== "eimi" && Number(nextId) <= FREE_MAX_LESSON && !!data.lessons[nextId];
-        const canGoNext = passedEver && hasNextFree;
+        const canGoNext = (BETA_OPEN_ALL || passedEver) && hasNextFree;
         return section({
           heading,
           children: [
             passedThisTry
               ? status("success", `Passed! ${score} of ${list.length} (${pct}%).`)
-              : status("warning", `${score} of ${list.length} (${pct}%). Score at least 70% to unlock the next lesson.`),
+              : status(
+                  "warning",
+                  BETA_OPEN_ALL
+                    ? `${score} of ${list.length} (${pct}%). Aim for 70%+ to master this lesson.`
+                    : `${score} of ${list.length} (${pct}%). Score at least 70% to unlock the next lesson.`,
+                ),
             properties(recordRows),
             passedEver && key === String(FREE_MAX_LESSON)
               ? callout("All 50 lessons complete!", "You’ve finished the entire Gospel of John Greek Workbook.")
