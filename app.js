@@ -195,7 +195,7 @@
     cur = { book: b.id, ch: ch }; store('lxx-last', b.id + '/' + ch);
     var vbase = VBASE[b.id];
     if (vbase && prefOf(vbase) !== b.id) { store('lxx-ver-' + vbase, b.id); computeVis(); buildBookList(); }
-    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false;
+    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false; sizeStrip();
     document.title = b.name + ' ' + chName(b, ch) + ' — ' + APP_NAME;
     $('#main').innerHTML = '<p class="loading">Loading…</p>';
     get('data/' + b.id + '/' + ch + '.json').then(function (vs) {
@@ -706,7 +706,7 @@
   }
   function latinChapter(b, ch, verse, llex, to) {
     cur = { book: b.id, ch: ch }; store('lxx-last', b.id + '/' + ch);
-    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false;
+    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false; sizeStrip();
     document.title = b.name + ' ' + chName(b, ch) + ' — ' + APP_NAME;
     $('#main').innerHTML = '<p class="loading">Loading…</p>';
     var L = (VULMAP || {})[b.id + '/' + ch] || [], single = MODE === 'latin-gk' && SINGLE[b.id], withGk = MODE === 'latin-gk' && !single && !b.latinOnly && L.length > 0;
