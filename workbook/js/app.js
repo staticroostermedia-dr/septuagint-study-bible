@@ -182,9 +182,15 @@
 
     function chartOptions() {
       const inEimi = progress.view === "eimi";
+      if (inEimi) {
+        return data.standingCharts.filter((c) => c.value === "present" || c.value === "imperfect");
+      }
+      if (progress.lessonId === "1") {
+        return [...data.standingCharts];
+      }
       const built = builtLesson();
-      const extras = inEimi ? [] : built?.chartExtra || [];
-      return [...extras.map((x) => ({ value: x.value, label: x.label })), ...data.standingCharts];
+      const extras = built?.chartExtra || [];
+      return extras.map((x) => ({ value: x.value, label: x.label }));
     }
 
     if (progress.view === "lesson" && !lessonUnlocked(progress.lessonId)) {
@@ -281,8 +287,12 @@
         needAnswer = false;
         opened = null;
         const opts = chartOptions();
-        if (opts.length) chart = opts[0].value;
-        setProgress((current) => ({ ...current, tab: "Charts" }));
+        if (opts.length) {
+          chart = opts[0].value;
+          setProgress((current) => ({ ...current, tab: "Charts" }));
+        } else {
+          setProgress((current) => ({ ...current, tab: "Words" }));
+        }
         return;
       }
       const target = E.clamp(next, total);
@@ -771,18 +781,21 @@
       const inEimi = progress.view === "eimi";
       const built = builtLesson();
       const extras = inEimi ? [] : built?.chartExtra || [];
-      const chartOptions = [...extras.map((x) => ({ value: x.value, label: x.label })), ...data.standingCharts];
-      const chartValue = chartOptions.some((o) => o.value === chart) ? chart : chartOptions[0].value;
+      const opts = chartOptions();
+      if (!opts.length) return [];
+      const chartValue = opts.some((o) => o.value === chart) ? chart : opts[0].value;
       const extra = extras.find((item) => item.value === chartValue);
-      const standing = data.standingChartTables[chartValue];
+      const standing = !extra ? data.standingChartTables[chartValue] : null;
       return [
         section({
           heading: "Charts",
           children: [
-            segmented(chartOptions, chartValue, (v) => {
-              chart = v;
-              render();
-            }),
+            opts.length > 1
+              ? segmented(opts, chartValue, (v) => {
+                  chart = v;
+                  render();
+                })
+              : null,
             extra ? table(extra.columns, extra.rows) : null,
             extra?.note ? text(extra.note) : null,
             standing ? table(standing.columns, standing.rows) : null,
@@ -1226,20 +1239,24 @@
       const p = pack();
       const list = items();
 
+      const hasCharts = inLesson && chartOptions().length > 0;
+      const activeTab = tab === "Charts" && !hasCharts ? "Lesson" : tab;
+
       const body = [];
       if (inLesson) {
-        body.push(segmented(["Lesson", "Charts", "Words", "Practice"], tab, setTab));
+        const tabs = hasCharts ? ["Lesson", "Charts", "Words", "Practice"] : ["Lesson", "Words", "Practice"];
+        body.push(segmented(tabs, activeTab, setTab));
       }
-      if (tab === "Lesson" && view === "map") body.push(mapBody());
-      if (tab === "Lesson" && view === "lesson") body.push(header(), johnBody());
-      if (tab === "Lesson" && view === "eimi") body.push(header(), eimiBody());
-      if (tab === "Charts") body.push(...chartsBody());
-      if (tab === "Words") body.push(wordsBody());
-      if (tab === "Practice") body.push(practiceBody());
+      if (activeTab === "Lesson" && view === "map") body.push(mapBody());
+      if (activeTab === "Lesson" && view === "lesson") body.push(header(), johnBody());
+      if (activeTab === "Lesson" && view === "eimi") body.push(header(), eimiBody());
+      if (activeTab === "Charts" && hasCharts) body.push(...chartsBody());
+      if (activeTab === "Words") body.push(wordsBody());
+      if (activeTab === "Practice") body.push(practiceBody());
       if (inLesson) body.push(el("div", { class: "stepper-space", "aria-hidden": "true" }));
 
       const float = [];
-      if (inLesson && tab === "Lesson") {
+      if (inLesson && activeTab === "Lesson") {
         const total = lessonSteps();
         const curStep = Math.min(lesson.step, total);
         const label = view === "eimi" ? E.eimiSectionLabel(curStep) : E.sectionLabel(curStep);
@@ -1261,7 +1278,7 @@
             ),
           ),
         );
-      } else if (inLesson && tab === "Charts") {
+      } else if (inLesson && activeTab === "Charts" && hasCharts) {
         const opts = chartOptions();
         const curIdx = Math.max(0, opts.findIndex((o) => o.value === chart));
         const curOpt = opts[curIdx] || opts[0];
@@ -1298,7 +1315,7 @@
             ),
           ),
         );
-      } else if (inLesson && tab === "Words") {
+      } else if (inLesson && activeTab === "Words") {
         const opts = chartOptions();
         float.push(
           el(
@@ -1311,8 +1328,13 @@
               stepper(
                 "Vocabulary",
                 () => {
-                  if (opts.length) chart = opts[opts.length - 1].value;
-                  setTab("Charts");
+                  if (opts.length) {
+                    chart = opts[opts.length - 1].value;
+                    setTab("Charts");
+                  } else {
+                    setLessonState((c) => ({ ...c, step: lessonSteps() }));
+                    setTab("Lesson");
+                  }
                 },
                 () => {
                   setPractice((c) => ({ ...c, step: 1 }));
@@ -1324,7 +1346,7 @@
             ),
           ),
         );
-      } else if (inLesson && tab === "Practice") {
+      } else if (inLesson && activeTab === "Practice") {
         const screens = list.length + 1;
         const key = practiceKey();
         const nextId = String(Number(key) + 1);
