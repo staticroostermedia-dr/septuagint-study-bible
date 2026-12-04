@@ -1,0 +1,5793 @@
+{
+  "version": 1,
+  "lang": "latin",
+  "langLabel": "Latin",
+  "storageKey": "gallicantus-wb-latin-unit1",
+  "title": "Reading John · Latin (Draft)",
+  "summary": "Unit 1 (Lessons 1–10): An inductive beginner Latin course through the Prologue of John (John 1:1–19) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922).",
+  "lessonSteps": 1,
+  "eimiSteps": 0,
+  "lessonQuiz": [],
+  "eimiQuiz": [],
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "unitMap": [
+    {
+      "lesson": "I",
+      "verses": "John 1:1–2",
+      "about": "No article in Latin; 2nd declension (-us/-um/-o); in + abl., apud + acc.; erat",
+      "status": "Ready"
+    },
+    {
+      "lesson": "II",
+      "verses": "John 1:3–4",
+      "about": "Neuter plural -a (omnia); perfect passive (factum est / facta sunt); per, sine; hominum",
+      "status": "Ready"
+    },
+    {
+      "lesson": "III",
+      "verses": "John 1:5–6",
+      "about": "1st declension (tenebrae / in tenebris); present lucet vs. perfect fuit / comprehenderunt; cui nomen erat",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IV",
+      "verses": "John 1:7–8",
+      "about": "Purpose clauses (ut + imperfect subjunctive); in + acc.; demonstratives hic & ille; de + abl.",
+      "status": "Ready"
+    },
+    {
+      "lesson": "V",
+      "verses": "John 1:9–11",
+      "about": "Adjective agreement (lux vera); present participle (venientem); substantive adjectives (in propria, sui)",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VI",
+      "verses": "John 1:12–13",
+      "about": "Dative indirect object (dedit eis); Vulgate credere in; deponent nascor (nati sunt); ex + abl.",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VII",
+      "verses": "John 1:14–15a",
+      "about": "Universal perfect endings (-i, -isti, -it, -imus, -istis, -erunt); genitive with plenus; dicens",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VIII",
+      "verses": "John 1:15b–17",
+      "about": "Future participle (venturus est); ablative of comparison (prior me); quia; feminine data est / facta est",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IX",
+      "verses": "John 1:18–19",
+      "about": "Emphatic word order (Deum nemo vidit); 4th declension (in sinu); direct question (Tu quis es?)",
+      "status": "Ready"
+    },
+    {
+      "lesson": "X",
+      "verses": "John 1:1–19",
+      "about": "Unit 1 Review — The Prologue of John (cases, prepositions, tenses, pronouns)",
+      "status": "Ready"
+    }
+  ],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "erat “was”",
+      "verses": "John 1:1–2",
+      "passages": [
+        {
+          "ref": "John 1:1",
+          "tokens": [
+            {
+              "word": "In",
+              "gloss": "in (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "principio",
+              "gloss": "beginning (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was (3rd sg. impf.)",
+              "after": " "
+            },
+            {
+              "word": "Verbum",
+              "gloss": "the Word (nom. sg. neut.)",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Verbum",
+              "gloss": "the Word (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "apud",
+              "gloss": "with (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "Deum",
+              "gloss": "God (acc. sg. masc.)",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Deus",
+              "gloss": "God (nom. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "Verbum",
+              "gloss": "the Word (nom. sg.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:2",
+          "tokens": [
+            {
+              "word": "Hoc",
+              "gloss": "this, the same (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "principio",
+              "gloss": "beginning (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "apud",
+              "gloss": "with (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "Deum",
+              "gloss": "God (acc. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "in (+ abl.)",
+          "in, on"
+        ],
+        [
+          "principium, -ī (n.)",
+          "beginning"
+        ],
+        [
+          "sum, esse, fuī",
+          "to be (erat = was)"
+        ],
+        [
+          "verbum, -ī (n.)",
+          "word"
+        ],
+        [
+          "et",
+          "and"
+        ],
+        [
+          "apud (+ acc.)",
+          "with, beside, in the presence of"
+        ],
+        [
+          "Deus, -ī (m.)",
+          "God"
+        ],
+        [
+          "hic, haec, hoc",
+          "this; this one (hoc = neut. sg.)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "sum_pres_impf",
+          "label": "sum (“to be”) — Present & Imperfect",
+          "columns": [
+            "Present (am / is / are)",
+            "Imperfect (was / were)"
+          ],
+          "rows": [
+            [
+              "sum — I am",
+              "eram — I was"
+            ],
+            [
+              "es — thou art",
+              "erās — thou wast"
+            ],
+            [
+              "est — he / she / it is",
+              "erat — he / she / it was"
+            ],
+            [
+              "sumus — we are",
+              "erāmus — we were"
+            ],
+            [
+              "estis — you (pl.) are",
+              "erātis — you (pl.) were"
+            ],
+            [
+              "sunt — they are",
+              "erant — they were"
+            ]
+          ],
+          "note": "Allen & Greenough §170. Notice that erat (3rd sg. imperfect) links two nominatives: Deus erat Verbum."
+        }
+      ],
+      "rules": [
+        {
+          "title": "No Definite Article in Latin",
+          "rule": "Unlike English and Greek, Latin has no word for “the” or “a.” Context supplies it: Verbum = “the Word”; in principio = “in the beginning.”"
+        },
+        {
+          "title": "Second Declension Endings (-us, -um, -o)",
+          "rule": "Masculine 2nd-declension nouns end in -us for the subject (Deus) and -um for the object (Deum). Neuter 2nd-declension nouns end in -um for both subject and object (Verbum, principium), and -o in the ablative singular (in principio)."
+        },
+        {
+          "title": "Prepositions with Cases (in, apud) & erat",
+          "rule": "in (“in, on”) takes the ablative (in principio); apud (“with”) takes the accusative (apud Deum). The linking verb erat (“was”) takes the nominative on both sides (Deus erat Verbum)."
+        }
+      ],
+      "practiceTitle": "John 1:1–2",
+      "practice": [
+        {
+          "id": "l1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "In principio erat Verbum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "In the beginning was the Word.",
+            "The Word was with God.",
+            "In the beginning was God.",
+            "This was the Word."
+          ],
+          "answer": "In the beginning was the Word.",
+          "yes": "Yes. In principio erat Verbum. = In the beginning was the Word.",
+          "no": "Check the Latin: In principio erat Verbum. = In the beginning was the Word."
+        },
+        {
+          "id": "l1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Verbum erat apud Deum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Word was with God.",
+            "God was in the beginning.",
+            "The Word was God.",
+            "This was in the beginning."
+          ],
+          "answer": "The Word was with God.",
+          "yes": "Yes. Verbum erat apud Deum. = The Word was with God.",
+          "no": "Check the Latin: Verbum erat apud Deum. = The Word was with God."
+        },
+        {
+          "id": "l1_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Et Deus erat Verbum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the Word was God.",
+            "And God was with the Word.",
+            "And the Word was in the beginning.",
+            "And this was with God."
+          ],
+          "answer": "And the Word was God.",
+          "yes": "Yes. Et Deus erat Verbum. = And the Word was God.",
+          "no": "Check the Latin: Et Deus erat Verbum. = And the Word was God."
+        },
+        {
+          "id": "l1_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Hoc erat in principio apud Deum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "This was in the beginning with God.",
+            "This was the Word of God.",
+            "God was in the beginning with the Word.",
+            "The Word was in the beginning."
+          ],
+          "answer": "This was in the beginning with God.",
+          "yes": "Yes. Hoc erat in principio apud Deum. = This was in the beginning with God.",
+          "no": "Check the Latin: Hoc erat in principio apud Deum. = This was in the beginning with God."
+        },
+        {
+          "id": "l1_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "In principio erat Deus.",
+          "prompt": "Translate into English:",
+          "options": [
+            "In the beginning was God.",
+            "In the beginning was the Word.",
+            "God was with the Word.",
+            "This was God."
+          ],
+          "answer": "In the beginning was God.",
+          "yes": "Yes. In principio erat Deus. = In the beginning was God.",
+          "no": "Check the Latin: In principio erat Deus. = In the beginning was God."
+        },
+        {
+          "id": "l1_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Hoc erat Verbum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "This was the Word.",
+            "This was God.",
+            "The Word was with God.",
+            "In the beginning was this."
+          ],
+          "answer": "This was the Word.",
+          "yes": "Yes. Hoc erat Verbum. = This was the Word.",
+          "no": "Check the Latin: Hoc erat Verbum. = This was the Word."
+        },
+        {
+          "id": "l1_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“In the beginning was the Word.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "In",
+            "principio",
+            "erat",
+            "Verbum"
+          ],
+          "target": [
+            "In",
+            "principio",
+            "erat",
+            "Verbum"
+          ],
+          "yes": "Yes. In principio erat Verbum.",
+          "no": "Order: In principio erat Verbum.",
+          "clauses": [
+            [
+              [
+                "In",
+                "principio"
+              ],
+              [
+                "erat"
+              ],
+              [
+                "Verbum"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l1_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“And the Word was with God.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "Verbum",
+            "erat",
+            "apud",
+            "Deum"
+          ],
+          "target": [
+            "et",
+            "Verbum",
+            "erat",
+            "apud",
+            "Deum"
+          ],
+          "yes": "Yes. et Verbum erat apud Deum.",
+          "no": "Order: et Verbum erat apud Deum.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "Verbum"
+              ],
+              [
+                "erat"
+              ],
+              [
+                "apud",
+                "Deum"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l1_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“And the Word was God.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "Deus",
+            "erat",
+            "Verbum"
+          ],
+          "target": [
+            "et",
+            "Deus",
+            "erat",
+            "Verbum"
+          ],
+          "yes": "Yes. et Deus erat Verbum.",
+          "no": "Order: et Deus erat Verbum.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "Deus"
+              ],
+              [
+                "erat"
+              ],
+              [
+                "Verbum"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l1_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“This was in the beginning with God.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Hoc",
+            "erat",
+            "in",
+            "principio",
+            "apud",
+            "Deum"
+          ],
+          "target": [
+            "Hoc",
+            "erat",
+            "in",
+            "principio",
+            "apud",
+            "Deum"
+          ],
+          "yes": "Yes. Hoc erat in principio apud Deum.",
+          "no": "Order: Hoc erat in principio apud Deum.",
+          "clauses": [
+            [
+              [
+                "Hoc"
+              ],
+              [
+                "erat"
+              ],
+              [
+                "in",
+                "principio"
+              ],
+              [
+                "apud",
+                "Deum"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "factum est “was made”",
+      "verses": "John 1:3–4",
+      "passages": [
+        {
+          "ref": "John 1:3",
+          "tokens": [
+            {
+              "word": "Omnia",
+              "gloss": "all things (nom. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "ipsum",
+              "gloss": "him, himself (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "facta",
+              "gloss": "made (perf. pass. part. neut. pl.)",
+              "after": " "
+            },
+            {
+              "word": "sunt",
+              "gloss": "were / are (3rd pl. pres.)",
+              "after": ": "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "sine",
+              "gloss": "without (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "ipso",
+              "gloss": "him (abl. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "factum",
+              "gloss": "made (perf. pass. part. neut. sg.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "was / is (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "nihil",
+              "gloss": "nothing (indecl. neut.)",
+              "after": ", "
+            },
+            {
+              "word": "quod",
+              "gloss": "which, that (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "factum",
+              "gloss": "made",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "was / is",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:4",
+          "tokens": [
+            {
+              "word": "In",
+              "gloss": "in (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "ipso",
+              "gloss": "him (abl. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "vita",
+              "gloss": "life (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "vita",
+              "gloss": "the life (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "lux",
+              "gloss": "the light (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "hominum",
+              "gloss": "of men (gen. pl. masc.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "omnis, omne",
+          "all, every (omnia = all things)"
+        ],
+        [
+          "per (+ acc.)",
+          "through, by means of"
+        ],
+        [
+          "ipse, ipsa, ipsum",
+          "himself, herself, itself; he"
+        ],
+        [
+          "faciō, facere, fēcī, factus",
+          "to make, do (factum est = was made)"
+        ],
+        [
+          "sine (+ abl.)",
+          "without"
+        ],
+        [
+          "nihil (indecl. n.)",
+          "nothing"
+        ],
+        [
+          "quī, quae, quod",
+          "who, which, that"
+        ],
+        [
+          "vīta, -ae (f.)",
+          "life"
+        ],
+        [
+          "lūx, lūcis (f.)",
+          "light"
+        ],
+        [
+          "homō, hominis (m.)",
+          "man, human being (hominum = of men)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "decl2_mas_neut",
+          "label": "Second Declension (Deus / Verbum)",
+          "columns": [
+            "Case",
+            "Masculine (Deus / mundus)",
+            "Neuter (Verbum)"
+          ],
+          "rows": [
+            [
+              "Nom. sg. (subject)",
+              "Deus / mundus",
+              "Verbum"
+            ],
+            [
+              "Gen. sg. (of)",
+              "Deī / mundī",
+              "Verbī"
+            ],
+            [
+              "Dat. sg. (to/for)",
+              "Deō / mundō",
+              "Verbō"
+            ],
+            [
+              "Acc. sg. (object)",
+              "Deum / mundum",
+              "Verbum"
+            ],
+            [
+              "Abl. sg. (in/by/with)",
+              "Deō / mundō",
+              "Verbō"
+            ],
+            [
+              "Nom./Acc. pl.",
+              "mundī / mundōs",
+              "Verba (all neut. pl. end in -a!)"
+            ]
+          ],
+          "note": "Allen & Greenough §45. Every neuter noun and adjective in Latin has nominative = accusative, and plural in -a (omnia, facta)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Neuter Plural in -a (omnia, facta)",
+          "rule": "In Latin, every neuter nominative and accusative plural ends in -a: omnia (“all things”), facta (“made”)."
+        },
+        {
+          "title": "Two-Word Perfect Passive (factum est / facta sunt)",
+          "rule": "Latin forms the perfect passive with the participle (factus, -a, -um) + present of sum. The participle agrees with its subject: omnia facta sunt (neut. pl., “all things were made”); nihil factum est (neut. sg., “nothing was made”)."
+        },
+        {
+          "title": "Prepositions (per, sine) & Genitive Plural (hominum)",
+          "rule": "per (“through”) takes the accusative (per ipsum); sine (“without”) takes the ablative (sine ipso). hominum (“of men”) is the 3rd-declension genitive plural of homo, hominis."
+        }
+      ],
+      "practiceTitle": "John 1:3–4",
+      "practice": [
+        {
+          "id": "l2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Omnia per ipsum facta sunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "All things were made through him.",
+            "Nothing was made without him.",
+            "In him was life.",
+            "All things were with God."
+          ],
+          "answer": "All things were made through him.",
+          "yes": "Yes. Omnia per ipsum facta sunt. = All things were made through him.",
+          "no": "Check the Latin: Omnia per ipsum facta sunt. = All things were made through him."
+        },
+        {
+          "id": "l2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Et sine ipso factum est nihil.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And without him nothing was made.",
+            "And through him all things were made.",
+            "And in him was nothing.",
+            "And without him was the life."
+          ],
+          "answer": "And without him nothing was made.",
+          "yes": "Yes. Et sine ipso factum est nihil. = And without him nothing was made.",
+          "no": "Check the Latin: Et sine ipso factum est nihil. = And without him nothing was made."
+        },
+        {
+          "id": "l2_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "In ipso vita erat.",
+          "prompt": "Translate into English:",
+          "options": [
+            "In him was life.",
+            "In the beginning was the Word.",
+            "The life was the light of men.",
+            "Through him was life."
+          ],
+          "answer": "In him was life.",
+          "yes": "Yes. In ipso vita erat. = In him was life.",
+          "no": "Check the Latin: In ipso vita erat. = In him was life."
+        },
+        {
+          "id": "l2_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Et vita erat lux hominum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the life was the light of men.",
+            "And the light was in men.",
+            "And the Word was the life of men.",
+            "And in him was the light."
+          ],
+          "answer": "And the life was the light of men.",
+          "yes": "Yes. Et vita erat lux hominum. = And the life was the light of men.",
+          "no": "Check the Latin: Et vita erat lux hominum. = And the life was the light of men."
+        },
+        {
+          "id": "l2_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "Quod factum est.",
+          "prompt": "Translate into English:",
+          "options": [
+            "That which was made.",
+            "All things were made.",
+            "Who was with God.",
+            "Nothing was made."
+          ],
+          "answer": "That which was made.",
+          "yes": "Yes. Quod factum est. = That which was made.",
+          "no": "Check the Latin: Quod factum est. = That which was made."
+        },
+        {
+          "id": "l2_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Omnia per Verbum facta sunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "All things were made through the Word.",
+            "All things were in the Word.",
+            "The Word was made through all things.",
+            "Nothing was made through the Word."
+          ],
+          "answer": "All things were made through the Word.",
+          "yes": "Yes. Omnia per Verbum facta sunt. = All things were made through the Word.",
+          "no": "Check the Latin: Omnia per Verbum facta sunt. = All things were made through the Word."
+        },
+        {
+          "id": "l2_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“All things were made through him.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Omnia",
+            "per",
+            "ipsum",
+            "facta",
+            "sunt"
+          ],
+          "target": [
+            "Omnia",
+            "per",
+            "ipsum",
+            "facta",
+            "sunt"
+          ],
+          "yes": "Yes. Omnia per ipsum facta sunt.",
+          "no": "Order: Omnia per ipsum facta sunt.",
+          "clauses": [
+            [
+              [
+                "Omnia"
+              ],
+              [
+                "per",
+                "ipsum"
+              ],
+              [
+                "facta",
+                "sunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l2_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Without him nothing was made.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "sine",
+            "ipso",
+            "factum",
+            "est",
+            "nihil"
+          ],
+          "target": [
+            "sine",
+            "ipso",
+            "factum",
+            "est",
+            "nihil"
+          ],
+          "yes": "Yes. sine ipso factum est nihil.",
+          "no": "Order: sine ipso factum est nihil.",
+          "clauses": [
+            [
+              [
+                "sine",
+                "ipso"
+              ],
+              [
+                "factum",
+                "est"
+              ],
+              [
+                "nihil"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l2_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“In him was life.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "In",
+            "ipso",
+            "vita",
+            "erat"
+          ],
+          "target": [
+            "In",
+            "ipso",
+            "vita",
+            "erat"
+          ],
+          "yes": "Yes. In ipso vita erat.",
+          "no": "Order: In ipso vita erat.",
+          "clauses": [
+            [
+              [
+                "In",
+                "ipso"
+              ],
+              [
+                "vita"
+              ],
+              [
+                "erat"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l2_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“And the life was the light of men.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "vita",
+            "erat",
+            "lux",
+            "hominum"
+          ],
+          "target": [
+            "et",
+            "vita",
+            "erat",
+            "lux",
+            "hominum"
+          ],
+          "yes": "Yes. et vita erat lux hominum.",
+          "no": "Order: et vita erat lux hominum.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "vita"
+              ],
+              [
+                "erat"
+              ],
+              [
+                "lux",
+                "hominum"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "lucet “shines”",
+      "verses": "John 1:5–6",
+      "passages": [
+        {
+          "ref": "John 1:5",
+          "tokens": [
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "lux",
+              "gloss": "the light (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "tenebris",
+              "gloss": "darkness (abl. pl. fem.)",
+              "after": " "
+            },
+            {
+              "word": "lucet",
+              "gloss": "shines (3rd sg. pres.)",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "tenebræ",
+              "gloss": "the darkness (nom. pl. fem.)",
+              "after": " "
+            },
+            {
+              "word": "eam",
+              "gloss": "it / her (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "non",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "comprehenderunt",
+              "gloss": "comprehended (3rd pl. perf.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:6",
+          "tokens": [
+            {
+              "word": "Fuit",
+              "gloss": "there was (3rd sg. perf. of sum)",
+              "after": " "
+            },
+            {
+              "word": "homo",
+              "gloss": "a man (nom. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "missus",
+              "gloss": "sent (perf. pass. part. masc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "a",
+              "gloss": "from, by (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "Deo",
+              "gloss": "God (abl. sg. masc.)",
+              "after": ", "
+            },
+            {
+              "word": "cui",
+              "gloss": "to whom / whose (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "nomen",
+              "gloss": "name (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "Joannes",
+              "gloss": "John (nom. sg. masc.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "tenebrae, -ārum (f. pl.)",
+          "darkness (always plural in Latin)"
+        ],
+        [
+          "lūceō, lūcēre, lūxī",
+          "to shine (lucet = shines)"
+        ],
+        [
+          "is, ea, id",
+          "he, she, it (eam = acc. sg. fem.)"
+        ],
+        [
+          "nōn",
+          "not"
+        ],
+        [
+          "comprehendō, -ere, -hendī",
+          "to grasp, overtake, comprehend"
+        ],
+        [
+          "fuit (perf. of sum)",
+          "was, there was"
+        ],
+        [
+          "mittō, mittere, mīsī, missus",
+          "to send (missus = sent)"
+        ],
+        [
+          "ā / ab (+ abl.)",
+          "from, by"
+        ],
+        [
+          "cui (dat. of quī)",
+          "to whom (cui nomen erat = whose name was)"
+        ],
+        [
+          "nōmen, nōminis (n.)",
+          "name"
+        ],
+        [
+          "Joannēs, -is (m.)",
+          "John"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "decl1_vita",
+          "label": "First Declension (vīta, “life”)",
+          "columns": [
+            "Case",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Nom. (subject)",
+              "vīt-a",
+              "vīt-ae (tenebr-ae)"
+            ],
+            [
+              "Gen. (of)",
+              "vīt-ae",
+              "vīt-ārum"
+            ],
+            [
+              "Dat. (to/for)",
+              "vīt-ae",
+              "vīt-īs"
+            ],
+            [
+              "Acc. (object)",
+              "vīt-am",
+              "vīt-ās"
+            ],
+            [
+              "Abl. (in/by/with)",
+              "vīt-ā",
+              "vīt-īs (in tenebr-īs)"
+            ]
+          ],
+          "note": "Allen & Greenough §40. Most 1st-declension nouns are feminine; tenebrae (“darkness”) is used only in the plural."
+        },
+        {
+          "value": "luceo_pres",
+          "label": "Present Indicative Active (lūceō, “shine”)",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "lūce-ō — I shine",
+              "lūcē-mus — we shine"
+            ],
+            [
+              "lūcē-s — thou shinest",
+              "lūcē-tis — you shine"
+            ],
+            [
+              "lūce-t — he/she/it shines",
+              "lūce-nt — they shine"
+            ]
+          ],
+          "note": "The personal endings -ō/-m, -s, -t, -mus, -tis, -nt appear across all four Latin conjugations."
+        }
+      ],
+      "rules": [
+        {
+          "title": "First Declension Plural (tenebrae / in tenebris)",
+          "rule": "tenebrae (“darkness”) is always plural in Latin — so it takes a plural verb (tenebrae … comprehenderunt) and ablative plural -is after in (in tenebris)."
+        },
+        {
+          "title": "Third Person Present (-t) vs. Perfect (-it / -erunt)",
+          "rule": "lucet (“shines”) is present tense (-t). fuit (“was, there was”) and comprehenderunt (“comprehended”) are perfect tense (-it singular, -erunt plural)."
+        },
+        {
+          "title": "Dative of Possession (cui nomen erat Joannes)",
+          "rule": "Literally “to whom the name was John.” Latin idiomatically uses the dative with sum to express possession, especially with names (Allen & Greenough §373)."
+        }
+      ],
+      "practiceTitle": "John 1:5–6",
+      "practice": [
+        {
+          "id": "l3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Et lux in tenebris lucet.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the light shines in the darkness.",
+            "And the darkness did not comprehend it.",
+            "And the life was the light of men.",
+            "And the light was sent from God."
+          ],
+          "answer": "And the light shines in the darkness.",
+          "yes": "Yes. Et lux in tenebris lucet. = And the light shines in the darkness.",
+          "no": "Check the Latin: Et lux in tenebris lucet. = And the light shines in the darkness."
+        },
+        {
+          "id": "l3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Et tenebræ eam non comprehenderunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the darkness did not comprehend it.",
+            "And the light did not shine in darkness.",
+            "And men did not comprehend the light.",
+            "And the darkness was not in him."
+          ],
+          "answer": "And the darkness did not comprehend it.",
+          "yes": "Yes. Et tenebræ eam non comprehenderunt. = And the darkness did not comprehend it.",
+          "no": "Check the Latin: Et tenebræ eam non comprehenderunt. = And the darkness did not comprehend it."
+        },
+        {
+          "id": "l3_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Fuit homo missus a Deo.",
+          "prompt": "Translate into English:",
+          "options": [
+            "There was a man sent from God.",
+            "A man was with God.",
+            "God sent the light to men.",
+            "There was a light in the beginning."
+          ],
+          "answer": "There was a man sent from God.",
+          "yes": "Yes. Fuit homo missus a Deo. = There was a man sent from God.",
+          "no": "Check the Latin: Fuit homo missus a Deo. = There was a man sent from God."
+        },
+        {
+          "id": "l3_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Cui nomen erat Joannes.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Whose name was John.",
+            "John was his name.",
+            "He was sent to John.",
+            "John was a man from God."
+          ],
+          "answer": "Whose name was John.",
+          "yes": "Yes. Cui nomen erat Joannes. = Whose name was John.",
+          "no": "Check the Latin: Cui nomen erat Joannes. = Whose name was John."
+        },
+        {
+          "id": "l3_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "Homo missus a Deo.",
+          "prompt": "Translate into English:",
+          "options": [
+            "A man sent from God.",
+            "A man with God.",
+            "The light of God.",
+            "The Word of God."
+          ],
+          "answer": "A man sent from God.",
+          "yes": "Yes. Homo missus a Deo. = A man sent from God.",
+          "no": "Check the Latin: Homo missus a Deo. = A man sent from God."
+        },
+        {
+          "id": "l3_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Lux hominum in tenebris lucet.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The light of men shines in the darkness.",
+            "The light of God was in the beginning.",
+            "The life of men was in the darkness.",
+            "The darkness did not know the light of men."
+          ],
+          "answer": "The light of men shines in the darkness.",
+          "yes": "Yes. Lux hominum in tenebris lucet. = The light of men shines in the darkness.",
+          "no": "Check the Latin: Lux hominum in tenebris lucet. = The light of men shines in the darkness."
+        },
+        {
+          "id": "l3_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“And the light shines in darkness.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "lux",
+            "in",
+            "tenebris",
+            "lucet"
+          ],
+          "target": [
+            "et",
+            "lux",
+            "in",
+            "tenebris",
+            "lucet"
+          ],
+          "yes": "Yes. et lux in tenebris lucet.",
+          "no": "Order: et lux in tenebris lucet.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "lux"
+              ],
+              [
+                "in",
+                "tenebris"
+              ],
+              [
+                "lucet"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“And the darkness did not comprehend it.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "tenebræ",
+            "eam",
+            "non",
+            "comprehenderunt"
+          ],
+          "target": [
+            "et",
+            "tenebræ",
+            "eam",
+            "non",
+            "comprehenderunt"
+          ],
+          "yes": "Yes. et tenebræ eam non comprehenderunt.",
+          "no": "Order: et tenebræ eam non comprehenderunt.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "tenebræ"
+              ],
+              [
+                "eam"
+              ],
+              [
+                "non",
+                "comprehenderunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“There was a man sent from God.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Fuit",
+            "homo",
+            "missus",
+            "a",
+            "Deo"
+          ],
+          "target": [
+            "Fuit",
+            "homo",
+            "missus",
+            "a",
+            "Deo"
+          ],
+          "yes": "Yes. Fuit homo missus a Deo.",
+          "no": "Order: Fuit homo missus a Deo.",
+          "clauses": [
+            [
+              [
+                "Fuit"
+              ],
+              [
+                "homo",
+                "missus"
+              ],
+              [
+                "a",
+                "Deo"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“Whose name was John.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "cui",
+            "nomen",
+            "erat",
+            "Joannes"
+          ],
+          "target": [
+            "cui",
+            "nomen",
+            "erat",
+            "Joannes"
+          ],
+          "yes": "Yes. cui nomen erat Joannes.",
+          "no": "Order: cui nomen erat Joannes.",
+          "clauses": [
+            [
+              [
+                "cui"
+              ],
+              [
+                "nomen"
+              ],
+              [
+                "erat"
+              ],
+              [
+                "Joannes"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "ut “in order that”",
+      "verses": "John 1:7–8",
+      "passages": [
+        {
+          "ref": "John 1:7",
+          "tokens": [
+            {
+              "word": "Hic",
+              "gloss": "this man (nom. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "venit",
+              "gloss": "came (3rd sg. perf.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "for, into (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "testimonium",
+              "gloss": "a witness, testimony (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "ut",
+              "gloss": "that, in order that (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "testimonium",
+              "gloss": "testimony (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "perhiberet",
+              "gloss": "he might bear (3rd sg. impf. subj.)",
+              "after": " "
+            },
+            {
+              "word": "de",
+              "gloss": "of, concerning (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "lumine",
+              "gloss": "the light (abl. sg. neut.)",
+              "after": ", "
+            },
+            {
+              "word": "ut",
+              "gloss": "that, in order that",
+              "after": " "
+            },
+            {
+              "word": "omnes",
+              "gloss": "all (nom. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "crederent",
+              "gloss": "might believe (3rd pl. impf. subj.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "illum",
+              "gloss": "him (acc. sg. masc.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:8",
+          "tokens": [
+            {
+              "word": "Non",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "ille",
+              "gloss": "he, that one (nom. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "lux",
+              "gloss": "the light",
+              "after": ", "
+            },
+            {
+              "word": "sed",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "ut",
+              "gloss": "in order that",
+              "after": " "
+            },
+            {
+              "word": "testimonium",
+              "gloss": "testimony",
+              "after": " "
+            },
+            {
+              "word": "perhiberet",
+              "gloss": "he might bear",
+              "after": " "
+            },
+            {
+              "word": "de",
+              "gloss": "of, concerning",
+              "after": " "
+            },
+            {
+              "word": "lumine",
+              "gloss": "the light",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "veniō, venīre, vēnī",
+          "to come (vēnit = came)"
+        ],
+        [
+          "in (+ acc.)",
+          "into, onto, for (purpose)"
+        ],
+        [
+          "testimōnium, -ī (n.)",
+          "testimony, witness"
+        ],
+        [
+          "ut (+ subj.)",
+          "that, in order that"
+        ],
+        [
+          "perhibeō, -ēre",
+          "to bear, give (testimony)"
+        ],
+        [
+          "dē (+ abl.)",
+          "of, concerning, about, from"
+        ],
+        [
+          "lūmen, lūminis (n.)",
+          "light"
+        ],
+        [
+          "crēdō, crēdere, crēdidī",
+          "to believe, trust"
+        ],
+        [
+          "ille, illa, illud",
+          "that, that one, he"
+        ],
+        [
+          "sed",
+          "but"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "impf_subj_credo",
+          "label": "Imperfect Subjunctive Active (crēdō)",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "crēdere-m — I might believe",
+              "crēderē-mus — we might believe"
+            ],
+            [
+              "crēderē-s — thou mightest believe",
+              "crēderē-tis — you might believe"
+            ],
+            [
+              "crēdere-t — he might believe",
+              "crēdere-nt — they might believe"
+            ]
+          ],
+          "note": "Allen & Greenough §184; Nunn §135. Easy rule: take the full present infinitive (crēdere, perhibēre) and add -m, -s, -t, -mus, -tis, -nt!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Purpose Clauses: ut + Imperfect Subjunctive",
+          "rule": "ut (“in order that”) expresses purpose and takes the subjunctive. After a past main verb (vēnit, “came”), Latin uses the imperfect subjunctive — simply the infinitive + personal ending: perhibēre-t, crēdere-nt."
+        },
+        {
+          "title": "in + Ablative vs. in + Accusative",
+          "rule": "With the ablative, in means location (“in”: in principio, in tenebris). With the accusative, in means motion or purpose (“into, for”: in testimonium, “for a witness”)."
+        },
+        {
+          "title": "Demonstratives hic (“this”) vs. ille (“that / he”)",
+          "rule": "hic points to the person just named (Hic vēnit = “This man came”); ille contrasts or emphasizes (“He was not the light” = Non erat ille lux)."
+        }
+      ],
+      "practiceTitle": "John 1:7–8",
+      "practice": [
+        {
+          "id": "l4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Hic venit in testimonium.",
+          "prompt": "Translate into English:",
+          "options": [
+            "This man came for a witness.",
+            "He was not the light.",
+            "All believed through him.",
+            "He came from God."
+          ],
+          "answer": "This man came for a witness.",
+          "yes": "Yes. Hic venit in testimonium. = This man came for a witness.",
+          "no": "Check the Latin: Hic venit in testimonium. = This man came for a witness."
+        },
+        {
+          "id": "l4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ut testimonium perhiberet de lumine.",
+          "prompt": "Translate into English:",
+          "options": [
+            "That he might bear witness of the light.",
+            "That all might believe in the light.",
+            "Because he was the light.",
+            "That he might come into the light."
+          ],
+          "answer": "That he might bear witness of the light.",
+          "yes": "Yes. Ut testimonium perhiberet de lumine. = That he might bear witness of the light.",
+          "no": "Check the Latin: Ut testimonium perhiberet de lumine. = That he might bear witness of the light."
+        },
+        {
+          "id": "l4_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Ut omnes crederent per illum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "That all might believe through him.",
+            "That all might come to him.",
+            "That he might bear witness to all.",
+            "All things were made through him."
+          ],
+          "answer": "That all might believe through him.",
+          "yes": "Yes. Ut omnes crederent per illum. = That all might believe through him.",
+          "no": "Check the Latin: Ut omnes crederent per illum. = That all might believe through him."
+        },
+        {
+          "id": "l4_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Non erat ille lux.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He was not the light.",
+            "This man was the light.",
+            "The light was not in him.",
+            "He did not believe the light."
+          ],
+          "answer": "He was not the light.",
+          "yes": "Yes. Non erat ille lux. = He was not the light.",
+          "no": "Check the Latin: Non erat ille lux. = He was not the light."
+        },
+        {
+          "id": "l4_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "Sed ut testimonium perhiberet de lumine.",
+          "prompt": "Translate into English:",
+          "options": [
+            "But to bear witness of the light.",
+            "But he was sent from the light.",
+            "And all believed the testimony.",
+            "But the darkness did not believe him."
+          ],
+          "answer": "But to bear witness of the light.",
+          "yes": "Yes. Sed ut testimonium perhiberet de lumine. = But to bear witness of the light.",
+          "no": "Check the Latin: Sed ut testimonium perhiberet de lumine. = But to bear witness of the light."
+        },
+        {
+          "id": "l4_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Omnes per illum crederent.",
+          "prompt": "Translate into English:",
+          "options": [
+            "All might believe through him.",
+            "All were made through him.",
+            "He came for all men.",
+            "None believed through him."
+          ],
+          "answer": "All might believe through him.",
+          "yes": "Yes. Omnes per illum crederent. = All might believe through him.",
+          "no": "Check the Latin: Omnes per illum crederent. = All might believe through him."
+        },
+        {
+          "id": "l4_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“This man came for a witness.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Hic",
+            "venit",
+            "in",
+            "testimonium"
+          ],
+          "target": [
+            "Hic",
+            "venit",
+            "in",
+            "testimonium"
+          ],
+          "yes": "Yes. Hic venit in testimonium.",
+          "no": "Order: Hic venit in testimonium.",
+          "clauses": [
+            [
+              [
+                "Hic"
+              ],
+              [
+                "venit"
+              ],
+              [
+                "in",
+                "testimonium"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l4_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“That he might bear witness of the light.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ut",
+            "testimonium",
+            "perhiberet",
+            "de",
+            "lumine"
+          ],
+          "target": [
+            "ut",
+            "testimonium",
+            "perhiberet",
+            "de",
+            "lumine"
+          ],
+          "yes": "Yes. ut testimonium perhiberet de lumine.",
+          "no": "Order: ut testimonium perhiberet de lumine.",
+          "clauses": [
+            [
+              [
+                "ut"
+              ],
+              [
+                "testimonium",
+                "perhiberet"
+              ],
+              [
+                "de",
+                "lumine"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l4_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“That all might believe through him.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ut",
+            "omnes",
+            "crederent",
+            "per",
+            "illum"
+          ],
+          "target": [
+            "ut",
+            "omnes",
+            "crederent",
+            "per",
+            "illum"
+          ],
+          "yes": "Yes. ut omnes crederent per illum.",
+          "no": "Order: ut omnes crederent per illum.",
+          "clauses": [
+            [
+              [
+                "ut"
+              ],
+              [
+                "omnes"
+              ],
+              [
+                "crederent"
+              ],
+              [
+                "per",
+                "illum"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l4_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“He was not the light.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Non",
+            "erat",
+            "ille",
+            "lux"
+          ],
+          "target": [
+            "Non",
+            "erat",
+            "ille",
+            "lux"
+          ],
+          "yes": "Yes. Non erat ille lux.",
+          "no": "Order: Non erat ille lux.",
+          "clauses": [
+            [
+              [
+                "Non",
+                "erat"
+              ],
+              [
+                "ille"
+              ],
+              [
+                "lux"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "lux vera “the true light”",
+      "verses": "John 1:9–11",
+      "passages": [
+        {
+          "ref": "John 1:9",
+          "tokens": [
+            {
+              "word": "Erat",
+              "gloss": "there was",
+              "after": " "
+            },
+            {
+              "word": "lux",
+              "gloss": "the light (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "vera",
+              "gloss": "true (nom. sg. fem.)",
+              "after": ", "
+            },
+            {
+              "word": "quæ",
+              "gloss": "which (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "illuminat",
+              "gloss": "enlightens (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "omnem",
+              "gloss": "every (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "hominem",
+              "gloss": "man (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "venientem",
+              "gloss": "coming (pres. act. part. acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "into (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "hunc",
+              "gloss": "this (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "mundum",
+              "gloss": "world (acc. sg. masc.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:10",
+          "tokens": [
+            {
+              "word": "In",
+              "gloss": "in (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "mundo",
+              "gloss": "the world (abl. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "he was",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "mundus",
+              "gloss": "the world (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through",
+              "after": " "
+            },
+            {
+              "word": "ipsum",
+              "gloss": "him",
+              "after": " "
+            },
+            {
+              "word": "factus",
+              "gloss": "made (masc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "was",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "mundus",
+              "gloss": "the world",
+              "after": " "
+            },
+            {
+              "word": "eum",
+              "gloss": "him (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "non",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "cognovit",
+              "gloss": "knew (3rd sg. perf.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:11",
+          "tokens": [
+            {
+              "word": "In",
+              "gloss": "unto, into (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "propria",
+              "gloss": "his own [things/home] (acc. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "venit",
+              "gloss": "he came",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "sui",
+              "gloss": "his own [people] (nom. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "eum",
+              "gloss": "him",
+              "after": " "
+            },
+            {
+              "word": "non",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "receperunt",
+              "gloss": "received (3rd pl. perf.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "vērus, -a, -um",
+          "true, real"
+        ],
+        [
+          "illūminō, -āre",
+          "to enlighten, give light to"
+        ],
+        [
+          "mundus, -ī (m.)",
+          "world"
+        ],
+        [
+          "cognōscō, -ere, cognōvī",
+          "to know, recognize"
+        ],
+        [
+          "proprius, -a, -um",
+          "one’s own (in propria = unto his own)"
+        ],
+        [
+          "suus, -a, -um",
+          "his own, her own (suī = his own people)"
+        ],
+        [
+          "recipiō, -ere, recēpī",
+          "to receive, welcome"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "pron_is_ea_id",
+          "label": "Pronoun is, ea, id (“he, she, it”)",
+          "columns": [
+            "Case",
+            "Masc. (he)",
+            "Fem. (she)",
+            "Neut. (it)"
+          ],
+          "rows": [
+            [
+              "Nom. sg.",
+              "is",
+              "ea",
+              "id"
+            ],
+            [
+              "Gen. sg. (of)",
+              "eius (ejus)",
+              "eius (ejus)",
+              "eius (ejus)"
+            ],
+            [
+              "Dat. sg. (to/for)",
+              "eī",
+              "eī",
+              "eī"
+            ],
+            [
+              "Acc. sg. (object)",
+              "eum",
+              "eam",
+              "id"
+            ],
+            [
+              "Abl. sg. (by/with)",
+              "eō",
+              "eā",
+              "eō"
+            ],
+            [
+              "Dat./Abl. pl.",
+              "eīs (iīs)",
+              "eīs (iīs)",
+              "eīs (iīs)"
+            ]
+          ],
+          "note": "Allen & Greenough §146. In the Clementine Vulgate, consonantal i is printed j (ejus = eius)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Adjective Agreement (Gender, Number, Case)",
+          "rule": "Adjectives match their noun in all three: lux vera (fem. nom. sg.), omnem hominem (masc. acc. sg.), hunc mundum (masc. acc. sg.), mundus … factus est (masc. nom. sg.)."
+        },
+        {
+          "title": "Present Active Participle (-ns / -ntem)",
+          "rule": "venientem (“coming”) is the accusative singular of veniēns, agreeing with omnem hominem (“every man coming into this world”)."
+        },
+        {
+          "title": "Substantive Adjectives (in propria, sui)",
+          "rule": "Latin uses adjectives as standalone nouns: neuter plural propria = “his own things/home”; masculine plural sui = “his own people.”"
+        }
+      ],
+      "practiceTitle": "John 1:9–11",
+      "practice": [
+        {
+          "id": "l5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Erat lux vera, quæ illuminat omnem hominem.",
+          "prompt": "Translate into English:",
+          "options": [
+            "That was the true light, which enlightens every man.",
+            "He was in the world, and the world knew him not.",
+            "He came unto his own.",
+            "The light shines in the darkness."
+          ],
+          "answer": "That was the true light, which enlightens every man.",
+          "yes": "Yes. Erat lux vera, quæ illuminat omnem hominem. = That was the true light, which enlightens every man.",
+          "no": "Check the Latin: Erat lux vera, quæ illuminat omnem hominem. = That was the true light, which enlightens every man."
+        },
+        {
+          "id": "l5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "In mundo erat.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He was in the world.",
+            "He came into this world.",
+            "The world was made by him.",
+            "The world knew him not."
+          ],
+          "answer": "He was in the world.",
+          "yes": "Yes. In mundo erat. = He was in the world.",
+          "no": "Check the Latin: In mundo erat. = He was in the world."
+        },
+        {
+          "id": "l5_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Et mundus per ipsum factus est.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the world was made through him.",
+            "And all things were made through him.",
+            "And he was in the world.",
+            "And the world received him not."
+          ],
+          "answer": "And the world was made through him.",
+          "yes": "Yes. Et mundus per ipsum factus est. = And the world was made through him.",
+          "no": "Check the Latin: Et mundus per ipsum factus est. = And the world was made through him."
+        },
+        {
+          "id": "l5_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Et mundus eum non cognovit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the world knew him not.",
+            "And his own received him not.",
+            "And the darkness comprehended it not.",
+            "And he was not the light."
+          ],
+          "answer": "And the world knew him not.",
+          "yes": "Yes. Et mundus eum non cognovit. = And the world knew him not.",
+          "no": "Check the Latin: Et mundus eum non cognovit. = And the world knew him not."
+        },
+        {
+          "id": "l5_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "In propria venit, et sui eum non receperunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He came unto his own, and his own received him not.",
+            "He came into the world, and the world knew him not.",
+            "He came for a witness, and they believed him not.",
+            "He was in his own home with God."
+          ],
+          "answer": "He came unto his own, and his own received him not.",
+          "yes": "Yes. In propria venit, et sui eum non receperunt. = He came unto his own, and his own received him not.",
+          "no": "Check the Latin: In propria venit, et sui eum non receperunt. = He came unto his own, and his own received him not."
+        },
+        {
+          "id": "l5_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Venientem in hunc mundum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Coming into this world.",
+            "Being in this world.",
+            "Made through this world.",
+            "Sent from this world."
+          ],
+          "answer": "Coming into this world.",
+          "yes": "Yes. Venientem in hunc mundum. = Coming into this world.",
+          "no": "Check the Latin: Venientem in hunc mundum. = Coming into this world."
+        },
+        {
+          "id": "l5_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“He was in the world.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "In",
+            "mundo",
+            "erat"
+          ],
+          "target": [
+            "In",
+            "mundo",
+            "erat"
+          ],
+          "yes": "Yes. In mundo erat.",
+          "no": "Order: In mundo erat.",
+          "clauses": [
+            [
+              [
+                "In",
+                "mundo"
+              ],
+              [
+                "erat"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l5_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“And the world was made through him.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "mundus",
+            "per",
+            "ipsum",
+            "factus",
+            "est"
+          ],
+          "target": [
+            "et",
+            "mundus",
+            "per",
+            "ipsum",
+            "factus",
+            "est"
+          ],
+          "yes": "Yes. et mundus per ipsum factus est.",
+          "no": "Order: et mundus per ipsum factus est.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "mundus"
+              ],
+              [
+                "per",
+                "ipsum"
+              ],
+              [
+                "factus",
+                "est"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l5_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“And the world knew him not.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "mundus",
+            "eum",
+            "non",
+            "cognovit"
+          ],
+          "target": [
+            "et",
+            "mundus",
+            "eum",
+            "non",
+            "cognovit"
+          ],
+          "yes": "Yes. et mundus eum non cognovit.",
+          "no": "Order: et mundus eum non cognovit.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "mundus"
+              ],
+              [
+                "eum"
+              ],
+              [
+                "non",
+                "cognovit"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l5_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“He came unto his own, and his own received him not.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "In",
+            "propria",
+            "venit",
+            "et",
+            "sui",
+            "eum",
+            "non",
+            "receperunt"
+          ],
+          "target": [
+            "In",
+            "propria",
+            "venit",
+            "et",
+            "sui",
+            "eum",
+            "non",
+            "receperunt"
+          ],
+          "yes": "Yes. In propria venit et sui eum non receperunt.",
+          "no": "Order: In propria venit et sui eum non receperunt.",
+          "clauses": [
+            [
+              [
+                "In",
+                "propria"
+              ],
+              [
+                "venit"
+              ]
+            ],
+            [
+              [
+                "et"
+              ],
+              [
+                "sui"
+              ],
+              [
+                "eum"
+              ],
+              [
+                "non",
+                "receperunt"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "6": {
+      "id": "6",
+      "title": "filios Dei “sons of God”",
+      "verses": "John 1:12–13",
+      "passages": [
+        {
+          "ref": "John 1:12",
+          "tokens": [
+            {
+              "word": "Quotquot",
+              "gloss": "as many as",
+              "after": " "
+            },
+            {
+              "word": "autem",
+              "gloss": "but, however (postpositive)",
+              "after": " "
+            },
+            {
+              "word": "receperunt",
+              "gloss": "received (3rd pl. perf.)",
+              "after": " "
+            },
+            {
+              "word": "eum",
+              "gloss": "him",
+              "after": ", "
+            },
+            {
+              "word": "dedit",
+              "gloss": "he gave (3rd sg. perf.)",
+              "after": " "
+            },
+            {
+              "word": "eis",
+              "gloss": "to them (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "potestatem",
+              "gloss": "power, authority (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "filios",
+              "gloss": "sons (acc. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "Dei",
+              "gloss": "of God (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "fieri",
+              "gloss": "to become, be made (pres. inf.)",
+              "after": ", "
+            },
+            {
+              "word": "his",
+              "gloss": "to these (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "qui",
+              "gloss": "who (nom. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "credunt",
+              "gloss": "believe (3rd pl. pres.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "nomine",
+              "gloss": "the name (abl. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "ejus",
+              "gloss": "of him, his (gen. sg.)",
+              "after": ":"
+            }
+          ]
+        },
+        {
+          "ref": "John 1:13",
+          "tokens": [
+            {
+              "word": "qui",
+              "gloss": "who (nom. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "non",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "ex",
+              "gloss": "of, out of (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "sanguinibus",
+              "gloss": "bloods (abl. pl. masc.)",
+              "after": ", "
+            },
+            {
+              "word": "neque",
+              "gloss": "nor, and not",
+              "after": " "
+            },
+            {
+              "word": "ex",
+              "gloss": "of, from",
+              "after": " "
+            },
+            {
+              "word": "voluntate",
+              "gloss": "the will (abl. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "carnis",
+              "gloss": "of the flesh (gen. sg. fem.)",
+              "after": ", "
+            },
+            {
+              "word": "neque",
+              "gloss": "nor",
+              "after": " "
+            },
+            {
+              "word": "ex",
+              "gloss": "of, from",
+              "after": " "
+            },
+            {
+              "word": "voluntate",
+              "gloss": "the will",
+              "after": " "
+            },
+            {
+              "word": "viri",
+              "gloss": "of man (gen. sg. masc.)",
+              "after": ", "
+            },
+            {
+              "word": "sed",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "ex",
+              "gloss": "of, from",
+              "after": " "
+            },
+            {
+              "word": "Deo",
+              "gloss": "God (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "nati",
+              "gloss": "born (perf. part. nom. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "sunt",
+              "gloss": "are / were",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "quotquot",
+          "as many as, however many"
+        ],
+        [
+          "autem",
+          "but, however, moreover"
+        ],
+        [
+          "dō, dare, dedī, datus",
+          "to give (dedit = he gave)"
+        ],
+        [
+          "potestās, -tātis (f.)",
+          "power, authority, right"
+        ],
+        [
+          "fīlius, -ī (m.)",
+          "son"
+        ],
+        [
+          "fīō, fierī, factus sum",
+          "to become, be made (fieri = to be made)"
+        ],
+        [
+          "ex / ē (+ abl.)",
+          "out of, from, of"
+        ],
+        [
+          "sanguis, sanguinis (m.)",
+          "blood"
+        ],
+        [
+          "neque",
+          "nor, and not"
+        ],
+        [
+          "voluntās, -tātis (f.)",
+          "will, wish"
+        ],
+        [
+          "carō, carnis (f.)",
+          "flesh"
+        ],
+        [
+          "vir, virī (m.)",
+          "man, husband"
+        ],
+        [
+          "nāscor, nāscī, nātus sum",
+          "to be born (nati sunt = are born)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "decl3_nouns",
+          "label": "Third Declension Nouns (lūx / nōmen / potestās)",
+          "columns": [
+            "Case",
+            "Masc./Fem. (homō / potestās)",
+            "Neuter (nōmen / lūmen)"
+          ],
+          "rows": [
+            [
+              "Nom. sg.",
+              "homō / potestās",
+              "nōmen / lūmen"
+            ],
+            [
+              "Gen. sg. (stem!)",
+              "homin-is / potestāt-is",
+              "nōmin-is / lūmin-is"
+            ],
+            [
+              "Dat. sg.",
+              "homin-ī / potestāt-ī",
+              "nōmin-ī / lūmin-ī"
+            ],
+            [
+              "Acc. sg.",
+              "homin-em / potestāt-em",
+              "nōmen / lūmen"
+            ],
+            [
+              "Abl. sg.",
+              "homin-e / potestāt-e",
+              "nōmin-e / lūmin-e"
+            ],
+            [
+              "Gen. pl.",
+              "homin-um",
+              "nōmin-um"
+            ],
+            [
+              "Dat./Abl. pl.",
+              "homin-ibus (sanguin-ibus)",
+              "nōmin-ibus"
+            ]
+          ],
+          "note": "Allen & Greenough §55. Always learn the genitive singular (-is) of a 3rd-declension noun — it reveals the true stem (caro → carn-is, lux → luc-is, nomen → nomin-is)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Dative Indirect Object (dedit eis, his qui credunt)",
+          "rule": "Verbs of giving take the dative for the recipient: dedit eis (“he gave to them”), clarified by his qui credunt (“to those who believe”)."
+        },
+        {
+          "title": "Ecclesiastical Idiom: credere in (+ acc. or abl.)",
+          "rule": "Classical Latin uses crēdō + dative, but Vulgate Latin mirrors Greek πιστεύω εἰς with crēdere in: qui credunt in nomine ejus (“who believe in his name”, Nunn §189)."
+        },
+        {
+          "title": "Deponent Verb nascor (nati sunt) & ex + Ablative",
+          "rule": "nāscor (“to be born”) is a deponent verb — passive in form, active/intransitive in sense (ex Deo nati sunt = “they are born of God”). ex always governs the ablative."
+        }
+      ],
+      "practiceTitle": "John 1:12–13",
+      "practice": [
+        {
+          "id": "l6_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Quotquot autem receperunt eum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "But as many as received him.",
+            "And his own received him not.",
+            "All who believed in him.",
+            "He gave power to them."
+          ],
+          "answer": "But as many as received him.",
+          "yes": "Yes. Quotquot autem receperunt eum. = But as many as received him.",
+          "no": "Check the Latin: Quotquot autem receperunt eum. = But as many as received him."
+        },
+        {
+          "id": "l6_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Dedit eis potestatem filios Dei fieri.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He gave them power to become sons of God.",
+            "He gave them the light of God.",
+            "They became sons of men.",
+            "God gave them his name."
+          ],
+          "answer": "He gave them power to become sons of God.",
+          "yes": "Yes. Dedit eis potestatem filios Dei fieri. = He gave them power to become sons of God.",
+          "no": "Check the Latin: Dedit eis potestatem filios Dei fieri. = He gave them power to become sons of God."
+        },
+        {
+          "id": "l6_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "His qui credunt in nomine ejus.",
+          "prompt": "Translate into English:",
+          "options": [
+            "To those who believe in his name.",
+            "To those who received his word.",
+            "To all men in the world.",
+            "Whose name was John."
+          ],
+          "answer": "To those who believe in his name.",
+          "yes": "Yes. His qui credunt in nomine ejus. = To those who believe in his name.",
+          "no": "Check the Latin: His qui credunt in nomine ejus. = To those who believe in his name."
+        },
+        {
+          "id": "l6_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Neque ex voluntate carnis, neque ex voluntate viri.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Nor of the will of the flesh, nor of the will of man.",
+            "Not of blood, nor of the world.",
+            "Neither in darkness, nor in the world.",
+            "But of the will of God."
+          ],
+          "answer": "Nor of the will of the flesh, nor of the will of man.",
+          "yes": "Yes. Neque ex voluntate carnis, neque ex voluntate viri. = Nor of the will of the flesh, nor of the will of man.",
+          "no": "Check the Latin: Neque ex voluntate carnis, neque ex voluntate viri. = Nor of the will of the flesh, nor of the will of man."
+        },
+        {
+          "id": "l6_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "Sed ex Deo nati sunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "But are born of God.",
+            "But were sent from God.",
+            "But were made by God.",
+            "But believed in God."
+          ],
+          "answer": "But are born of God.",
+          "yes": "Yes. Sed ex Deo nati sunt. = But are born of God.",
+          "no": "Check the Latin: Sed ex Deo nati sunt. = But are born of God."
+        },
+        {
+          "id": "l6_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Qui non ex sanguinibus nati sunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Who are born not of blood.",
+            "Who are born of the flesh.",
+            "Who received him not.",
+            "Who were sent from God."
+          ],
+          "answer": "Who are born not of blood.",
+          "yes": "Yes. Qui non ex sanguinibus nati sunt. = Who are born not of blood.",
+          "no": "Check the Latin: Qui non ex sanguinibus nati sunt. = Who are born not of blood."
+        },
+        {
+          "id": "l6_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“He gave them power to become sons of God.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "dedit",
+            "eis",
+            "potestatem",
+            "filios",
+            "Dei",
+            "fieri"
+          ],
+          "target": [
+            "dedit",
+            "eis",
+            "potestatem",
+            "filios",
+            "Dei",
+            "fieri"
+          ],
+          "yes": "Yes. dedit eis potestatem filios Dei fieri.",
+          "no": "Order: dedit eis potestatem filios Dei fieri.",
+          "clauses": [
+            [
+              [
+                "dedit"
+              ],
+              [
+                "eis"
+              ],
+              [
+                "potestatem"
+              ],
+              [
+                "filios",
+                "Dei"
+              ],
+              [
+                "fieri"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l6_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“To those who believe in his name.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "his",
+            "qui",
+            "credunt",
+            "in",
+            "nomine",
+            "ejus"
+          ],
+          "target": [
+            "his",
+            "qui",
+            "credunt",
+            "in",
+            "nomine",
+            "ejus"
+          ],
+          "yes": "Yes. his qui credunt in nomine ejus.",
+          "no": "Order: his qui credunt in nomine ejus.",
+          "clauses": [
+            [
+              [
+                "his"
+              ],
+              [
+                "qui"
+              ],
+              [
+                "credunt"
+              ],
+              [
+                "in",
+                "nomine",
+                "ejus"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l6_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“But are born of God.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "sed",
+            "ex",
+            "Deo",
+            "nati",
+            "sunt"
+          ],
+          "target": [
+            "sed",
+            "ex",
+            "Deo",
+            "nati",
+            "sunt"
+          ],
+          "yes": "Yes. sed ex Deo nati sunt.",
+          "no": "Order: sed ex Deo nati sunt.",
+          "clauses": [
+            [
+              [
+                "sed"
+              ],
+              [
+                "ex",
+                "Deo"
+              ],
+              [
+                "nati",
+                "sunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l6_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“Nor of the will of man.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "neque",
+            "ex",
+            "voluntate",
+            "viri"
+          ],
+          "target": [
+            "neque",
+            "ex",
+            "voluntate",
+            "viri"
+          ],
+          "yes": "Yes. neque ex voluntate viri.",
+          "no": "Order: neque ex voluntate viri.",
+          "clauses": [
+            [
+              [
+                "neque"
+              ],
+              [
+                "ex",
+                "voluntate",
+                "viri"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "7": {
+      "id": "7",
+      "title": "habitavit in nobis “dwelt among us”",
+      "verses": "John 1:14–15a",
+      "passages": [
+        {
+          "ref": "John 1:14",
+          "tokens": [
+            {
+              "word": "Et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Verbum",
+              "gloss": "the Word",
+              "after": " "
+            },
+            {
+              "word": "caro",
+              "gloss": "flesh (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "factum",
+              "gloss": "made (neut. sg.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "was",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "habitavit",
+              "gloss": "dwelt (3rd sg. perf.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "among, in (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "nobis",
+              "gloss": "us (abl. pl.)",
+              "after": ": "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "vidimus",
+              "gloss": "we saw (1st pl. perf.)",
+              "after": " "
+            },
+            {
+              "word": "gloriam",
+              "gloss": "the glory (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "ejus",
+              "gloss": "of him, his",
+              "after": ", "
+            },
+            {
+              "word": "gloriam",
+              "gloss": "glory",
+              "after": " "
+            },
+            {
+              "word": "quasi",
+              "gloss": "as, as it were",
+              "after": " "
+            },
+            {
+              "word": "unigeniti",
+              "gloss": "of the only-begotten (gen. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "a",
+              "gloss": "from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "Patre",
+              "gloss": "the Father (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "plenum",
+              "gloss": "full (acc./nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "gratiæ",
+              "gloss": "of grace (gen. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "veritatis",
+              "gloss": "of truth (gen. sg. fem.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:15a",
+          "tokens": [
+            {
+              "word": "Joannes",
+              "gloss": "John",
+              "after": " "
+            },
+            {
+              "word": "testimonium",
+              "gloss": "witness",
+              "after": " "
+            },
+            {
+              "word": "perhibet",
+              "gloss": "bears (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "de",
+              "gloss": "concerning (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "ipso",
+              "gloss": "him",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "clamat",
+              "gloss": "cries out (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "dicens",
+              "gloss": "saying (pres. act. part. nom. sg.)",
+              "after": ":"
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "habitō, -āre, -āvī",
+          "to dwell, live, inhabit"
+        ],
+        [
+          "nōs, nōbīs",
+          "we, us (in nobis = among us)"
+        ],
+        [
+          "videō, vidēre, vīdī",
+          "to see (vidimus = we saw)"
+        ],
+        [
+          "glōria, -ae (f.)",
+          "glory, honor"
+        ],
+        [
+          "quasi",
+          "as, as it were, like"
+        ],
+        [
+          "ūnigenitus, -a, -um",
+          "only-begotten, only"
+        ],
+        [
+          "Pater, Patris (m.)",
+          "Father"
+        ],
+        [
+          "plēnus, -a, -um (+ gen.)",
+          "full of"
+        ],
+        [
+          "grātia, -ae (f.)",
+          "grace, favor"
+        ],
+        [
+          "vēritās, -tātis (f.)",
+          "truth"
+        ],
+        [
+          "clāmō, -āre",
+          "to cry out, shout"
+        ],
+        [
+          "dīcō, dīcere, dīxī",
+          "to say (dicens = saying)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "perf_ind_act",
+          "label": "Perfect Indicative Active (vīdī / habitāvī)",
+          "columns": [
+            "Person",
+            "vīdī (I saw)",
+            "habitāvī (I dwelt)"
+          ],
+          "rows": [
+            [
+              "1st sg. (-ī)",
+              "vīd-ī — I saw",
+              "habitāv-ī — I dwelt"
+            ],
+            [
+              "2nd sg. (-istī)",
+              "vīd-istī — thou sawest",
+              "habitāv-istī — thou dweltest"
+            ],
+            [
+              "3rd sg. (-it)",
+              "vīd-it — he saw",
+              "habitāv-it — he dwelt"
+            ],
+            [
+              "1st pl. (-imus)",
+              "vīd-imus — we saw",
+              "habitāv-imus — we dwelt"
+            ],
+            [
+              "2nd pl. (-istis)",
+              "vīd-istis — you saw",
+              "habitāv-istis — you dwelt"
+            ],
+            [
+              "3rd pl. (-ērunt)",
+              "vīd-ērunt — they saw",
+              "habitāv-ērunt — they dwelt"
+            ]
+          ],
+          "note": "Allen & Greenough §181. Every Latin verb — regular or irregular — uses these exact same six perfect endings!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Universal Perfect Endings (-i, -isti, -it, -imus, -istis, -erunt)",
+          "rule": "You have now seen -it (fuit, venit, cognovit, dedit, habitavit), -imus (vidimus, “we saw”), and -erunt (comprehenderunt, receperunt). Every Latin verb shares this exact set of perfect endings."
+        },
+        {
+          "title": "Genitive with plenus (plenum gratiae et veritatis)",
+          "rule": "Adjectives of fullness (plēnus, “full”) govern the genitive: grātiae (1st decl. gen. sg.) et vēritātis (3rd decl. gen. sg.) = “of grace and of truth” (Allen & Greenough §349a)."
+        },
+        {
+          "title": "Present Participle in the Nominative (clamat dicens)",
+          "rule": "dīcēns (“saying”) is the nominative singular present active participle agreeing with Joannes. Notice the contrast between perhibet (present, “bears witness”) and Lesson 4’s perhiberet (imperfect subjunctive, “might bear witness”)."
+        }
+      ],
+      "practiceTitle": "John 1:14–15a",
+      "practice": [
+        {
+          "id": "l7_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Et Verbum caro factum est.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the Word was made flesh.",
+            "And the Word was with God.",
+            "And the world was made through him.",
+            "And the Word dwelt in the world."
+          ],
+          "answer": "And the Word was made flesh.",
+          "yes": "Yes. Et Verbum caro factum est. = And the Word was made flesh.",
+          "no": "Check the Latin: Et Verbum caro factum est. = And the Word was made flesh."
+        },
+        {
+          "id": "l7_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Et habitavit in nobis.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And dwelt among us.",
+            "And came unto his own.",
+            "And we saw his glory.",
+            "And he was in the world."
+          ],
+          "answer": "And dwelt among us.",
+          "yes": "Yes. Et habitavit in nobis. = And dwelt among us.",
+          "no": "Check the Latin: Et habitavit in nobis. = And dwelt among us."
+        },
+        {
+          "id": "l7_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Et vidimus gloriam ejus.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And we saw his glory.",
+            "And we received his grace.",
+            "And he gave us his glory.",
+            "And we knew his name."
+          ],
+          "answer": "And we saw his glory.",
+          "yes": "Yes. Et vidimus gloriam ejus. = And we saw his glory.",
+          "no": "Check the Latin: Et vidimus gloriam ejus. = And we saw his glory."
+        },
+        {
+          "id": "l7_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Plenum gratiæ et veritatis.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Full of grace and truth.",
+            "Of the only-begotten of the Father.",
+            "Glory and grace from the Father.",
+            "Through grace and truth."
+          ],
+          "answer": "Full of grace and truth.",
+          "yes": "Yes. Plenum gratiæ et veritatis. = Full of grace and truth.",
+          "no": "Check the Latin: Plenum gratiæ et veritatis. = Full of grace and truth."
+        },
+        {
+          "id": "l7_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "Joannes testimonium perhibet de ipso.",
+          "prompt": "Translate into English:",
+          "options": [
+            "John bears witness of him.",
+            "John came to bear witness of the light.",
+            "John cries out saying.",
+            "John was sent from God."
+          ],
+          "answer": "John bears witness of him.",
+          "yes": "Yes. Joannes testimonium perhibet de ipso. = John bears witness of him.",
+          "no": "Check the Latin: Joannes testimonium perhibet de ipso. = John bears witness of him."
+        },
+        {
+          "id": "l7_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Et clamat dicens.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And cries out, saying.",
+            "And came, saying.",
+            "And saw him, saying.",
+            "And dwelt among us."
+          ],
+          "answer": "And cries out, saying.",
+          "yes": "Yes. Et clamat dicens. = And cries out, saying.",
+          "no": "Check the Latin: Et clamat dicens. = And cries out, saying."
+        },
+        {
+          "id": "l7_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“And the Word was made flesh.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Et",
+            "Verbum",
+            "caro",
+            "factum",
+            "est"
+          ],
+          "target": [
+            "Et",
+            "Verbum",
+            "caro",
+            "factum",
+            "est"
+          ],
+          "yes": "Yes. Et Verbum caro factum est.",
+          "no": "Order: Et Verbum caro factum est.",
+          "clauses": [
+            [
+              [
+                "Et"
+              ],
+              [
+                "Verbum"
+              ],
+              [
+                "caro"
+              ],
+              [
+                "factum",
+                "est"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l7_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“And dwelt among us.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "habitavit",
+            "in",
+            "nobis"
+          ],
+          "target": [
+            "et",
+            "habitavit",
+            "in",
+            "nobis"
+          ],
+          "yes": "Yes. et habitavit in nobis.",
+          "no": "Order: et habitavit in nobis.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "habitavit"
+              ],
+              [
+                "in",
+                "nobis"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l7_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“And we saw his glory.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "vidimus",
+            "gloriam",
+            "ejus"
+          ],
+          "target": [
+            "et",
+            "vidimus",
+            "gloriam",
+            "ejus"
+          ],
+          "yes": "Yes. et vidimus gloriam ejus.",
+          "no": "Order: et vidimus gloriam ejus.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "vidimus"
+              ],
+              [
+                "gloriam",
+                "ejus"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l7_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“Full of grace and truth.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "plenum",
+            "gratiæ",
+            "et",
+            "veritatis"
+          ],
+          "target": [
+            "plenum",
+            "gratiæ",
+            "et",
+            "veritatis"
+          ],
+          "yes": "Yes. plenum gratiæ et veritatis.",
+          "no": "Order: plenum gratiæ et veritatis.",
+          "clauses": [
+            [
+              [
+                "plenum"
+              ],
+              [
+                "gratiæ",
+                "et",
+                "veritatis"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "8": {
+      "id": "8",
+      "title": "per Jesum Christum",
+      "verses": "John 1:15b–17",
+      "passages": [
+        {
+          "ref": "John 1:15b",
+          "tokens": [
+            {
+              "word": "Hic",
+              "gloss": "this one",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "quem",
+              "gloss": "whom (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "dixi",
+              "gloss": "I spoke of / said (1st sg. perf.)",
+              "after": ": "
+            },
+            {
+              "word": "Qui",
+              "gloss": "he who",
+              "after": " "
+            },
+            {
+              "word": "post",
+              "gloss": "after (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "me",
+              "gloss": "me (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "venturus",
+              "gloss": "about to come (fut. act. part.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "is",
+              "after": ", "
+            },
+            {
+              "word": "ante",
+              "gloss": "before (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "me",
+              "gloss": "me",
+              "after": " "
+            },
+            {
+              "word": "factus",
+              "gloss": "made / preferred",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "has been",
+              "after": ": "
+            },
+            {
+              "word": "quia",
+              "gloss": "because",
+              "after": " "
+            },
+            {
+              "word": "prior",
+              "gloss": "earlier, before (comp. adj.)",
+              "after": " "
+            },
+            {
+              "word": "me",
+              "gloss": "than me (abl. of comparison)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "he was",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:16",
+          "tokens": [
+            {
+              "word": "Et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "de",
+              "gloss": "of, from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "plenitudine",
+              "gloss": "the fulness (abl. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "ejus",
+              "gloss": "of him, his",
+              "after": " "
+            },
+            {
+              "word": "nos",
+              "gloss": "we (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "omnes",
+              "gloss": "all (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "accepimus",
+              "gloss": "have received (1st pl. perf.)",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "gratiam",
+              "gloss": "grace (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "pro",
+              "gloss": "for, upon (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "gratia",
+              "gloss": "grace (abl. sg.)",
+              "after": ":"
+            }
+          ]
+        },
+        {
+          "ref": "John 1:17",
+          "tokens": [
+            {
+              "word": "quia",
+              "gloss": "for, because",
+              "after": " "
+            },
+            {
+              "word": "lex",
+              "gloss": "the law (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through",
+              "after": " "
+            },
+            {
+              "word": "Moysen",
+              "gloss": "Moses (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "data",
+              "gloss": "given (fem. sg.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "was",
+              "after": ", "
+            },
+            {
+              "word": "gratia",
+              "gloss": "grace (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "veritas",
+              "gloss": "truth (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through",
+              "after": " "
+            },
+            {
+              "word": "Jesum",
+              "gloss": "Jesus (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Christum",
+              "gloss": "Christ (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "facta",
+              "gloss": "made / came (fem. sg.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "was",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "post (+ acc.)",
+          "after, behind"
+        ],
+        [
+          "ante (+ acc.)",
+          "before, in front of"
+        ],
+        [
+          "ventūrus, -a, -um",
+          "about to come (fut. part. of veniō)"
+        ],
+        [
+          "quia",
+          "because, for (also “that” in Vulgate)"
+        ],
+        [
+          "prior, prius",
+          "earlier, former, before"
+        ],
+        [
+          "plēnitūdō, -inis (f.)",
+          "fulness"
+        ],
+        [
+          "accipiō, -ere, accēpī",
+          "to receive, take (accepimus = we received)"
+        ],
+        [
+          "prō (+ abl.)",
+          "for, in place of, upon"
+        ],
+        [
+          "lēx, lēgis (f.)",
+          "law"
+        ],
+        [
+          "Moysēs, Moysen (m.)",
+          "Moses"
+        ],
+        [
+          "Jēsūs, Jēsum (m.)",
+          "Jesus"
+        ],
+        [
+          "Chrīstus, -ī (m.)",
+          "Christ, Anointed One"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "pron_ego_tu",
+          "label": "Personal Pronouns (ego / nōs, tū / vōs)",
+          "columns": [
+            "Case",
+            "1st sg. (I)",
+            "1st pl. (we)",
+            "2nd sg. (thou)"
+          ],
+          "rows": [
+            [
+              "Nom.",
+              "ego",
+              "nōs",
+              "tū"
+            ],
+            [
+              "Gen.",
+              "meī",
+              "nostrum / nostrī",
+              "tuī"
+            ],
+            [
+              "Dat.",
+              "mihi",
+              "nōbīs",
+              "tibi"
+            ],
+            [
+              "Acc.",
+              "mē",
+              "nōs",
+              "tē"
+            ],
+            [
+              "Abl.",
+              "mē",
+              "nōbīs",
+              "tē"
+            ]
+          ],
+          "note": "Allen & Greenough §143. Notice mē is both accusative (post mē, ante mē) and ablative (prior mē)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Future Active Participle (venturus est)",
+          "rule": "-ūrus, -a, -um + sum expresses what is about to happen: Qui post me venturus est = “He who is to come after me” (Allen & Greenough §498)."
+        },
+        {
+          "title": "Ablative of Comparison (prior me) & quia",
+          "rule": "After a comparative adjective (prior, “earlier”), Latin can put the thing compared directly in the ablative without quam: prior me erat = “he was before me.” quia means “because, for” (and in Vulgate Latin also introduces indirect statements, Nunn §146)."
+        },
+        {
+          "title": "Feminine Participle Agreement (data est, facta est)",
+          "rule": "Compare the gender of the participle with its subject: Verbum factum est (neut.), mundus factus est (masc.), lex data est (fem.), gratia et veritas facta est (fem.)."
+        }
+      ],
+      "practiceTitle": "John 1:15b–17",
+      "practice": [
+        {
+          "id": "l8_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Qui post me venturus est, ante me factus est.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He who is to come after me is preferred before me.",
+            "He who came before me was sent from God.",
+            "He was in the beginning with God.",
+            "He who believes in me has life."
+          ],
+          "answer": "He who is to come after me is preferred before me.",
+          "yes": "Yes. Qui post me venturus est, ante me factus est. = He who is to come after me is preferred before me.",
+          "no": "Check the Latin: Qui post me venturus est, ante me factus est. = He who is to come after me is preferred before me."
+        },
+        {
+          "id": "l8_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Quia prior me erat.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Because he was before me.",
+            "Because he came after me.",
+            "Because he was with God.",
+            "For the law was given by Moses."
+          ],
+          "answer": "Because he was before me.",
+          "yes": "Yes. Quia prior me erat. = Because he was before me.",
+          "no": "Check the Latin: Quia prior me erat. = Because he was before me."
+        },
+        {
+          "id": "l8_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "De plenitudine ejus nos omnes accepimus.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Of his fulness we all have received.",
+            "We all saw his glory.",
+            "He dwelt among us full of grace.",
+            "All things were made through him."
+          ],
+          "answer": "Of his fulness we all have received.",
+          "yes": "Yes. De plenitudine ejus nos omnes accepimus. = Of his fulness we all have received.",
+          "no": "Check the Latin: De plenitudine ejus nos omnes accepimus. = Of his fulness we all have received."
+        },
+        {
+          "id": "l8_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Et gratiam pro gratia.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And grace for grace.",
+            "And grace and truth.",
+            "Full of grace and truth.",
+            "Grace through Jesus Christ."
+          ],
+          "answer": "And grace for grace.",
+          "yes": "Yes. Et gratiam pro gratia. = And grace for grace.",
+          "no": "Check the Latin: Et gratiam pro gratia. = And grace for grace."
+        },
+        {
+          "id": "l8_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "Quia lex per Moysen data est.",
+          "prompt": "Translate into English:",
+          "options": [
+            "For the law was given through Moses.",
+            "For grace came through Jesus Christ.",
+            "Because John bore witness of him.",
+            "For the Word was made flesh."
+          ],
+          "answer": "For the law was given through Moses.",
+          "yes": "Yes. Quia lex per Moysen data est. = For the law was given through Moses.",
+          "no": "Check the Latin: Quia lex per Moysen data est. = For the law was given through Moses."
+        },
+        {
+          "id": "l8_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Gratia et veritas per Jesum Christum facta est.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Grace and truth came through Jesus Christ.",
+            "The law was given through Jesus Christ.",
+            "We received grace and truth from Moses.",
+            "Jesus Christ was full of grace and truth."
+          ],
+          "answer": "Grace and truth came through Jesus Christ.",
+          "yes": "Yes. Gratia et veritas per Jesum Christum facta est. = Grace and truth came through Jesus Christ.",
+          "no": "Check the Latin: Gratia et veritas per Jesum Christum facta est. = Grace and truth came through Jesus Christ."
+        },
+        {
+          "id": "l8_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Because he was before me.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "quia",
+            "prior",
+            "me",
+            "erat"
+          ],
+          "target": [
+            "quia",
+            "prior",
+            "me",
+            "erat"
+          ],
+          "yes": "Yes. quia prior me erat.",
+          "no": "Order: quia prior me erat.",
+          "clauses": [
+            [
+              [
+                "quia"
+              ],
+              [
+                "prior",
+                "me"
+              ],
+              [
+                "erat"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l8_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Of his fulness we all have received.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "de",
+            "plenitudine",
+            "ejus",
+            "nos",
+            "omnes",
+            "accepimus"
+          ],
+          "target": [
+            "de",
+            "plenitudine",
+            "ejus",
+            "nos",
+            "omnes",
+            "accepimus"
+          ],
+          "yes": "Yes. de plenitudine ejus nos omnes accepimus.",
+          "no": "Order: de plenitudine ejus nos omnes accepimus.",
+          "clauses": [
+            [
+              [
+                "de",
+                "plenitudine",
+                "ejus"
+              ],
+              [
+                "nos",
+                "omnes"
+              ],
+              [
+                "accepimus"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l8_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“For the law was given through Moses.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "quia",
+            "lex",
+            "per",
+            "Moysen",
+            "data",
+            "est"
+          ],
+          "target": [
+            "quia",
+            "lex",
+            "per",
+            "Moysen",
+            "data",
+            "est"
+          ],
+          "yes": "Yes. quia lex per Moysen data est.",
+          "no": "Order: quia lex per Moysen data est.",
+          "clauses": [
+            [
+              [
+                "quia"
+              ],
+              [
+                "lex"
+              ],
+              [
+                "per",
+                "Moysen"
+              ],
+              [
+                "data",
+                "est"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l8_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“Grace and truth came through Jesus Christ.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "gratia",
+            "et",
+            "veritas",
+            "per",
+            "Jesum",
+            "Christum",
+            "facta",
+            "est"
+          ],
+          "target": [
+            "gratia",
+            "et",
+            "veritas",
+            "per",
+            "Jesum",
+            "Christum",
+            "facta",
+            "est"
+          ],
+          "yes": "Yes. gratia et veritas per Jesum Christum facta est.",
+          "no": "Order: gratia et veritas per Jesum Christum facta est.",
+          "clauses": [
+            [
+              [
+                "gratia",
+                "et",
+                "veritas"
+              ],
+              [
+                "per",
+                "Jesum",
+                "Christum"
+              ],
+              [
+                "facta",
+                "est"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "9": {
+      "id": "9",
+      "title": "Deum nemo vidit “no one has seen God”",
+      "verses": "John 1:18–19",
+      "passages": [
+        {
+          "ref": "John 1:18",
+          "tokens": [
+            {
+              "word": "Deum",
+              "gloss": "God (acc. sg. — emphasized!)",
+              "after": " "
+            },
+            {
+              "word": "nemo",
+              "gloss": "no one (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "vidit",
+              "gloss": "has seen (3rd sg. perf.)",
+              "after": " "
+            },
+            {
+              "word": "umquam",
+              "gloss": "ever, at any time",
+              "after": ": "
+            },
+            {
+              "word": "unigenitus",
+              "gloss": "the only-begotten",
+              "after": " "
+            },
+            {
+              "word": "Filius",
+              "gloss": "Son (nom. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "qui",
+              "gloss": "who (nom. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "is",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "sinu",
+              "gloss": "the bosom (abl. sg. 4th decl.)",
+              "after": " "
+            },
+            {
+              "word": "Patris",
+              "gloss": "of the Father (gen. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ipse",
+              "gloss": "he himself",
+              "after": " "
+            },
+            {
+              "word": "enarravit",
+              "gloss": "has declared / made known (3rd sg. perf.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:19",
+          "tokens": [
+            {
+              "word": "Et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "hoc",
+              "gloss": "this (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "is",
+              "after": " "
+            },
+            {
+              "word": "testimonium",
+              "gloss": "the testimony",
+              "after": " "
+            },
+            {
+              "word": "Joannis",
+              "gloss": "of John (gen. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "quando",
+              "gloss": "when",
+              "after": " "
+            },
+            {
+              "word": "miserunt",
+              "gloss": "sent (3rd pl. perf.)",
+              "after": " "
+            },
+            {
+              "word": "Judæi",
+              "gloss": "the Jews (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ab",
+              "gloss": "from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "Jerosolymis",
+              "gloss": "Jerusalem (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "sacerdotes",
+              "gloss": "priests (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Levitas",
+              "gloss": "Levites (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "to (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "eum",
+              "gloss": "him",
+              "after": " "
+            },
+            {
+              "word": "ut",
+              "gloss": "that, in order to",
+              "after": " "
+            },
+            {
+              "word": "interrogarent",
+              "gloss": "they might ask (3rd pl. impf. subj.)",
+              "after": " "
+            },
+            {
+              "word": "eum",
+              "gloss": "him",
+              "after": ": "
+            },
+            {
+              "word": "Tu",
+              "gloss": "thou, you (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "quis",
+              "gloss": "who? (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "es",
+              "gloss": "art / are (2nd sg. pres.)",
+              "after": "?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "nēmō (nom. sg.)",
+          "no one, nobody"
+        ],
+        [
+          "umquam",
+          "ever, at any time"
+        ],
+        [
+          "sinus, -ūs (m., 4th decl.)",
+          "bosom, fold, lap"
+        ],
+        [
+          "ēnarrō, -āre, -āvī",
+          "to declare, explain, relate in full"
+        ],
+        [
+          "quandō",
+          "when"
+        ],
+        [
+          "Jūdaeus, -ī (m.)",
+          "Jew (Judaei = the Jews)"
+        ],
+        [
+          "Jerosolyma, -ōrum (pl.)",
+          "Jerusalem"
+        ],
+        [
+          "sacerdōs, -dōtis (m.)",
+          "priest"
+        ],
+        [
+          "Lēvīta, -ae (m.)",
+          "Levite"
+        ],
+        [
+          "ad (+ acc.)",
+          "to, toward"
+        ],
+        [
+          "interrogō, -āre",
+          "to ask, question"
+        ],
+        [
+          "quis, quid",
+          "who? what?"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "pron_qui",
+          "label": "Relative Pronoun (quī, quae, quod — “who, which”)",
+          "columns": [
+            "Case",
+            "Masc.",
+            "Fem.",
+            "Neut."
+          ],
+          "rows": [
+            [
+              "Nom. sg.",
+              "quī",
+              "quae",
+              "quod"
+            ],
+            [
+              "Gen. sg. (whose)",
+              "cuius",
+              "cuius",
+              "cuius"
+            ],
+            [
+              "Dat. sg. (to whom)",
+              "cui",
+              "cui",
+              "cui"
+            ],
+            [
+              "Acc. sg. (whom/which)",
+              "quem",
+              "quam",
+              "quod"
+            ],
+            [
+              "Abl. sg.",
+              "quō",
+              "quā",
+              "quō"
+            ],
+            [
+              "Nom. pl.",
+              "quī",
+              "quae",
+              "quae"
+            ]
+          ],
+          "note": "Allen & Greenough §147. You have already met five of these in John 1: quod (1:3), cui (1:6), quæ (1:9), quī (1:12, 13, 15, 18), and quem (1:15)!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Emphasis by Word Order (Deum nemo vidit umquam)",
+          "rule": "Because Deum has the accusative -um ending, placing it first in the sentence does not make it the subject — it puts dramatic emphasis on “God”: “God no one has ever seen.”"
+        },
+        {
+          "title": "Fourth Declension Ablative in -u (in sinu Patris)",
+          "rule": "sinus, -ūs (“bosom”) belongs to the 4th declension, whose ablative singular ends in -ū (in sinū Patris, “in the bosom of the Father”)."
+        },
+        {
+          "title": "Direct Question (Tu quis es?) & Purpose Clause (ut interrogarent)",
+          "rule": "quis asks “who?” and es is 2nd sg. present of sum (“Who art thou?”). ut interrogārent repeats Lesson 4’s purpose clause: infinitive interrogāre + -nt (“in order that they might ask him”)."
+        }
+      ],
+      "practiceTitle": "John 1:18–19",
+      "practice": [
+        {
+          "id": "l9_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Deum nemo vidit umquam.",
+          "prompt": "Translate into English:",
+          "options": [
+            "No one has ever seen God.",
+            "God has seen every man.",
+            "We saw the glory of God.",
+            "No one knew God."
+          ],
+          "answer": "No one has ever seen God.",
+          "yes": "Yes. Deum nemo vidit umquam. = No one has ever seen God.",
+          "no": "Check the Latin: Deum nemo vidit umquam. = No one has ever seen God."
+        },
+        {
+          "id": "l9_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Unigenitus Filius, qui est in sinu Patris, ipse enarravit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The only-begotten Son, who is in the bosom of the Father, he has declared him.",
+            "The Son came from the Father into the world.",
+            "The Father sent his only-begotten Son.",
+            "We saw the glory of the only-begotten of the Father."
+          ],
+          "answer": "The only-begotten Son, who is in the bosom of the Father, he has declared him.",
+          "yes": "Yes. Unigenitus Filius, qui est in sinu Patris, ipse enarravit. = The only-begotten Son, who is in the bosom of the Father, he has declared him.",
+          "no": "Check the Latin: Unigenitus Filius, qui est in sinu Patris, ipse enarravit. = The only-begotten Son, who is in the bosom of the Father, he has declared him."
+        },
+        {
+          "id": "l9_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Et hoc est testimonium Joannis.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And this is the testimony of John.",
+            "And John bore witness of him.",
+            "Whose name was John.",
+            "This man came for a witness."
+          ],
+          "answer": "And this is the testimony of John.",
+          "yes": "Yes. Et hoc est testimonium Joannis. = And this is the testimony of John.",
+          "no": "Check the Latin: Et hoc est testimonium Joannis. = And this is the testimony of John."
+        },
+        {
+          "id": "l9_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Miserunt Judæi ab Jerosolymis sacerdotes et Levitas ad eum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Jews sent from Jerusalem priests and Levites to him.",
+            "The priests and Levites came from Jerusalem to God.",
+            "John sent priests and Levites to Jerusalem.",
+            "They asked the priests and Levites in Jerusalem."
+          ],
+          "answer": "The Jews sent from Jerusalem priests and Levites to him.",
+          "yes": "Yes. Miserunt Judæi ab Jerosolymis sacerdotes et Levitas ad eum. = The Jews sent from Jerusalem priests and Levites to him.",
+          "no": "Check the Latin: Miserunt Judæi ab Jerosolymis sacerdotes et Levitas ad eum. = The Jews sent from Jerusalem priests and Levites to him."
+        },
+        {
+          "id": "l9_5",
+          "kind": "choose",
+          "ref": "Exercise 1.5",
+          "greek": "Ut interrogarent eum: Tu quis es?",
+          "prompt": "Translate into English:",
+          "options": [
+            "That they might ask him: Who art thou?",
+            "That they might believe him.",
+            "And he cried out: Who art thou?",
+            "That he might declare to them who he was."
+          ],
+          "answer": "That they might ask him: Who art thou?",
+          "yes": "Yes. Ut interrogarent eum: Tu quis es? = That they might ask him: Who art thou?",
+          "no": "Check the Latin: Ut interrogarent eum: Tu quis es? = That they might ask him: Who art thou?"
+        },
+        {
+          "id": "l9_6",
+          "kind": "choose",
+          "ref": "Exercise 1.6",
+          "greek": "Qui est in sinu Patris.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Who is in the bosom of the Father.",
+            "Who was in the beginning with God.",
+            "Who came from the Father.",
+            "Who is the only-begotten Son."
+          ],
+          "answer": "Who is in the bosom of the Father.",
+          "yes": "Yes. Qui est in sinu Patris. = Who is in the bosom of the Father.",
+          "no": "Check the Latin: Qui est in sinu Patris. = Who is in the bosom of the Father."
+        },
+        {
+          "id": "l9_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“No one has ever seen God.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Deum",
+            "nemo",
+            "vidit",
+            "umquam"
+          ],
+          "target": [
+            "Deum",
+            "nemo",
+            "vidit",
+            "umquam"
+          ],
+          "yes": "Yes. Deum nemo vidit umquam.",
+          "no": "Order: Deum nemo vidit umquam.",
+          "clauses": [
+            [
+              [
+                "Deum"
+              ],
+              [
+                "nemo"
+              ],
+              [
+                "vidit"
+              ],
+              [
+                "umquam"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l9_8",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“And this is the testimony of John.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Et",
+            "hoc",
+            "est",
+            "testimonium",
+            "Joannis"
+          ],
+          "target": [
+            "Et",
+            "hoc",
+            "est",
+            "testimonium",
+            "Joannis"
+          ],
+          "yes": "Yes. Et hoc est testimonium Joannis.",
+          "no": "Order: Et hoc est testimonium Joannis.",
+          "clauses": [
+            [
+              [
+                "Et"
+              ],
+              [
+                "hoc"
+              ],
+              [
+                "est"
+              ],
+              [
+                "testimonium",
+                "Joannis"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l9_9",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Who art thou?”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Tu",
+            "quis",
+            "es"
+          ],
+          "target": [
+            "Tu",
+            "quis",
+            "es"
+          ],
+          "yes": "Yes. Tu quis es.",
+          "no": "Order: Tu quis es.",
+          "clauses": [
+            [
+              [
+                "Tu"
+              ],
+              [
+                "quis"
+              ],
+              [
+                "es"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l9_10",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“That they might ask him.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ut",
+            "interrogarent",
+            "eum"
+          ],
+          "target": [
+            "ut",
+            "interrogarent",
+            "eum"
+          ],
+          "yes": "Yes. ut interrogarent eum.",
+          "no": "Order: ut interrogarent eum.",
+          "clauses": [
+            [
+              [
+                "ut"
+              ],
+              [
+                "interrogarent"
+              ],
+              [
+                "eum"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "10": {
+      "id": "10",
+      "title": "Review of Unit 1 (John 1:1–19)",
+      "verses": "John 1:1–19",
+      "passages": [
+        {
+          "ref": "John 1:1",
+          "tokens": [
+            {
+              "word": "In",
+              "gloss": "in (+ ablative)",
+              "after": " "
+            },
+            {
+              "word": "principio",
+              "gloss": "beginning (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was (3rd sg. impf.)",
+              "after": " "
+            },
+            {
+              "word": "Verbum",
+              "gloss": "the Word (nom. sg. neut.)",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Verbum",
+              "gloss": "the Word (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "apud",
+              "gloss": "with (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "Deum",
+              "gloss": "God (acc. sg. masc.)",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Deus",
+              "gloss": "God (nom. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "Verbum",
+              "gloss": "the Word (nom. sg.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:14",
+          "tokens": [
+            {
+              "word": "Et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Verbum",
+              "gloss": "the Word",
+              "after": " "
+            },
+            {
+              "word": "caro",
+              "gloss": "flesh (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "factum",
+              "gloss": "made (neut. sg.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "was",
+              "after": ", "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "habitavit",
+              "gloss": "dwelt (3rd sg. perf.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "among, in (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "nobis",
+              "gloss": "us (abl. pl.)",
+              "after": ": "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "vidimus",
+              "gloss": "we saw (1st pl. perf.)",
+              "after": " "
+            },
+            {
+              "word": "gloriam",
+              "gloss": "the glory (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "ejus",
+              "gloss": "of him, his",
+              "after": ", "
+            },
+            {
+              "word": "gloriam",
+              "gloss": "glory",
+              "after": " "
+            },
+            {
+              "word": "quasi",
+              "gloss": "as, as it were",
+              "after": " "
+            },
+            {
+              "word": "unigeniti",
+              "gloss": "of the only-begotten (gen. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "a",
+              "gloss": "from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "Patre",
+              "gloss": "the Father (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "plenum",
+              "gloss": "full (acc./nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "gratiæ",
+              "gloss": "of grace (gen. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "veritatis",
+              "gloss": "of truth (gen. sg. fem.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "John 1:18",
+          "tokens": [
+            {
+              "word": "Deum",
+              "gloss": "God (acc. sg. — emphasized!)",
+              "after": " "
+            },
+            {
+              "word": "nemo",
+              "gloss": "no one (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "vidit",
+              "gloss": "has seen (3rd sg. perf.)",
+              "after": " "
+            },
+            {
+              "word": "umquam",
+              "gloss": "ever, at any time",
+              "after": ": "
+            },
+            {
+              "word": "unigenitus",
+              "gloss": "the only-begotten",
+              "after": " "
+            },
+            {
+              "word": "Filius",
+              "gloss": "Son (nom. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "qui",
+              "gloss": "who (nom. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "is",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "sinu",
+              "gloss": "the bosom (abl. sg. 4th decl.)",
+              "after": " "
+            },
+            {
+              "word": "Patris",
+              "gloss": "of the Father (gen. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ipse",
+              "gloss": "he himself",
+              "after": " "
+            },
+            {
+              "word": "enarravit",
+              "gloss": "has declared / made known (3rd sg. perf.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "in (+ abl.)",
+          "in, on"
+        ],
+        [
+          "principium, -ī (n.)",
+          "beginning"
+        ],
+        [
+          "sum, esse, fuī",
+          "to be (erat = was)"
+        ],
+        [
+          "verbum, -ī (n.)",
+          "word"
+        ],
+        [
+          "et",
+          "and"
+        ],
+        [
+          "apud (+ acc.)",
+          "with, beside, in the presence of"
+        ],
+        [
+          "Deus, -ī (m.)",
+          "God"
+        ],
+        [
+          "hic, haec, hoc",
+          "this; this one (hoc = neut. sg.)"
+        ],
+        [
+          "omnis, omne",
+          "all, every (omnia = all things)"
+        ],
+        [
+          "per (+ acc.)",
+          "through, by means of"
+        ],
+        [
+          "ipse, ipsa, ipsum",
+          "himself, herself, itself; he"
+        ],
+        [
+          "faciō, facere, fēcī, factus",
+          "to make, do (factum est = was made)"
+        ],
+        [
+          "sine (+ abl.)",
+          "without"
+        ],
+        [
+          "nihil (indecl. n.)",
+          "nothing"
+        ],
+        [
+          "quī, quae, quod",
+          "who, which, that"
+        ],
+        [
+          "vīta, -ae (f.)",
+          "life"
+        ],
+        [
+          "lūx, lūcis (f.)",
+          "light"
+        ],
+        [
+          "homō, hominis (m.)",
+          "man, human being (hominum = of men)"
+        ],
+        [
+          "tenebrae, -ārum (f. pl.)",
+          "darkness (always plural in Latin)"
+        ],
+        [
+          "lūceō, lūcēre, lūxī",
+          "to shine (lucet = shines)"
+        ],
+        [
+          "is, ea, id",
+          "he, she, it (eam = acc. sg. fem.)"
+        ],
+        [
+          "nōn",
+          "not"
+        ],
+        [
+          "comprehendō, -ere, -hendī",
+          "to grasp, overtake, comprehend"
+        ],
+        [
+          "fuit (perf. of sum)",
+          "was, there was"
+        ],
+        [
+          "mittō, mittere, mīsī, missus",
+          "to send (missus = sent)"
+        ],
+        [
+          "ā / ab (+ abl.)",
+          "from, by"
+        ],
+        [
+          "cui (dat. of quī)",
+          "to whom (cui nomen erat = whose name was)"
+        ],
+        [
+          "nōmen, nōminis (n.)",
+          "name"
+        ],
+        [
+          "Joannēs, -is (m.)",
+          "John"
+        ],
+        [
+          "veniō, venīre, vēnī",
+          "to come (vēnit = came)"
+        ],
+        [
+          "in (+ acc.)",
+          "into, onto, for (purpose)"
+        ],
+        [
+          "testimōnium, -ī (n.)",
+          "testimony, witness"
+        ],
+        [
+          "ut (+ subj.)",
+          "that, in order that"
+        ],
+        [
+          "perhibeō, -ēre",
+          "to bear, give (testimony)"
+        ],
+        [
+          "dē (+ abl.)",
+          "of, concerning, about, from"
+        ],
+        [
+          "lūmen, lūminis (n.)",
+          "light"
+        ],
+        [
+          "crēdō, crēdere, crēdidī",
+          "to believe, trust"
+        ],
+        [
+          "ille, illa, illud",
+          "that, that one, he"
+        ],
+        [
+          "sed",
+          "but"
+        ],
+        [
+          "vērus, -a, -um",
+          "true, real"
+        ],
+        [
+          "illūminō, -āre",
+          "to enlighten, give light to"
+        ],
+        [
+          "mundus, -ī (m.)",
+          "world"
+        ],
+        [
+          "cognōscō, -ere, cognōvī",
+          "to know, recognize"
+        ],
+        [
+          "proprius, -a, -um",
+          "one’s own (in propria = unto his own)"
+        ],
+        [
+          "suus, -a, -um",
+          "his own, her own (suī = his own people)"
+        ],
+        [
+          "recipiō, -ere, recēpī",
+          "to receive, welcome"
+        ],
+        [
+          "quotquot",
+          "as many as, however many"
+        ],
+        [
+          "autem",
+          "but, however, moreover"
+        ],
+        [
+          "dō, dare, dedī, datus",
+          "to give (dedit = he gave)"
+        ],
+        [
+          "potestās, -tātis (f.)",
+          "power, authority, right"
+        ],
+        [
+          "fīlius, -ī (m.)",
+          "son"
+        ],
+        [
+          "fīō, fierī, factus sum",
+          "to become, be made (fieri = to be made)"
+        ],
+        [
+          "ex / ē (+ abl.)",
+          "out of, from, of"
+        ],
+        [
+          "sanguis, sanguinis (m.)",
+          "blood"
+        ],
+        [
+          "neque",
+          "nor, and not"
+        ],
+        [
+          "voluntās, -tātis (f.)",
+          "will, wish"
+        ],
+        [
+          "carō, carnis (f.)",
+          "flesh"
+        ],
+        [
+          "vir, virī (m.)",
+          "man, husband"
+        ],
+        [
+          "nāscor, nāscī, nātus sum",
+          "to be born (nati sunt = are born)"
+        ],
+        [
+          "habitō, -āre, -āvī",
+          "to dwell, live, inhabit"
+        ],
+        [
+          "nōs, nōbīs",
+          "we, us (in nobis = among us)"
+        ],
+        [
+          "videō, vidēre, vīdī",
+          "to see (vidimus = we saw)"
+        ],
+        [
+          "glōria, -ae (f.)",
+          "glory, honor"
+        ],
+        [
+          "quasi",
+          "as, as it were, like"
+        ],
+        [
+          "ūnigenitus, -a, -um",
+          "only-begotten, only"
+        ],
+        [
+          "Pater, Patris (m.)",
+          "Father"
+        ],
+        [
+          "plēnus, -a, -um (+ gen.)",
+          "full of"
+        ],
+        [
+          "grātia, -ae (f.)",
+          "grace, favor"
+        ],
+        [
+          "vēritās, -tātis (f.)",
+          "truth"
+        ],
+        [
+          "clāmō, -āre",
+          "to cry out, shout"
+        ],
+        [
+          "dīcō, dīcere, dīxī",
+          "to say (dicens = saying)"
+        ],
+        [
+          "post (+ acc.)",
+          "after, behind"
+        ],
+        [
+          "ante (+ acc.)",
+          "before, in front of"
+        ],
+        [
+          "ventūrus, -a, -um",
+          "about to come (fut. part. of veniō)"
+        ],
+        [
+          "quia",
+          "because, for (also “that” in Vulgate)"
+        ],
+        [
+          "prior, prius",
+          "earlier, former, before"
+        ],
+        [
+          "plēnitūdō, -inis (f.)",
+          "fulness"
+        ],
+        [
+          "accipiō, -ere, accēpī",
+          "to receive, take (accepimus = we received)"
+        ],
+        [
+          "prō (+ abl.)",
+          "for, in place of, upon"
+        ],
+        [
+          "lēx, lēgis (f.)",
+          "law"
+        ],
+        [
+          "Moysēs, Moysen (m.)",
+          "Moses"
+        ],
+        [
+          "Jēsūs, Jēsum (m.)",
+          "Jesus"
+        ],
+        [
+          "Chrīstus, -ī (m.)",
+          "Christ, Anointed One"
+        ],
+        [
+          "nēmō (nom. sg.)",
+          "no one, nobody"
+        ],
+        [
+          "umquam",
+          "ever, at any time"
+        ],
+        [
+          "sinus, -ūs (m., 4th decl.)",
+          "bosom, fold, lap"
+        ],
+        [
+          "ēnarrō, -āre, -āvī",
+          "to declare, explain, relate in full"
+        ],
+        [
+          "quandō",
+          "when"
+        ],
+        [
+          "Jūdaeus, -ī (m.)",
+          "Jew (Judaei = the Jews)"
+        ],
+        [
+          "Jerosolyma, -ōrum (pl.)",
+          "Jerusalem"
+        ],
+        [
+          "sacerdōs, -dōtis (m.)",
+          "priest"
+        ],
+        [
+          "Lēvīta, -ae (m.)",
+          "Levite"
+        ],
+        [
+          "ad (+ acc.)",
+          "to, toward"
+        ],
+        [
+          "interrogō, -āre",
+          "to ask, question"
+        ],
+        [
+          "quis, quid",
+          "who? what?"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "unit1_cases_summary",
+          "label": "Unit 1 Summary — 1st, 2nd & 3rd Declension Endings",
+          "columns": [
+            "Case",
+            "1st (vīta)",
+            "2nd (Deus / Verbum)",
+            "3rd (homō / nōmen)"
+          ],
+          "rows": [
+            [
+              "Nom. sg.",
+              "-a",
+              "-us / -um",
+              "(varies)"
+            ],
+            [
+              "Gen. sg.",
+              "-ae",
+              "-ī",
+              "-is"
+            ],
+            [
+              "Dat. sg.",
+              "-ae",
+              "-ō",
+              "-ī"
+            ],
+            [
+              "Acc. sg.",
+              "-am",
+              "-um",
+              "-em / (neut. = nom.)"
+            ],
+            [
+              "Abl. sg.",
+              "-ā",
+              "-ō",
+              "-e"
+            ],
+            [
+              "Nom. pl.",
+              "-ae",
+              "-ī / -a",
+              "-ēs / -a"
+            ],
+            [
+              "Dat./Abl. pl.",
+              "-īs",
+              "-īs",
+              "-ibus"
+            ]
+          ],
+          "note": "Master these endings and you can already parse the core nouns of the entire Latin Vulgate!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "1. Prepositions & Their Cases",
+          "rule": "Ablative prepositions: in (location), sine, ā/ab, dē, ex, prō. Accusative prepositions: apud, per, in (motion/purpose), post, ante, ad."
+        },
+        {
+          "title": "2. Verb Tenses in John 1",
+          "rule": "Present (-t / -nt: lucet, illuminat, credunt, perhibet, clamat); Imperfect (erat); Perfect Active (-ī, -it, -imus, -ērunt: dixi, fuit, venit, habitavit, vidimus, miserunt); Perfect Passive (factum est, facta sunt, data est, nati sunt); Imperfect Subjunctive with ut (perhiberet, crederent, interrogarent)."
+        },
+        {
+          "title": "3. Pronouns & Word Order",
+          "rule": "Latin has no “the,” uses case endings to allow emphatic word order (Deum nemo vidit umquam), and relies on clear pronouns: hic (this), ille (that), is/ea/id (he/she/it), ipse (himself), quī/quae/quod (who/which)."
+        }
+      ],
+      "practiceTitle": "Unit 1 Review · John 1:1–19",
+      "practice": [
+        {
+          "id": "l10_1",
+          "kind": "choose",
+          "ref": "Review 1.1",
+          "greek": "In principio erat Verbum, et Deus erat Verbum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "In the beginning was the Word, and the Word was God.",
+            "In the beginning God made the world.",
+            "The Word was made flesh and dwelt among us.",
+            "In him was life, and the life was the light of men."
+          ],
+          "answer": "In the beginning was the Word, and the Word was God.",
+          "yes": "Yes. In principio erat Verbum, et Deus erat Verbum. = In the beginning was the Word, and the Word was God.",
+          "no": "Check the Latin: In principio erat Verbum, et Deus erat Verbum. = In the beginning was the Word, and the Word was God."
+        },
+        {
+          "id": "l10_2",
+          "kind": "choose",
+          "ref": "Review 1.2",
+          "greek": "Omnia per ipsum facta sunt, et sine ipso factum est nihil.",
+          "prompt": "Translate into English:",
+          "options": [
+            "All things were made through him, and without him nothing was made.",
+            "The world was made through him, and the world knew him not.",
+            "He came unto his own, and his own received him not.",
+            "He gave them power to become sons of God."
+          ],
+          "answer": "All things were made through him, and without him nothing was made.",
+          "yes": "Yes. Omnia per ipsum facta sunt, et sine ipso factum est nihil. = All things were made through him, and without him nothing was made.",
+          "no": "Check the Latin: Omnia per ipsum facta sunt, et sine ipso factum est nihil. = All things were made through him, and without him nothing was made."
+        },
+        {
+          "id": "l10_3",
+          "kind": "choose",
+          "ref": "Review 1.3",
+          "greek": "Fuit homo missus a Deo, cui nomen erat Joannes.",
+          "prompt": "Translate into English:",
+          "options": [
+            "There was a man sent from God, whose name was John.",
+            "John bears witness of him and cries out.",
+            "This man came for a witness of the light.",
+            "This is the testimony of John."
+          ],
+          "answer": "There was a man sent from God, whose name was John.",
+          "yes": "Yes. Fuit homo missus a Deo, cui nomen erat Joannes. = There was a man sent from God, whose name was John.",
+          "no": "Check the Latin: Fuit homo missus a Deo, cui nomen erat Joannes. = There was a man sent from God, whose name was John."
+        },
+        {
+          "id": "l10_4",
+          "kind": "choose",
+          "ref": "Review 1.4",
+          "greek": "Ut testimonium perhiberet de lumine, ut omnes crederent per illum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "That he might bear witness of the light, that all might believe through him.",
+            "That they might ask him: Who art thou?",
+            "He was not the light, but was sent from God.",
+            "That was the true light, which enlightens every man."
+          ],
+          "answer": "That he might bear witness of the light, that all might believe through him.",
+          "yes": "Yes. Ut testimonium perhiberet de lumine, ut omnes crederent per illum. = That he might bear witness of the light, that all might believe through him.",
+          "no": "Check the Latin: Ut testimonium perhiberet de lumine, ut omnes crederent per illum. = That he might bear witness of the light, that all might believe through him."
+        },
+        {
+          "id": "l10_5",
+          "kind": "choose",
+          "ref": "Review 1.5",
+          "greek": "Dedit eis potestatem filios Dei fieri, his qui credunt in nomine ejus.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He gave them power to become sons of God, to those who believe in his name.",
+            "As many as received him are born of God.",
+            "Of his fulness we all have received grace for grace.",
+            "Grace and truth came through Jesus Christ."
+          ],
+          "answer": "He gave them power to become sons of God, to those who believe in his name.",
+          "yes": "Yes. Dedit eis potestatem filios Dei fieri, his qui credunt in nomine ejus. = He gave them power to become sons of God, to those who believe in his name.",
+          "no": "Check the Latin: Dedit eis potestatem filios Dei fieri, his qui credunt in nomine ejus. = He gave them power to become sons of God, to those who believe in his name."
+        },
+        {
+          "id": "l10_6",
+          "kind": "choose",
+          "ref": "Review 1.6",
+          "greek": "Et Verbum caro factum est, et habitavit in nobis.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the Word was made flesh, and dwelt among us.",
+            "And we saw his glory, full of grace and truth.",
+            "And the light shines in the darkness.",
+            "And the Word was with God."
+          ],
+          "answer": "And the Word was made flesh, and dwelt among us.",
+          "yes": "Yes. Et Verbum caro factum est, et habitavit in nobis. = And the Word was made flesh, and dwelt among us.",
+          "no": "Check the Latin: Et Verbum caro factum est, et habitavit in nobis. = And the Word was made flesh, and dwelt among us."
+        },
+        {
+          "id": "l10_7",
+          "kind": "choose",
+          "ref": "Review 1.7",
+          "greek": "Deum nemo vidit umquam: unigenitus Filius … ipse enarravit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "No one has ever seen God: the only-begotten Son … he has declared him.",
+            "He who is to come after me is preferred before me.",
+            "The law was given through Moses.",
+            "The Jews sent priests and Levites to him."
+          ],
+          "answer": "No one has ever seen God: the only-begotten Son … he has declared him.",
+          "yes": "Yes. Deum nemo vidit umquam: unigenitus Filius … ipse enarravit. = No one has ever seen God: the only-begotten Son … he has declared him.",
+          "no": "Check the Latin: Deum nemo vidit umquam: unigenitus Filius … ipse enarravit. = No one has ever seen God: the only-begotten Son … he has declared him."
+        },
+        {
+          "id": "l10_8",
+          "kind": "tiles",
+          "ref": "Review 2.1",
+          "english": "“In the beginning was the Word.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "In",
+            "principio",
+            "erat",
+            "Verbum"
+          ],
+          "target": [
+            "In",
+            "principio",
+            "erat",
+            "Verbum"
+          ],
+          "yes": "Yes. In principio erat Verbum.",
+          "no": "Order: In principio erat Verbum.",
+          "clauses": [
+            [
+              [
+                "In",
+                "principio"
+              ],
+              [
+                "erat"
+              ],
+              [
+                "Verbum"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l10_9",
+          "kind": "tiles",
+          "ref": "Review 2.2",
+          "english": "“And the light shines in darkness.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "et",
+            "lux",
+            "in",
+            "tenebris",
+            "lucet"
+          ],
+          "target": [
+            "et",
+            "lux",
+            "in",
+            "tenebris",
+            "lucet"
+          ],
+          "yes": "Yes. et lux in tenebris lucet.",
+          "no": "Order: et lux in tenebris lucet.",
+          "clauses": [
+            [
+              [
+                "et"
+              ],
+              [
+                "lux"
+              ],
+              [
+                "in",
+                "tenebris"
+              ],
+              [
+                "lucet"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l10_10",
+          "kind": "tiles",
+          "ref": "Review 2.3",
+          "english": "“And the Word was made flesh.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Et",
+            "Verbum",
+            "caro",
+            "factum",
+            "est"
+          ],
+          "target": [
+            "Et",
+            "Verbum",
+            "caro",
+            "factum",
+            "est"
+          ],
+          "yes": "Yes. Et Verbum caro factum est.",
+          "no": "Order: Et Verbum caro factum est.",
+          "clauses": [
+            [
+              [
+                "Et"
+              ],
+              [
+                "Verbum"
+              ],
+              [
+                "caro"
+              ],
+              [
+                "factum",
+                "est"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l10_11",
+          "kind": "tiles",
+          "ref": "Review 2.4",
+          "english": "“Grace and truth came through Jesus Christ.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "gratia",
+            "et",
+            "veritas",
+            "per",
+            "Jesum",
+            "Christum",
+            "facta",
+            "est"
+          ],
+          "target": [
+            "gratia",
+            "et",
+            "veritas",
+            "per",
+            "Jesum",
+            "Christum",
+            "facta",
+            "est"
+          ],
+          "yes": "Yes. gratia et veritas per Jesum Christum facta est.",
+          "no": "Order: gratia et veritas per Jesum Christum facta est.",
+          "clauses": [
+            [
+              [
+                "gratia",
+                "et",
+                "veritas"
+              ],
+              [
+                "per",
+                "Jesum",
+                "Christum"
+              ],
+              [
+                "facta",
+                "est"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l10_12",
+          "kind": "tiles",
+          "ref": "Review 2.5",
+          "english": "“No one has ever seen God.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Deum",
+            "nemo",
+            "vidit",
+            "umquam"
+          ],
+          "target": [
+            "Deum",
+            "nemo",
+            "vidit",
+            "umquam"
+          ],
+          "yes": "Yes. Deum nemo vidit umquam.",
+          "no": "Order: Deum nemo vidit umquam.",
+          "clauses": [
+            [
+              [
+                "Deum"
+              ],
+              [
+                "nemo"
+              ],
+              [
+                "vidit"
+              ],
+              [
+                "umquam"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "eimi": null,
+  "sources": {
+    "text": "Draft Unit 1 (dev-site only). Latin text: Sixto-Clementine Vulgate (1592, public domain) with Douay-Rheims (1899). Grammar grounded in Allen & Greenough’s New Latin Grammar (1903, public domain) and H. P. V. Nunn’s Introduction to Ecclesiastical Latin (1922, public domain). Vocabulary verified against Lewis & Short and Whitaker’s Words.",
+    "links": [
+      {
+        "title": "Allen & Greenough’s New Latin Grammar (1903)",
+        "href": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0001",
+        "site": "Perseus Digital Library"
+      },
+      {
+        "title": "H. P. V. Nunn — Introduction to Ecclesiastical Latin (1922)",
+        "href": "https://archive.org/details/introductiontoec00nunnuoft",
+        "site": "Internet Archive"
+      }
+    ]
+  }
+}
