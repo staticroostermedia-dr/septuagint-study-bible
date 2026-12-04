@@ -195,7 +195,7 @@
     cur = { book: b.id, ch: ch }; store('lxx-last', b.id + '/' + ch);
     var vbase = VBASE[b.id];
     if (vbase && prefOf(vbase) !== b.id) { store('lxx-ver-' + vbase, b.id); computeVis(); buildBookList(); }
-    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false; sizeStrip();
+    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false; $('#sizeBtn').hidden = false; sizeStrip();
     document.title = b.name + ' ' + chName(b, ch) + ' — ' + APP_NAME;
     $('#main').innerHTML = '<p class="loading">Loading…</p>';
     get('data/' + b.id + '/' + ch + '.json').then(function (vs) {
@@ -707,7 +707,7 @@
   }
   function latinChapter(b, ch, verse, llex, to) {
     cur = { book: b.id, ch: ch }; store('lxx-last', b.id + '/' + ch);
-    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false; sizeStrip();
+    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false; $('#sizeBtn').hidden = false; sizeStrip();
     document.title = b.name + ' ' + chName(b, ch) + ' — ' + APP_NAME;
     $('#main').innerHTML = '<p class="loading">Loading…</p>';
     var L = (VULMAP || {})[b.id + '/' + ch] || [], single = MODE === 'latin-gk' && SINGLE[b.id], withGk = MODE === 'latin-gk' && !single && !b.latinOnly && L.length > 0;
@@ -1213,7 +1213,7 @@
   }
 
   function search(q, lex, lat) {
-    cur = { book: null, ch: null }; $('#locBtn').textContent = 'Search'; $('.nav').hidden = true; document.title = 'Search — ' + APP_NAME;
+    cur = { book: null, ch: null }; $('#locBtn').textContent = 'Search'; $('.nav').hidden = true; $('#sizeBtn').hidden = true; document.title = 'Search — ' + APP_NAME;
     $('#main').innerHTML = '<div class="search"><h1>Search the vocabulary</h1><input id="q" type="search" autocomplete="off" placeholder="Search Greek, Latin, or English…" value="' + esc(q) + '"><div class="sfilt" role="tablist"><button type="button" class="sfbtn on" data-sf="all">All</button><button type="button" class="sfbtn" data-sf="gk">Greek</button><button type="button" class="sfbtn" data-sf="la">Latin</button></div><div id="results"></div></div>';
     var sfilt = 'all';
     document.querySelectorAll('.sfbtn').forEach(function (b) {
@@ -1307,7 +1307,7 @@
     });
   }
   function home() {   /* front page: continue link, quick search, table of contents (same three sections as the ☰ list) */
-    cur = { book: null, ch: null }; $('#locBtn').textContent = 'Contents'; $('.nav').hidden = true; document.title = APP_NAME;
+    cur = { book: null, ch: null }; $('#locBtn').textContent = 'Contents'; $('.nav').hidden = true; $('#sizeBtn').hidden = true; document.title = APP_NAME;
     var last = load('lxx-last'), lb = last && BYID[last.split('/')[0]], h = '<div class="home">';
     h += '<div class="votd" id="votd" hidden></div>';
     if (lb) h += '<a class="cont" id="contLink" href="#/' + esc(last) + '"><span class="small">Continue where you left off</span><b>' + esc(displayBookName(lb) + ' ' + last.split('/')[1]) + '</b></a>';
@@ -1366,7 +1366,7 @@
 
   /* ---------- Settings: Daily Verses switch + languages, offline download (moved out of the side menu) ---------- */
   function settings() {
-    cur = { book: null, ch: null }; $('#locBtn').textContent = 'Settings'; $('.nav').hidden = true; document.title = 'Settings — ' + APP_NAME;
+    cur = { book: null, ch: null }; $('#locBtn').textContent = 'Settings'; $('.nav').hidden = true; $('#sizeBtn').hidden = true; document.title = 'Settings — ' + APP_NAME;
     var on = dvOn(), lang = dvLang();
     var h = '<div class="settings"><h1>Settings</h1>' +
       '<section class="sset" id="setDv"><h2>Daily Verses</h2>' +
@@ -1424,7 +1424,7 @@
     box.onclick = bmClick;
   }
   function bookmarks() {
-    cur = { book: null, ch: null }; $('#locBtn').textContent = 'Bookmarks'; $('.nav').hidden = true; document.title = 'Bookmarks — ' + APP_NAME;
+    cur = { book: null, ch: null }; $('#locBtn').textContent = 'Bookmarks'; $('.nav').hidden = true; $('#sizeBtn').hidden = true; document.title = 'Bookmarks — ' + APP_NAME;
     var a = bmAll();
     $('#main').innerHTML = '<div class="bmpage"><h1>Bookmarks</h1>' + (a.length ? '<div class="bmlist">' + a.map(function (m) { return bmItem(m, true); }).join('') + '</div>' : '<p>No bookmarks yet.</p>') +
       '<p class="small">Press and hold a verse to bookmark it, or a run of verses starting from it.</p></div>';
@@ -1476,7 +1476,7 @@
     document.addEventListener('contextmenu', function (e) { if (verseOf(e.target) && cur.book) e.preventDefault(); });
   })();
   function about() {
-    cur = { book: null, ch: null }; $('#locBtn').textContent = 'About'; $('.nav').hidden = true; document.title = 'About — ' + APP_NAME;
+    cur = { book: null, ch: null }; $('#locBtn').textContent = 'About'; $('.nav').hidden = true; $('#sizeBtn').hidden = true; document.title = 'About — ' + APP_NAME;
     fetch('about.html').then(function (r) { return r.text(); }).then(function (t) {
       var m = t.match(/<article[\s\S]*<\/article>/); $('#main').innerHTML = m ? m[0] : t; window.scrollTo(0, 0);
     });
