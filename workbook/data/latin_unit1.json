@@ -388,13 +388,13 @@
           "english": "“In the beginning was the Word.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "In",
+            "in",
             "principio",
             "erat",
             "Verbum"
           ],
           "target": [
-            "In",
+            "in",
             "principio",
             "erat",
             "Verbum"
@@ -404,7 +404,7 @@
           "clauses": [
             [
               [
-                "In",
+                "in",
                 "principio"
               ],
               [
@@ -500,7 +500,7 @@
           "english": "“This was in the beginning with God.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Hoc",
+            "hoc",
             "erat",
             "in",
             "principio",
@@ -508,7 +508,7 @@
             "Deum"
           ],
           "target": [
-            "Hoc",
+            "hoc",
             "erat",
             "in",
             "principio",
@@ -520,7 +520,7 @@
           "clauses": [
             [
               [
-                "Hoc"
+                "hoc"
               ],
               [
                 "erat"
@@ -874,14 +874,14 @@
           "english": "“All things were made through him.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Omnia",
+            "omnia",
             "per",
             "ipsum",
             "facta",
             "sunt"
           ],
           "target": [
-            "Omnia",
+            "omnia",
             "per",
             "ipsum",
             "facta",
@@ -892,7 +892,7 @@
           "clauses": [
             [
               [
-                "Omnia"
+                "omnia"
               ],
               [
                 "per",
@@ -950,13 +950,13 @@
           "english": "“In him was life.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "In",
+            "in",
             "ipso",
             "vita",
             "erat"
           ],
           "target": [
-            "In",
+            "in",
             "ipso",
             "vita",
             "erat"
@@ -966,7 +966,7 @@
           "clauses": [
             [
               [
-                "In",
+                "in",
                 "ipso"
               ],
               [
@@ -1438,14 +1438,14 @@
           "english": "“There was a man sent from God.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Fuit",
+            "fuit",
             "homo",
             "missus",
             "a",
             "Deo"
           ],
           "target": [
-            "Fuit",
+            "fuit",
             "homo",
             "missus",
             "a",
@@ -1456,7 +1456,7 @@
           "clauses": [
             [
               [
-                "Fuit"
+                "fuit"
               ],
               [
                 "homo",
@@ -1830,13 +1830,13 @@
           "english": "“This man came for a witness.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Hic",
+            "hic",
             "venit",
             "in",
             "testimonium"
           ],
           "target": [
-            "Hic",
+            "hic",
             "venit",
             "in",
             "testimonium"
@@ -1846,7 +1846,7 @@
           "clauses": [
             [
               [
-                "Hic"
+                "hic"
               ],
               [
                 "venit"
@@ -1943,13 +1943,13 @@
           "english": "“He was not the light.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Non",
+            "non",
             "erat",
             "ille",
             "lux"
           ],
           "target": [
-            "Non",
+            "non",
             "erat",
             "ille",
             "lux"
@@ -1959,7 +1959,7 @@
           "clauses": [
             [
               [
-                "Non",
+                "non",
                 "erat"
               ],
               [
@@ -2359,12 +2359,12 @@
           "english": "“He was in the world.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "In",
+            "in",
             "mundo",
             "erat"
           ],
           "target": [
-            "In",
+            "in",
             "mundo",
             "erat"
           ],
@@ -2373,7 +2373,7 @@
           "clauses": [
             [
               [
-                "In",
+                "in",
                 "mundo"
               ],
               [
@@ -2472,7 +2472,7 @@
           "english": "“He came unto his own, and his own received him not.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "In",
+            "in",
             "propria",
             "venit",
             "et",
@@ -2482,7 +2482,7 @@
             "receperunt"
           ],
           "target": [
-            "In",
+            "in",
             "propria",
             "venit",
             "et",
@@ -2496,7 +2496,7 @@
           "clauses": [
             [
               [
-                "In",
+                "in",
                 "propria"
               ],
               [
@@ -3300,38 +3300,31 @@
           "value": "perf_ind_act",
           "label": "Perfect Indicative Active (vīdī / habitāvī)",
           "columns": [
-            "Person",
             "vīdī (I saw)",
             "habitāvī (I dwelt)"
           ],
           "rows": [
             [
-              "1st sg. (-ī)",
               "vīd-ī — I saw",
               "habitāv-ī — I dwelt"
             ],
             [
-              "2nd sg. (-istī)",
               "vīd-istī — thou sawest",
               "habitāv-istī — thou dweltest"
             ],
             [
-              "3rd sg. (-it)",
               "vīd-it — he saw",
               "habitāv-it — he dwelt"
             ],
             [
-              "1st pl. (-imus)",
               "vīd-imus — we saw",
               "habitāv-imus — we dwelt"
             ],
             [
-              "2nd pl. (-istis)",
               "vīd-istis — you saw",
               "habitāv-istis — you dwelt"
             ],
             [
-              "3rd pl. (-ērunt)",
               "vīd-ērunt — they saw",
               "habitāv-ērunt — they dwelt"
             ]
@@ -3458,14 +3451,14 @@
           "english": "“And the Word was made flesh.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Et",
+            "et",
             "Verbum",
             "caro",
             "factum",
             "est"
           ],
           "target": [
-            "Et",
+            "et",
             "Verbum",
             "caro",
             "factum",
@@ -3476,7 +3469,7 @@
           "clauses": [
             [
               [
-                "Et"
+                "et"
               ],
               [
                 "Verbum"
@@ -4645,14 +4638,14 @@
           "english": "“And this is the testimony of John.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Et",
+            "et",
             "hoc",
             "est",
             "testimonium",
             "Joannis"
           ],
           "target": [
-            "Et",
+            "et",
             "hoc",
             "est",
             "testimonium",
@@ -4663,7 +4656,7 @@
           "clauses": [
             [
               [
-                "Et"
+                "et"
               ],
               [
                 "hoc"
@@ -4685,12 +4678,12 @@
           "english": "“Who art thou?”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Tu",
+            "tu",
             "quis",
             "es"
           ],
           "target": [
-            "Tu",
+            "tu",
             "quis",
             "es"
           ],
@@ -4699,7 +4692,7 @@
           "clauses": [
             [
               [
-                "Tu"
+                "tu"
               ],
               [
                 "quis"
@@ -5579,13 +5572,13 @@
           "english": "“In the beginning was the Word.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "In",
+            "in",
             "principio",
             "erat",
             "Verbum"
           ],
           "target": [
-            "In",
+            "in",
             "principio",
             "erat",
             "Verbum"
@@ -5595,7 +5588,7 @@
           "clauses": [
             [
               [
-                "In",
+                "in",
                 "principio"
               ],
               [
@@ -5654,14 +5647,14 @@
           "english": "“And the Word was made flesh.”",
           "prompt": "Translate into Latin:",
           "tiles": [
-            "Et",
+            "et",
             "Verbum",
             "caro",
             "factum",
             "est"
           ],
           "target": [
-            "Et",
+            "et",
             "Verbum",
             "caro",
             "factum",
@@ -5672,7 +5665,7 @@
           "clauses": [
             [
               [
-                "Et"
+                "et"
               ],
               [
                 "Verbum"

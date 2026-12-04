@@ -37,7 +37,19 @@ def make_choose(qid, ref, latin, options, answer):
     }
 
 
+PROPER_TILES = {
+    "Deus", "Deum", "Deo", "Dei", "Verbum", "Joannes", "Joannis",
+    "Moysen", "Jesum", "Christum", "Patre", "Patris", "Filius",
+    "Judæi", "Jerosolymis", "Levitas",
+}
+
+
+def norm_tile(w: str) -> str:
+    return w if w in PROPER_TILES else w.lower()
+
+
 def make_tiles(qid, ref, english, target, clauses=None):
+    norm_target = [norm_tile(w) for w in target]
     joined = " ".join(target)
     item = {
         "id": qid,
@@ -45,13 +57,16 @@ def make_tiles(qid, ref, english, target, clauses=None):
         "ref": ref,
         "english": f"“{english}”",
         "prompt": "Translate into Latin:",
-        "tiles": list(target),
-        "target": list(target),
+        "tiles": list(norm_target),
+        "target": list(norm_target),
         "yes": f"Yes. {joined}.",
         "no": f"Order: {joined}.",
     }
     if clauses:
-        item["clauses"] = clauses
+        item["clauses"] = [
+            [[norm_tile(w) for w in grp] for grp in cl]
+            for cl in clauses
+        ]
     return item
 
 
@@ -914,14 +929,14 @@ def build():
             {
                 "value": "perf_ind_act",
                 "label": "Perfect Indicative Active (vīdī / habitāvī)",
-                "columns": ["Person", "vīdī (I saw)", "habitāvī (I dwelt)"],
+                "columns": ["vīdī (I saw)", "habitāvī (I dwelt)"],
                 "rows": [
-                    ["1st sg. (-ī)", "vīd-ī — I saw", "habitāv-ī — I dwelt"],
-                    ["2nd sg. (-istī)", "vīd-istī — thou sawest", "habitāv-istī — thou dweltest"],
-                    ["3rd sg. (-it)", "vīd-it — he saw", "habitāv-it — he dwelt"],
-                    ["1st pl. (-imus)", "vīd-imus — we saw", "habitāv-imus — we dwelt"],
-                    ["2nd pl. (-istis)", "vīd-istis — you saw", "habitāv-istis — you dwelt"],
-                    ["3rd pl. (-ērunt)", "vīd-ērunt — they saw", "habitāv-ērunt — they dwelt"],
+                    ["vīd-ī — I saw", "habitāv-ī — I dwelt"],
+                    ["vīd-istī — thou sawest", "habitāv-istī — thou dweltest"],
+                    ["vīd-it — he saw", "habitāv-it — he dwelt"],
+                    ["vīd-imus — we saw", "habitāv-imus — we dwelt"],
+                    ["vīd-istis — you saw", "habitāv-istis — you dwelt"],
+                    ["vīd-ērunt — they saw", "habitāv-ērunt — they dwelt"],
                 ],
                 "note": "Allen & Greenough §181. Every Latin verb — regular or irregular — uses these exact same six perfect endings!",
             }
