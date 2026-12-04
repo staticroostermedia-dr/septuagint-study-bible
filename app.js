@@ -1485,7 +1485,7 @@
   if (fbEl) fbEl.addEventListener('click', function () {
     var loc = ($('#locBtn') && $('#locBtn').textContent || '').trim();
     var subj = (cur && cur.book && loc) ? ('Gallicantus Feedback (' + loc + ')') : 'Gallicantus Feedback';
-    fbEl.href = 'mailto:staticroostermedia@gmail.com?subject=' + encodeURIComponent(subj);
+    fbEl.href = 'mailto:gallicantus.app@gmail.com?subject=' + encodeURIComponent(subj);
     if ($('#books')) $('#books').hidden = true;
   });
   init();
