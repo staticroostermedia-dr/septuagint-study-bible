@@ -213,8 +213,11 @@ body.mode-greek .verse{font-size:calc(var(--fs) * 1.15);line-height:1.95;margin-
   body.mode-reader .verse>.en{grid-column:2;margin-top:.45em}
   body.mode-reader.pop main{margin-left:1rem;max-width:calc(100vw - 33rem)}
 }
-.modestrip{position:sticky;top:var(--hh,3.2rem);z-index:15;background:var(--bg);margin:0 -1.1rem;padding:.35rem 1.1rem .3rem;display:flex;justify-content:flex-end}
-.modestrip .modebar{margin:0}
+.modestrip{position:sticky;top:var(--hh,3.2rem);z-index:15;background:var(--bg);margin:0 -1.1rem;padding:.35rem 1.1rem .3rem;display:flex;justify-content:space-between;align-items:center;gap:.6rem;border-bottom:1px solid color-mix(in srgb,var(--line) 65%,transparent)}
+.modestrip .mref{background:none;border:0;padding:.2rem 0;margin:0;font-family:var(--greek);font-size:1.05rem;font-weight:700;color:var(--accent);cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
+.modestrip .mref:hover{text-decoration:underline}
+.modestrip .modebar{margin:0;flex-shrink:0}
+@media (max-width:640px){.modestrip{flex-wrap:wrap;justify-content:space-between}.modestrip .mref{font-size:.92rem}}
 
 /* --- Brenton's wording --- */
 .sbw{margin:.25rem 0 .1rem;font:500 .86rem var(--ui);line-height:1.4}

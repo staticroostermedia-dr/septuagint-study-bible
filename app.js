@@ -512,7 +512,11 @@
     document.querySelectorAll('.modebar button').forEach(function (bt) { bt.setAttribute('aria-pressed', bt.dataset.mode === MODE ? 'true' : 'false'); });
   }
   function modeBar() {
-    return '<div class="modestrip"><div class="modebar" role="group" aria-label="Reading mode">' + MODES.map(function (x) {
+    var b = cur.book && BYID[cur.book];
+    var refLbl = b ? bookName(b) + ' ' + chName(b, cur.ch) : '';
+    return '<div class="modestrip">' +
+      (refLbl ? '<button type="button" class="mref" id="modeRef" aria-label="Choose chapter">' + esc(refLbl) + '</button>' : '') +
+      '<div class="modebar" role="group" aria-label="Reading mode">' + MODES.map(function (x) {
       return '<button type="button" data-mode="' + x[0] + '" aria-pressed="' + (MODE === x[0]) + '" aria-label="' + esc(x[1]) + '" title="' + esc(x[3]) + '"><span class="ml">' + esc(x[1]) + '</span><span class="ms">' + esc(x[2]) + '</span></button>';
     }).join('') + '</div></div>';
   }
@@ -538,7 +542,10 @@
     if (tv) window.scrollBy(0, tv.el.getBoundingClientRect().top - topEdge() - tv.off);
   }
 
-  document.addEventListener('click', function (e) { var bt = e.target.closest && e.target.closest('.modebar button'); if (bt) setMode(bt.dataset.mode); });
+  document.addEventListener('click', function (e) {
+    var bt = e.target.closest && e.target.closest('.modebar button'); if (bt) return setMode(bt.dataset.mode);
+    if (e.target.closest && e.target.closest('#modeRef')) { var lb = $('#locBtn'); if (lb) lb.click(); }
+  });
   applyMode();
   /* ---------- the word panel ---------- */
   var VB_NAMES = { Jer: 'Jeremiah (the LXX chapter order differs from the Vulgate)', Sir: 'Sirach (Vulgate follows a different text and order)', TobBA: 'Tobit (the Vulgate was made from a different original)', TobS: 'Tobit (the Vulgate was made from a different original)', Jdt: 'Judith (the Vulgate was made from a different original)' };
