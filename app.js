@@ -303,6 +303,14 @@
     dative: 'Dative case: "to/for" (indirect object), "in/with/by" (location, means). Also after ἐν and σύν.',
     accusative: 'Accusative case: usually the DIRECT OBJECT (who/what receives the action). Also after εἰς, πρός and others.',
     vocative: 'Vocative case: direct address ("O Lord!").',
+    ablative: 'Ablative case (Latin): "by, with, from, in" — expresses means, manner, separation, time, or place (e.g., in principio "in the beginning").',
+    locative: 'Locative case (Latin): "at / in" for city names and domus ("home"), e.g. Romae "in Rome", domi "at home".',
+    comparative: 'Comparative degree: "more …" or "-er", comparing two things (e.g., maior "greater").',
+    superlative: 'Superlative degree: "most …" or "-est", the highest degree (e.g., maximus "greatest").',
+    deponent: 'Deponent verb: passive in form, but ACTIVE in meaning (e.g., loquor "I speak", sequor "I follow").',
+    gerund: 'Gerund (Latin): a verbal noun ("-ing"), often with ad to express purpose (e.g., ad deliberandum "for deliberating").',
+    gerundive: 'Gerundive (Latin): a verbal adjective in -ndus expressing necessity or purpose ("to be done").',
+    supine: 'Supine (Latin): a verbal noun in -um after a verb of motion to express purpose (e.g., rogatum "to ask").',
     singular: 'Singular: one person or thing.', plural: 'Plural: more than one.', dual: 'Dual: exactly two (rare in the LXX).',
     masculine: 'Masculine grammatical gender.', feminine: 'Feminine grammatical gender.', neuter: 'Neuter grammatical gender.',
     '1st person': '1st person: I / we.', '2nd person': '2nd person: you.', '3rd person': '3rd person: he / she / it / they.',
@@ -806,6 +814,15 @@
       $('#panelBody').innerHTML = h;
       $('#panelBody').onclick = function (ev) {
         if (ev.target.closest('#moreBtn')) { setExp($('#more').hidden); store('lxx-exp', $('#more').hidden ? '0' : '1'); return; }
+        var ch = ev.target.closest('.chip');
+        if (ch) {
+          var box = $('#lghelp'), k = ch.dataset.g;
+          if (!box) return;
+          if (box.dataset.g === k && !box.hidden) { box.hidden = true; ch.classList.remove('on'); return; }
+          $('#panelBody').querySelectorAll('.chip.on').forEach(function (x) { x.classList.remove('on'); });
+          ch.classList.add('on'); box.dataset.g = k; box.textContent = GRAM[k] || ''; box.hidden = !box.textContent;
+          return;
+        }
         var lt = ev.target.closest('.ltab');
         if (lt) {
           var key = lt.dataset.lt;
@@ -860,11 +877,18 @@
         var senses = mean ? mean.split(';').map(function (s) { return s.trim(); }).filter(Boolean) : [];
         var srcName = ls ? (ls[2] === 2 ? 'Whitaker’s Words' : 'Lewis & Short') : '';
         var hasFullDef = senses.length > 1 || (mean && shortMean && mean.length > shortMean.length + 6);
+        var lpStr = latParse(LATMORPH[mi]);
+        var lpChips = lpStr ? lpStr.split(/[\s,·]+/).map(function (tok) {
+          var low = tok.toLowerCase().replace(/[^a-z0-9]/g, '');
+          var key = GRAM[low] ? low : (low === '1st' ? '1st person' : low === '2nd' ? '2nd person' : low === '3rd' ? '3rd person' : '');
+          return key ? chip(key, tok) : '<span>' + esc(tok) + '</span>';
+        }).join(' ') : '';
         open('<div class="sum lat"><div class="srow"><span class="slem" lang="la">' + esc(lem) + '</span>' + (ls ? '<span class="tr" lang="la">' + esc(ls[0]) + '</span>' : '') + '</div>' +
           (own ? fillLine(fx)
             : shortMean ? '<div class="sdef">' + esc(shortMean) + '</div>'
             : X[1] === 'PROPN' ? '<div class="sdef sub">Name.</div>' : '<div class="sdef sub">No short meaning shown yet.</div>') +
-          '<div class="sparse"><span lang="la" class="sform">' + esc(form) + '</span> ' + esc(latParse(LATMORPH[mi])) + '</div>' +
+          '<div class="sparse"><span lang="la" class="sform">' + esc(form) + '</span> ' + (lpChips || esc(lpStr)) + '</div>' +
+          '<div class="ghelp" id="lghelp" hidden></div>' +
           '<div class="sla" id="sgk" hidden></div>' +
           '<button class="more" id="moreBtn" aria-expanded="false">More ▾</button></div>' +
           '<div id="more" hidden>' +
