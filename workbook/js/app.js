@@ -128,7 +128,7 @@
 
   const COURSES = {
     greek: { label: "Greek · 50 Lessons", file: "data/unit1.json" },
-    latin: { label: "Latin · Unit 1 (Draft)", file: "data/latin_unit1.json" },
+    latin: { label: "Latin · 20 Lessons (Beta)", file: "data/latin_unit1.json" },
   };
   let activeCourse = (() => {
     try {
@@ -796,8 +796,8 @@
           ),
           isLatin
             ? callout(
-                "Dev Draft · Reading John in Latin (Unit 1)",
-                "Lessons I–X cover the Prologue of John (John 1:1–19) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922). Draft for review on dev-site only.",
+                "Beta · Reading John in Latin (Lessons I–XX)",
+                "Lessons I–XX walk through the entire first chapter of the Gospel of John (John 1:1–51) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922).",
               )
             : callout(
                 "Beta Preview · All 50 lessons open",
@@ -1179,7 +1179,7 @@
             properties(recordRows),
             passedEver && key === String(data.johnLessons.length)
               ? data.lang === "latin"
-                ? callout("Unit 1 complete!", "You’ve finished Lessons I–X (the Prologue of John) in Latin.")
+                ? callout("Chapter 1 complete!", "You’ve finished Lessons I–XX (John 1:1–51) in the Latin Vulgate.")
                 : callout("All 50 lessons complete!", "You’ve finished the entire Gospel of John Greek Workbook.")
               : null,
             wrap(
