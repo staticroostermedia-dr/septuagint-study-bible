@@ -28,10 +28,14 @@
   function bookName(b) { var base = VBASE[b.id]; return base ? VERS[base].name : b.name; }
   var APP_NAME = 'Gallicantus';
   function displayBookName(b) { return bookName(b); }
-  function bookSections() {   /* same three sections on the home page and in the Books drawer */
-    var sec = [['Septuagint', []], ['Apocrypha', []], ['New Testament', []]], nt = false;
-    VIS.forEach(function (b) { if (b.id === 'Matt' || VBASE[b.id] === 'Matt') nt = true; sec[nt ? 2 : APOC[VBASE[b.id] || b.id] ? 1 : 0][1].push(b); });
-    return sec;
+  function bookSections() {   /* same sections on the home page and in the Books drawer */
+    var sec = [['Septuagint', []], ['Apocrypha', []], ['New Testament', []], ['Apostolic Fathers', []]], nt = false;
+    VIS.forEach(function (b) {
+      if (b.af) { sec[3][1].push(b); return; }
+      if (b.id === 'Matt' || VBASE[b.id] === 'Matt') nt = true;
+      sec[nt ? 2 : APOC[VBASE[b.id] || b.id] ? 1 : 0][1].push(b);
+    });
+    return sec.filter(function (s) { return s[1].length; });
   }
   /* Books (or parts) in the Greek Septuagint that are not in the Hebrew Bible. Catholic and Orthodox Bibles include most of them (deuterocanonical);
      Protestant Bibles print them apart as the Apocrypha, if at all. */
@@ -233,7 +237,9 @@
       var next = bi < b.chapters.length - 1 ? [b, b.chapters[bi + 1]] : (VIS[b.vi + 1] ? [VIS[b.vi + 1], VIS[b.vi + 1].chapters[0]] : null);
       h += '<nav class="chnav">' + (prev ? '<a href="#/' + prev[0].id + '/' + prev[1] + '">‹ ' + esc(bookName(prev[0])) + ' ' + prev[1] + '</a>' : '<span></span>') +
         (next ? '<a href="#/' + next[0].id + '/' + next[1] + '">' + esc(bookName(next[0])) + ' ' + next[1] + ' ›</a>' : '') + '</nav>';
-      var srcNote = b.nt
+      var srcNote = b.af
+        ? 'Early Christian Greek: The Didache (1st–2nd c. AD), Open Greek and Latin / First1KGreek (CC BY-SA 4.0). Tap any word for dictionary form, grammar, and etymology.'
+        : b.nt
         ? 'Greek: words of the NA28 text with dictionary forms, grammar and glosses from STEPBible TAGNT (Tyndale House, Cambridge; CC BY 4.0, <a href="https://www.STEPBible.org" target="_blank" rel="noopener">STEPBible.org</a>). English: World English Bible (public domain, eBible.org).'
         : (!b.en ? (vbase ? 'No English is shown for this version: Brenton translated the ' + esc(VERS[vbase].v[0][1]) + ' version. ' : 'No Brenton English is available for this book. ') : '') +
           'Greek: Brenton’s Greek text (1851, Vaticanus-based; public domain, eBible.org). English: Brenton 1851 (public domain), translated from this same Greek. Dictionary forms and grammar are tagged automatically.';
