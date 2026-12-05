@@ -1,0 +1,21 @@
+{
+  "lang": "syr",
+  "name": "Syriac (Peshitta)",
+  "dir": "rtl",
+  "chapters": [
+    {
+      "key": "Matt/6",
+      "book": "Matt",
+      "ch": "6",
+      "title": "Matthew 6",
+      "sub": "The Aramaic/Syriac Lord’s Prayer (Peshitta, vv. 9–13)"
+    },
+    {
+      "key": "John/1",
+      "book": "John",
+      "ch": "1",
+      "title": "John 1",
+      "sub": "The Prologue (Peshitta, vv. 1–5)"
+    }
+  ]
+}

@@ -504,22 +504,52 @@
     return s;
   }
 
+  // ── SYRIAC (Peshitta) & OLD CHURCH SLAVONIC ─────────────────────────────
+  const SYR_OVERRIDES = {
+    "ܐܒܘܢ": "ah-BOON", "ܕܒܫܡܝܐ": "deh-vah-shmah-YOH", "ܢܬܩܕܫ": "net-kah-DAHSH", "ܫܡܟ": "shmahkh",
+    "ܬܐܬܐ": "teh-TAY", "ܡܠܟܘܬܟ": "mahl-koo-TAHKH", "ܢܗܘܐ": "neh-WEH", "ܨܒܝܢܟ": "sev-yah-NAHKH",
+    "ܒܐܪܥܐ": "bah-ar-AH", "ܠܚܡܐ": "lahkh-MAH", "ܝܘܡܢܐ": "yow-mah-NAH", "ܒܪܫܝܬ": "beh-ray-SHEET",
+    "ܡܠܬܐ": "mel-TAH", "ܐܠܗܐ": "ah-lah-HAH", "ܚܝܐ": "khah-YAY", "ܢܘܗܪܐ": "nooh-RAH",
+  };
+  function pronounceSyriac(raw) {
+    const clean = raw.trim();
+    if (SYR_OVERRIDES[clean]) return SYR_OVERRIDES[clean];
+    const M = {
+      "ܐ":"a","ܒ":"b","ܓ":"g","ܕ":"d","ܗ":"h","ܘ":"w","ܙ":"z","ܚ":"kh","ܛ":"t","ܝ":"y",
+      "ܟ":"k","ܠ":"l","ܡ":"m","ܢ":"n","ܣ":"s","ܥ":"'","ܦ":"p","ܨ":"ts","ܩ":"q","ܪ":"r","ܫ":"sh","ܬ":"t"
+    };
+    return Array.from(clean).map((c) => M[c] || "").join("");
+  }
+  function pronounceOCS(raw) {
+    const clean = raw.replace(/[.,;:!?]/g, "").toLowerCase();
+    const M = {
+      "а":"a","б":"b","в":"v","г":"g","д":"d","е":"ye","ж":"zh","з":"z","и":"ee","і":"ee","к":"k",
+      "л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"oo","ф":"f","х":"kh",
+      "ц":"ts","ч":"ch","ш":"sh","щ":"sht","ъ":"","ы":"y","ь":"","ѣ":"ye","ю":"yu","я":"ya","ѧ":"en","ѫ":"on"
+    };
+    return Array.from(clean).map((c) => M[c] !== undefined ? M[c] : "").join("");
+  }
+
   function forWord(word, lang) {
     if (!word) return "";
     const l = String(lang || "").toLowerCase();
     if (l === "ang" || l === "old-english" || l === "oe") return pronounceOE(word);
     if (l === "heb" || l === "hebrew") return pronounceHebrew(word);
     if (l === "got" || l === "gothic") return pronounceGothic(word);
+    if (l === "syr" || l === "syriac") return pronounceSyriac(word);
+    if (l === "chu" || l === "ocs") return pronounceOCS(word);
     if (l === "latin" || l === "lat") return pronounceLatin(word);
     if (l === "greek" || l === "grc") return pronounceGreek(word);
     // Auto-detect by script if lang omitted
+    if (/[\u0700-\u074f]/.test(word)) return pronounceSyriac(word);
+    if (/[\u0400-\u04ff]/.test(word)) return pronounceOCS(word);
     if (/[\u0590-\u05ff]/.test(word)) return pronounceHebrew(word);
     if (/[\u0370-\u03ff\u1f00-\u1fff]/.test(word)) return pronounceGreek(word);
     if (/[þðæǣċġ]/i.test(word)) return pronounceOE(word);
     return pronounceLatin(word);
   }
 
-  const api = { forWord, pronounceOE, pronounceGreek, pronounceLatin, pronounceHebrew, pronounceGothic };
+  const api = { forWord, pronounceOE, pronounceGreek, pronounceLatin, pronounceHebrew, pronounceGothic, pronounceSyriac, pronounceOCS };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GallicantusPronounce = api;
 })(typeof window !== "undefined" ? window : globalThis);

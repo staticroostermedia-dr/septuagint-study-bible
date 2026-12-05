@@ -133,6 +133,7 @@
     "lp-grc": { label: "Lord’s Prayer Gk · 5", file: "data/lords_prayer_greek.json" },
     "lp-lat": { label: "Lord’s Prayer Lat · 5", file: "data/lords_prayer_latin.json" },
     "oe-lp": { label: "Old English · 12 (Dev)", file: "data/old_english_unit1.json?v=2" },
+    "heb": { label: "Hebrew · 10 (Dev)", file: "data/hebrew_unit1.json?v=1" },
   };
   let activeCourse = (() => {
     try {
@@ -950,14 +951,20 @@
               { value: "lp-grc", label: COURSES["lp-grc"].label },
               { value: "lp-lat", label: COURSES["lp-lat"].label },
               { value: "oe-lp", label: COURSES["oe-lp"].label },
+              { value: "heb", label: COURSES.heb.label },
             ],
             activeCourse,
             (nextCourse) => loadCourse(nextCourse),
           ),
-          activeCourse === "oe-lp"
+          activeCourse === "heb"
             ? callout(
-                "Dev Prototype · Old English Scripture (Henry Sweet, 1882)",
-                "5 short lessons on the West Saxon Lord’s Prayer (Fæder ūre) and John 1:1–3 — exploring Old English as a future polyglot Bible language.",
+                "Dev · Biblical Hebrew (Harper, 1881)",
+                "10 inductive lessons covering Genesis 1 (Bereshit), the Shema (Deut 6), and Psalms 1, 23, and 121 — tap any Hebrew word for meaning and plain-English pronunciation.",
+              )
+            : activeCourse === "oe-lp"
+            ? callout(
+                "Dev · Old English Scripture (12 Lessons)",
+                "12 inductive lessons covering Fæder ūre, West Saxon John 1 & 3:16, Ælfric’s Genesis 1, Psalm 23, and the Beatitudes.",
               )
             : activeCourse === "lp-grc"
             ? callout(

@@ -85,6 +85,34 @@
       "ch": "14",
       "title": "John 14",
       "sub": "The Way, the Truth, and the Life (vv. 1–7)"
+    },
+    {
+      "key": "John/6",
+      "book": "John",
+      "ch": "6",
+      "title": "John 6",
+      "sub": "The Bread of Life (vv. 35, 48, 51)"
+    },
+    {
+      "key": "John/11",
+      "book": "John",
+      "ch": "11",
+      "title": "John 11",
+      "sub": "The Resurrection and the Life (vv. 25–26)"
+    },
+    {
+      "key": "John/15",
+      "book": "John",
+      "ch": "15",
+      "title": "John 15",
+      "sub": "The True Vine & Greatest Love (vv. 1, 5, 12–13)"
+    },
+    {
+      "key": "John/20",
+      "book": "John",
+      "ch": "20",
+      "title": "John 20",
+      "sub": "Resurrection & Thomas’s Confession (vv. 28–29)"
     }
   ]
 }

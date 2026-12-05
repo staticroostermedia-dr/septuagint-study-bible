@@ -1,0 +1,21 @@
+{
+  "lang": "chu",
+  "name": "Old Church Slavonic",
+  "dir": "ltr",
+  "chapters": [
+    {
+      "key": "Matt/6",
+      "book": "Matt",
+      "ch": "6",
+      "title": "Matthew 6",
+      "sub": "The Old Church Slavonic Lord’s Prayer (Codex Zographensis, vv. 9–13)"
+    },
+    {
+      "key": "John/1",
+      "book": "John",
+      "ch": "1",
+      "title": "John 1",
+      "sub": "The Prologue (Codex Marianus, vv. 1–5)"
+    }
+  ]
+}

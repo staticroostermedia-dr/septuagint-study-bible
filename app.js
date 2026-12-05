@@ -520,7 +520,7 @@
       id: 'ang',
       name: 'Old English',
       short: 'OE',
-      sub: 'West Saxon Scripture (12 chapters: Matt 5–6, Mark 1, Luke 1–2, John 1/3/10/14, Gen 1, Ps 23)',
+      sub: 'West Saxon Scripture (16 chapters: Gospels, Gen 1, Ps 23)',
       dir: 'ltr',
       base: 'data/ang',
       normQuery: function (h) {
@@ -537,7 +537,7 @@
       id: 'heb',
       name: 'Hebrew',
       short: 'Heb',
-      sub: 'Biblical Hebrew · RTL (Gen 1, Psalm 23, Deut 6 Shema)',
+      sub: 'Biblical Hebrew · RTL (8 chapters: Gen 1–2, Exod 20, Deut 6, Ps 1/23/121, Jonah 1)',
       dir: 'rtl',
       base: 'data/hebrew',
       normQuery: function (h) { return h.replace(/[\u0591-\u05c7]/g, '').trim(); },
@@ -556,6 +556,31 @@
       normQuery: function (h) { return h.split('/')[0].trim(); },
       extLinks: function (q, enc) {
         return '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Gothic">Wiktionary</a>';
+      }
+    },
+    syr: {
+      id: 'syr',
+      name: 'Syriac',
+      short: 'Syr',
+      sub: 'Peshitta Aramaic · RTL (Matt 6 Lord’s Prayer, John 1 Prologue)',
+      dir: 'rtl',
+      base: 'data/syr',
+      normQuery: function (h) { return h.trim(); },
+      extLinks: function (q, enc) {
+        return '<a target="_blank" rel="noopener" href="https://sedra.bethmardutho.org/lexeme/search?q=' + enc(q) + '">SEDRA</a>' +
+          '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Syriac">Wiktionary</a>';
+      }
+    },
+    chu: {
+      id: 'chu',
+      name: 'Old Church Slavonic',
+      short: 'OCS',
+      sub: 'Codex Marianus / Zographensis (Matt 6 Lord’s Prayer, John 1 Prologue)',
+      dir: 'ltr',
+      base: 'data/chu',
+      normQuery: function (h) { return h.trim(); },
+      extLinks: function (q, enc) {
+        return '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Old_Church_Slavonic">Wiktionary</a>';
       }
     }
   };
