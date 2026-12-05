@@ -127,11 +127,8 @@
   }
 
   const COURSES = {
-    greek: { label: "John Gk · 50", file: "data/unit1.json" },
-    latin: { label: "John Lat · 20", file: "data/latin_unit1.json" },
-    didache: { label: "Didache · 16", file: "data/didache_unit1.json" },
-    "lp-grc": { label: "Lord’s Prayer Gk · 5", file: "data/lords_prayer_greek.json" },
-    "lp-lat": { label: "Lord’s Prayer Lat · 5", file: "data/lords_prayer_latin.json" },
+    greek: { label: "Greek · 50 Lessons", file: "data/unit1.json" },
+    latin: { label: "Latin · 20 Lessons (Beta)", file: "data/latin_unit1.json" },
   };
   let activeCourse = (() => {
     try {
@@ -942,37 +939,19 @@
             [
               { value: "greek", label: COURSES.greek.label },
               { value: "latin", label: COURSES.latin.label },
-              { value: "didache", label: COURSES.didache.label },
-              { value: "lp-grc", label: COURSES["lp-grc"].label },
-              { value: "lp-lat", label: COURSES["lp-lat"].label },
             ],
             activeCourse,
             (nextCourse) => loadCourse(nextCourse),
           ),
-          activeCourse === "lp-grc"
+          isLatin
             ? callout(
-                "Learn by Heart · The Lord’s Prayer in Greek (Lessons I–V)",
-                "5 short lessons walking petition-by-petition through Matthew 6:9–13 in original Koine Greek — tap any word or dotted grammar term as you learn to read and pray it.",
+                "Beta · Reading John in Latin (Lessons I–XX)",
+                "Lessons I–XX walk through the entire first chapter of the Gospel of John (John 1:1–51) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922).",
               )
-            : activeCourse === "lp-lat"
-              ? callout(
-                  "Learn by Heart · Pater Noster in Latin (Lessons I–V)",
-                  "5 short lessons on the Ecclesiastical Latin Lord’s Prayer grounded in H. P. V. Nunn (1922) — learn vocatives, subjunctive wishes, imperatives, and cases in 52 words.",
-                )
-              : activeCourse === "didache"
-                ? callout(
-                    "Complete · Reading the Didache (Lessons I–XVI)",
-                    "Lessons I–XVI cover the entire Didache (Chapters 1–16) — the earliest Christian church manual: the Two Ways, Baptism, Fasting, the Lord’s Prayer, Eucharist, Church Order, and the Apocalyptic Finale.",
-                  )
-                : isLatin
-                  ? callout(
-                      "Beta · Reading John in Latin (Lessons I–XX)",
-                      "Lessons I–XX walk through the entire first chapter of the Gospel of John (John 1:1–51) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922).",
-                    )
-                  : callout(
-                      "Free · All 50 Lessons Open (Harper & Weidner, 1889)",
-                      "Every lesson of the Gospel of John Greek Workbook is completely free with zero paywalls or ads — tap any Greek word or dotted grammar term as you study.",
-                    ),
+            : callout(
+                "Free · All 50 Lessons Open (Harper & Weidner, 1889)",
+                "Every lesson of the Gospel of John Greek Workbook is completely free with zero paywalls or ads — tap any Greek word or dotted grammar term as you study.",
+              ),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
         ],
@@ -1580,23 +1559,14 @@
       }
 
       const isLatin = data.lang === "latin";
-      const isDidache = activeCourse === "didache";
-      const isLpGrc = activeCourse === "lp-grc";
-      const isLpLat = activeCourse === "lp-lat";
       const pageTitle =
         view === "lesson"
-          ? `${isLpGrc ? "Lord’s Prayer (Gk)" : isLpLat ? "Pater Noster" : isDidache ? "Didache" : isLatin ? "John (Latin)" : "John"} · Lesson ${progress.lessonId}`
+          ? `${isLatin ? "John (Latin)" : "John"} · Lesson ${progress.lessonId}`
           : view === "eimi"
             ? "John · εἰμί"
-            : isLpGrc
-              ? "The Lord’s Prayer (Greek)"
-              : isLpLat
-                ? "Pater Noster (Latin)"
-                : isDidache
-                  ? "Reading the Didache"
-                  : isLatin
-                    ? "Reading John · Latin"
-                    : "Reading John";
+            : isLatin
+              ? "Reading John · Latin"
+              : "Reading John";
 
       $root.replaceChildren(
         el(
