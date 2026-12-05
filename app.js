@@ -671,8 +671,7 @@
   var SINGLE = {
     Tob: 'Tobit: Jerome translated the Vulgate Tobias from an Aramaic text, so it differs too much from this Greek to set side by side. The Latin is shown alone.',
     Jdt: 'Judith: Jerome translated the Vulgate Judith from an Aramaic text, so it differs too much from this Greek to set side by side. The Latin is shown alone.',
-    Sir: 'Sirach: the Vulgate keeps an older Latin version with a longer text and a different order, so it is not set beside the Greek. The Latin is shown alone.',
-    Jer: 'Jeremiah: the Greek Jeremiah is shorter than the Latin (made from the Hebrew) and orders chapters 25–51 differently, so the two are not set side by side. The Latin is shown alone.'
+    Sir: 'Sirach: the Vulgate keeps an older Latin version with a longer text and a different order, so it is not set beside the Greek. The Latin is shown alone.'
   };
   var NOPOP = { Tob: 1, Jdt: 1 };   /* no Latin word in the Greek card where the Latin was made from a different original */
   var MISSING = {};   /* honest notes where we have no Latin (no chapter links to empty pages); 3 Esdras, 4 Esdras and PrMan now have their Latin */
@@ -738,6 +737,7 @@
       h += '</h1>';
       var latFootNotes = [];
       if (b.id === 'Ps') latFootNotes.push('The Vulgate numbers the psalms as the Greek does (Hebrew/English numbering is often one higher).');
+      if (b.id === 'Jer') latFootNotes.push('Jeremiah: the Greek Septuagint is shorter than the Vulgate and orders chapters 25–51 differently; the matching Vulgate chapter is shown.');
       if (APOC[b.id]) latFootNotes.push(APOCNOTE);
       else if (APOCPART[b.id] && (b.id !== 'Ps' || ch === '151')) latFootNotes.push(APOCPART[b.id]);
       if (b.latinOnly) latFootNotes.push('Latin only: there is no Greek text for this book.');
@@ -766,8 +766,11 @@
         var pos = {}; lat.forEach(function (x, i) { pos[x[0] + '|' + x[1] + '|' + x[2][0]] = i; });
         var used = {}, next = 0;
         var sameNum = L.length === 1 && String(L[0][1]) === String(ch);
-        function byNum(v) {   /* no content pair: use the same verse number only when a neighbouring verse is content-paired to its own number */
-          var n = +v; if (!sameNum || !(n > 0)) return null;
+        var noVp = L.length === 1 && !Object.keys(vp).length;
+        function byNum(v) {   /* no content pair: use the same verse number when vp is absent for this chapter or a neighbouring verse is content-paired to its own number */
+          var n = +v; if (!(n > 0)) return null;
+          if (noVp && pos[L[0][0] + '|' + L[0][1] + '|' + n] != null) return [L[0][0], L[0][1], n, {}, 1];
+          if (!sameNum) return null;
           return [n - 1, n + 1].some(function (k) { return vp[k] && vp[k][2] === k; }) ? [L[0][0], L[0][1], n, {}, 1] : null;
         }
         gk.forEach(function (v) {
