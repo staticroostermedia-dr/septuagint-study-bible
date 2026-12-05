@@ -608,6 +608,9 @@
     }
   }
   function modeBar() {
+    var b = cur.book && BYID[cur.book];
+    var refLbl = b ? bookName(b) + ' ' + chName(b, cur.ch) : '';
+    var refHtml = refLbl ? '<button type="button" class="mref" id="modeRef" aria-label="Choose chapter">' + esc(refLbl) + '</button>' : '';
     if (ACTIVE_LANGS.length >= 3) {
       var pr = modeToPair(MODE), pri = pr[0], cmp = pr[1];
       var priOpts = ACTIVE_LANGS.map(function (l) {
@@ -618,13 +621,13 @@
         ACTIVE_LANGS.filter(function (l) { return l !== pri; }).map(function (l) {
           return '<option value="' + l + '"' + (cmp === l ? ' selected' : '') + '>' + esc(LANG_META[l].name) + '</option>';
         }).join('');
-      return '<div class="modestrip"><div class="modebar-sel">' +
+      return '<div class="modestrip">' + refHtml + '<div class="modebar-sel">' +
         '<select id="modePri" aria-label="Primary language">' + priOpts + '</select>' +
         '<span class="msel-plus">+</span>' +
         '<select id="modeCmp" aria-label="Compare with">' + cmpOpts + '</select>' +
         '<a class="msel-cfg" href="#/settings" title="Turn languages on or off">⚙</a></div></div>';
     }
-    return '<div class="modestrip"><div class="modebar" role="group" aria-label="Reading mode">' + MODES.map(function (x) {
+    return '<div class="modestrip">' + refHtml + '<div class="modebar" role="group" aria-label="Reading mode">' + MODES.map(function (x) {
       return '<button type="button" data-mode="' + x[0] + '" aria-pressed="' + (MODE === x[0]) + '" aria-label="' + esc(x[1]) + '" title="' + esc(x[3]) + '"><span class="ml">' + esc(x[1]) + '</span><span class="ms">' + esc(x[2]) + '</span></button>';
     }).join('') + '</div></div>';
   }
@@ -652,7 +655,10 @@
     if (tv) window.scrollBy(0, tv.el.getBoundingClientRect().top - topEdge() - tv.off);
   }
 
-  document.addEventListener('click', function (e) { var bt = e.target.closest && e.target.closest('.modebar button'); if (bt) setMode(bt.dataset.mode); });
+  document.addEventListener('click', function (e) {
+    var bt = e.target.closest && e.target.closest('.modebar button'); if (bt) return setMode(bt.dataset.mode);
+    if (e.target.closest && e.target.closest('#modeRef')) { var lb = $('#locBtn'); if (lb) lb.click(); }
+  });
   document.addEventListener('change', function (e) {
     if (!e.target || (e.target.id !== 'modePri' && e.target.id !== 'modeCmp')) return;
     var pSel = document.getElementById('modePri'), cSel = document.getElementById('modeCmp');
