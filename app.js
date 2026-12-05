@@ -520,7 +520,7 @@
       id: 'ang',
       name: 'Old English',
       short: 'OE',
-      sub: 'West Saxon Gospels & Key Chapters (Matt 6, John 1, Luke 2, Gen 1, Ps 23)',
+      sub: 'West Saxon Scripture (12 chapters: Matt 5–6, Mark 1, Luke 1–2, John 1/3/10/14, Gen 1, Ps 23)',
       dir: 'ltr',
       base: 'data/ang',
       normQuery: function (h) {
@@ -531,6 +531,31 @@
       extLinks: function (q, enc) {
         return '<a target="_blank" rel="noopener" href="https://bosworthtoller.com/search?q=' + enc(q) + '">Bosworth-Toller</a>' +
           '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Old_English">Wiktionary</a>';
+      }
+    },
+    heb: {
+      id: 'heb',
+      name: 'Hebrew',
+      short: 'Heb',
+      sub: 'Biblical Hebrew · RTL (Gen 1, Psalm 23, Deut 6 Shema)',
+      dir: 'rtl',
+      base: 'data/hebrew',
+      normQuery: function (h) { return h.replace(/[\u0591-\u05c7]/g, '').trim(); },
+      extLinks: function (q, enc) {
+        return '<a target="_blank" rel="noopener" href="https://www.stepbible.org/?q=version=WLC|strong=' + enc(q) + '">STEP Bible</a>' +
+          '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Hebrew">Wiktionary</a>';
+      }
+    },
+    got: {
+      id: 'got',
+      name: 'Gothic',
+      short: 'Got',
+      sub: 'Wulfila’s 4th-c. Bible (Matt 6 Lord’s Prayer, Luke 2 Nativity)',
+      dir: 'ltr',
+      base: 'data/got',
+      normQuery: function (h) { return h.split('/')[0].trim(); },
+      extLinks: function (q, enc) {
+        return '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Gothic">Wiktionary</a>';
       }
     }
   };
@@ -1015,6 +1040,22 @@
     return '<span class="pk-text' + (isRtl ? ' rtl' : '') + '" lang="' + pid + '" dir="' + meta.dir + '"><span class="vn">' + esc(v[0]) + '</span>' + w + '</span>' +
       (withEn && v[2] ? '<span class="en">' + esc(v[2]) + '</span>' : '');
   }
+  var PACK_GRAM_MAP = {
+    'nom.': 'nominative', 'gen.': 'genitive', 'dat.': 'dative', 'acc.': 'accusative', 'voc.': 'vocative',
+    'sg.': 'singular', 'pl.': 'plural', 'pres.': 'present', 'past': 'imperfect', 'perf.': 'perfect',
+    'impf.': 'imperfect', 'subj.': 'subjunctive', 'opt.': 'optative', 'impv.': 'imperative',
+    'part.': 'participle', 'inf.': 'infinitive', 'noun': 'noun', 'verb': 'verb', 'adj.': 'adjective',
+    'prep.': 'preposition', 'conj.': 'conjunction', 'adv.': 'adverb', 'pron.': 'pronoun'
+  };
+  function packMorphChips(pos, mStr) {
+    var raw = [pos, mStr].filter(Boolean).join(' · ');
+    if (!raw) return '';
+    return raw.split(/(\s+|·)/).map(function (tok) {
+      if (!tok || /^\s+$/.test(tok) || tok === '·') return tok;
+      var k = PACK_GRAM_MAP[tok.toLowerCase()];
+      return k && GRAM[k] ? chip(k, tok) : '<span>' + esc(tok) + '</span>';
+    }).join('');
+  }
   function onPackWord(e) {
     var w = e.target.closest('.pw'); if (!w) return;
     document.querySelectorAll('.w.sel,.lw.sel,.pw.sel,.w.same,.lw.same,.pw.same').forEach(function (x) { x.classList.remove('sel', 'same'); });
@@ -1028,16 +1069,26 @@
       var hPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(head.split('/')[0].trim(), pid) : '';
       var fPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, pid) : '';
       var enc = encodeURIComponent, q = meta.normQuery ? meta.normQuery(head) : head;
+      var chipsHtml = packMorphChips(pos, mStr);
       var h = '<div class="sum"><div class="srow"><span class="slem" lang="' + pid + '" dir="' + meta.dir + '">' + esc(head) + '</span>' +
         (hPron ? '<span class="tr">(' + esc(hPron) + ')</span>' : '') + '</div>' +
         (gloss ? '<div class="sdef">' + esc(gloss) + '</div>' : '') +
         '<div class="sparse"><span lang="' + pid + '" dir="' + meta.dir + '" class="sform">' + esc(form) + '</span>' +
         (fPron && fPron.toLowerCase() !== hPron.toLowerCase() ? ' <span class="tr">(' + esc(fPron) + ')</span>' : '') +
-        (pos || mStr ? ' ' + esc([pos, mStr].filter(Boolean).join(' · ')) : '') + '</div>' +
+        (chipsHtml ? ' ' + chipsHtml : '') + '</div>' +
+        '<div class="ghelp" id="pghelp" hidden></div>' +
         (etym ? '<div class="sdef sub" style="margin-top:.35rem">' + esc(etym) + '</div>' : '') +
         (meta.extLinks ? '<div class="links" style="margin-top:.55rem">' + meta.extLinks(q, enc) + '</div>' : '') + '</div>';
       $('#panelBody').innerHTML = h;
-      $('#panelBody').onclick = null;
+      $('#panelBody').onclick = function (ev) {
+        var ch = ev.target.closest('.chip');
+        if (!ch) return;
+        var box = $('#pghelp'), k = ch.dataset.g;
+        if (!box) return;
+        if (box.dataset.g === k && !box.hidden) { box.hidden = true; ch.classList.remove('on'); return; }
+        $('#panelBody').querySelectorAll('.chip.on').forEach(function (x) { x.classList.remove('on'); });
+        ch.classList.add('on'); box.dataset.g = k; box.textContent = GRAM[k] || ''; box.hidden = !box.textContent;
+      };
       $('#panel').hidden = false; $('#panel').scrollTop = 0; document.body.classList.add('pop');
       setExp(false);
     });

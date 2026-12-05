@@ -43,6 +43,48 @@
       "ch": "22",
       "title": "Psalm 23 (22)",
       "sub": "The Lord is my Shepherd (Paris Psalter, vv. 1–6)"
+    },
+    {
+      "key": "Matt/5",
+      "book": "Matt",
+      "ch": "5",
+      "title": "Matthew 5",
+      "sub": "The Beatitudes (vv. 3–10)"
+    },
+    {
+      "key": "Mark/1",
+      "book": "Mark",
+      "ch": "1",
+      "title": "Mark 1",
+      "sub": "Beginning of the Gospel (vv. 1–8)"
+    },
+    {
+      "key": "Luke/1",
+      "book": "Luke",
+      "ch": "1",
+      "title": "Luke 1",
+      "sub": "The Magnificat (Mary’s Song, vv. 46–53)"
+    },
+    {
+      "key": "John/3",
+      "book": "John",
+      "ch": "3",
+      "title": "John 3",
+      "sub": "God So Loved the World (vv. 16–19)"
+    },
+    {
+      "key": "John/10",
+      "book": "John",
+      "ch": "10",
+      "title": "John 10",
+      "sub": "The Good Shepherd (vv. 11–16)"
+    },
+    {
+      "key": "John/14",
+      "book": "John",
+      "ch": "14",
+      "title": "John 14",
+      "sub": "The Way, the Truth, and the Life (vv. 1–7)"
     }
   ]
 }

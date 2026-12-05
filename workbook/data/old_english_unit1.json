@@ -3,8 +3,8 @@
   "lang": "ang",
   "langLabel": "Old English",
   "storageKey": "gallicantus-wb-oe-v1",
-  "title": "Reading Old English (Anglo-Saxon)",
-  "summary": "5-lesson inductive Old English gateway workbook: Fæder ūre (Lord’s Prayer) & West Saxon John 1:1–3 (grounded in Henry Sweet, 1882).",
+  "title": "Reading Old English (12 Lessons)",
+  "summary": "Read 1,000-year-old West Saxon Scripture: the Lord’s Prayer, John 1, Ælfric’s Genesis 1, Psalm 23, John 3:16, and the Beatitudes.",
   "lessonSteps": 1,
   "eimiSteps": 0,
   "lessonQuiz": [],
@@ -14,7 +14,14 @@
     "2",
     "3",
     "4",
-    "5"
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
   ],
   "unitMap": [
     {
@@ -1261,6 +1268,1839 @@
               ]
             ]
           ]
+        }
+      ]
+    },
+    "6": {
+      "id": "6",
+      "title": "Þæt lēoht scīnþ “The light shines”",
+      "verses": "West Saxon John 1:4–5",
+      "passages": [
+        {
+          "ref": "West Saxon John 1:4–5",
+          "tokens": [
+            {
+              "word": "Þæt",
+              "gloss": "that / the (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "līf",
+              "gloss": "life (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "wæs",
+              "gloss": "was (past 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "manna",
+              "gloss": "of men (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "lēoht",
+              "gloss": "light (nom. sg.)",
+              "after": ". "
+            },
+            {
+              "word": "And",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "þæt",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "lēoht",
+              "gloss": "light",
+              "after": " "
+            },
+            {
+              "word": "scīnþ",
+              "gloss": "shines (pres. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "þȳstrum",
+              "gloss": "darkness (dat. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "þȳstro",
+              "gloss": "darkness (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "þæt",
+              "gloss": "it (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ne",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "ġenāmon",
+              "gloss": "grasped / comprehended (past 3pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "līf",
+          "life (neut.)",
+          "nom. sg."
+        ],
+        [
+          "lēoht",
+          "light (neut.)",
+          "nom. sg."
+        ],
+        [
+          "manna",
+          "of men (from mann)",
+          "gen. pl."
+        ],
+        [
+          "scīnþ",
+          "shines (from scīnan)",
+          "pres. 3sg."
+        ],
+        [
+          "þȳstrum",
+          "darkness (always pl. in OE)",
+          "dat. pl."
+        ],
+        [
+          "ġenāmon",
+          "grasped, seized (from ġeniman)",
+          "past 3pl."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Third-person singular -þ",
+          "body": "Old English present-tense singular verbs end in -þ (the ancestor of archaic English '-eth'): scīnþ = 'shines', cymþ = 'comes'."
+        },
+        {
+          "title": "Genitive plural -a",
+          "body": "The ending -a marks the genitive plural ('of …'): manna lēoht = 'the light of men'."
+        },
+        {
+          "title": "Dative plural -um",
+          "body": "Just like heofonum ('in heaven'), on þȳstrum uses the dative plural -um after the preposition on."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson VI",
+      "practice": [
+        {
+          "id": "oe6_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Þæt word wæs manna līf.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Word was the life of men.",
+            "The life of men was in darkness.",
+            "Men did not grasp the Word.",
+            "The light shines in heaven."
+          ],
+          "answer": "The Word was the life of men.",
+          "yes": "Yes. Þæt word wæs manna līf. = The Word was the life of men.",
+          "no": "Check the Old English: Þæt word wæs manna līf. = The Word was the life of men."
+        },
+        {
+          "id": "oe6_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Godes lēoht scīnþ on heofonum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "God’s light shines in heaven.",
+            "Heaven shines in the darkness of God.",
+            "God’s light was not in heaven.",
+            "The darkness grasped God’s light."
+          ],
+          "answer": "God’s light shines in heaven.",
+          "yes": "Yes. Godes lēoht scīnþ on heofonum. = God’s light shines in heaven.",
+          "no": "Check the Old English: Godes lēoht scīnþ on heofonum. = God’s light shines in heaven."
+        },
+        {
+          "id": "oe6_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Þȳstro ne ġenāmon þæt word.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The darkness did not grasp the Word.",
+            "The Word did not grasp the darkness.",
+            "The Word shines in the darkness.",
+            "Life was made in the darkness."
+          ],
+          "answer": "The darkness did not grasp the Word.",
+          "yes": "Yes. Þȳstro ne ġenāmon þæt word. = The darkness did not grasp the Word.",
+          "no": "Check the Old English: Þȳstro ne ġenāmon þæt word. = The darkness did not grasp the Word."
+        },
+        {
+          "id": "oe6_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "On fruman wæs līf mid Gode.",
+          "prompt": "Translate into English:",
+          "options": [
+            "In the beginning life was with God.",
+            "In the beginning darkness was with God.",
+            "Life was without God in the beginning.",
+            "God’s name shines in life."
+          ],
+          "answer": "In the beginning life was with God.",
+          "yes": "Yes. On fruman wæs līf mid Gode. = In the beginning life was with God.",
+          "no": "Check the Old English: On fruman wæs līf mid Gode. = In the beginning life was with God."
+        },
+        {
+          "id": "oe6_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“The light shines in darkness.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "þæt",
+            "lēoht",
+            "scīnþ",
+            "on",
+            "þȳstrum"
+          ],
+          "target": [
+            "þæt",
+            "lēoht",
+            "scīnþ",
+            "on",
+            "þȳstrum"
+          ],
+          "yes": "Yes. þæt lēoht scīnþ on þȳstrum.",
+          "no": "Order: þæt lēoht scīnþ on þȳstrum."
+        },
+        {
+          "id": "oe6_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“Life was the light of men.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "līf",
+            "wæs",
+            "manna",
+            "lēoht"
+          ],
+          "target": [
+            "līf",
+            "wæs",
+            "manna",
+            "lēoht"
+          ],
+          "yes": "Yes. līf wæs manna lēoht.",
+          "no": "Order: līf wæs manna lēoht."
+        }
+      ]
+    },
+    "7": {
+      "id": "7",
+      "title": "On middanġearde “In Middle-earth (the world)”",
+      "verses": "West Saxon John 1:9–12",
+      "passages": [
+        {
+          "ref": "West Saxon John 1:10–12",
+          "tokens": [
+            {
+              "word": "Hē",
+              "gloss": "he (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "wæs",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "middanġearde",
+              "gloss": "the world / Middle-earth (dat. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "middanġeard",
+              "gloss": "the world (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "hine",
+              "gloss": "him (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ne",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "ġecnēow",
+              "gloss": "knew / recognized (past 3sg.)",
+              "after": ". "
+            },
+            {
+              "word": "Hē",
+              "gloss": "he",
+              "after": " "
+            },
+            {
+              "word": "sealde",
+              "gloss": "gave (past 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "him",
+              "gloss": "to them (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "anweald",
+              "gloss": "power / authority (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "þæt",
+              "gloss": "that",
+              "after": " "
+            },
+            {
+              "word": "hiġ",
+              "gloss": "they",
+              "after": " "
+            },
+            {
+              "word": "wǣron",
+              "gloss": "might be (past subj. 3pl.)",
+              "after": " "
+            },
+            {
+              "word": "Godes",
+              "gloss": "of God (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "bearn",
+              "gloss": "children (nom. pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "middanġeard",
+          "world, Middle-earth (lit. middle-enclosure)",
+          "nom. sg."
+        ],
+        [
+          "hine",
+          "him (accusative of hē)",
+          "acc. sg."
+        ],
+        [
+          "ġecnēow",
+          "knew, recognized (from oncnāwan)",
+          "past 3sg."
+        ],
+        [
+          "sealde",
+          "gave (from sellan)",
+          "past 3sg."
+        ],
+        [
+          "anweald",
+          "power, authority",
+          "acc. sg."
+        ],
+        [
+          "bearn",
+          "child / children (Scottish 'bairn')",
+          "nom. pl."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Middanġeard = 'Middle-earth'",
+          "body": "The standard Old English word for 'the world' (κόσμος / mundus) is middanġeard — literally 'middle-enclosure' — which J.R.R. Tolkien later modernized as 'Middle-earth'."
+        },
+        {
+          "title": "Pronoun cases: hē / hine / him",
+          "body": "Nominative hē ('he'), accusative hine ('him' as direct object), dative him ('to him' or 'to them'). Notice middanġeard hine ne ġecnēow: the world (subject) did not know him (object)."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson VII",
+      "practice": [
+        {
+          "id": "oe7_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "God sealde mannum lēoht on middanġearde.",
+          "prompt": "Translate into English:",
+          "options": [
+            "God gave men light in the world.",
+            "The world gave light to God.",
+            "Men did not give light to the world.",
+            "God was not in the world."
+          ],
+          "answer": "God gave men light in the world.",
+          "yes": "Yes. God sealde mannum lēoht on middanġearde. = God gave men light in the world.",
+          "no": "Check the Old English: God sealde mannum lēoht on middanġearde. = God gave men light in the world."
+        },
+        {
+          "id": "oe7_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Middanġeard þæt lēoht ne ġecnēow.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The world did not recognize the light.",
+            "The light did not recognize the world.",
+            "The world gave power to the light.",
+            "The children of God did not know him."
+          ],
+          "answer": "The world did not recognize the light.",
+          "yes": "Yes. Middanġeard þæt lēoht ne ġecnēow. = The world did not recognize the light.",
+          "no": "Check the Old English: Middanġeard þæt lēoht ne ġecnēow. = The world did not recognize the light."
+        },
+        {
+          "id": "oe7_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Godes bearn ġelȳfaþ on his naman.",
+          "prompt": "Translate into English:",
+          "options": [
+            "God’s children believe on his name.",
+            "God’s name was not in the world.",
+            "The world believes on his children.",
+            "His children did not know his name."
+          ],
+          "answer": "God’s children believe on his name.",
+          "yes": "Yes. Godes bearn ġelȳfaþ on his naman. = God’s children believe on his name.",
+          "no": "Check the Old English: Godes bearn ġelȳfaþ on his naman. = God’s children believe on his name."
+        },
+        {
+          "id": "oe7_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Hē cōm on middanġeard, and hiġ hine ne underfēngon.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He came into the world, and they did not receive him.",
+            "They came into the world and received him.",
+            "He did not come into the world.",
+            "He gave them power before he came."
+          ],
+          "answer": "He came into the world, and they did not receive him.",
+          "yes": "Yes. Hē cōm on middanġeard, and hiġ hine ne underfēngon. = He came into the world, and they did not receive him.",
+          "no": "Check the Old English: Hē cōm on middanġeard, and hiġ hine ne underfēngon. = He came into the world, and they did not receive him."
+        },
+        {
+          "id": "oe7_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“He was in the world.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "hē",
+            "wæs",
+            "on",
+            "middanġearde"
+          ],
+          "target": [
+            "hē",
+            "wæs",
+            "on",
+            "middanġearde"
+          ],
+          "yes": "Yes. hē wæs on middanġearde.",
+          "no": "Order: hē wæs on middanġearde."
+        },
+        {
+          "id": "oe7_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“He gave them power.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "hē",
+            "sealde",
+            "him",
+            "anweald"
+          ],
+          "target": [
+            "hē",
+            "sealde",
+            "him",
+            "anweald"
+          ],
+          "yes": "Yes. hē sealde him anweald.",
+          "no": "Order: hē sealde him anweald."
+        }
+      ]
+    },
+    "8": {
+      "id": "8",
+      "title": "Flǣsc ġeworden “Became flesh”",
+      "verses": "West Saxon John 1:14",
+      "passages": [
+        {
+          "ref": "West Saxon John 1:14",
+          "tokens": [
+            {
+              "word": "And",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "þæt",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "word",
+              "gloss": "Word",
+              "after": " "
+            },
+            {
+              "word": "wæs",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "flǣsc",
+              "gloss": "flesh (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ġeworden",
+              "gloss": "become / made (past part.)",
+              "after": ", "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "eardode",
+              "gloss": "dwelt (past 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "among / in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "ūs",
+              "gloss": "us (dat. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "wē",
+              "gloss": "we",
+              "after": " "
+            },
+            {
+              "word": "ġesāwon",
+              "gloss": "saw / beheld (past 1pl.)",
+              "after": " "
+            },
+            {
+              "word": "hys",
+              "gloss": "his (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "wuldor",
+              "gloss": "glory (acc. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "full",
+              "gloss": "full (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ġyfe",
+              "gloss": "of grace (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "sōþfæstnesse",
+              "gloss": "of truth (gen. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "flǣsc",
+          "flesh",
+          "nom. sg."
+        ],
+        [
+          "ġeworden",
+          "become (past participle of ġeweorþan)",
+          "past part."
+        ],
+        [
+          "eardode",
+          "dwelt, lived (from eardian)",
+          "past 3sg."
+        ],
+        [
+          "ġesāwon",
+          "we saw, beheld (from ġesēon)",
+          "past 1pl."
+        ],
+        [
+          "wuldor",
+          "glory, splendor",
+          "acc. sg."
+        ],
+        [
+          "ġyfe",
+          "grace, gift (from ġifu)",
+          "gen. sg."
+        ],
+        [
+          "sōþfæstnesse",
+          "truth, faithfulness",
+          "gen. sg."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "The past-participle prefix ġe-",
+          "body": "Just like modern German ge-, Old English marks past participles with ġe- (pronounced 'yeh-'): ġeworden ('become'), ġehālgod ('hallowed'), ġeworht ('made')."
+        },
+        {
+          "title": "Full + Genitive",
+          "body": "Adjectives of fullness take the genitive case in Old English: full ġyfe and sōþfæstnesse = 'full of grace and of truth'."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson VIII",
+      "practice": [
+        {
+          "id": "oe8_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Wē ġesāwon Godes wuldor on middanġearde.",
+          "prompt": "Translate into English:",
+          "options": [
+            "We saw God’s glory in the world.",
+            "God saw our glory in the world.",
+            "We dwelt in darkness without glory.",
+            "The world saw our grace and truth."
+          ],
+          "answer": "We saw God’s glory in the world.",
+          "yes": "Yes. Wē ġesāwon Godes wuldor on middanġearde. = We saw God’s glory in the world.",
+          "no": "Check the Old English: Wē ġesāwon Godes wuldor on middanġearde. = We saw God’s glory in the world."
+        },
+        {
+          "id": "oe8_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Þæt lēoht eardode on ūs, full sōþfæstnesse.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The light dwelt among us, full of truth.",
+            "We dwelt in the light without truth.",
+            "Truth became darkness among us.",
+            "The light did not dwell in the world."
+          ],
+          "answer": "The light dwelt among us, full of truth.",
+          "yes": "Yes. Þæt lēoht eardode on ūs, full sōþfæstnesse. = The light dwelt among us, full of truth.",
+          "no": "Check the Old English: Þæt lēoht eardode on ūs, full sōþfæstnesse. = The light dwelt among us, full of truth."
+        },
+        {
+          "id": "oe8_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Godes word wæs mid ūs on eorþan.",
+          "prompt": "Translate into English:",
+          "options": [
+            "God’s Word was with us on earth.",
+            "Our word was with God in heaven.",
+            "God’s Word did not come to earth.",
+            "We saw the earth in the beginning."
+          ],
+          "answer": "God’s Word was with us on earth.",
+          "yes": "Yes. Godes word wæs mid ūs on eorþan. = God’s Word was with us on earth.",
+          "no": "Check the Old English: Godes word wæs mid ūs on eorþan. = God’s Word was with us on earth."
+        },
+        {
+          "id": "oe8_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Hē sealde ūs ġyfe and sōþfæstnesse.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He gave us grace and truth.",
+            "We gave him grace and glory.",
+            "He saw our flesh and departed.",
+            "Grace and truth were not with us."
+          ],
+          "answer": "He gave us grace and truth.",
+          "yes": "Yes. Hē sealde ūs ġyfe and sōþfæstnesse. = He gave us grace and truth.",
+          "no": "Check the Old English: Hē sealde ūs ġyfe and sōþfæstnesse. = He gave us grace and truth."
+        },
+        {
+          "id": "oe8_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“The Word became flesh.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "þæt",
+            "word",
+            "wæs",
+            "flǣsc",
+            "ġeworden"
+          ],
+          "target": [
+            "þæt",
+            "word",
+            "wæs",
+            "flǣsc",
+            "ġeworden"
+          ],
+          "yes": "Yes. þæt word wæs flǣsc ġeworden.",
+          "no": "Order: þæt word wæs flǣsc ġeworden."
+        },
+        {
+          "id": "oe8_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“We saw his glory.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "wē",
+            "ġesāwon",
+            "hys",
+            "wuldor"
+          ],
+          "target": [
+            "wē",
+            "ġesāwon",
+            "hys",
+            "wuldor"
+          ],
+          "yes": "Yes. wē ġesāwon hys wuldor.",
+          "no": "Order: wē ġesāwon hys wuldor."
+        }
+      ]
+    },
+    "9": {
+      "id": "9",
+      "title": "Ġesceōp God “God created”",
+      "verses": "Ælfric’s Genesis 1:1–4",
+      "passages": [
+        {
+          "ref": "Ælfric’s Genesis 1:1, 3–4",
+          "tokens": [
+            {
+              "word": "On",
+              "gloss": "in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "angynne",
+              "gloss": "the beginning (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ġesceōp",
+              "gloss": "created / shaped (past 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "God",
+              "gloss": "God (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "heofenan",
+              "gloss": "the heavens (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "eorþan",
+              "gloss": "the earth (acc. sg.)",
+              "after": ". "
+            },
+            {
+              "word": "God",
+              "gloss": "God",
+              "after": " "
+            },
+            {
+              "word": "cwæþ",
+              "gloss": "said (past 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "þā",
+              "gloss": "then",
+              "after": ": "
+            },
+            {
+              "word": "Ġewurþe",
+              "gloss": "let there be (pres. subj. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "lēoht",
+              "gloss": "light",
+              "after": ", "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "lēoht",
+              "gloss": "light",
+              "after": " "
+            },
+            {
+              "word": "wearþ",
+              "gloss": "became / was (past 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "ġeworht",
+              "gloss": "made (past part.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "angynne",
+          "beginning (from angynn)",
+          "dat. sg."
+        ],
+        [
+          "ġesceōp",
+          "created, shaped (past of ġescieppan)",
+          "past 3sg."
+        ],
+        [
+          "cwæþ",
+          "said, spoke ('quoth', from cweþan)",
+          "past 3sg."
+        ],
+        [
+          "þā",
+          "then, when",
+          "adv."
+        ],
+        [
+          "wearþ",
+          "became (past of weorþan)",
+          "past 3sg."
+        ],
+        [
+          "ġeseah",
+          "saw (past 3sg. of ġesēon)",
+          "past 3sg."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Strong past verbs (vowel change)",
+          "body": "Just like Modern English 'sing → sang', Old English strong verbs change their stem vowel for past tense: ġescieppan → ġesceōp ('shaped/created'), cweþan → cwæþ ('said'), ġesēon → ġeseah ('saw')."
+        },
+        {
+          "title": "Subjunctive of command: Ġewurþe!",
+          "body": "The exact same subjunctive verb you learned in the Lord’s Prayer (Ġewurþe þīn willa, 'Thy will be done') appears in Genesis 1:3: Ġewurþe lēoht = 'Let there be light!'"
+        }
+      ],
+      "practiceTitle": "Practice — Lesson IX",
+      "practice": [
+        {
+          "id": "oe9_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "God ġesceōp þæt lēoht on angynne.",
+          "prompt": "Translate into English:",
+          "options": [
+            "God created the light in the beginning.",
+            "The light created God in the beginning.",
+            "God saw the darkness in the beginning.",
+            "In the beginning there was no light."
+          ],
+          "answer": "God created the light in the beginning.",
+          "yes": "Yes. God ġesceōp þæt lēoht on angynne. = God created the light in the beginning.",
+          "no": "Check the Old English: God ġesceōp þæt lēoht on angynne. = God created the light in the beginning."
+        },
+        {
+          "id": "oe9_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "God ġeseah þæt þæt lēoht gōd wæs.",
+          "prompt": "Translate into English:",
+          "options": [
+            "God saw that the light was good.",
+            "God said that the darkness was good.",
+            "Men saw that the earth was empty.",
+            "God divided the earth from heaven."
+          ],
+          "answer": "God saw that the light was good.",
+          "yes": "Yes. God ġeseah þæt þæt lēoht gōd wæs. = God saw that the light was good.",
+          "no": "Check the Old English: God ġeseah þæt þæt lēoht gōd wæs. = God saw that the light was good."
+        },
+        {
+          "id": "oe9_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Þā cwæþ God: Ġewurþe līf on eorþan.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Then God said: Let there be life on earth.",
+            "Then God saw life in heaven.",
+            "God did not speak on earth.",
+            "Life spoke to God in the beginning."
+          ],
+          "answer": "Then God said: Let there be life on earth.",
+          "yes": "Yes. Þā cwæþ God: Ġewurþe līf on eorþan. = Then God said: Let there be life on earth.",
+          "no": "Check the Old English: Þā cwæþ God: Ġewurþe līf on eorþan. = Then God said: Let there be life on earth."
+        },
+        {
+          "id": "oe9_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Hē tōdǣlde þæt lēoht fram þām þēostrum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He divided the light from the darkness.",
+            "The darkness divided the light from God.",
+            "He called the light darkness.",
+            "Light and darkness were not divided."
+          ],
+          "answer": "He divided the light from the darkness.",
+          "yes": "Yes. Hē tōdǣlde þæt lēoht fram þām þēostrum. = He divided the light from the darkness.",
+          "no": "Check the Old English: Hē tōdǣlde þæt lēoht fram þām þēostrum. = He divided the light from the darkness."
+        },
+        {
+          "id": "oe9_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“In the beginning God created heaven and earth.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "on",
+            "angynne",
+            "ġesceōp",
+            "God",
+            "heofenan",
+            "and",
+            "eorþan"
+          ],
+          "target": [
+            "on",
+            "angynne",
+            "ġesceōp",
+            "God",
+            "heofenan",
+            "and",
+            "eorþan"
+          ],
+          "yes": "Yes. on angynne ġesceōp God heofenan and eorþan.",
+          "no": "Order: on angynne ġesceōp God heofenan and eorþan."
+        },
+        {
+          "id": "oe9_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“Then God said: Let there be light.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "God",
+            "cwæþ",
+            "þā",
+            "ġewurþe",
+            "lēoht"
+          ],
+          "target": [
+            "God",
+            "cwæþ",
+            "þā",
+            "ġewurþe",
+            "lēoht"
+          ],
+          "yes": "Yes. God cwæþ þā ġewurþe lēoht.",
+          "no": "Order: God cwæþ þā ġewurþe lēoht."
+        }
+      ]
+    },
+    "10": {
+      "id": "10",
+      "title": "Drihten mē rǣt “The Lord shepherds me”",
+      "verses": "Paris Psalter — Psalm 23 (22):1–4",
+      "passages": [
+        {
+          "ref": "Paris Psalter Psalm 23 (22):1–2, 4",
+          "tokens": [
+            {
+              "word": "Drihten",
+              "gloss": "the Lord (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "mē",
+              "gloss": "me (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "rǣt",
+              "gloss": "guides / shepherds (pres. 3sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ne",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "byþ",
+              "gloss": "shall be (pres. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "mē",
+              "gloss": "to me (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "nānes",
+              "gloss": "of no (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "gōdes",
+              "gloss": "good thing (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "wan",
+              "gloss": "lacking",
+              "after": ". "
+            },
+            {
+              "word": "Þēah",
+              "gloss": "though",
+              "after": " "
+            },
+            {
+              "word": "iċ",
+              "gloss": "I (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "gā",
+              "gloss": "walk (pres. subj. 1sg.)",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "dēaþes",
+              "gloss": "of death (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "scēade",
+              "gloss": "shadow (dat. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ne",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "ondrǣde",
+              "gloss": "fear (pres. 1sg.)",
+              "after": " "
+            },
+            {
+              "word": "iċ",
+              "gloss": "I",
+              "after": " "
+            },
+            {
+              "word": "nān",
+              "gloss": "no",
+              "after": " "
+            },
+            {
+              "word": "yfel",
+              "gloss": "evil (acc. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "Drihten",
+          "Lord (standard OE word for Κύριος / Dominus)",
+          "nom. sg."
+        ],
+        [
+          "rǣt",
+          "guides, counsels, shepherds (from rǣdan)",
+          "pres. 3sg."
+        ],
+        [
+          "iċ / mē",
+          "I / me (1st person sg. pronoun)",
+          "nom. / acc.-dat."
+        ],
+        [
+          "dēaþes",
+          "of death (from dēaþ)",
+          "gen. sg."
+        ],
+        [
+          "scēade",
+          "shadow, shade (from scēad)",
+          "dat. sg."
+        ],
+        [
+          "ondrǣde",
+          "I fear, dread (from ondrǣdan)",
+          "pres. 1sg."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Double negatives strengthen negation",
+          "body": "Unlike modern school grammar, Old English uses double negatives naturally for emphasis: ne ondrǣde iċ nān yfel = literally 'not fear I no evil' → 'I fear no evil!'"
+        },
+        {
+          "title": "Verb-second after 'ne'",
+          "body": "The negative particle ne always sits right before the verb, pulling the verb ahead of the subject: ne ondrǣde iċ ('I do not fear')."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson X",
+      "practice": [
+        {
+          "id": "oe10_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Drihten mē ġelǣdde be stillum wæterum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Lord led me beside still waters.",
+            "I led the Lord beside still waters.",
+            "Still waters did not comfort me.",
+            "The Lord left me in death’s shadow."
+          ],
+          "answer": "The Lord led me beside still waters.",
+          "yes": "Yes. Drihten mē ġelǣdde be stillum wæterum. = The Lord led me beside still waters.",
+          "no": "Check the Old English: Drihten mē ġelǣdde be stillum wæterum. = The Lord led me beside still waters."
+        },
+        {
+          "id": "oe10_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ne ondrǣde iċ þȳstro, forþām þū eart mid mē.",
+          "prompt": "Translate into English:",
+          "options": [
+            "I do not fear darkness, for thou art with me.",
+            "I fear darkness because thou art not with me.",
+            "Thou dost not fear darkness with me.",
+            "Darkness fears the Lord’s name."
+          ],
+          "answer": "I do not fear darkness, for thou art with me.",
+          "yes": "Yes. Ne ondrǣde iċ þȳstro, forþām þū eart mid mē. = I do not fear darkness, for thou art with me.",
+          "no": "Check the Old English: Ne ondrǣde iċ þȳstro, forþām þū eart mid mē. = I do not fear darkness, for thou art with me."
+        },
+        {
+          "id": "oe10_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Þīn mildheortness mē fylġeþ ealle dagas.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Thy mercy follows me all days.",
+            "I follow thy mercy for one day.",
+            "My enemies follow thy mercy.",
+            "Thy mercy is lacking to me."
+          ],
+          "answer": "Thy mercy follows me all days.",
+          "yes": "Yes. Þīn mildheortness mē fylġeþ ealle dagas. = Thy mercy follows me all days.",
+          "no": "Check the Old English: Þīn mildheortness mē fylġeþ ealle dagas. = Thy mercy follows me all days."
+        },
+        {
+          "id": "oe10_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Iċ eardie on Drihtnes hūse.",
+          "prompt": "Translate into English:",
+          "options": [
+            "I dwell in the Lord’s house.",
+            "The Lord dwells in my shadow.",
+            "I do not know the Lord’s house.",
+            "Thou preparedst a house for enemies."
+          ],
+          "answer": "I dwell in the Lord’s house.",
+          "yes": "Yes. Iċ eardie on Drihtnes hūse. = I dwell in the Lord’s house.",
+          "no": "Check the Old English: Iċ eardie on Drihtnes hūse. = I dwell in the Lord’s house."
+        },
+        {
+          "id": "oe10_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“The Lord guides me.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "Drihten",
+            "mē",
+            "rǣt"
+          ],
+          "target": [
+            "Drihten",
+            "mē",
+            "rǣt"
+          ],
+          "yes": "Yes. Drihten mē rǣt.",
+          "no": "Order: Drihten mē rǣt."
+        },
+        {
+          "id": "oe10_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“I fear no evil, for thou art with me.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "ne",
+            "ondrǣde",
+            "iċ",
+            "nān",
+            "yfel",
+            "forþām",
+            "þū",
+            "eart",
+            "mid",
+            "mē"
+          ],
+          "target": [
+            "ne",
+            "ondrǣde",
+            "iċ",
+            "nān",
+            "yfel",
+            "forþām",
+            "þū",
+            "eart",
+            "mid",
+            "mē"
+          ],
+          "yes": "Yes. ne ondrǣde iċ nān yfel forþām þū eart mid mē.",
+          "no": "Order: ne ondrǣde iċ nān yfel forþām þū eart mid mē."
+        }
+      ]
+    },
+    "11": {
+      "id": "11",
+      "title": "God lufode middanġeard “God loved the world”",
+      "verses": "West Saxon John 3:16–17",
+      "passages": [
+        {
+          "ref": "West Saxon John 3:16",
+          "tokens": [
+            {
+              "word": "God",
+              "gloss": "God (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "lufode",
+              "gloss": "loved (past 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "middanġeard",
+              "gloss": "the world (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "swā",
+              "gloss": "so",
+              "after": " "
+            },
+            {
+              "word": "þæt",
+              "gloss": "that",
+              "after": " "
+            },
+            {
+              "word": "hē",
+              "gloss": "he",
+              "after": " "
+            },
+            {
+              "word": "sealde",
+              "gloss": "gave (past 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "his",
+              "gloss": "his",
+              "after": " "
+            },
+            {
+              "word": "āncennedan",
+              "gloss": "only-begotten (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Sunu",
+              "gloss": "Son (acc. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "þæt",
+              "gloss": "so that",
+              "after": " "
+            },
+            {
+              "word": "nān",
+              "gloss": "no one",
+              "after": " "
+            },
+            {
+              "word": "ne",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "forwurþe",
+              "gloss": "might perish (pres. subj. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "þe",
+              "gloss": "who",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "in (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "hine",
+              "gloss": "him",
+              "after": " "
+            },
+            {
+              "word": "ġelȳfþ",
+              "gloss": "believes (pres. 3sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ac",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "hæbbe",
+              "gloss": "might have (pres. subj. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "þæt",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ēċe",
+              "gloss": "eternal",
+              "after": " "
+            },
+            {
+              "word": "līf",
+              "gloss": "life (acc. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "lufode",
+          "loved (weak past of lufian)",
+          "past 3sg."
+        ],
+        [
+          "Sunu",
+          "Son",
+          "nom./acc. sg."
+        ],
+        [
+          "forwurþe",
+          "might perish (subj. of forweorþan)",
+          "pres. subj. 3sg."
+        ],
+        [
+          "ġelȳfþ",
+          "believes (pres. 3sg. of ġelȳfan)",
+          "pres. 3sg."
+        ],
+        [
+          "hæbbe",
+          "might have (subj. of habban)",
+          "pres. subj. 3sg."
+        ],
+        [
+          "ēċe",
+          "eternal, everlasting",
+          "adj."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Weak past verbs (-ode / -de)",
+          "body": "Just like Modern English '-ed', Old English weak verbs add -ode or -de for past tense: lufian → lufode ('loved'), eardian → eardode ('dwelt'), sellan → sealde ('gave')."
+        },
+        {
+          "title": "Purpose clauses: þæt + subjunctive",
+          "body": "After þæt ('so that'), Old English uses the subjunctive mood (ending in -e in the singular): þæt nān ne forwurþe, ac hæbbe ēċe līf ('so that none might perish, but have eternal life')."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson XI",
+      "practice": [
+        {
+          "id": "oe11_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "God sende his Sunu þæt middanġeard sȳ ġehǣled.",
+          "prompt": "Translate into English:",
+          "options": [
+            "God sent his Son so that the world might be saved.",
+            "God sent his Son to judge the world.",
+            "The world sent his Son to God.",
+            "The Son did not save the world."
+          ],
+          "answer": "God sent his Son so that the world might be saved.",
+          "yes": "Yes. God sende his Sunu þæt middanġeard sȳ ġehǣled. = God sent his Son so that the world might be saved.",
+          "no": "Check the Old English: God sende his Sunu þæt middanġeard sȳ ġehǣled. = God sent his Son so that the world might be saved."
+        },
+        {
+          "id": "oe11_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Se þe on þone Sunu ġelȳfþ hæfþ ēċe līf.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He who believes in the Son has eternal life.",
+            "He who believes in the Son shall perish.",
+            "No one believes in the Son of God.",
+            "Eternal life was not given to men."
+          ],
+          "answer": "He who believes in the Son has eternal life.",
+          "yes": "Yes. Se þe on þone Sunu ġelȳfþ hæfþ ēċe līf. = He who believes in the Son has eternal life.",
+          "no": "Check the Old English: Se þe on þone Sunu ġelȳfþ hæfþ ēċe līf. = He who believes in the Son has eternal life."
+        },
+        {
+          "id": "oe11_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Menn lufodon þȳstro swīþor þonne þæt lēoht.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Men loved darkness more than the light.",
+            "Men loved the light more than darkness.",
+            "God loved darkness in the world.",
+            "The light did not come into the world."
+          ],
+          "answer": "Men loved darkness more than the light.",
+          "yes": "Yes. Menn lufodon þȳstro swīþor þonne þæt lēoht. = Men loved darkness more than the light.",
+          "no": "Check the Old English: Menn lufodon þȳstro swīþor þonne þæt lēoht. = Men loved darkness more than the light."
+        },
+        {
+          "id": "oe11_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Ne sende God his Sunu þæt hē dēmde middanġearde.",
+          "prompt": "Translate into English:",
+          "options": [
+            "God did not send his Son to judge the world.",
+            "God sent his Son to judge all men.",
+            "The world judged the Son of God.",
+            "God did not love the world."
+          ],
+          "answer": "God did not send his Son to judge the world.",
+          "yes": "Yes. Ne sende God his Sunu þæt hē dēmde middanġearde. = God did not send his Son to judge the world.",
+          "no": "Check the Old English: Ne sende God his Sunu þæt hē dēmde middanġearde. = God did not send his Son to judge the world."
+        },
+        {
+          "id": "oe11_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“God loved the world.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "God",
+            "lufode",
+            "middanġeard"
+          ],
+          "target": [
+            "God",
+            "lufode",
+            "middanġeard"
+          ],
+          "yes": "Yes. God lufode middanġeard.",
+          "no": "Order: God lufode middanġeard."
+        },
+        {
+          "id": "oe11_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“He gave his only-begotten Son.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "hē",
+            "sealde",
+            "his",
+            "āncennedan",
+            "Sunu"
+          ],
+          "target": [
+            "hē",
+            "sealde",
+            "his",
+            "āncennedan",
+            "Sunu"
+          ],
+          "yes": "Yes. hē sealde his āncennedan Sunu.",
+          "no": "Order: hē sealde his āncennedan Sunu."
+        }
+      ]
+    },
+    "12": {
+      "id": "12",
+      "title": "Ēadiġe synd “Blessed are…” (Unit Review)",
+      "verses": "West Saxon Matthew 5:3–9 & Review",
+      "passages": [
+        {
+          "ref": "West Saxon Matthew 5:7–9",
+          "tokens": [
+            {
+              "word": "Ēadiġe",
+              "gloss": "blessed (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "synd",
+              "gloss": "are (pres. 3pl.)",
+              "after": " "
+            },
+            {
+              "word": "þā",
+              "gloss": "the (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "mildheortan",
+              "gloss": "merciful ones (nom. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "forþām",
+              "gloss": "for",
+              "after": " "
+            },
+            {
+              "word": "hiġ",
+              "gloss": "they",
+              "after": " "
+            },
+            {
+              "word": "mildheortnesse",
+              "gloss": "mercy (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "beġytaþ",
+              "gloss": "shall obtain (pres. 3pl.)",
+              "after": ". "
+            },
+            {
+              "word": "Ēadiġe",
+              "gloss": "blessed",
+              "after": " "
+            },
+            {
+              "word": "synd",
+              "gloss": "are",
+              "after": " "
+            },
+            {
+              "word": "þā",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "clǣnheortan",
+              "gloss": "pure in heart (nom. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "forþām",
+              "gloss": "for",
+              "after": " "
+            },
+            {
+              "word": "hiġ",
+              "gloss": "they",
+              "after": " "
+            },
+            {
+              "word": "God",
+              "gloss": "God (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ġesēoþ",
+              "gloss": "shall see (pres. 3pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ēadiġe",
+          "blessed, happy (nom. pl. of ēadiġ)",
+          "nom. pl."
+        ],
+        [
+          "synd",
+          "are (pres. 3pl. of wesan)",
+          "pres. 3pl."
+        ],
+        [
+          "mildheortan",
+          "the merciful (weak pl. adj.)",
+          "nom. pl."
+        ],
+        [
+          "clǣnheortan",
+          "the pure in heart (clǣne + heorte)",
+          "nom. pl."
+        ],
+        [
+          "beġytaþ",
+          "obtain, receive (pres. 3pl.)",
+          "pres. 3pl."
+        ],
+        [
+          "ġesēoþ",
+          "see / shall see (pres. 3pl. of ġesēon)",
+          "pres. 3pl."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Present plural verbs end in -aþ / -oþ",
+          "body": "All three persons of the Old English present plural share one ending (-aþ / -oþ): wē forġyfaþ ('we forgive'), hiġ beġytaþ ('they obtain'), hiġ ġesēoþ ('they see')."
+        },
+        {
+          "title": "Unit 1 Milestone",
+          "body": "You can now read real 1,000-year-old West Saxon Scripture — recognizing nominative, genitive, dative, and accusative endings, strong and weak past verbs, and subjunctives!"
+        }
+      ],
+      "practiceTitle": "Unit 1 Review — Lesson XII",
+      "practice": [
+        {
+          "id": "oe12_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ēadiġe synd þā þe on Godes word ġelȳfaþ.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Blessed are they who believe in God’s Word.",
+            "Blessed are they who do not know God’s Word.",
+            "God’s Word is blessed in heaven.",
+            "They saw God’s Word in darkness."
+          ],
+          "answer": "Blessed are they who believe in God’s Word.",
+          "yes": "Yes. Ēadiġe synd þā þe on Godes word ġelȳfaþ. = Blessed are they who believe in God’s Word.",
+          "no": "Check the Old English: Ēadiġe synd þā þe on Godes word ġelȳfaþ. = Blessed are they who believe in God’s Word."
+        },
+        {
+          "id": "oe12_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Þā ġesibbsuman bēoþ Godes bearn ġenemnde.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The peacemakers shall be called children of God.",
+            "The children of God shall not be called merciful.",
+            "The peacemakers called God their Father.",
+            "The meek shall be called kings of earth."
+          ],
+          "answer": "The peacemakers shall be called children of God.",
+          "yes": "Yes. Þā ġesibbsuman bēoþ Godes bearn ġenemnde. = The peacemakers shall be called children of God.",
+          "no": "Check the Old English: Þā ġesibbsuman bēoþ Godes bearn ġenemnde. = The peacemakers shall be called children of God."
+        },
+        {
+          "id": "oe12_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Iċ eom weg, and sōþfæstness, and līf.",
+          "prompt": "Translate into English:",
+          "options": [
+            "I am the way, and the truth, and the life.",
+            "I know the way of truth and light.",
+            "Thou art the way in the beginning.",
+            "The way of life is in darkness."
+          ],
+          "answer": "I am the way, and the truth, and the life.",
+          "yes": "Yes. Iċ eom weg, and sōþfæstness, and līf. = I am the way, and the truth, and the life.",
+          "no": "Check the Old English: Iċ eom weg, and sōþfæstness, and līf. = I am the way, and the truth, and the life."
+        },
+        {
+          "id": "oe12_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Gōd hyrde sylþ his līf for his scēapum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The good shepherd gives his life for his sheep.",
+            "The sheep give their life for the shepherd.",
+            "The shepherd flees from his sheep.",
+            "The good shepherd does not know his sheep."
+          ],
+          "answer": "The good shepherd gives his life for his sheep.",
+          "yes": "Yes. Gōd hyrde sylþ his līf for his scēapum. = The good shepherd gives his life for his sheep.",
+          "no": "Check the Old English: Gōd hyrde sylþ his līf for his scēapum. = The good shepherd gives his life for his sheep."
+        },
+        {
+          "id": "oe12_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“Blessed are the pure in heart, for they shall see God.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "ēadiġe",
+            "synd",
+            "þā",
+            "clǣnheortan",
+            "forþām",
+            "hiġ",
+            "God",
+            "ġesēoþ"
+          ],
+          "target": [
+            "ēadiġe",
+            "synd",
+            "þā",
+            "clǣnheortan",
+            "forþām",
+            "hiġ",
+            "God",
+            "ġesēoþ"
+          ],
+          "yes": "Yes. ēadiġe synd þā clǣnheortan forþām hiġ God ġesēoþ.",
+          "no": "Order: ēadiġe synd þā clǣnheortan forþām hiġ God ġesēoþ."
+        },
+        {
+          "id": "oe12_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“I am the way, and the truth, and the life.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "iċ",
+            "eom",
+            "weg",
+            "and",
+            "sōþfæstness",
+            "and",
+            "līf"
+          ],
+          "target": [
+            "iċ",
+            "eom",
+            "weg",
+            "and",
+            "sōþfæstness",
+            "and",
+            "līf"
+          ],
+          "yes": "Yes. iċ eom weg and sōþfæstness and līf.",
+          "no": "Order: iċ eom weg and sōþfæstness and līf."
         }
       ]
     }

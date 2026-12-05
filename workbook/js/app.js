@@ -132,7 +132,7 @@
     didache: { label: "Didache · 16", file: "data/didache_unit1.json" },
     "lp-grc": { label: "Lord’s Prayer Gk · 5", file: "data/lords_prayer_greek.json" },
     "lp-lat": { label: "Lord’s Prayer Lat · 5", file: "data/lords_prayer_latin.json" },
-    "oe-lp": { label: "Old English · 5 (Dev)", file: "data/old_english_unit1.json" },
+    "oe-lp": { label: "Old English · 12 (Dev)", file: "data/old_english_unit1.json?v=2" },
   };
   let activeCourse = (() => {
     try {

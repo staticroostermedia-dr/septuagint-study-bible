@@ -1,0 +1,28 @@
+{
+  "lang": "heb",
+  "name": "Biblical Hebrew",
+  "dir": "rtl",
+  "chapters": [
+    {
+      "key": "Gen/1",
+      "book": "Gen",
+      "ch": "1",
+      "title": "Genesis 1",
+      "sub": "Creation (Bereshit, vv. 1–5)"
+    },
+    {
+      "key": "Ps/22",
+      "book": "Ps",
+      "ch": "22",
+      "title": "Psalm 23 (22)",
+      "sub": "The LORD is my Shepherd (Hebrew Ps 23, vv. 1–6)"
+    },
+    {
+      "key": "Deut/6",
+      "book": "Deut",
+      "ch": "6",
+      "title": "Deuteronomy 6",
+      "sub": "The Shema (vv. 4–5)"
+    }
+  ]
+}

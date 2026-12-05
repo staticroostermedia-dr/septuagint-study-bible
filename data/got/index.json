@@ -1,0 +1,21 @@
+{
+  "lang": "got",
+  "name": "Gothic (Wulfila)",
+  "dir": "ltr",
+  "chapters": [
+    {
+      "key": "Matt/6",
+      "book": "Matt",
+      "ch": "6",
+      "title": "Matthew 6",
+      "sub": "The Gothic Lord’s Prayer (Codex Argenteus, vv. 9–13)"
+    },
+    {
+      "key": "Luke/2",
+      "book": "Luke",
+      "ch": "2",
+      "title": "Luke 2",
+      "sub": "The Nativity (Codex Argenteus, vv. 8–14)"
+    }
+  ]
+}

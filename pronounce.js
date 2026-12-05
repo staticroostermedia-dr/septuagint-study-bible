@@ -422,19 +422,104 @@
     return syllabifyWithMeta(units).map((s) => s.text);
   }
 
+  // ── BIBLICAL HEBREW (Sephardi / Academic) ───────────────────────────────
+  const HEB_OVERRIDES = {
+    "בְּרֵאשִׁית": "beh-ray-SHEET",
+    "רֵאשִׁית": "ray-SHEET",
+    "בָּרָא": "bah-RAH",
+    "אֱלֹהִים": "eh-loh-HEEM",
+    "אֵת": "ayt",
+    "הַשָּׁמַיִם": "hah-shah-MAH-yim",
+    "שָׁמַיִם": "shah-MAH-yim",
+    "וְאֵת": "veh-AYT",
+    "הָאָרֶץ": "hah-AH-rets",
+    "אֶרֶץ": "EH-rets",
+    "יְהוָה": "ah-doh-NYE",
+    "שְׁמַע": "sheh-MAH",
+    "יִשְׂרָאֵל": "yis-rah-AYL",
+    "אֶחָד": "eh-KHAHD",
+    "מִזְמוֹר": "miz-MOHR",
+    "לְדָוִד": "leh-dah-WEED",
+    "רֹעִי": "roh-EE",
+    "אוֹר": "ohr",
+    "טוֹב": "tohv",
+    "רוּחַ": "ROO-akh",
+    "חֶסֶד": "KHEH-sed",
+    "שָׁלוֹם": "shah-LOHM",
+  };
+  function pronounceHebrew(raw) {
+    const clean = raw.replace(/[׃.,;:!?]/g, "").trim();
+    if (!clean) return "";
+    if (HEB_OVERRIDES[clean]) return HEB_OVERRIDES[clean];
+    const CONS = {
+      "א": "", "ב": "v", "ג": "g", "ד": "d", "ה": "h", "ו": "v", "ז": "z", "ח": "kh",
+      "ט": "t", "י": "y", "כ": "kh", "ך": "kh", "ל": "l", "מ": "m", "ם": "m", "נ": "n",
+      "ן": "n", "ס": "s", "ע": "", "פ": "f", "ף": "f", "צ": "ts", "ץ": "ts", "ק": "k",
+      "ר": "r", "ש": "sh", "ת": "t",
+    };
+    const HARD = { "ב": "b", "כ": "k", "פ": "p" };
+    const VOW = {
+      "\u05b0": "eh", "\u05b1": "eh", "\u05b2": "ah", "\u05b3": "oh",
+      "\u05b4": "ee", "\u05b5": "ay", "\u05b6": "eh", "\u05b7": "ah",
+      "\u05b8": "ah", "\u05b9": "oh", "\u05bb": "oo",
+    };
+    let out = "";
+    const chars = Array.from(clean);
+    for (let i = 0; i < chars.length; i++) {
+      const c = chars[i];
+      if (c === "־") { out += "-"; continue; }
+      if (CONS[c] !== undefined) {
+        let dagesh = false, sinDot = false, v = "";
+        let j = i + 1;
+        while (j < chars.length && chars[j] >= "\u0591" && chars[j] <= "\u05c7") {
+          const m = chars[j];
+          if (m === "\u05bc") dagesh = true;
+          else if (m === "\u05c2") sinDot = true;
+          else if (VOW[m]) v = VOW[m];
+          j++;
+        }
+        i = j - 1;
+        if (c === "ו" && dagesh && !v) { out += "oo"; continue; }
+        let cs = (dagesh && HARD[c]) ? HARD[c] : (c === "ש" && sinDot ? "s" : CONS[c]);
+        out += cs + v;
+      }
+    }
+    return out.replace(/-+/g, "-").replace(/^-|-$/g, "");
+  }
+
+  // ── GOTHIC (Wulfila, 4th c. AD) ─────────────────────────────────────────
+  function pronounceGothic(raw) {
+    const clean = raw.replace(/[^A-Za-zÞþ]/g, "");
+    if (!clean) return "";
+    let s = clean.toLowerCase()
+      .replace(/gg/g, "ng")
+      .replace(/gk/g, "nk")
+      .replace(/þ/g, "th")
+      .replace(/ei/g, "ee")
+      .replace(/ai/g, "eh")
+      .replace(/au/g, "oh")
+      .replace(/q/g, "kw")
+      .replace(/j/g, "y")
+      .replace(/x/g, "kh");
+    return s;
+  }
+
   function forWord(word, lang) {
     if (!word) return "";
     const l = String(lang || "").toLowerCase();
     if (l === "ang" || l === "old-english" || l === "oe") return pronounceOE(word);
+    if (l === "heb" || l === "hebrew") return pronounceHebrew(word);
+    if (l === "got" || l === "gothic") return pronounceGothic(word);
     if (l === "latin" || l === "lat") return pronounceLatin(word);
     if (l === "greek" || l === "grc") return pronounceGreek(word);
     // Auto-detect by script if lang omitted
+    if (/[\u0590-\u05ff]/.test(word)) return pronounceHebrew(word);
     if (/[\u0370-\u03ff\u1f00-\u1fff]/.test(word)) return pronounceGreek(word);
     if (/[þðæǣċġ]/i.test(word)) return pronounceOE(word);
     return pronounceLatin(word);
   }
 
-  const api = { forWord, pronounceOE, pronounceGreek, pronounceLatin };
+  const api = { forWord, pronounceOE, pronounceGreek, pronounceLatin, pronounceHebrew, pronounceGothic };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GallicantusPronounce = api;
 })(typeof window !== "undefined" ? window : globalThis);
