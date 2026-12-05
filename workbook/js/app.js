@@ -943,15 +943,6 @@
             activeCourse,
             (nextCourse) => loadCourse(nextCourse),
           ),
-          isLatin
-            ? callout(
-                "Beta · Reading John in Latin (Lessons I–XX)",
-                "Lessons I–XX walk through the entire first chapter of the Gospel of John (John 1:1–51) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922).",
-              )
-            : callout(
-                "Free · All 50 Lessons Open (Harper & Weidner, 1889)",
-                "Every lesson of the Gospel of John Greek Workbook is completely free with zero paywalls or ads — tap any Greek word or dotted grammar term as you study.",
-              ),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
         ],
