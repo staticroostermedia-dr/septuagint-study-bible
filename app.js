@@ -1779,7 +1779,16 @@
      screen (visibilitychange), every minute and at 4 a.m., and a new day resets the arrows (no stale verse after the phone sleeps overnight).
      Settings: on/off ('gc-dv') and languages ('gc-dvlang': gk · gken · gkenla). */
   var VOTD = null, votdOff = 0, votdDay = null, DV_PER = 5, DV_HOUR = 4;
-  var DV_LANGS = [['gk', 'Greek'], ['gken', 'Greek + English'], ['gkenla', 'Greek + English + Latin']];
+  var DV_LANGS = [['gk', 'Greek'], ['gken', 'Greek + English'], ['gkenla', 'Greek + English + Latin'], ['all', 'All active languages']];
+  var POLY_VOTD = [
+    ['John', '1', '1', 'Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.', 'In the beginning was the Word, and the Word was with God, and the Word was God.', 'In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.'],
+    ['Matt', '6', '9', 'Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· ἁγιασθήτω τὸ ὄνομά σου·', 'Our Father in heaven, may your name be kept holy.', 'Pater noster, qui es in cælis: sanctificetur nomen tuum.'],
+    ['Gen', '1', '1', 'Ἐν ἀρχῇ ἐποίησεν ὁ Θεὸς τὸν οὐρανὸν καὶ τὴν γῆν.', 'In the beginning God made the heaven and the earth.', 'In principio creavit Deus cælum et terram.'],
+    ['Ps', '22', '1', 'Κύριος ποιμαίνει με, καὶ οὐδέν με ὑστερήσει.', 'The Lord tends me as a shepherd, and I shall want nothing.', 'Dominus regit me, et nihil mihi deerit.'],
+    ['Luke', '2', '14', 'Δόξα ἐν ὑψίστοις θεῷ καὶ ἐπὶ γῆς εἰρήνη ἐν ἀνθρώποις εὐδοκίας.', 'Glory to God in the highest, on earth peace, good will toward men.', 'Gloria in altissimis Deo, et in terra pax hominibus bonæ voluntatis.'],
+    ['John', '3', '16', 'Οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον, ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν.', 'For God so loved the world, that he gave his one and only Son.', 'Sic enim Deus dilexit mundum, ut Filium suum unigenitum daret.'],
+    ['Deut', '6', '4', 'Ἄκουε, Ἰσραήλ· Κύριος ὁ Θεὸς ἡμῶν Κύριος εἷς ἐστιν.', 'Hear, O Israel: the Lord our God is one Lord.', 'Audi, Israël: Dominus Deus noster, Dominus unus est.']
+  ];
   function dvOn() { return load('gc-dv') !== '0'; }
   function dvLang() { var l = load('gc-dvlang'); return DV_LANGS.some(function (x) { return x[0] === l; }) ? l : 'gken'; }
   function votdDayOf(now) { var d = new Date(now.getTime() - DV_HOUR * 36e5); return [0, 31, 60, 91, 121, 152, 182, 213, 244, 274, 305, 335][d.getMonth()] + d.getDate() - 1; }
@@ -1789,16 +1798,48 @@
     var day = votdDayOf(new Date()); if (day !== votdDay) { votdDay = day; votdOff = 0; }
     (VOTD ? Promise.resolve(VOTD) : onceGet('data/votd.json').then(function (d) { return (VOTD = d || []); })).then(function (d) {
       box = $('#votd'); if (!box || !d || !d.length || !dvOn()) return;
-      var days = Math.floor(d.length / DV_PER) || 1, k = ((votdOff % DV_PER) + DV_PER) % DV_PER, i = (votdDay % days) * DV_PER + k, x = d[i], b = BYID[x[0]], lang = dvLang();
+      var days = Math.floor(d.length / DV_PER) || 1, k = ((votdOff % DV_PER) + DV_PER) % DV_PER, i = (votdDay % days) * DV_PER + k, lang = dvLang();
+      var activePacks = ACTIVE_LANGS.filter(isPack);
+      var x = (lang === 'all' && activePacks.length && k === 0) ? POLY_VOTD[votdDay % POLY_VOTD.length] : d[i];
+      var b = BYID[x[0]];
       var href = '#/' + x[0] + '/' + x[1] + '/' + x[2];
+      var showGk = lang !== 'all' || ACTIVE_LANGS.indexOf('greek') >= 0;
+      var showLa = (lang === 'gkenla' || (lang === 'all' && ACTIVE_LANGS.indexOf('latin') >= 0)) && x[5];
       box.innerHTML = '<div class="vhd"><h2 class="vlab">Daily Verses</h2><span class="vnav"><button type="button" class="vbtn" id="votdPrev" aria-label="Previous verse">‹</button>' +
         '<span class="vcount" aria-label="Verse ' + (k + 1) + ' of ' + DV_PER + '">' + (k + 1) + '/' + DV_PER + '</span><button type="button" class="vbtn" id="votdNext" aria-label="Next verse">›</button></span></div>' +
         '<a class="vref" href="' + href + '">' + esc((b ? bookName(b) : x[0]) + ' ' + x[1] + ':' + x[2]) + '</a>' +
-        '<a class="vbody" href="' + href + '"><span class="vgk" lang="grc">' + esc(x[3]) + '</span>' + (lang !== 'gk' ? '<span class="ven">' + esc(x[4]) + '</span>' : '') +
-        (lang === 'gkenla' && x[5] ? '<span class="vla" lang="la">' + esc(x[5]) + '</span>' : '') + '</a>';
+        '<a class="vbody" id="votdBody" href="' + href + '">' +
+        (showGk ? '<span class="vgk" lang="grc">' + esc(x[3]) + '</span>' : '') +
+        (lang !== 'gk' ? '<span class="ven">' + esc(x[4]) + '</span>' : '') +
+        (showLa ? '<span class="vla" lang="la">' + esc(x[5]) + '</span>' : '') + '</a>';
       box.dataset.i = i; box.dataset.day = votdDay; box.dataset.k = k; box.hidden = false;
       $('#votdPrev').onclick = function () { votdOff--; votdCard(); };
       $('#votdNext').onclick = function () { votdOff++; votdCard(); };
+      if (lang === 'all' && activePacks.length) {
+        var reqKey = x[0] + '/' + x[1] + ':' + x[2];
+        Promise.all(activePacks.map(function (pid) {
+          return packIdx(pid).then(function () {
+            if (!packHasCh(pid, x[0], x[1])) return null;
+            return onceGet(PACK_REGISTRY[pid].base + '/' + x[0] + '/' + x[1] + '.json').then(function (chData) {
+              if (!chData || !chData.verses) return null;
+              var mv = chData.verses.filter(function (v) { return String(v[0]) === String(x[2]); })[0];
+              if (!mv) return null;
+              return { pid: pid, meta: PACK_REGISTRY[pid], text: mv[1].map(function (t) { return t[0]; }).join(' ') };
+            });
+          });
+        })).then(function (rows) {
+          var vb = $('#votdBody');
+          if (!vb || !$('#votd') || $('#votd').dataset.k !== String(k)) return;
+          rows.filter(Boolean).forEach(function (r) {
+            var sp = document.createElement('span');
+            sp.className = 'vpk' + (r.meta.dir === 'rtl' ? ' rtl' : '');
+            sp.lang = r.pid;
+            sp.dir = r.meta.dir;
+            sp.innerHTML = '<em class="vtag" dir="ltr">' + esc(r.meta.short) + '</em> ' + esc(r.text);
+            vb.appendChild(sp);
+          });
+        });
+      }
     });
   }
   function votdRefresh() { if (votdDay !== null && votdDayOf(new Date()) !== votdDay) { if ($('#votd')) votdCard(); else { votdDay = votdDayOf(new Date()); votdOff = 0; } } }
