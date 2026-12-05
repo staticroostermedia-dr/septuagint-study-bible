@@ -1,0 +1,48 @@
+{
+  "lang": "ang",
+  "name": "Old English (West Saxon)",
+  "chapters": [
+    {
+      "key": "Matt/6",
+      "book": "Matt",
+      "ch": "6",
+      "title": "Matthew 6",
+      "sub": "The Lord’s Prayer (Fæder ūre, vv. 9–15)"
+    },
+    {
+      "key": "Prayers/1",
+      "book": "Prayers",
+      "ch": "1",
+      "title": "Prayers & Creeds 1",
+      "sub": "The Lord’s Prayer (Fæder ūre)"
+    },
+    {
+      "key": "John/1",
+      "book": "John",
+      "ch": "1",
+      "title": "John 1",
+      "sub": "The Prologue (vv. 1–14)"
+    },
+    {
+      "key": "Luke/2",
+      "book": "Luke",
+      "ch": "2",
+      "title": "Luke 2",
+      "sub": "The Nativity (vv. 8–14)"
+    },
+    {
+      "key": "Gen/1",
+      "book": "Gen",
+      "ch": "1",
+      "title": "Genesis 1",
+      "sub": "Creation (Ælfric’s Hexateuch, vv. 1–5)"
+    },
+    {
+      "key": "Ps/22",
+      "book": "Ps",
+      "ch": "22",
+      "title": "Psalm 23 (22)",
+      "sub": "The Lord is my Shepherd (Paris Psalter, vv. 1–6)"
+    }
+  ]
+}

@@ -195,6 +195,7 @@
   function chName(b, ch) { return ch === 'Prolog' ? 'Prologue' : ch; }
 
   function chapter(b, ch, verse, lex, llex, to) {
+    if (angFamily(MODE)) return angChapter(b, ch, verse, to);
     if (LATIN && (latinFamily(MODE) || b.latinOnly)) return latinChapter(b, ch, verse, llex, to);
     cur = { book: b.id, ch: ch }; store('lxx-last', b.id + '/' + ch);
     var vbase = VBASE[b.id];
@@ -505,25 +506,96 @@
     });
     return h + '</table>';
   }
-  /* ---------- reading modes: at most two texts each (Drake): Greek · Greek+English (Reader) · Latin · Latin+English · Latin+Greek ---------- */
-  var MODES = [['greek', 'Greek', 'Greek', 'Greek only: large, clean text (tap a word for its card)'],
-    ['reader', 'Greek + English', 'Gk+En', 'Greek with the English translation (Brenton; WEB in the NT)'],
-    ['latin', 'Latin', 'Latin', 'Latin only: the Clementine Vulgate (tap a word for its card)'],
-    ['latin-en', 'Latin + English', 'La+En', 'Latin with the Douay-Rheims English (translated from this Latin)'],
-    ['latin-gk', 'Latin + Greek', 'La+Gk', 'Latin beside the Greek, verse by verse (paired by content where the numbering differs)']];
-  if (!LATIN) MODES = MODES.slice(0, 2);
-  var MODE = (function (m) { return MODES.some(function (x) { return x[0] === m; }) ? m : 'reader'; })(load('lxx-mode'));   /* first visit: Greek + English */
+  /* ---------- language packs & dynamic reading modes ---------- */
+  var LANG_META = {
+    greek: { id: 'greek', name: 'Greek', short: 'Gk', sub: 'Septuagint & New Testament (complete)' },
+    latin: { id: 'latin', name: 'Latin', short: 'La', sub: 'Clementine Vulgate (complete)' },
+    ang:   { id: 'ang',   name: 'Old English', short: 'OE', sub: 'West Saxon Gospels & Key Chapters (Beta: Matt 6, John 1, Luke 2, Gen 1, Ps 23)' }
+  };
+  var LANG_ORDER = ['greek', 'latin', 'ang'];
+  function getActiveLangs() {
+    var raw = load('gc-langs');
+    if (raw) {
+      var arr = raw.split(',').filter(function (k) { return LANG_META[k] && (k !== 'latin' || LATIN); });
+      if (arr.length) return arr;
+    }
+    return LATIN ? ['greek', 'latin'] : ['greek'];
+  }
+  function setActiveLangs(arr) {
+    var clean = LANG_ORDER.filter(function (k) { return arr.indexOf(k) >= 0 && (k !== 'latin' || LATIN); });
+    if (!clean.length) clean = ['greek'];
+    store('gc-langs', clean.join(','));
+    rebuildModes();
+  }
+  var ALL_MODE_DEFS = {
+    'greek':    ['greek',    'Greek',               'Greek', 'Greek only: large, clean text (tap a word for its card)'],
+    'reader':   ['reader',   'Greek + English',     'Gk+En', 'Greek with the English translation (Brenton; WEB in the NT)'],
+    'latin':    ['latin',    'Latin',               'Latin', 'Latin only: the Clementine Vulgate (tap a word for its card)'],
+    'latin-en': ['latin-en', 'Latin + English',     'La+En', 'Latin with the Douay-Rheims English (translated from this Latin)'],
+    'latin-gk': ['latin-gk', 'Latin + Greek',       'La+Gk', 'Latin beside the Greek, verse by verse'],
+    'ang':      ['ang',      'Old English',         'OE',    'Old English (West Saxon) only: tap any word for meaning & pronunciation'],
+    'ang-en':   ['ang-en',   'Old English + English','OE+En','Old English with modern English translation'],
+    'ang-gk':   ['ang-gk',   'Greek + Old English', 'Gk+OE', 'Greek beside Old English, verse by verse'],
+    'ang-lat':  ['ang-lat',  'Latin + Old English', 'La+OE', 'Latin Vulgate beside Old English, verse by verse']
+  };
+  var MODES = [];
+  var ACTIVE_LANGS = [];
+  var MODE = load('lxx-mode') || 'reader';
+  function pairModeId(a, b) {
+    var s = [a, b].sort().join('+');
+    if (s === 'greek+latin') return 'latin-gk';
+    if (s === 'ang+greek') return 'ang-gk';
+    if (s === 'ang+latin') return 'ang-lat';
+    return 'reader';
+  }
+  function soloModeId(l, withEn) {
+    if (l === 'greek') return withEn ? 'reader' : 'greek';
+    if (l === 'latin') return withEn ? 'latin-en' : 'latin';
+    return withEn ? 'ang-en' : 'ang';
+  }
+  function rebuildModes() {
+    ACTIVE_LANGS = getActiveLangs();
+    var list = [];
+    ACTIVE_LANGS.forEach(function (l) {
+      list.push(ALL_MODE_DEFS[soloModeId(l, false)]);
+      list.push(ALL_MODE_DEFS[soloModeId(l, true)]);
+    });
+    if (ACTIVE_LANGS.length >= 2) {
+      for (var i = 0; i < ACTIVE_LANGS.length; i++) {
+        for (var j = i + 1; j < ACTIVE_LANGS.length; j++) {
+          list.push(ALL_MODE_DEFS[pairModeId(ACTIVE_LANGS[i], ACTIVE_LANGS[j])]);
+        }
+      }
+    }
+    MODES = list;
+    if (!MODES.some(function (x) { return x[0] === MODE; })) {
+      MODE = soloModeId(ACTIVE_LANGS[0], true);
+      store('lxx-mode', MODE);
+    }
+    applyMode();
+  }
   function latinFamily(m) { return m.indexOf('latin') === 0; }
+  function angFamily(m) { return m.indexOf('ang') === 0; }
+  function modeFamily(m) { return angFamily(m) ? 'ang' : latinFamily(m) ? 'lat' : 'gk'; }
   function applyMode() {
-    MODES.forEach(function (x) { document.body.classList.toggle('mode-' + x[0], MODE === x[0]); });
+    Object.keys(ALL_MODE_DEFS).forEach(function (k) { document.body.classList.toggle('mode-' + k, MODE === k); });
     document.body.classList.toggle('mode-lat', latinFamily(MODE));
+    document.body.classList.toggle('mode-ang-fam', angFamily(MODE));
     document.querySelectorAll('.modebar button').forEach(function (bt) { bt.setAttribute('aria-pressed', bt.dataset.mode === MODE ? 'true' : 'false'); });
+    var sel = document.getElementById('modeSelect');
+    if (sel && sel.value !== MODE) sel.value = MODE;
   }
   function modeBar() {
+    if (ACTIVE_LANGS.length >= 3) {
+      return '<div class="modestrip"><div class="modebar-sel"><label for="modeSelect" class="msel-lbl">View</label><select id="modeSelect" aria-label="Reading mode">' +
+        MODES.map(function (x) { return '<option value="' + x[0] + '"' + (MODE === x[0] ? ' selected' : '') + '>' + esc(x[1]) + '</option>'; }).join('') +
+        '</select><a class="msel-cfg" href="#/settings" title="Choose active languages">Languages ⚙</a></div></div>';
+    }
     return '<div class="modestrip"><div class="modebar" role="group" aria-label="Reading mode">' + MODES.map(function (x) {
       return '<button type="button" data-mode="' + x[0] + '" aria-pressed="' + (MODE === x[0]) + '" aria-label="' + esc(x[1]) + '" title="' + esc(x[3]) + '"><span class="ml">' + esc(x[1]) + '</span><span class="ms">' + esc(x[2]) + '</span></button>';
     }).join('') + '</div></div>';
   }
+  rebuildModes();
 
   function topEdge() { var s = document.querySelector('.modestrip'), hdr = document.querySelector('header.top'); return Math.max(hdr ? hdr.getBoundingClientRect().bottom : 0, s ? s.getBoundingClientRect().bottom : 0); }
   function sizeStrip() { var hdr = document.querySelector('header.top'); if (hdr) document.documentElement.style.setProperty('--hh', hdr.offsetHeight + 'px'); }
@@ -535,9 +607,10 @@
   }
   function setMode(m) {
     if (m === MODE) return;
-    var tv = window.scrollY > 10 ? topVerse() : null, re = cur.book && (latinFamily(m) !== latinFamily(MODE) || latinFamily(m));
+    var tv = window.scrollY > 10 ? topVerse() : null, prevFam = modeFamily(MODE), nextFam = modeFamily(m);
+    var re = cur.book && (prevFam !== nextFam || nextFam === 'lat' || nextFam === 'ang');
     MODE = m; store('lxx-mode', m); applyMode();
-    if (re) {   /* Greek <-> Latin texts differ: render again, then return to the same verse at the top of the screen */
+    if (re) {
       var v = tv ? verseNo(tv.el) : null;
       closePanel();
       chapter(BYID[cur.book], cur.ch, v != null ? String(v) : null, null, null, v != null ? 'keep' : null);
@@ -547,6 +620,7 @@
   }
 
   document.addEventListener('click', function (e) { var bt = e.target.closest && e.target.closest('.modebar button'); if (bt) setMode(bt.dataset.mode); });
+  document.addEventListener('change', function (e) { if (e.target && e.target.id === 'modeSelect') setMode(e.target.value); });
   applyMode();
   /* ---------- the word panel ---------- */
   var VB_NAMES = { Jer: 'Jeremiah (the LXX chapter order differs from the Vulgate)', Sir: 'Sirach (Vulgate follows a different text and order)', TobBA: 'Tobit (the Vulgate was made from a different original)', TobS: 'Tobit (the Vulgate was made from a different original)', Jdt: 'Judith (the Vulgate was made from a different original)' };
@@ -803,6 +877,109 @@
       if (llex) document.querySelectorAll('.lw[data-li="' + llex + '"]').forEach(function (x) { x.classList.add('same'); });
     }).catch(fail);
   }
+  /* ---------- Old English (West Saxon) Language Pack reader & word card ---------- */
+  var ANG_IDX = null, ANG_LEX = null;
+  function angIdx() { return ANG_IDX ? Promise.resolve(ANG_IDX) : onceGet('data/ang/index.json').then(function (d) { return (ANG_IDX = d || { chapters: [] }); }); }
+  function angLex() { return ANG_LEX ? Promise.resolve(ANG_LEX) : onceGet('data/ang/lex.json').then(function (d) { return (ANG_LEX = d || {}); }); }
+  function angHtml(v, withEn) {
+    var w = v[1].map(function (t) {
+      return '<span class="aw" data-li="' + t[1] + '" data-m="' + esc(t[2] || '') + '">' + esc(t[0]) + '</span>';
+    }).join(' ');
+    return '<span class="ang" lang="ang"><span class="vn">' + esc(v[0]) + '</span>' + w + '</span>' +
+      (withEn && v[2] ? '<span class="en">' + esc(v[2]) + '</span>' : '');
+  }
+  function onAngWord(e) {
+    var w = e.target.closest('.aw'); if (!w) return;
+    document.querySelectorAll('.w.sel,.lw.sel,.aw.sel,.w.same,.lw.same,.aw.same').forEach(function (x) { x.classList.remove('sel', 'same'); });
+    w.classList.add('sel');
+    var form = w.textContent, li = w.dataset.li, mStr = w.dataset.m || '';
+    document.querySelectorAll('.aw[data-li="' + li + '"]').forEach(function (x) { x.classList.add('same'); });
+    angLex().then(function (lex) {
+      var entry = lex[String(li)] || [form, '', '', ''];
+      var head = entry[0] || form, gloss = entry[1] || '', pos = entry[2] || '', etym = entry[3] || '';
+      var hPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(head.split('/')[0].trim(), 'ang') : '';
+      var fPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, 'ang') : '';
+      var enc = encodeURIComponent, q = head.split('/')[0].trim().replace(/[āēīōūȳǣċġ]/g, function (c) { return { 'ā':'a','ē':'e','ī':'i','ō':'o','ū':'u','ȳ':'y','ǣ':'æ','ċ':'c','ġ':'g' }[c] || c; });
+      var h = '<div class="sum"><div class="srow"><span class="slem" lang="ang">' + esc(head) + '</span>' +
+        (hPron ? '<span class="tr">(' + esc(hPron) + ')</span>' : '') + '</div>' +
+        (gloss ? '<div class="sdef">' + esc(gloss) + '</div>' : '') +
+        '<div class="sparse"><span lang="ang" class="sform">' + esc(form) + '</span>' +
+        (fPron && fPron.toLowerCase() !== hPron.toLowerCase() ? ' <span class="tr">(' + esc(fPron) + ')</span>' : '') +
+        (pos || mStr ? ' ' + esc([pos, mStr].filter(Boolean).join(' · ')) : '') + '</div>' +
+        (etym ? '<div class="sdef sub" style="margin-top:.35rem">' + esc(etym) + '</div>' : '') +
+        '<div class="links" style="margin-top:.55rem">' +
+        '<a target="_blank" rel="noopener" href="https://bosworthtoller.com/search?q=' + enc(q) + '">Bosworth-Toller</a>' +
+        '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Old_English">Wiktionary</a></div></div>';
+      $('#panelBody').innerHTML = h;
+      $('#panelBody').onclick = null;
+      $('#panel').hidden = false; $('#panel').scrollTop = 0; document.body.classList.add('pop');
+      setExp(false);
+    });
+  }
+  function angChapter(b, ch, verse, to) {
+    cur = { book: b.id, ch: ch }; store('lxx-last', b.id + '/' + ch);
+    $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false; $('#sizeBtn').hidden = false; sizeStrip();
+    document.title = b.name + ' ' + chName(b, ch) + ' — ' + APP_NAME;
+    $('#main').innerHTML = '<p class="loading">Loading…</p>';
+    var withGk = MODE === 'ang-gk', withLat = MODE === 'ang-lat', withEn = MODE === 'ang-en';
+    var L = withLat ? ((VULMAP || {})[b.id + '/' + ch] || []) : [];
+    Promise.all([
+      angIdx(),
+      onceGet('data/ang/' + b.id + '/' + ch + '.json'),
+      withGk ? onceGet('data/' + b.id + '/' + ch + '.json') : null,
+      withLat && L.length ? Promise.all(L.map(function (x) { return get('data/vul/' + x[0] + '/' + x[1] + '.json').then(function (rows) { return vulRows(x, rows); }); })) : null,
+      withLat && L.length ? Promise.all(L.map(function (x) { return lcxGet(x[0], x[1]); })) : null
+    ]).then(function (r) {
+      if (cur.book !== b.id || String(cur.ch) !== String(ch)) return;
+      var idx = r[0], ang = r[1], gk = r[2], vul = r[3], lcx = r[4];
+      var h = modeBar() + '<h1>' + esc(bookName(b)) + ' ' + esc(chName(b, ch)) + (ang && ang.sub ? '<small>' + esc(ang.sub) + '</small>' : '') + '</h1>';
+      if (!ang || !ang.verses || !ang.verses.length) {
+        h += '<div class="badge lmiss"><b>Old English (Beta)</b> does not include ' + esc(bookName(b) + ' ' + ch) + ' yet. Available West Saxon chapters:</div>' +
+          '<div class="ang-jumps">' + (idx.chapters || []).map(function (c) {
+            return '<a class="obtn" href="#/' + c.book + '/' + c.ch + '">' + esc(c.title) + '</a>';
+          }).join(' ') + '</div>' +
+          '<p class="small" style="margin-top:.8rem">Tip: switch languages anytime in the bar above or in <a href="#/settings">Settings → Ancient Languages</a>.</p>';
+        $('#main').innerHTML = h; window.scrollTo(0, 0); return;
+      }
+      var gkByV = {}; if (gk) gk.forEach(function (v) { gkByV[String(v[0])] = v; });
+      var latByV = {};
+      if (vul) vul.forEach(function (rows, k) {
+        rows.forEach(function (row) { latByV[String(row[0])] = [L[k][0], L[k][1], row, (lcx && lcx[k] ? lcx[k][row[0]] : null)]; });
+      });
+      ang.verses.forEach(function (v) {
+        var vn = String(v[0]);
+        if (withGk) {
+          var gv = gkByV[vn];
+          var gHtml = gv
+            ? '<span class="gk"><span class="vn">' + esc(vn) + '</span>' + gv[1].map(function (t) { return '<span class="w" data-l="' + t[1] + '" data-m="' + t[2] + '"' + (t.length > 3 ? ' data-o="' + t[3] + '"' : '') + '>' + esc(t[0]) + '</span> '; }).join('') + '</span>'
+            : '<span class="gk none">Greek verse not matched.</span>';
+          h += '<p class="verse pair" id="v' + esc(vn) + '">' + gHtml + angHtml(v, false) + '</p>';
+        } else if (withLat) {
+          var lv = latByV[vn];
+          var lHtml = lv
+            ? '<span class="la" lang="la" id="vL' + lv[0] + '_' + lv[1] + '_' + lv[2][0] + '"><span class="vn">' + esc(vn) + '</span>' + latWords(lv[2][1], lv[2][3], lv[3]) + '</span>'
+            : '<span class="la none">Latin verse not matched.</span>';
+          h += '<p class="verse pair" id="v' + esc(vn) + '">' + lHtml + angHtml(v, false) + '</p>';
+        } else {
+          h += '<p class="verse averse" id="v' + esc(vn) + '">' + angHtml(v, withEn) + '</p>';
+        }
+      });
+      h += '<nav class="chnav">' + chNav(b, ch) + '</nav>';
+      h += '<p class="small">' + esc(ang.note || 'West Saxon Old English (public domain).') + ' Other Old English chapters: ' +
+        (idx.chapters || []).map(function (c) { return '<a href="#/' + c.book + '/' + c.ch + '">' + esc(c.title) + '</a>'; }).join(' · ') + '</p>';
+      var m = $('#main'); m.innerHTML = h;
+      m.onclick = function (e) {
+        if (e.target.closest('.aw')) return onAngWord(e);
+        if (e.target.closest('.lw')) return onLatWord(e);
+        onWord(e);
+      };
+      if (verse) {
+        var el = document.getElementById('v' + verse);
+        if (el) { el.scrollIntoView({ block: 'center' }); if (to !== 'keep') el.classList.add('flash'); }
+      } else window.scrollTo(0, 0);
+    }).catch(fail);
+  }
+
   function chNav(b, ch) {
     var bi = b.chapters.map(String).indexOf(String(ch));
     var prev = bi > 0 ? [b, b.chapters[bi - 1]] : (VIS[b.vi - 1] ? [VIS[b.vi - 1], VIS[b.vi - 1].chapters.slice(-1)[0]] : null);
@@ -1406,8 +1583,14 @@
   /* ---------- Settings: Daily Verses switch + languages, offline download (moved out of the side menu) ---------- */
   function settings() {
     cur = { book: null, ch: null }; $('#locBtn').textContent = 'Settings'; $('.nav').hidden = true; $('#sizeBtn').hidden = true; document.title = 'Settings — ' + APP_NAME;
-    var on = dvOn(), lang = dvLang();
+    var on = dvOn(), lang = dvLang(), active = getActiveLangs();
     var h = '<div class="settings"><h1>Settings</h1>' +
+      '<section class="sset" id="setLangs"><h2>Ancient Languages</h2>' +
+      '<p class="small">Choose which ancient languages appear in the reading bar. Selecting any two gives you solo, English, and side-by-side views; selecting three adds a quick view switcher.</p>' +
+      '<div class="lang-picks">' + LANG_ORDER.filter(function (k) { return k !== 'latin' || LATIN; }).map(function (k) {
+        var m = LANG_META[k], chk = active.indexOf(k) >= 0;
+        return '<label class="sw lang-sw"><input type="checkbox" class="lang-chk" value="' + k + '" role="switch"' + (chk ? ' checked' : '') + '><span class="swt" aria-hidden="true"></span><span class="swl"><b>' + esc(m.name) + '</b><span class="lang-sub">' + esc(m.sub) + '</span></span></label>';
+      }).join('') + '</div></section>' +
       '<section class="sset" id="setDv"><h2>Daily Verses</h2>' +
       '<label class="sw"><input type="checkbox" id="dvOn" role="switch"' + (on ? ' checked' : '') + '><span class="swt" aria-hidden="true"></span><span class="swl">Show Daily Verses on the home page</span></label>' +
       '<div class="sopts' + (on ? '' : ' off') + '" role="radiogroup" aria-label="Languages for Daily Verses">' + DV_LANGS.map(function (o) {
@@ -1420,6 +1603,14 @@
     $('#main').innerHTML = h; window.scrollTo(0, 0);
     var off = $('#offline'); if (off) { $('#setOff').appendChild(off); }
     try { document.dispatchEvent(new Event('gc-settings')); } catch (e) {}
+    document.querySelectorAll('.lang-chk').forEach(function (cb) {
+      cb.onchange = function () {
+        var picked = Array.prototype.slice.call(document.querySelectorAll('.lang-chk:checked')).map(function (x) { return x.value; });
+        if (!picked.length) { cb.checked = true; toast('Keep at least one ancient language enabled.'); return; }
+        setActiveLangs(picked);
+        toast('Languages updated: ' + picked.map(function (k) { return LANG_META[k].name; }).join(' + '));
+      };
+    });
     $('#dvOn').onchange = function () { store('gc-dv', this.checked ? '1' : '0'); document.querySelector('.sopts').classList.toggle('off', !this.checked); };
     document.querySelectorAll('input[name="dvlang"]').forEach(function (r) { r.onchange = function () { if (this.checked) store('gc-dvlang', this.value); }; });
   }
