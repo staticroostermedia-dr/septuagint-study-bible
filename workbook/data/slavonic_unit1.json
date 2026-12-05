@@ -1,0 +1,834 @@
+{
+  "version": 1,
+  "lang": "chu",
+  "langLabel": "Old Church Slavonic",
+  "storageKey": "gallicantus-ocs-u1",
+  "title": "Reading Old Church Slavonic (5 Lessons)",
+  "summary": "Read the 9th–11th century Cyrillic Scripture of Sts. Cyril and Methodius through the Lord’s Prayer (Отьче нашь) and John 1.",
+  "lessonSteps": [
+    "Read",
+    "Words",
+    "Rules",
+    "Practice"
+  ],
+  "eimiSteps": [
+    "Chart"
+  ],
+  "lessonQuiz": "Practice",
+  "eimiQuiz": "Chart",
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "unitMap": [],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "Отьче нашь “Our Father”",
+      "verses": "OCS Matthew 6:9",
+      "passages": [
+        {
+          "ref": "OCS Matthew 6:9",
+          "tokens": [
+            {
+              "word": "Отьче",
+              "gloss": "O Father (voc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "нашь",
+              "gloss": "our",
+              "after": ", "
+            },
+            {
+              "word": "иже",
+              "gloss": "who",
+              "after": " "
+            },
+            {
+              "word": "еси",
+              "gloss": "art (pres. 2sg.)",
+              "after": " "
+            },
+            {
+              "word": "на",
+              "gloss": "in / on",
+              "after": " "
+            },
+            {
+              "word": "небесѣхъ",
+              "gloss": "the heavens (loc. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "да",
+              "gloss": "may",
+              "after": " "
+            },
+            {
+              "word": "свѧтитъ сѧ",
+              "gloss": "be hallowed",
+              "after": " "
+            },
+            {
+              "word": "имѧ",
+              "gloss": "name",
+              "after": " "
+            },
+            {
+              "word": "твое",
+              "gloss": "thy",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "Отьче",
+          "O Father! (vocative of отьць)",
+          "voc. sg."
+        ],
+        [
+          "нашь",
+          "our (cf. Latin noster)",
+          "pron."
+        ],
+        [
+          "еси",
+          "thou art (2sg. of быти)",
+          "verb"
+        ],
+        [
+          "небесѣхъ",
+          "in the heavens (locative plural)",
+          "loc. pl."
+        ],
+        [
+          "имѧ твое",
+          "thy name",
+          "nom. sg."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Vocative case: Отьче!",
+          "body": "Just like Greek πάτερ and Latin pater, Old Church Slavonic has a dedicated vocative case for direct address: отьць ('father') → Отьче! ('O Father!')."
+        },
+        {
+          "title": "Optative particle да ('may…')",
+          "body": "Old Church Slavonic translates Greek 3rd-person imperatives with да + present tense: да свѧтитъ сѧ ('may it be hallowed')."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson I",
+      "practice": [
+        {
+          "id": "cs1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Отьче нашь на небесѣхъ",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father in the heavens",
+            "Thy name on earth",
+            "Thy kingdom come",
+            "Give us our bread"
+          ],
+          "answer": "Our Father in the heavens",
+          "yes": "Yes. Отьче нашь на небесѣхъ = Our Father in the heavens",
+          "no": "Check the text: Отьче нашь на небесѣхъ = Our Father in the heavens"
+        },
+        {
+          "id": "cs1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Да свѧтитъ сѧ имѧ твое",
+          "prompt": "Translate into English:",
+          "options": [
+            "May thy name be hallowed",
+            "May thy will be done",
+            "Our Father in heaven",
+            "Forgive us our debts"
+          ],
+          "answer": "May thy name be hallowed",
+          "yes": "Yes. Да свѧтитъ сѧ имѧ твое = May thy name be hallowed",
+          "no": "Check the text: Да свѧтитъ сѧ имѧ твое = May thy name be hallowed"
+        },
+        {
+          "id": "cs1_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Our Father, who art in heaven.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Отьче",
+            "нашь",
+            "иже",
+            "еси",
+            "на",
+            "небесѣхъ"
+          ],
+          "target": [
+            "Отьче",
+            "нашь",
+            "иже",
+            "еси",
+            "на",
+            "небесѣхъ"
+          ],
+          "yes": "Yes. Отьче нашь иже еси на небесѣхъ",
+          "no": "Order: Отьче нашь иже еси на небесѣхъ"
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "Да придетъ цѣсарьствие твое “Thy kingdom come”",
+      "verses": "OCS Matthew 6:10",
+      "passages": [
+        {
+          "ref": "OCS Matthew 6:10",
+          "tokens": [
+            {
+              "word": "Да",
+              "gloss": "may",
+              "after": " "
+            },
+            {
+              "word": "придетъ",
+              "gloss": "come",
+              "after": " "
+            },
+            {
+              "word": "цѣсарьствие",
+              "gloss": "kingdom",
+              "after": " "
+            },
+            {
+              "word": "твое",
+              "gloss": "thy",
+              "after": ". "
+            },
+            {
+              "word": "Да",
+              "gloss": "may",
+              "after": " "
+            },
+            {
+              "word": "бѫдетъ",
+              "gloss": "be done",
+              "after": " "
+            },
+            {
+              "word": "волѧ",
+              "gloss": "will",
+              "after": " "
+            },
+            {
+              "word": "твоя",
+              "gloss": "thy",
+              "after": ", "
+            },
+            {
+              "word": "яко",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "на",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "небеси",
+              "gloss": "heaven",
+              "after": " "
+            },
+            {
+              "word": "и",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "на",
+              "gloss": "on",
+              "after": " "
+            },
+            {
+              "word": "земли",
+              "gloss": "earth",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "цѣсарьствие",
+          "kingdom (from цѣсарь, 'Caesar/king')",
+          "nom. sg."
+        ],
+        [
+          "волѧ",
+          "will (cf. English 'will')",
+          "nom. sg."
+        ],
+        [
+          "земли",
+          "on earth (locative of землѧ)",
+          "loc. sg."
+        ],
+        [
+          "яко",
+          "as, like",
+          "conj."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Caesar → Цѣсарь → Tsar!",
+          "body": "The OCS word for 'kingdom' (цѣсарьствие) comes directly from Latin Caesar — the origin of the Slavic title 'Tsar'!"
+        }
+      ],
+      "practiceTitle": "Practice — Lesson II",
+      "practice": [
+        {
+          "id": "cs2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Да бѫдетъ волѧ твоя на земли",
+          "prompt": "Translate into English:",
+          "options": [
+            "May thy will be done on earth.",
+            "May thy kingdom come in heaven.",
+            "Our Father is on earth.",
+            "May thy name be hallowed."
+          ],
+          "answer": "May thy will be done on earth.",
+          "yes": "Yes. Да бѫдетъ волѧ твоя на земли = May thy will be done on earth.",
+          "no": "Check the text: Да бѫдетъ волѧ твоя на земли = May thy will be done on earth."
+        },
+        {
+          "id": "cs2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Яко на небеси и на земли",
+          "prompt": "Translate into English:",
+          "options": [
+            "As in heaven also on earth.",
+            "From the evil one.",
+            "In the beginning was the Word.",
+            "Give us today our bread."
+          ],
+          "answer": "As in heaven also on earth.",
+          "yes": "Yes. Яко на небеси и на земли = As in heaven also on earth.",
+          "no": "Check the text: Яко на небеси и на земли = As in heaven also on earth."
+        },
+        {
+          "id": "cs2_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“May thy kingdom come.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Да",
+            "придетъ",
+            "цѣсарьствие",
+            "твое"
+          ],
+          "target": [
+            "Да",
+            "придетъ",
+            "цѣсарьствие",
+            "твое"
+          ],
+          "yes": "Yes. Да придетъ цѣсарьствие твое",
+          "no": "Order: Да придетъ цѣсарьствие твое"
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "Хлѣбъ нашь даждь намъ “Give us our bread”",
+      "verses": "OCS Matthew 6:11–13",
+      "passages": [
+        {
+          "ref": "OCS Matthew 6:11, 13",
+          "tokens": [
+            {
+              "word": "Хлѣбъ",
+              "gloss": "bread / loaf",
+              "after": " "
+            },
+            {
+              "word": "нашь",
+              "gloss": "our",
+              "after": " "
+            },
+            {
+              "word": "насѫщьныи",
+              "gloss": "daily",
+              "after": " "
+            },
+            {
+              "word": "даждь",
+              "gloss": "give! (impv.)",
+              "after": " "
+            },
+            {
+              "word": "намъ",
+              "gloss": "to us",
+              "after": " "
+            },
+            {
+              "word": "дьньсь",
+              "gloss": "today",
+              "after": ". "
+            },
+            {
+              "word": "Нъ",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "избави",
+              "gloss": "deliver!",
+              "after": " "
+            },
+            {
+              "word": "ны",
+              "gloss": "us",
+              "after": " "
+            },
+            {
+              "word": "отъ",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "лѫкавааго",
+              "gloss": "the evil one",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "хлѣбъ",
+          "bread (cognate with Gothic hlaifs & OE hlāf!)",
+          "acc. sg."
+        ],
+        [
+          "даждь",
+          "give! (impv. of дати)",
+          "impv. 2sg."
+        ],
+        [
+          "намъ",
+          "to us (dat. pl.)",
+          "dat. pl."
+        ],
+        [
+          "дьньсь",
+          "today ('this day')",
+          "adv."
+        ],
+        [
+          "избави ны",
+          "deliver us!",
+          "impv."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "A 1,500-year-old loanword: Хлѣбъ = Loaf!",
+          "body": "Early Slavs borrowed хлѣбъ ('bread') from Gothic hlaifs — the exact same word as Old English hlāf ('loaf')!"
+        }
+      ],
+      "practiceTitle": "Practice — Lesson III",
+      "practice": [
+        {
+          "id": "cs3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Отьче нашь, даждь намъ хлѣбъ дьньсь",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father, give us bread today.",
+            "Our Father, deliver us today.",
+            "Forgive us our debts.",
+            "May thy will be done."
+          ],
+          "answer": "Our Father, give us bread today.",
+          "yes": "Yes. Отьче нашь, даждь намъ хлѣбъ дьньсь = Our Father, give us bread today.",
+          "no": "Check the text: Отьче нашь, даждь намъ хлѣбъ дьньсь = Our Father, give us bread today."
+        },
+        {
+          "id": "cs3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Избави ны отъ лѫкавааго",
+          "prompt": "Translate into English:",
+          "options": [
+            "Deliver us from the evil one.",
+            "Lead us not into temptation.",
+            "Give us our daily bread.",
+            "Hallowed be thy name."
+          ],
+          "answer": "Deliver us from the evil one.",
+          "yes": "Yes. Избави ны отъ лѫкавааго = Deliver us from the evil one.",
+          "no": "Check the text: Избави ны отъ лѫкавааго = Deliver us from the evil one."
+        },
+        {
+          "id": "cs3_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Give us today our daily bread.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Хлѣбъ",
+            "нашь",
+            "насѫщьныи",
+            "даждь",
+            "намъ",
+            "дьньсь"
+          ],
+          "target": [
+            "Хлѣбъ",
+            "нашь",
+            "насѫщьныи",
+            "даждь",
+            "намъ",
+            "дьньсь"
+          ],
+          "yes": "Yes. Хлѣбъ нашь насѫщьныи даждь намъ дьньсь",
+          "no": "Order: Хлѣбъ нашь насѫщьныи даждь намъ дьньсь"
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "Искони бѣ Слово “In the beginning was the Word”",
+      "verses": "OCS John 1:1",
+      "passages": [
+        {
+          "ref": "OCS John 1:1",
+          "tokens": [
+            {
+              "word": "Искони",
+              "gloss": "in the beginning",
+              "after": " "
+            },
+            {
+              "word": "бѣ",
+              "gloss": "was (imperf. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "Слово",
+              "gloss": "the Word",
+              "after": ", "
+            },
+            {
+              "word": "и",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Слово",
+              "gloss": "the Word",
+              "after": " "
+            },
+            {
+              "word": "бѣ",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "отъ",
+              "gloss": "with",
+              "after": " "
+            },
+            {
+              "word": "Бога",
+              "gloss": "God (gen. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "и",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Богъ",
+              "gloss": "God",
+              "after": " "
+            },
+            {
+              "word": "бѣ",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "Слово",
+              "gloss": "the Word",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "искони",
+          "in the beginning",
+          "adv."
+        ],
+        [
+          "бѣ",
+          "was (imperfect 3sg. of быти)",
+          "verb"
+        ],
+        [
+          "Слово",
+          "the Word, Logos",
+          "nom. sg."
+        ],
+        [
+          "Богъ / Бога",
+          "God (nom. / gen.)",
+          "noun"
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Genitive -а after отъ",
+          "body": "Nominative Богъ ('God') becomes genitive Бога after the preposition отъ: отъ Бога = 'with/from God'."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson IV",
+      "practice": [
+        {
+          "id": "cs4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Искони бѣ Богъ",
+          "prompt": "Translate into English:",
+          "options": [
+            "In the beginning was God.",
+            "In the beginning was the Word.",
+            "God was on earth.",
+            "The Word was in darkness."
+          ],
+          "answer": "In the beginning was God.",
+          "yes": "Yes. Искони бѣ Богъ = In the beginning was God.",
+          "no": "Check the text: Искони бѣ Богъ = In the beginning was God."
+        },
+        {
+          "id": "cs4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Слово бѣ отъ Бога",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Word was with God.",
+            "God was with men.",
+            "The Word shone in darkness.",
+            "All things were made."
+          ],
+          "answer": "The Word was with God.",
+          "yes": "Yes. Слово бѣ отъ Бога = The Word was with God.",
+          "no": "Check the text: Слово бѣ отъ Бога = The Word was with God."
+        },
+        {
+          "id": "cs4_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“In the beginning was the Word.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Искони",
+            "бѣ",
+            "Слово"
+          ],
+          "target": [
+            "Искони",
+            "бѣ",
+            "Слово"
+          ],
+          "yes": "Yes. Искони бѣ Слово",
+          "no": "Order: Искони бѣ Слово"
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "Свѣтъ въ тьмѣ свѣтитъ сѧ “Light in darkness” (Review)",
+      "verses": "OCS John 1:4–5",
+      "passages": [
+        {
+          "ref": "OCS John 1:4–5",
+          "tokens": [
+            {
+              "word": "Животъ",
+              "gloss": "life",
+              "after": " "
+            },
+            {
+              "word": "бѣ",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "свѣтъ",
+              "gloss": "the light",
+              "after": " "
+            },
+            {
+              "word": "чловѣкомъ",
+              "gloss": "of men (dat. pl.)",
+              "after": ". "
+            },
+            {
+              "word": "И",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "свѣтъ",
+              "gloss": "the light",
+              "after": " "
+            },
+            {
+              "word": "въ",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "тьмѣ",
+              "gloss": "darkness (loc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "свѣтитъ сѧ",
+              "gloss": "shines",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "животъ",
+          "life (cf. Latin vīta)",
+          "nom. sg."
+        ],
+        [
+          "свѣтъ",
+          "light",
+          "nom. sg."
+        ],
+        [
+          "чловѣкомъ",
+          "of/to men (dat. pl.)",
+          "dat. pl."
+        ],
+        [
+          "тьмѣ",
+          "darkness (loc. sg.)",
+          "loc. sg."
+        ],
+        [
+          "свѣтитъ сѧ",
+          "shines",
+          "verb"
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Old Church Slavonic Gateway Complete!",
+          "body": "You can now read the classic Cyrillic script of the Lord’s Prayer and John 1 side-by-side with Greek, Latin, Old English, Hebrew, Gothic, and Syriac!"
+        }
+      ],
+      "practiceTitle": "Review — Lesson V",
+      "practice": [
+        {
+          "id": "cs5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Свѣтъ Божии въ тьмѣ свѣтитъ сѧ",
+          "prompt": "Translate into English:",
+          "options": [
+            "God’s light shines in the darkness.",
+            "Darkness shines in heaven.",
+            "Life was in darkness.",
+            "The Word was not light."
+          ],
+          "answer": "God’s light shines in the darkness.",
+          "yes": "Yes. Свѣтъ Божии въ тьмѣ свѣтитъ сѧ = God’s light shines in the darkness.",
+          "no": "Check the text: Свѣтъ Божии въ тьмѣ свѣтитъ сѧ = God’s light shines in the darkness."
+        },
+        {
+          "id": "cs5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Животъ бѣ свѣтъ чловѣкомъ",
+          "prompt": "Translate into English:",
+          "options": [
+            "Life was the light of men.",
+            "Men were the light of heaven.",
+            "Life was on earth.",
+            "God gave bread to men."
+          ],
+          "answer": "Life was the light of men.",
+          "yes": "Yes. Животъ бѣ свѣтъ чловѣкомъ = Life was the light of men.",
+          "no": "Check the text: Животъ бѣ свѣтъ чловѣкомъ = Life was the light of men."
+        },
+        {
+          "id": "cs5_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“And the light shines in darkness.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "И",
+            "свѣтъ",
+            "въ",
+            "тьмѣ",
+            "свѣтитъ",
+            "сѧ"
+          ],
+          "target": [
+            "И",
+            "свѣтъ",
+            "въ",
+            "тьмѣ",
+            "свѣтитъ",
+            "сѧ"
+          ],
+          "yes": "Yes. И свѣтъ въ тьмѣ свѣтитъ сѧ",
+          "no": "Order: И свѣтъ въ тьмѣ свѣтитъ сѧ"
+        }
+      ]
+    }
+  },
+  "eimi": {
+    "title": "Old Church Slavonic Reference",
+    "rows": []
+  },
+  "sources": [
+    "Codex Zographensis & Codex Marianus (public domain)",
+    "Horace Lunt, Old Church Slavonic Grammar (public domain)"
+  ]
+}

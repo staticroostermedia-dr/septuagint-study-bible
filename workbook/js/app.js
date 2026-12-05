@@ -134,6 +134,9 @@
     "lp-lat": { label: "Lord’s Prayer Lat · 5", file: "data/lords_prayer_latin.json" },
     "oe-lp": { label: "Old English · 12 (Dev)", file: "data/old_english_unit1.json?v=2" },
     "heb": { label: "Hebrew · 10 (Dev)", file: "data/hebrew_unit1.json?v=1" },
+    "got": { label: "Gothic · 5 (Dev)", file: "data/gothic_unit1.json?v=1" },
+    "syr": { label: "Syriac · 5 (Dev)", file: "data/syriac_unit1.json?v=1" },
+    "chu": { label: "Slavonic · 5 (Dev)", file: "data/slavonic_unit1.json?v=1" },
   };
   let activeCourse = (() => {
     try {
@@ -952,11 +955,29 @@
               { value: "lp-lat", label: COURSES["lp-lat"].label },
               { value: "oe-lp", label: COURSES["oe-lp"].label },
               { value: "heb", label: COURSES.heb.label },
+              { value: "got", label: COURSES.got.label },
+              { value: "syr", label: COURSES.syr.label },
+              { value: "chu", label: COURSES.chu.label },
             ],
             activeCourse,
             (nextCourse) => loadCourse(nextCourse),
           ),
-          activeCourse === "heb"
+          activeCourse === "got"
+            ? callout(
+                "Dev · Gothic Scripture (Wulfila, 4th c. AD)",
+                "5 inductive lessons on the Codex Argenteus Lord’s Prayer (Atta unsar) and the Nativity — the oldest surviving Germanic Bible.",
+              )
+            : activeCourse === "syr"
+            ? callout(
+                "Dev · Syriac Peshitta (Aramaic · RTL)",
+                "5 inductive lessons on the Aramaic/Syriac Lord’s Prayer (Abun d-bashmayo) and John 1:1–5.",
+              )
+            : activeCourse === "chu"
+            ? callout(
+                "Dev · Old Church Slavonic (Cyrillic)",
+                "5 inductive lessons on the 9th-century Cyrillic Lord’s Prayer (Отьче нашь) and John 1:1–5.",
+              )
+            : activeCourse === "heb"
             ? callout(
                 "Dev · Biblical Hebrew (Harper, 1881)",
                 "10 inductive lessons covering Genesis 1 (Bereshit), the Shema (Deut 6), and Psalms 1, 23, and 121 — tap any Hebrew word for meaning and plain-English pronunciation.",

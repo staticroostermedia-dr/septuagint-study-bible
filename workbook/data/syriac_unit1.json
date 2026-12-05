@@ -1,0 +1,704 @@
+{
+  "version": 1,
+  "lang": "syr",
+  "langLabel": "Syriac (Peshitta)",
+  "storageKey": "gallicantus-syriac-u1",
+  "title": "Reading Syriac (5 Lessons)",
+  "summary": "Read the ancient Aramaic/Syriac Peshitta — closest surviving literary dialect to the language Jesus spoke — through the Lord’s Prayer and John 1.",
+  "lessonSteps": [
+    "Read",
+    "Words",
+    "Rules",
+    "Practice"
+  ],
+  "eimiSteps": [
+    "Chart"
+  ],
+  "lessonQuiz": "Practice",
+  "eimiQuiz": "Chart",
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "unitMap": [],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "ܐܒܘܢ ܕܒܫܡܝܐ “Our Father in heaven”",
+      "verses": "Syriac Matthew 6:9",
+      "passages": [
+        {
+          "ref": "Syriac Matthew 6:9",
+          "tokens": [
+            {
+              "word": "ܐܒܘܢ",
+              "gloss": "our Father (ah-BOON)",
+              "after": " "
+            },
+            {
+              "word": "ܕܒܫܡܝܐ",
+              "gloss": "who art in heaven",
+              "after": " "
+            },
+            {
+              "word": "ܢܬܩܕܫ",
+              "gloss": "may it be hallowed",
+              "after": " "
+            },
+            {
+              "word": "ܫܡܟ",
+              "gloss": "thy name",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ܐܒܘܢ",
+          "our Father (abba + -un 'our')",
+          "noun"
+        ],
+        [
+          "ܕܒܫܡܝܐ",
+          "who is in heaven (d- 'who' + b- 'in' + shmayo)",
+          "phrase"
+        ],
+        [
+          "ܢܬܩܕܫ",
+          "may it be hallowed (root q-d-sh)",
+          "verb"
+        ],
+        [
+          "ܫܡܟ",
+          "thy name (shma + -k 'thy')",
+          "noun"
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Semitic cousins: Syriac & Hebrew",
+          "body": "Syriac reads right-to-left and shares nearly all its core roots with Hebrew: ܫܡܝܐ (shmayo) = Hebrew שָׁמַיִם (shamayim, 'heaven'), ܫܡܐ (shma) = שֵׁם (shem, 'name')."
+        },
+        {
+          "title": "Prefixes ܕ (d-) and ܒ (b-)",
+          "body": "Just like Hebrew, Syriac glues short particles to the front: ܕ = 'who/which/of', ܒ = 'in', ܘ = 'and'."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson I",
+      "practice": [
+        {
+          "id": "sy1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ܐܒܘܢ ܕܒܫܡܝܐ",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father who art in heaven",
+            "Hallowed be thy name",
+            "Thy kingdom come",
+            "Give us today our bread"
+          ],
+          "answer": "Our Father who art in heaven",
+          "yes": "Yes. ܐܒܘܢ ܕܒܫܡܝܐ = Our Father who art in heaven",
+          "no": "Check the text: ܐܒܘܢ ܕܒܫܡܝܐ = Our Father who art in heaven"
+        },
+        {
+          "id": "sy1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ܢܬܩܕܫ ܫܡܟ",
+          "prompt": "Translate into English:",
+          "options": [
+            "May thy name be hallowed",
+            "May thy will be done",
+            "Our Father in heaven",
+            "Deliver us from evil"
+          ],
+          "answer": "May thy name be hallowed",
+          "yes": "Yes. ܢܬܩܕܫ ܫܡܟ = May thy name be hallowed",
+          "no": "Check the text: ܢܬܩܕܫ ܫܡܟ = May thy name be hallowed"
+        },
+        {
+          "id": "sy1_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Our Father who art in heaven, hallowed be thy name.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "ܐܒܘܢ",
+            "ܕܒܫܡܝܐ",
+            "ܢܬܩܕܫ",
+            "ܫܡܟ"
+          ],
+          "target": [
+            "ܐܒܘܢ",
+            "ܕܒܫܡܝܐ",
+            "ܢܬܩܕܫ",
+            "ܫܡܟ"
+          ],
+          "yes": "Yes. ܐܒܘܢ ܕܒܫܡܝܐ ܢܬܩܕܫ ܫܡܟ",
+          "no": "Order: ܐܒܘܢ ܕܒܫܡܝܐ ܢܬܩܕܫ ܫܡܟ"
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "ܬܐܬܐ ܡܠܟܘܬܟ “Thy kingdom come”",
+      "verses": "Syriac Matthew 6:10",
+      "passages": [
+        {
+          "ref": "Syriac Matthew 6:10",
+          "tokens": [
+            {
+              "word": "ܬܐܬܐ",
+              "gloss": "may it come",
+              "after": " "
+            },
+            {
+              "word": "ܡܠܟܘܬܟ",
+              "gloss": "thy kingdom",
+              "after": " "
+            },
+            {
+              "word": "ܢܗܘܐ",
+              "gloss": "may it be done",
+              "after": " "
+            },
+            {
+              "word": "ܨܒܝܢܟ",
+              "gloss": "thy will",
+              "after": " "
+            },
+            {
+              "word": "ܐܝܟܢܐ",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "ܕܒܫܡܝܐ",
+              "gloss": "in heaven",
+              "after": " "
+            },
+            {
+              "word": "ܐܦ",
+              "gloss": "also",
+              "after": " "
+            },
+            {
+              "word": "ܒܐܪܥܐ",
+              "gloss": "on earth",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ܡܠܟܘܬܟ",
+          "thy kingdom (malkutak)",
+          "noun"
+        ],
+        [
+          "ܨܒܝܢܟ",
+          "thy will (sebyanak)",
+          "noun"
+        ],
+        [
+          "ܒܐܪܥܐ",
+          "on earth (b-ar'a; cf. Heb. erets)",
+          "noun"
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Possessive suffix -ܟ (-k = 'thy')",
+          "body": "Notice how every petition ends in -ܟ ('your/thy'): ܫܡܟ (shmak, 'thy name'), ܡܠܟܘܬܟ (malkutak, 'thy kingdom'), ܨܒܝܢܟ (sebyanak, 'thy will')."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson II",
+      "practice": [
+        {
+          "id": "sy2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ܢܗܘܐ ܨܒܝܢܟ ܒܐܪܥܐ",
+          "prompt": "Translate into English:",
+          "options": [
+            "May thy will be done on earth.",
+            "May thy kingdom come in heaven.",
+            "Hallowed be thy name.",
+            "Give us bread on earth."
+          ],
+          "answer": "May thy will be done on earth.",
+          "yes": "Yes. ܢܗܘܐ ܨܒܝܢܟ ܒܐܪܥܐ = May thy will be done on earth.",
+          "no": "Check the text: ܢܗܘܐ ܨܒܝܢܟ ܒܐܪܥܐ = May thy will be done on earth."
+        },
+        {
+          "id": "sy2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ܬܐܬܐ ܡܠܟܘܬܟ",
+          "prompt": "Translate into English:",
+          "options": [
+            "May thy kingdom come.",
+            "May thy will be done.",
+            "As in heaven also on earth.",
+            "Our Father in heaven."
+          ],
+          "answer": "May thy kingdom come.",
+          "yes": "Yes. ܬܐܬܐ ܡܠܟܘܬܟ = May thy kingdom come.",
+          "no": "Check the text: ܬܐܬܐ ܡܠܟܘܬܟ = May thy kingdom come."
+        },
+        {
+          "id": "sy2_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Thy kingdom come; thy will be done.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "ܬܐܬܐ",
+            "ܡܠܟܘܬܟ",
+            "ܢܗܘܐ",
+            "ܨܒܝܢܟ"
+          ],
+          "target": [
+            "ܬܐܬܐ",
+            "ܡܠܟܘܬܟ",
+            "ܢܗܘܐ",
+            "ܨܒܝܢܟ"
+          ],
+          "yes": "Yes. ܬܐܬܐ ܡܠܟܘܬܟ ܢܗܘܐ ܨܒܝܢܟ",
+          "no": "Order: ܬܐܬܐ ܡܠܟܘܬܟ ܢܗܘܐ ܨܒܝܢܟ"
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "ܗܒ ܠܢ ܠܚܡܐ “Give us bread”",
+      "verses": "Syriac Matthew 6:11–13",
+      "passages": [
+        {
+          "ref": "Syriac Matthew 6:11, 13",
+          "tokens": [
+            {
+              "word": "ܗܒ",
+              "gloss": "give!",
+              "after": " "
+            },
+            {
+              "word": "ܠܢ",
+              "gloss": "to us",
+              "after": " "
+            },
+            {
+              "word": "ܠܚܡܐ",
+              "gloss": "bread",
+              "after": " "
+            },
+            {
+              "word": "ܕܣܘܢܩܢܢ",
+              "gloss": "of our need (daily)",
+              "after": " "
+            },
+            {
+              "word": "ܝܘܡܢܐ",
+              "gloss": "today",
+              "after": ". "
+            },
+            {
+              "word": "ܐܠܐ",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "ܦܨܢ",
+              "gloss": "deliver us",
+              "after": " "
+            },
+            {
+              "word": "ܡܢ",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "ܒܝܫܐ",
+              "gloss": "the evil one",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ܗܒ ܠܢ",
+          "give to us (hab lan)",
+          "verb"
+        ],
+        [
+          "ܠܚܡܐ",
+          "bread (lachma; cf. Bethlehem)",
+          "noun"
+        ],
+        [
+          "ܝܘܡܢܐ",
+          "today (yawmana)",
+          "adv."
+        ],
+        [
+          "ܡܢ ܒܝܫܐ",
+          "from the evil one (men bisha)",
+          "phrase"
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Suffix -ܢ (-n = 'us / our')",
+          "body": "Look for -ܢ at the end of words for 'us / our': ܐܒܘܢ (our Father), ܠܢ (to us), ܦܨܢ (deliver us)!"
+        }
+      ],
+      "practiceTitle": "Practice — Lesson III",
+      "practice": [
+        {
+          "id": "sy3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ܐܒܘܢ ܗܒ ܠܢ ܠܚܡܐ ܝܘܡܢܐ",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father, give us bread today.",
+            "Our Father, deliver us today.",
+            "Give us thy kingdom.",
+            "Forgive us our debts."
+          ],
+          "answer": "Our Father, give us bread today.",
+          "yes": "Yes. ܐܒܘܢ ܗܒ ܠܢ ܠܚܡܐ ܝܘܡܢܐ = Our Father, give us bread today.",
+          "no": "Check the text: ܐܒܘܢ ܗܒ ܠܢ ܠܚܡܐ ܝܘܡܢܐ = Our Father, give us bread today."
+        },
+        {
+          "id": "sy3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ܦܨܢ ܡܢ ܒܝܫܐ",
+          "prompt": "Translate into English:",
+          "options": [
+            "Deliver us from the evil one.",
+            "Lead us not into temptation.",
+            "Give us daily bread.",
+            "Hallowed be thy name."
+          ],
+          "answer": "Deliver us from the evil one.",
+          "yes": "Yes. ܦܨܢ ܡܢ ܒܝܫܐ = Deliver us from the evil one.",
+          "no": "Check the text: ܦܨܢ ܡܢ ܒܝܫܐ = Deliver us from the evil one."
+        },
+        {
+          "id": "sy3_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Give us today our daily bread.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "ܗܒ",
+            "ܠܢ",
+            "ܠܚܡܐ",
+            "ܕܣܘܢܩܢܢ",
+            "ܝܘܡܢܐ"
+          ],
+          "target": [
+            "ܗܒ",
+            "ܠܢ",
+            "ܠܚܡܐ",
+            "ܕܣܘܢܩܢܢ",
+            "ܝܘܡܢܐ"
+          ],
+          "yes": "Yes. ܗܒ ܠܢ ܠܚܡܐ ܕܣܘܢܩܢܢ ܝܘܡܢܐ",
+          "no": "Order: ܗܒ ܠܢ ܠܚܡܐ ܕܣܘܢܩܢܢ ܝܘܡܢܐ"
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "ܒܪܫܝܬ ܡܠܬܐ “In the beginning was the Word”",
+      "verses": "Syriac John 1:1",
+      "passages": [
+        {
+          "ref": "Syriac John 1:1",
+          "tokens": [
+            {
+              "word": "ܒܪܫܝܬ",
+              "gloss": "in the beginning",
+              "after": " "
+            },
+            {
+              "word": "ܐܝܬܘܗܝ",
+              "gloss": "existed",
+              "after": " "
+            },
+            {
+              "word": "ܗܘܐ",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "ܡܠܬܐ",
+              "gloss": "the Word (Melta)",
+              "after": " "
+            },
+            {
+              "word": "ܠܘܬ",
+              "gloss": "with",
+              "after": " "
+            },
+            {
+              "word": "ܐܠܗܐ",
+              "gloss": "God (Alaha)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ܒܪܫܝܬ",
+          "in the beginning (b-reshit — echoes Genesis 1:1!)",
+          "phrase"
+        ],
+        [
+          "ܡܠܬܐ",
+          "the Word, Logos (Melta)",
+          "noun"
+        ],
+        [
+          "ܠܘܬ",
+          "with, beside (lwat)",
+          "prep."
+        ],
+        [
+          "ܐܠܗܐ",
+          "God (Alaha)",
+          "noun"
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "B-reshit links Genesis 1:1 and John 1:1",
+          "body": "In Syriac, John 1:1 opens with ܒܪܫܝܬ (b-reshit) — the exact cognate of Hebrew Genesis 1:1 (בְּרֵאשִׁית, bereshit)!"
+        }
+      ],
+      "practiceTitle": "Practice — Lesson IV",
+      "practice": [
+        {
+          "id": "sy4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ܡܠܬܐ ܠܘܬ ܐܠܗܐ",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Word with God.",
+            "God in heaven.",
+            "The light in darkness.",
+            "The Word on earth."
+          ],
+          "answer": "The Word with God.",
+          "yes": "Yes. ܡܠܬܐ ܠܘܬ ܐܠܗܐ = The Word with God.",
+          "no": "Check the text: ܡܠܬܐ ܠܘܬ ܐܠܗܐ = The Word with God."
+        },
+        {
+          "id": "sy4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ܒܪܫܝܬ ܐܠܗܐ",
+          "prompt": "Translate into English:",
+          "options": [
+            "In the beginning, God.",
+            "In heaven, our Father.",
+            "From the evil one.",
+            "Today, our bread."
+          ],
+          "answer": "In the beginning, God.",
+          "yes": "Yes. ܒܪܫܝܬ ܐܠܗܐ = In the beginning, God.",
+          "no": "Check the text: ܒܪܫܝܬ ܐܠܗܐ = In the beginning, God."
+        },
+        {
+          "id": "sy4_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“In the beginning was the Word.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "ܒܪܫܝܬ",
+            "ܐܝܬܘܗܝ",
+            "ܗܘܐ",
+            "ܡܠܬܐ"
+          ],
+          "target": [
+            "ܒܪܫܝܬ",
+            "ܐܝܬܘܗܝ",
+            "ܗܘܐ",
+            "ܡܠܬܐ"
+          ],
+          "yes": "Yes. ܒܪܫܝܬ ܐܝܬܘܗܝ ܗܘܐ ܡܠܬܐ",
+          "no": "Order: ܒܪܫܝܬ ܐܝܬܘܗܝ ܗܘܐ ܡܠܬܐ"
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "ܚܝܐ ܘܢܘܗܪܐ “Life and Light” (Review)",
+      "verses": "Syriac John 1:4–5",
+      "passages": [
+        {
+          "ref": "Syriac John 1:4–5",
+          "tokens": [
+            {
+              "word": "ܒܗ",
+              "gloss": "in him",
+              "after": " "
+            },
+            {
+              "word": "ܚܝܐ",
+              "gloss": "life",
+              "after": " "
+            },
+            {
+              "word": "ܗܘܐ",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "ܘܚܝܐ",
+              "gloss": "and the life",
+              "after": " "
+            },
+            {
+              "word": "ܢܘܗܪܐ",
+              "gloss": "light",
+              "after": " "
+            },
+            {
+              "word": "ܕܒܢܝܢܫܐ",
+              "gloss": "of humanity",
+              "after": ". "
+            },
+            {
+              "word": "ܢܘܗܪܐ",
+              "gloss": "the light",
+              "after": " "
+            },
+            {
+              "word": "ܒܚܫܘܟܐ",
+              "gloss": "in darkness",
+              "after": " "
+            },
+            {
+              "word": "ܡܢܗܪ",
+              "gloss": "shines",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ܚܝܐ",
+          "life (chayye; cf. Heb. chayyim)",
+          "noun"
+        ],
+        [
+          "ܢܘܗܪܐ",
+          "light (nuhra)",
+          "noun"
+        ],
+        [
+          "ܚܫܘܟܐ",
+          "darkness (chesoka; cf. Heb. choshekh)",
+          "noun"
+        ],
+        [
+          "ܡܢܗܪ",
+          "shines (manhar)",
+          "verb"
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Syriac Gateway Complete!",
+          "body": "You can now recognize the core Aramaic/Syriac roots of the Lord’s Prayer and John 1 right alongside Hebrew and Greek."
+        }
+      ],
+      "practiceTitle": "Review — Lesson V",
+      "practice": [
+        {
+          "id": "sy5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ܢܘܗܪܐ ܒܚܫܘܟܐ ܡܢܗܪ",
+          "prompt": "Translate into English:",
+          "options": [
+            "The light shines in the darkness.",
+            "Darkness shines in heaven.",
+            "Life was with God.",
+            "Our Father gives light."
+          ],
+          "answer": "The light shines in the darkness.",
+          "yes": "Yes. ܢܘܗܪܐ ܒܚܫܘܟܐ ܡܢܗܪ = The light shines in the darkness.",
+          "no": "Check the text: ܢܘܗܪܐ ܒܚܫܘܟܐ ܡܢܗܪ = The light shines in the darkness."
+        },
+        {
+          "id": "sy5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ܚܝܐ ܘܢܘܗܪܐ ܠܘܬ ܐܠܗܐ",
+          "prompt": "Translate into English:",
+          "options": [
+            "Life and light with God.",
+            "Darkness and evil on earth.",
+            "Bread and kingdom today.",
+            "Name and will in heaven."
+          ],
+          "answer": "Life and light with God.",
+          "yes": "Yes. ܚܝܐ ܘܢܘܗܪܐ ܠܘܬ ܐܠܗܐ = Life and light with God.",
+          "no": "Check the text: ܚܝܐ ܘܢܘܗܪܐ ܠܘܬ ܐܠܗܐ = Life and light with God."
+        },
+        {
+          "id": "sy5_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“The light shines in darkness.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "ܢܘܗܪܐ",
+            "ܒܚܫܘܟܐ",
+            "ܡܢܗܪ"
+          ],
+          "target": [
+            "ܢܘܗܪܐ",
+            "ܒܚܫܘܟܐ",
+            "ܡܢܗܪ"
+          ],
+          "yes": "Yes. ܢܘܗܪܐ ܒܚܫܘܟܐ ܡܢܗܪ",
+          "no": "Order: ܢܘܗܪܐ ܒܚܫܘܟܐ ܡܢܗܪ"
+        }
+      ]
+    }
+  },
+  "eimi": {
+    "title": "Syriac (Peshitta) Reference",
+    "rows": []
+  },
+  "sources": [
+    "Syriac Peshitta (2nd–5th c. AD; public domain)",
+    "Theodor Nöldeke, Compendious Syriac Grammar (1904, public domain)"
+  ]
+}

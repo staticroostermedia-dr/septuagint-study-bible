@@ -1,0 +1,885 @@
+{
+  "version": 1,
+  "lang": "got",
+  "langLabel": "Gothic (Wulfila)",
+  "storageKey": "gallicantus-gothic-u1",
+  "title": "Reading Gothic (5 Lessons)",
+  "summary": "Learn Wulfila’s 4th-century Gothic Bible — the oldest surviving Germanic Scripture — through the Lord’s Prayer (Atta unsar) and the Nativity.",
+  "lessonSteps": [
+    "Read",
+    "Words",
+    "Rules",
+    "Practice"
+  ],
+  "eimiSteps": [
+    "Chart"
+  ],
+  "lessonQuiz": "Practice",
+  "eimiQuiz": "Chart",
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "unitMap": [],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "Atta unsar “Our Father”",
+      "verses": "Gothic Matthew 6:9",
+      "passages": [
+        {
+          "ref": "Gothic Matthew 6:9",
+          "tokens": [
+            {
+              "word": "Atta",
+              "gloss": "Father (voc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "unsar",
+              "gloss": "our",
+              "after": " "
+            },
+            {
+              "word": "þu",
+              "gloss": "thou",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "himinam",
+              "gloss": "heaven(s) (dat. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "weihnai",
+              "gloss": "may it be hallowed (opt. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "namo",
+              "gloss": "name (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "þein",
+              "gloss": "thy (nom. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "Atta",
+          "Father (intimate Germanic word)",
+          "voc. sg."
+        ],
+        [
+          "unsar",
+          "our (cf. OE ūre, German unser)",
+          "pron."
+        ],
+        [
+          "þu",
+          "thou (identical to OE þū)",
+          "nom. sg."
+        ],
+        [
+          "himinam",
+          "in heaven(s) (dative pl. -am)",
+          "dat. pl."
+        ],
+        [
+          "weihnai",
+          "may it be hallowed (optative)",
+          "opt. 3sg."
+        ],
+        [
+          "namo þein",
+          "thy name",
+          "nom. sg."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Gothic & Old English cousins",
+          "body": "Gothic was written 600 years before West Saxon Old English, yet you can spot the family resemblance immediately: þu = þū, namo = nama, þein = þīn!"
+        },
+        {
+          "title": "Dative plural -am",
+          "body": "Where Old English uses -um (heofonum), Gothic uses -am (himinam = 'in the heavens')."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson I",
+      "practice": [
+        {
+          "id": "gt1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Namo unsar in himinam.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our name in heaven.",
+            "Our Father in heaven.",
+            "Thy name on earth.",
+            "May thy name come."
+          ],
+          "answer": "Our name in heaven.",
+          "yes": "Yes. Namo unsar in himinam. = Our name in heaven.",
+          "no": "Check the text: Namo unsar in himinam. = Our name in heaven."
+        },
+        {
+          "id": "gt1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Weihnai atta unsar.",
+          "prompt": "Translate into English:",
+          "options": [
+            "May our Father be hallowed.",
+            "May thy name be hallowed.",
+            "Our Father is in heaven.",
+            "Thou art our Father."
+          ],
+          "answer": "May our Father be hallowed.",
+          "yes": "Yes. Weihnai atta unsar. = May our Father be hallowed.",
+          "no": "Check the text: Weihnai atta unsar. = May our Father be hallowed."
+        },
+        {
+          "id": "gt1_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Our Father, thou in heaven.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Atta",
+            "unsar",
+            "þu",
+            "in",
+            "himinam"
+          ],
+          "target": [
+            "Atta",
+            "unsar",
+            "þu",
+            "in",
+            "himinam"
+          ],
+          "yes": "Yes. Atta unsar þu in himinam",
+          "no": "Order: Atta unsar þu in himinam"
+        },
+        {
+          "id": "gt1_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“Hallowed be thy name.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "weihnai",
+            "namo",
+            "þein"
+          ],
+          "target": [
+            "weihnai",
+            "namo",
+            "þein"
+          ],
+          "yes": "Yes. weihnai namo þein",
+          "no": "Order: weihnai namo þein"
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "Qimai þiudinassus þeins “Thy kingdom come”",
+      "verses": "Gothic Matthew 6:10",
+      "passages": [
+        {
+          "ref": "Gothic Matthew 6:10",
+          "tokens": [
+            {
+              "word": "Qimai",
+              "gloss": "may it come (opt. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "þiudinassus",
+              "gloss": "kingdom (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "þeins",
+              "gloss": "thy",
+              "after": ". "
+            },
+            {
+              "word": "Wairþai",
+              "gloss": "may it be done (opt. 3sg.)",
+              "after": " "
+            },
+            {
+              "word": "wilja",
+              "gloss": "will (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "þeins",
+              "gloss": "thy",
+              "after": ", "
+            },
+            {
+              "word": "swe",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "himina",
+              "gloss": "heaven (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "jah",
+              "gloss": "and / also",
+              "after": " "
+            },
+            {
+              "word": "ana",
+              "gloss": "on",
+              "after": " "
+            },
+            {
+              "word": "airþai",
+              "gloss": "earth (dat. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "qimai",
+          "may it come (from qiman, 'come')",
+          "opt. 3sg."
+        ],
+        [
+          "þiudinassus",
+          "kingdom (from þiudans, 'king')",
+          "nom. sg."
+        ],
+        [
+          "wairþai",
+          "may it become / be done",
+          "opt. 3sg."
+        ],
+        [
+          "wilja",
+          "will (cf. OE willa)",
+          "nom. sg."
+        ],
+        [
+          "jah",
+          "and, also",
+          "conj."
+        ],
+        [
+          "airþai",
+          "earth (cf. OE eorþan)",
+          "dat. sg."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Optative -ai ('May it…')",
+          "body": "Gothic expresses wishes and prayers with the optative ending -ai: weihnai ('may it be hallowed'), qimai ('may it come'), wairþai ('may it be done')."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson II",
+      "practice": [
+        {
+          "id": "gt2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Wairþai wilja unsar ana airþai.",
+          "prompt": "Translate into English:",
+          "options": [
+            "May our will be done on earth.",
+            "May thy kingdom come in heaven.",
+            "Our Father is on earth.",
+            "May thy name be hallowed on earth."
+          ],
+          "answer": "May our will be done on earth.",
+          "yes": "Yes. Wairþai wilja unsar ana airþai. = May our will be done on earth.",
+          "no": "Check the text: Wairþai wilja unsar ana airþai. = May our will be done on earth."
+        },
+        {
+          "id": "gt2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Qimai atta unsar ana airþai.",
+          "prompt": "Translate into English:",
+          "options": [
+            "May our Father come on earth.",
+            "Our Father is in heaven.",
+            "May thy will come.",
+            "As in heaven also on earth."
+          ],
+          "answer": "May our Father come on earth.",
+          "yes": "Yes. Qimai atta unsar ana airþai. = May our Father come on earth.",
+          "no": "Check the text: Qimai atta unsar ana airþai. = May our Father come on earth."
+        },
+        {
+          "id": "gt2_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“May thy kingdom come.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Qimai",
+            "þiudinassus",
+            "þeins"
+          ],
+          "target": [
+            "Qimai",
+            "þiudinassus",
+            "þeins"
+          ],
+          "yes": "Yes. Qimai þiudinassus þeins",
+          "no": "Order: Qimai þiudinassus þeins"
+        },
+        {
+          "id": "gt2_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.4",
+          "english": "“As in heaven also on earth.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "swe",
+            "in",
+            "himina",
+            "jah",
+            "ana",
+            "airþai"
+          ],
+          "target": [
+            "swe",
+            "in",
+            "himina",
+            "jah",
+            "ana",
+            "airþai"
+          ],
+          "yes": "Yes. swe in himina jah ana airþai",
+          "no": "Order: swe in himina jah ana airþai"
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "Hlaif unsarana gif unsis “Give us our bread”",
+      "verses": "Gothic Matthew 6:11",
+      "passages": [
+        {
+          "ref": "Gothic Matthew 6:11",
+          "tokens": [
+            {
+              "word": "Hlaif",
+              "gloss": "bread / loaf (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "unsarana",
+              "gloss": "our (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "þana",
+              "gloss": "the (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "sinteinan",
+              "gloss": "daily (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "gif",
+              "gloss": "give! (impv. 2sg.)",
+              "after": " "
+            },
+            {
+              "word": "unsis",
+              "gloss": "to us (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "himma",
+              "gloss": "this (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "daga",
+              "gloss": "day (dat. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "hlaif",
+          "bread, loaf (cf. OE hlāf, OCS хлѣбъ!)",
+          "acc. sg."
+        ],
+        [
+          "sinteinan",
+          "daily, continual",
+          "acc. sg."
+        ],
+        [
+          "gif",
+          "give! (impv. of giban)",
+          "impv. 2sg."
+        ],
+        [
+          "unsis",
+          "to us (dat. pl.)",
+          "dat. pl."
+        ],
+        [
+          "himma daga",
+          "on this day / today",
+          "dat. sg."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Accusative -ana / -an",
+          "body": "Notice how masculine accusative adjectives and articles agree with hlaif ('bread'): unsarana þana sinteinan."
+        }
+      ],
+      "practiceTitle": "Practice — Lesson III",
+      "practice": [
+        {
+          "id": "gt3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Atta unsar, gif unsis hlaif himma daga.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father, give us bread today.",
+            "Give us thy kingdom today.",
+            "Our bread is in heaven.",
+            "May our bread come today."
+          ],
+          "answer": "Our Father, give us bread today.",
+          "yes": "Yes. Atta unsar, gif unsis hlaif himma daga. = Our Father, give us bread today.",
+          "no": "Check the text: Atta unsar, gif unsis hlaif himma daga. = Our Father, give us bread today."
+        },
+        {
+          "id": "gt3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Gif unsis þiudinassu þeinana.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Give us thy kingdom.",
+            "Give us our daily bread.",
+            "Forgive us our debts.",
+            "Deliver us from evil."
+          ],
+          "answer": "Give us thy kingdom.",
+          "yes": "Yes. Gif unsis þiudinassu þeinana. = Give us thy kingdom.",
+          "no": "Check the text: Gif unsis þiudinassu þeinana. = Give us thy kingdom."
+        },
+        {
+          "id": "gt3_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Give us our daily bread today.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Hlaif",
+            "unsarana",
+            "þana",
+            "sinteinan",
+            "gif",
+            "unsis",
+            "himma",
+            "daga"
+          ],
+          "target": [
+            "Hlaif",
+            "unsarana",
+            "þana",
+            "sinteinan",
+            "gif",
+            "unsis",
+            "himma",
+            "daga"
+          ],
+          "yes": "Yes. Hlaif unsarana þana sinteinan gif unsis himma daga",
+          "no": "Order: Hlaif unsarana þana sinteinan gif unsis himma daga"
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "Aflet unsis “Forgive us” & Lausei uns “Deliver us”",
+      "verses": "Gothic Matthew 6:12–13",
+      "passages": [
+        {
+          "ref": "Gothic Matthew 6:12–13",
+          "tokens": [
+            {
+              "word": "Jah",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "aflet",
+              "gloss": "forgive! (impv. 2sg.)",
+              "after": " "
+            },
+            {
+              "word": "unsis",
+              "gloss": "us",
+              "after": " "
+            },
+            {
+              "word": "þatei",
+              "gloss": "what",
+              "after": " "
+            },
+            {
+              "word": "skulans",
+              "gloss": "debtors",
+              "after": " "
+            },
+            {
+              "word": "sijaima",
+              "gloss": "we are",
+              "after": ". "
+            },
+            {
+              "word": "Ak",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "lausei",
+              "gloss": "deliver! (impv. 2sg.)",
+              "after": " "
+            },
+            {
+              "word": "uns",
+              "gloss": "us",
+              "after": " "
+            },
+            {
+              "word": "af",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "þamma",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ubilin",
+              "gloss": "evil one",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "aflet",
+          "forgive! let go! (from af-letan)",
+          "impv. 2sg."
+        ],
+        [
+          "skulans",
+          "debtors (cf. English 'shall')",
+          "nom. pl."
+        ],
+        [
+          "ni",
+          "not (cf. OE ne)",
+          "adv."
+        ],
+        [
+          "ak",
+          "but (cf. OE ac!)",
+          "conj."
+        ],
+        [
+          "lausei",
+          "deliver! loose! (cf. OE ālȳs)",
+          "impv. 2sg."
+        ],
+        [
+          "ubilin",
+          "evil (cf. OE yfele)",
+          "dat. sg."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Greek spelling influence: gg = /ng/",
+          "body": "Because Wulfila adapted the Greek alphabet, Gothic spells /ng/ as gg: briggais ('bring') and aggilus ('angel') are pronounced bring-ehs and ang-ee-loos!"
+        }
+      ],
+      "practiceTitle": "Practice — Lesson IV",
+      "practice": [
+        {
+          "id": "gt4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Atta unsar, lausei uns af þamma ubilin.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father, deliver us from the evil one.",
+            "Our Father, lead us into evil.",
+            "Forgive our debtors today.",
+            "Give us our daily bread."
+          ],
+          "answer": "Our Father, deliver us from the evil one.",
+          "yes": "Yes. Atta unsar, lausei uns af þamma ubilin. = Our Father, deliver us from the evil one.",
+          "no": "Check the text: Atta unsar, lausei uns af þamma ubilin. = Our Father, deliver us from the evil one."
+        },
+        {
+          "id": "gt4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Weis afletam þaim skulam unsaraim.",
+          "prompt": "Translate into English:",
+          "options": [
+            "We forgive our debtors.",
+            "Our debtors forgive us.",
+            "We do not forgive.",
+            "Deliver us from our debtors."
+          ],
+          "answer": "We forgive our debtors.",
+          "yes": "Yes. Weis afletam þaim skulam unsaraim. = We forgive our debtors.",
+          "no": "Check the text: Weis afletam þaim skulam unsaraim. = We forgive our debtors."
+        },
+        {
+          "id": "gt4_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“But deliver us from the evil one.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "ak",
+            "lausei",
+            "uns",
+            "af",
+            "þamma",
+            "ubilin"
+          ],
+          "target": [
+            "ak",
+            "lausei",
+            "uns",
+            "af",
+            "þamma",
+            "ubilin"
+          ],
+          "yes": "Yes. ak lausei uns af þamma ubilin",
+          "no": "Order: ak lausei uns af þamma ubilin"
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "Wulþus in hauhistjam Guda “Glory to God” (Review)",
+      "verses": "Gothic Matthew 6:13b & Luke 2:14",
+      "passages": [
+        {
+          "ref": "Gothic Luke 2:14",
+          "tokens": [
+            {
+              "word": "Wulþus",
+              "gloss": "glory (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "hauhistjam",
+              "gloss": "the highest (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "Guda",
+              "gloss": "to God (dat. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "jah",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ana",
+              "gloss": "on",
+              "after": " "
+            },
+            {
+              "word": "airþai",
+              "gloss": "earth (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "gawairþi",
+              "gloss": "peace (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "among",
+              "after": " "
+            },
+            {
+              "word": "mannam",
+              "gloss": "people (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "godis",
+              "gloss": "of good",
+              "after": " "
+            },
+            {
+              "word": "wiljins",
+              "gloss": "will (gen. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "wulþus",
+          "glory (cf. OE wuldor)",
+          "nom. sg."
+        ],
+        [
+          "mahts",
+          "power, might",
+          "nom. sg."
+        ],
+        [
+          "Guda",
+          "to God (dat. sg. of Guþ)",
+          "dat. sg."
+        ],
+        [
+          "gawairþi",
+          "peace",
+          "nom. sg."
+        ],
+        [
+          "mannam",
+          "people, men (dat. pl.)",
+          "dat. pl."
+        ]
+      ],
+      "chartExtra": [],
+      "rules": [
+        {
+          "title": "Gothic Gateway Complete!",
+          "body": "You’ve read real 4th-century Gothic from the Codex Argenteus — the oldest surviving Germanic literature on earth."
+        }
+      ],
+      "practiceTitle": "Review — Lesson V",
+      "practice": [
+        {
+          "id": "gt5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Þeina ist þiudangardi jah mahts jah wulþus in aiwins.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Thine is the kingdom and the power and the glory forever.",
+            "Glory to God on earth.",
+            "Give us peace forever.",
+            "Our Father is in heaven."
+          ],
+          "answer": "Thine is the kingdom and the power and the glory forever.",
+          "yes": "Yes. Þeina ist þiudangardi jah mahts jah wulþus in aiwins. = Thine is the kingdom and the power and the glory forever.",
+          "no": "Check the text: Þeina ist þiudangardi jah mahts jah wulþus in aiwins. = Thine is the kingdom and the power and the glory forever."
+        },
+        {
+          "id": "gt5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Gawairþi ana airþai in mannam.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Peace on earth among people.",
+            "Glory on earth among shepherds.",
+            "Power in heaven forever.",
+            "Deliver people from evil."
+          ],
+          "answer": "Peace on earth among people.",
+          "yes": "Yes. Gawairþi ana airþai in mannam. = Peace on earth among people.",
+          "no": "Check the text: Gawairþi ana airþai in mannam. = Peace on earth among people."
+        },
+        {
+          "id": "gt5_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Glory to God in the highest.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Wulþus",
+            "in",
+            "hauhistjam",
+            "Guda"
+          ],
+          "target": [
+            "Wulþus",
+            "in",
+            "hauhistjam",
+            "Guda"
+          ],
+          "yes": "Yes. Wulþus in hauhistjam Guda",
+          "no": "Order: Wulþus in hauhistjam Guda"
+        }
+      ]
+    }
+  },
+  "eimi": {
+    "title": "Gothic (Wulfila) Reference",
+    "rows": []
+  },
+  "sources": [
+    "Codex Argenteus (Wulfila, 4th c. AD; public domain)",
+    "Joseph Wright, Grammar of the Gothic Language (1910, public domain)"
+  ]
+}
