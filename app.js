@@ -130,11 +130,16 @@
   function fail(e) { $('#main').innerHTML = '<p>Could not load data: ' + esc(e.message) + '. If you opened the file directly, serve the folder over http (see README).</p>'; }
 
   function buildBookList() {   /* shorter side menu: the three sections are folded; the current book's section opens with the menu */
+    var activePacks = ACTIVE_LANGS.filter(isPack);
     var h = '';
     bookSections().forEach(function (x, i) {
       h += '<button type="button" class="grp" data-g="' + i + '" aria-expanded="false">' + x[0] + '</button><div class="gbody" data-g="' + i + '" hidden>';
       x[1].forEach(function (b) {
-        h += '<button class="bk" data-b="' + b.id + '">' + esc(displayBookName(b)) + '</button><div class="chs" data-for="' + b.id + '" hidden></div>';
+        var tags = activePacks.filter(function (pid) { return packHasBook(pid, b.id); }).map(function (pid) {
+          var pm = PACK_REGISTRY[pid];
+          return '<span class="bk-tag" title="Includes ' + esc(pm.name) + '">' + esc(pm.short) + '</span>';
+        }).join('');
+        h += '<button class="bk" data-b="' + b.id + '"><span>' + esc(displayBookName(b)) + '</span>' + (tags ? '<span class="bk-tags">' + tags + '</span>' : '') + '</button><div class="chs" data-for="' + b.id + '" hidden></div>';
       });
       h += '</div>';
     });
@@ -145,7 +150,10 @@
       var bt = e.target.closest('.bk'); if (bt) {
         var box = $('.chs[data-for="' + bt.dataset.b + '"]'), b = BYID[bt.dataset.b];
         if (b.chapters.length === 1 || (b.latinOnly && !((VULMAP || {})[b.id + '/' + b.chapters[0]] || []).length)) { location.hash = '#/' + b.id + '/' + b.chapters[0]; return; }
-        if (!box.innerHTML) box.innerHTML = b.chapters.map(function (c) { return '<a href="#/' + b.id + '/' + c + '">' + (c === 'Prolog' ? 'Prol.' : c) + '</a>'; }).join('');
+        if (!box.innerHTML) box.innerHTML = b.chapters.map(function (c) {
+          var hasP = activePacks.some(function (pid) { return packHasCh(pid, b.id, c); });
+          return '<a href="#/' + b.id + '/' + c + '"' + (hasP ? ' class="has-pk" title="Available in active language pack"' : '') + '>' + (c === 'Prolog' ? 'Prol.' : c) + '</a>';
+        }).join('');
         box.hidden = !box.hidden;
       }
       if (e.target.closest('.chs a')) toggleDrawer(false);
@@ -195,7 +203,7 @@
   function chName(b, ch) { return ch === 'Prolog' ? 'Prologue' : ch; }
 
   function chapter(b, ch, verse, lex, llex, to) {
-    if (angFamily(MODE)) return angChapter(b, ch, verse, to);
+    if (isPackMode(MODE)) return packChapter(b, ch, verse, to);
     if (LATIN && (latinFamily(MODE) || b.latinOnly)) return latinChapter(b, ch, verse, llex, to);
     cur = { book: b.id, ch: ch }; store('lxx-last', b.id + '/' + ch);
     var vbase = VBASE[b.id];
@@ -506,13 +514,62 @@
     });
     return h + '</table>';
   }
-  /* ---------- language packs & dynamic reading modes ---------- */
+  /* ---------- generic language pack registry & dynamic reading modes ---------- */
+  var PACK_REGISTRY = {
+    ang: {
+      id: 'ang',
+      name: 'Old English',
+      short: 'OE',
+      sub: 'West Saxon Gospels & Key Chapters (Matt 6, John 1, Luke 2, Gen 1, Ps 23)',
+      dir: 'ltr',
+      base: 'data/ang',
+      normQuery: function (h) {
+        return h.split('/')[0].trim().replace(/[āēīōūȳǣċġ]/g, function (c) {
+          return { 'ā':'a','ē':'e','ī':'i','ō':'o','ū':'u','ȳ':'y','ǣ':'æ','ċ':'c','ġ':'g' }[c] || c;
+        });
+      },
+      extLinks: function (q, enc) {
+        return '<a target="_blank" rel="noopener" href="https://bosworthtoller.com/search?q=' + enc(q) + '">Bosworth-Toller</a>' +
+          '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Old_English">Wiktionary</a>';
+      }
+    }
+  };
+  function isPack(id) { return !!PACK_REGISTRY[id]; }
   var LANG_META = {
     greek: { id: 'greek', name: 'Greek', short: 'Gk', sub: 'Septuagint & New Testament (complete)' },
-    latin: { id: 'latin', name: 'Latin', short: 'La', sub: 'Clementine Vulgate (complete)' },
-    ang:   { id: 'ang',   name: 'Old English', short: 'OE', sub: 'West Saxon Gospels & Key Chapters (Beta: Matt 6, John 1, Luke 2, Gen 1, Ps 23)' }
+    latin: { id: 'latin', name: 'Latin', short: 'La', sub: 'Clementine Vulgate (complete)' }
   };
-  var LANG_ORDER = ['greek', 'latin', 'ang'];
+  Object.keys(PACK_REGISTRY).forEach(function (k) { LANG_META[k] = PACK_REGISTRY[k]; });
+  var LANG_ORDER = ['greek', 'latin'].concat(Object.keys(PACK_REGISTRY));
+
+  var PACK_IDX = {}, PACK_LEX = {}, PACK_COV = {};
+  function packIdx(pid) {
+    if (PACK_IDX[pid]) return Promise.resolve(PACK_IDX[pid]);
+    var meta = PACK_REGISTRY[pid];
+    if (!meta) return Promise.resolve({ chapters: [] });
+    return onceGet(meta.base + '/index.json').then(function (d) {
+      d = d || { chapters: [] };
+      PACK_IDX[pid] = d;
+      var books = {}, chs = {};
+      (d.chapters || []).forEach(function (c) { books[c.book] = 1; chs[c.book + '/' + c.ch] = 1; });
+      PACK_COV[pid] = { books: books, chs: chs };
+      return d;
+    });
+  }
+  function packLex(pid) {
+    if (PACK_LEX[pid]) return Promise.resolve(PACK_LEX[pid]);
+    var meta = PACK_REGISTRY[pid];
+    if (!meta) return Promise.resolve({});
+    return onceGet(meta.base + '/lex.json').then(function (d) { return (PACK_LEX[pid] = d || {}); });
+  }
+  function packHasBook(pid, bid) { return !!(PACK_COV[pid] && PACK_COV[pid].books[bid]); }
+  function packHasCh(pid, bid, ch) { return !!(PACK_COV[pid] && PACK_COV[pid].chs[bid + '/' + ch]); }
+  function preloadActivePackIndexes() {
+    var ps = ACTIVE_LANGS.filter(isPack);
+    if (!ps.length) return;
+    Promise.all(ps.map(packIdx)).then(function () { if (BOOKS && BOOKS.length) buildBookList(); });
+  }
+
   function getActiveLangs() {
     var raw = load('gc-langs');
     if (raw) {
@@ -526,83 +583,99 @@
     if (!clean.length) clean = ['greek'];
     store('gc-langs', clean.join(','));
     rebuildModes();
+    preloadActivePackIndexes();
   }
-  var ALL_MODE_DEFS = {
-    'greek':    ['greek',    'Greek',               'Greek', 'Greek only: large, clean text (tap a word for its card)'],
-    'reader':   ['reader',   'Greek + English',     'Gk+En', 'Greek with the English translation (Brenton; WEB in the NT)'],
-    'latin':    ['latin',    'Latin',               'Latin', 'Latin only: the Clementine Vulgate (tap a word for its card)'],
-    'latin-en': ['latin-en', 'Latin + English',     'La+En', 'Latin with the Douay-Rheims English (translated from this Latin)'],
-    'latin-gk': ['latin-gk', 'Latin + Greek',       'La+Gk', 'Latin beside the Greek, verse by verse'],
-    'ang':      ['ang',      'Old English',         'OE',    'Old English (West Saxon) only: tap any word for meaning & pronunciation'],
-    'ang-en':   ['ang-en',   'Old English + English','OE+En','Old English with modern English translation'],
-    'ang-gk':   ['ang-gk',   'Greek + Old English', 'Gk+OE', 'Greek beside Old English, verse by verse'],
-    'ang-lat':  ['ang-lat',  'Latin + Old English', 'La+OE', 'Latin Vulgate beside Old English, verse by verse']
-  };
+  function makeModeDef(id) {
+    var base = {
+      'greek':    ['greek',    'Greek',           'Greek', 'Greek only: large, clean text (tap a word for its card)'],
+      'reader':   ['reader',   'Greek + English', 'Gk+En', 'Greek with the English translation (Brenton; WEB in the NT)'],
+      'latin':    ['latin',    'Latin',           'Latin', 'Latin only: the Clementine Vulgate (tap a word for its card)'],
+      'latin-en': ['latin-en', 'Latin + English', 'La+En', 'Latin with the Douay-Rheims English (translated from this Latin)'],
+      'latin-gk': ['latin-gk', 'Latin + Greek',   'La+Gk', 'Latin beside the Greek, verse by verse']
+    };
+    if (base[id]) return base[id];
+    var pr = modeToPair(id), a = LANG_META[pr[0]], b = pr[1] === 'en' ? { name: 'English', short: 'En' } : LANG_META[pr[1]];
+    if (!a) return base.reader;
+    if (pr[1] === 'none') return [id, a.name, a.short, a.name + ' only: tap any word for meaning & pronunciation'];
+    return [id, a.name + ' + ' + b.name, a.short + '+' + b.short, a.name + ' beside ' + b.name + ', verse by verse'];
+  }
   var MODES = [];
   var ACTIVE_LANGS = [];
   var MODE = load('lxx-mode') || 'reader';
-  function pairModeId(a, b) {
-    var s = [a, b].sort().join('+');
-    if (s === 'greek+latin') return 'latin-gk';
-    if (s === 'ang+greek') return 'ang-gk';
-    if (s === 'ang+latin') return 'ang-lat';
-    return 'reader';
-  }
   function soloModeId(l, withEn) {
     if (l === 'greek') return withEn ? 'reader' : 'greek';
     if (l === 'latin') return withEn ? 'latin-en' : 'latin';
-    return withEn ? 'ang-en' : 'ang';
+    return withEn ? 'pack:' + l + ':en' : 'pack:' + l;
   }
-  function rebuildModes() {
-    ACTIVE_LANGS = getActiveLangs();
-    var list = [];
-    ACTIVE_LANGS.forEach(function (l) {
-      list.push(ALL_MODE_DEFS[soloModeId(l, false)]);
-      list.push(ALL_MODE_DEFS[soloModeId(l, true)]);
-    });
-    if (ACTIVE_LANGS.length >= 2) {
-      for (var i = 0; i < ACTIVE_LANGS.length; i++) {
-        for (var j = i + 1; j < ACTIVE_LANGS.length; j++) {
-          list.push(ALL_MODE_DEFS[pairModeId(ACTIVE_LANGS[i], ACTIVE_LANGS[j])]);
-        }
-      }
-    }
-    MODES = list;
-    if (!MODES.some(function (x) { return x[0] === MODE; })) {
-      MODE = soloModeId(ACTIVE_LANGS[0], true);
-      store('lxx-mode', MODE);
-    }
-    applyMode();
+  function pairModeId(a, b) {
+    var s = [a, b].sort().join('+');
+    if (s === 'greek+latin') return 'latin-gk';
+    return 'pack:' + a + ':' + b;
   }
-  function latinFamily(m) { return m.indexOf('latin') === 0; }
-  function angFamily(m) { return m.indexOf('ang') === 0; }
-  function modeFamily(m) { return angFamily(m) ? 'ang' : latinFamily(m) ? 'lat' : 'gk'; }
   function modeToPair(m) {
     if (m === 'greek')    return ['greek', 'none'];
     if (m === 'reader')   return ['greek', 'en'];
     if (m === 'latin')    return ['latin', 'none'];
     if (m === 'latin-en') return ['latin', 'en'];
     if (m === 'latin-gk') return ['latin', 'greek'];
+    // Legacy ang modes
     if (m === 'ang')      return ['ang', 'none'];
     if (m === 'ang-en')   return ['ang', 'en'];
     if (m === 'ang-gk')   return ['greek', 'ang'];
     if (m === 'ang-lat')  return ['latin', 'ang'];
+    if (m && m.indexOf('pack:') === 0) {
+      var parts = m.split(':');
+      return [parts[1] || 'ang', parts[2] || 'none'];
+    }
     return [ACTIVE_LANGS[0] || 'greek', 'en'];
   }
   function pairToMode(pri, cmp) {
-    if (cmp === 'none') return soloModeId(pri, false);
-    if (cmp === 'en')   return soloModeId(pri, true);
-    if (cmp === pri)    return soloModeId(pri, false);
+    if (cmp === 'none' || cmp === pri) return soloModeId(pri, false);
+    if (cmp === 'en') return soloModeId(pri, true);
     return pairModeId(pri, cmp);
   }
+  function isPackMode(m) {
+    var pr = modeToPair(m);
+    return isPack(pr[0]) || isPack(pr[1]);
+  }
+  function latinFamily(m) { return m.indexOf('latin') === 0; }
+  function modeFamily(m) { return isPackMode(m) ? 'pack' : latinFamily(m) ? 'lat' : 'gk'; }
+  function rebuildModes() {
+    ACTIVE_LANGS = getActiveLangs();
+    var list = [];
+    ACTIVE_LANGS.forEach(function (l) {
+      list.push(makeModeDef(soloModeId(l, false)));
+      list.push(makeModeDef(soloModeId(l, true)));
+    });
+    if (ACTIVE_LANGS.length >= 2) {
+      for (var i = 0; i < ACTIVE_LANGS.length; i++) {
+        for (var j = i + 1; j < ACTIVE_LANGS.length; j++) {
+          list.push(makeModeDef(pairModeId(ACTIVE_LANGS[i], ACTIVE_LANGS[j])));
+        }
+      }
+    }
+    MODES = list;
+    // Normalize legacy ang mode strings to canonical pack:ang
+    if (MODE === 'ang' || MODE === 'ang-en' || MODE === 'ang-gk' || MODE === 'ang-lat') {
+      var lp = modeToPair(MODE); MODE = pairToMode(lp[0], lp[1]); store('lxx-mode', MODE);
+    }
+    var pr = modeToPair(MODE);
+    var valid = ACTIVE_LANGS.indexOf(pr[0]) >= 0 && (pr[1] === 'none' || pr[1] === 'en' || ACTIVE_LANGS.indexOf(pr[1]) >= 0);
+    if (!valid) {
+      MODE = soloModeId(ACTIVE_LANGS[0], true);
+      store('lxx-mode', MODE);
+    }
+    applyMode();
+  }
   function applyMode() {
-    Object.keys(ALL_MODE_DEFS).forEach(function (k) { document.body.classList.toggle('mode-' + k, MODE === k); });
+    ['greek', 'reader', 'latin', 'latin-en', 'latin-gk'].forEach(function (k) { document.body.classList.toggle('mode-' + k, MODE === k); });
+    var pr = modeToPair(MODE);
     document.body.classList.toggle('mode-lat', latinFamily(MODE));
-    document.body.classList.toggle('mode-ang-fam', angFamily(MODE));
+    document.body.classList.toggle('mode-pack', isPackMode(MODE));
+    document.body.classList.toggle('mode-pack-pair', isPackMode(MODE) && pr[1] !== 'none');
     document.querySelectorAll('.modebar button').forEach(function (bt) { bt.setAttribute('aria-pressed', bt.dataset.mode === MODE ? 'true' : 'false'); });
     var pSel = document.getElementById('modePri'), cSel = document.getElementById('modeCmp');
     if (pSel && cSel) {
-      var pr = modeToPair(MODE);
       if (pSel.value !== pr[0]) pSel.value = pr[0];
       if (cSel.value !== pr[1]) cSel.value = pr[1];
     }
@@ -632,6 +705,7 @@
     }).join('') + '</div></div>';
   }
   rebuildModes();
+  setTimeout(preloadActivePackIndexes, 80);
 
   function topEdge() { var s = document.querySelector('.modestrip'), hdr = document.querySelector('header.top'); return Math.max(hdr ? hdr.getBoundingClientRect().bottom : 0, s ? s.getBoundingClientRect().bottom : 0); }
   function sizeStrip() { var hdr = document.querySelector('header.top'); if (hdr) document.documentElement.style.setProperty('--hh', hdr.offsetHeight + 'px'); }
@@ -644,7 +718,7 @@
   function setMode(m) {
     if (m === MODE) return;
     var tv = window.scrollY > 10 ? topVerse() : null, prevFam = modeFamily(MODE), nextFam = modeFamily(m);
-    var re = cur.book && (prevFam !== nextFam || nextFam === 'lat' || nextFam === 'ang');
+    var re = cur.book && (prevFam !== nextFam || nextFam === 'lat' || nextFam === 'pack');
     MODE = m; store('lxx-mode', m); applyMode();
     if (re) {
       var v = tv ? verseNo(tv.el) : null;
@@ -931,99 +1005,122 @@
       if (llex) document.querySelectorAll('.lw[data-li="' + llex + '"]').forEach(function (x) { x.classList.add('same'); });
     }).catch(fail);
   }
-  /* ---------- Old English (West Saxon) Language Pack reader & word card ---------- */
-  var ANG_IDX = null, ANG_LEX = null;
-  function angIdx() { return ANG_IDX ? Promise.resolve(ANG_IDX) : onceGet('data/ang/index.json').then(function (d) { return (ANG_IDX = d || { chapters: [] }); }); }
-  function angLex() { return ANG_LEX ? Promise.resolve(ANG_LEX) : onceGet('data/ang/lex.json').then(function (d) { return (ANG_LEX = d || {}); }); }
-  function angHtml(v, withEn) {
+  /* ---------- Generic Language Pack reader & word card (LTR + RTL) ---------- */
+  function packVerseHtml(pid, v, withEn) {
+    var meta = PACK_REGISTRY[pid] || { id: pid, dir: 'ltr' };
+    var isRtl = meta.dir === 'rtl';
     var w = v[1].map(function (t) {
-      return '<span class="aw" data-li="' + t[1] + '" data-m="' + esc(t[2] || '') + '">' + esc(t[0]) + '</span>';
+      return '<span class="pw" data-lang="' + pid + '" data-li="' + t[1] + '" data-m="' + esc(t[2] || '') + '">' + esc(t[0]) + '</span>';
     }).join(' ');
-    return '<span class="ang" lang="ang"><span class="vn">' + esc(v[0]) + '</span>' + w + '</span>' +
+    return '<span class="pk-text' + (isRtl ? ' rtl' : '') + '" lang="' + pid + '" dir="' + meta.dir + '"><span class="vn">' + esc(v[0]) + '</span>' + w + '</span>' +
       (withEn && v[2] ? '<span class="en">' + esc(v[2]) + '</span>' : '');
   }
-  function onAngWord(e) {
-    var w = e.target.closest('.aw'); if (!w) return;
-    document.querySelectorAll('.w.sel,.lw.sel,.aw.sel,.w.same,.lw.same,.aw.same').forEach(function (x) { x.classList.remove('sel', 'same'); });
+  function onPackWord(e) {
+    var w = e.target.closest('.pw'); if (!w) return;
+    document.querySelectorAll('.w.sel,.lw.sel,.pw.sel,.w.same,.lw.same,.pw.same').forEach(function (x) { x.classList.remove('sel', 'same'); });
     w.classList.add('sel');
+    var pid = w.dataset.lang, meta = PACK_REGISTRY[pid] || { id: pid, dir: 'ltr' };
     var form = w.textContent, li = w.dataset.li, mStr = w.dataset.m || '';
-    document.querySelectorAll('.aw[data-li="' + li + '"]').forEach(function (x) { x.classList.add('same'); });
-    angLex().then(function (lex) {
+    document.querySelectorAll('.pw[data-lang="' + pid + '"][data-li="' + li + '"]').forEach(function (x) { x.classList.add('same'); });
+    packLex(pid).then(function (lex) {
       var entry = lex[String(li)] || [form, '', '', ''];
       var head = entry[0] || form, gloss = entry[1] || '', pos = entry[2] || '', etym = entry[3] || '';
-      var hPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(head.split('/')[0].trim(), 'ang') : '';
-      var fPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, 'ang') : '';
-      var enc = encodeURIComponent, q = head.split('/')[0].trim().replace(/[āēīōūȳǣċġ]/g, function (c) { return { 'ā':'a','ē':'e','ī':'i','ō':'o','ū':'u','ȳ':'y','ǣ':'æ','ċ':'c','ġ':'g' }[c] || c; });
-      var h = '<div class="sum"><div class="srow"><span class="slem" lang="ang">' + esc(head) + '</span>' +
+      var hPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(head.split('/')[0].trim(), pid) : '';
+      var fPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, pid) : '';
+      var enc = encodeURIComponent, q = meta.normQuery ? meta.normQuery(head) : head;
+      var h = '<div class="sum"><div class="srow"><span class="slem" lang="' + pid + '" dir="' + meta.dir + '">' + esc(head) + '</span>' +
         (hPron ? '<span class="tr">(' + esc(hPron) + ')</span>' : '') + '</div>' +
         (gloss ? '<div class="sdef">' + esc(gloss) + '</div>' : '') +
-        '<div class="sparse"><span lang="ang" class="sform">' + esc(form) + '</span>' +
+        '<div class="sparse"><span lang="' + pid + '" dir="' + meta.dir + '" class="sform">' + esc(form) + '</span>' +
         (fPron && fPron.toLowerCase() !== hPron.toLowerCase() ? ' <span class="tr">(' + esc(fPron) + ')</span>' : '') +
         (pos || mStr ? ' ' + esc([pos, mStr].filter(Boolean).join(' · ')) : '') + '</div>' +
         (etym ? '<div class="sdef sub" style="margin-top:.35rem">' + esc(etym) + '</div>' : '') +
-        '<div class="links" style="margin-top:.55rem">' +
-        '<a target="_blank" rel="noopener" href="https://bosworthtoller.com/search?q=' + enc(q) + '">Bosworth-Toller</a>' +
-        '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Old_English">Wiktionary</a></div></div>';
+        (meta.extLinks ? '<div class="links" style="margin-top:.55rem">' + meta.extLinks(q, enc) + '</div>' : '') + '</div>';
       $('#panelBody').innerHTML = h;
       $('#panelBody').onclick = null;
       $('#panel').hidden = false; $('#panel').scrollTop = 0; document.body.classList.add('pop');
       setExp(false);
     });
   }
-  function angChapter(b, ch, verse, to) {
+  function loadSideData(langId, b, ch) {
+    if (langId === 'none' || langId === 'en') return Promise.resolve(null);
+    if (langId === 'greek') return onceGet('data/' + b.id + '/' + ch + '.json');
+    if (langId === 'latin') {
+      var L = (VULMAP || {})[b.id + '/' + ch] || [];
+      if (!L.length) return Promise.resolve({ L: [], vul: [], lcx: [] });
+      return Promise.all([
+        Promise.all(L.map(function (x) { return get('data/vul/' + x[0] + '/' + x[1] + '.json').then(function (rows) { return vulRows(x, rows); }); })),
+        Promise.all(L.map(function (x) { return lcxGet(x[0], x[1]); }))
+      ]).then(function (r) { return { L: L, vul: r[0], lcx: r[1] }; });
+    }
+    var meta = PACK_REGISTRY[langId];
+    return meta ? onceGet(meta.base + '/' + b.id + '/' + ch + '.json') : Promise.resolve(null);
+  }
+  function indexByVerse(langId, raw) {
+    var map = {};
+    if (!raw) return map;
+    if (langId === 'greek') raw.forEach(function (v) { map[String(v[0])] = v; });
+    else if (langId === 'latin') {
+      (raw.vul || []).forEach(function (rows, k) {
+        rows.forEach(function (row) { map[String(row[0])] = [raw.L[k][0], raw.L[k][1], row, (raw.lcx && raw.lcx[k] ? raw.lcx[k][row[0]] : null)]; });
+      });
+    } else if (raw.verses) raw.verses.forEach(function (v) { map[String(v[0])] = v; });
+    return map;
+  }
+  function renderSideVerse(langId, vn, v, withEn) {
+    if (!v) return '<span class="pk-none">' + esc((LANG_META[langId] || { name: langId }).name) + ' verse not matched.</span>';
+    if (langId === 'greek') {
+      return '<span class="gk"><span class="vn">' + esc(vn) + '</span>' +
+        v[1].map(function (t) { return '<span class="w" data-l="' + t[1] + '" data-m="' + t[2] + '"' + (t.length > 3 ? ' data-o="' + t[3] + '"' : '') + '>' + esc(t[0]) + '</span> '; }).join('') + '</span>';
+    }
+    if (langId === 'latin') {
+      return '<span class="la" lang="la" id="vL' + v[0] + '_' + v[1] + '_' + v[2][0] + '"><span class="vn">' + esc(vn) + '</span>' + latWords(v[2][1], v[2][3], v[3]) + '</span>';
+    }
+    return packVerseHtml(langId, v, withEn);
+  }
+  function packChapter(b, ch, verse, to) {
     cur = { book: b.id, ch: ch }; store('lxx-last', b.id + '/' + ch);
     $('#locBtn').textContent = bookName(b) + ' ' + chName(b, ch); $('.nav').hidden = false; $('#sizeBtn').hidden = false; sizeStrip();
     document.title = b.name + ' ' + chName(b, ch) + ' — ' + APP_NAME;
     $('#main').innerHTML = '<p class="loading">Loading…</p>';
-    var withGk = MODE === 'ang-gk', withLat = MODE === 'ang-lat', withEn = MODE === 'ang-en';
-    var L = withLat ? ((VULMAP || {})[b.id + '/' + ch] || []) : [];
+    var pr = modeToPair(MODE), pri = pr[0], cmp = pr[1];
+    var mainPackId = isPack(pri) ? pri : cmp;
+    var mainMeta = PACK_REGISTRY[mainPackId];
     Promise.all([
-      angIdx(),
-      onceGet('data/ang/' + b.id + '/' + ch + '.json'),
-      withGk ? onceGet('data/' + b.id + '/' + ch + '.json') : null,
-      withLat && L.length ? Promise.all(L.map(function (x) { return get('data/vul/' + x[0] + '/' + x[1] + '.json').then(function (rows) { return vulRows(x, rows); }); })) : null,
-      withLat && L.length ? Promise.all(L.map(function (x) { return lcxGet(x[0], x[1]); })) : null
+      packIdx(mainPackId),
+      loadSideData(pri, b, ch),
+      loadSideData(cmp, b, ch)
     ]).then(function (r) {
       if (cur.book !== b.id || String(cur.ch) !== String(ch)) return;
-      var idx = r[0], ang = r[1], gk = r[2], vul = r[3], lcx = r[4];
-      var h = modeBar() + '<h1>' + esc(bookName(b)) + ' ' + esc(chName(b, ch)) + (ang && ang.sub ? '<small>' + esc(ang.sub) + '</small>' : '') + '</h1>';
-      if (!ang || !ang.verses || !ang.verses.length) {
-        h += '<div class="badge lmiss"><b>Old English (Beta)</b> does not include ' + esc(bookName(b) + ' ' + ch) + ' yet. Available West Saxon chapters:</div>' +
+      var idx = r[0], priRaw = r[1], cmpRaw = r[2];
+      var mainRaw = mainPackId === pri ? priRaw : cmpRaw;
+      var h = modeBar() + '<h1>' + esc(bookName(b)) + ' ' + esc(chName(b, ch)) + (mainRaw && mainRaw.sub ? '<small>' + esc(mainRaw.sub) + '</small>' : '') + '</h1>';
+      if (!mainRaw || !mainRaw.verses || !mainRaw.verses.length) {
+        h += '<div class="badge lmiss"><b>' + esc(mainMeta.name) + '</b> does not include ' + esc(bookName(b) + ' ' + ch) + ' yet. Available chapters:</div>' +
           '<div class="ang-jumps">' + (idx.chapters || []).map(function (c) {
             return '<a class="obtn" href="#/' + c.book + '/' + c.ch + '">' + esc(c.title) + '</a>';
           }).join(' ') + '</div>' +
-          '<p class="small" style="margin-top:.8rem">Tip: switch languages anytime in the bar above or in <a href="#/settings">Settings → Ancient Languages</a>.</p>';
+          '<p class="small" style="margin-top:.8rem">Tip: books with ' + esc(mainMeta.name) + ' are marked <span class="bk-tag">' + esc(mainMeta.short) + '</span> in the Books menu.</p>';
         $('#main').innerHTML = h; window.scrollTo(0, 0); return;
       }
-      var gkByV = {}; if (gk) gk.forEach(function (v) { gkByV[String(v[0])] = v; });
-      var latByV = {};
-      if (vul) vul.forEach(function (rows, k) {
-        rows.forEach(function (row) { latByV[String(row[0])] = [L[k][0], L[k][1], row, (lcx && lcx[k] ? lcx[k][row[0]] : null)]; });
-      });
-      ang.verses.forEach(function (v) {
-        var vn = String(v[0]);
-        if (withGk) {
-          var gv = gkByV[vn];
-          var gHtml = gv
-            ? '<span class="gk"><span class="vn">' + esc(vn) + '</span>' + gv[1].map(function (t) { return '<span class="w" data-l="' + t[1] + '" data-m="' + t[2] + '"' + (t.length > 3 ? ' data-o="' + t[3] + '"' : '') + '>' + esc(t[0]) + '</span> '; }).join('') + '</span>'
-            : '<span class="gk none">Greek verse not matched.</span>';
-          h += '<p class="verse pair" id="v' + esc(vn) + '">' + gHtml + angHtml(v, false) + '</p>';
-        } else if (withLat) {
-          var lv = latByV[vn];
-          var lHtml = lv
-            ? '<span class="la" lang="la" id="vL' + lv[0] + '_' + lv[1] + '_' + lv[2][0] + '"><span class="vn">' + esc(vn) + '</span>' + latWords(lv[2][1], lv[2][3], lv[3]) + '</span>'
-            : '<span class="la none">Latin verse not matched.</span>';
-          h += '<p class="verse pair" id="v' + esc(vn) + '">' + lHtml + angHtml(v, false) + '</p>';
+      var priMap = indexByVerse(pri, priRaw), cmpMap = indexByVerse(cmp, cmpRaw);
+      var withEn = cmp === 'en', isPair = cmp !== 'none' && cmp !== 'en';
+      mainRaw.verses.forEach(function (mv) {
+        var vn = String(mv[0]);
+        if (isPair) {
+          h += '<p class="verse pair" id="v' + esc(vn) + '">' +
+            renderSideVerse(pri, vn, priMap[vn], false) +
+            renderSideVerse(cmp, vn, cmpMap[vn], false) + '</p>';
         } else {
-          h += '<p class="verse averse" id="v' + esc(vn) + '">' + angHtml(v, withEn) + '</p>';
+          h += '<p class="verse pverse" id="v' + esc(vn) + '">' + packVerseHtml(mainPackId, mv, withEn) + '</p>';
         }
       });
       h += '<nav class="chnav">' + chNav(b, ch) + '</nav>';
-      h += '<p class="small">' + esc(ang.note || 'West Saxon Old English (public domain).') + ' Other Old English chapters: ' +
+      h += '<p class="small">' + esc(mainRaw.note || (mainMeta.name + ' (public domain).')) + ' Other ' + esc(mainMeta.name) + ' chapters: ' +
         (idx.chapters || []).map(function (c) { return '<a href="#/' + c.book + '/' + c.ch + '">' + esc(c.title) + '</a>'; }).join(' · ') + '</p>';
       var m = $('#main'); m.innerHTML = h;
       m.onclick = function (e) {
-        if (e.target.closest('.aw')) return onAngWord(e);
+        if (e.target.closest('.pw')) return onPackWord(e);
         if (e.target.closest('.lw')) return onLatWord(e);
         onWord(e);
       };
