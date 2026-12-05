@@ -577,19 +577,52 @@
   function latinFamily(m) { return m.indexOf('latin') === 0; }
   function angFamily(m) { return m.indexOf('ang') === 0; }
   function modeFamily(m) { return angFamily(m) ? 'ang' : latinFamily(m) ? 'lat' : 'gk'; }
+  function modeToPair(m) {
+    if (m === 'greek')    return ['greek', 'none'];
+    if (m === 'reader')   return ['greek', 'en'];
+    if (m === 'latin')    return ['latin', 'none'];
+    if (m === 'latin-en') return ['latin', 'en'];
+    if (m === 'latin-gk') return ['latin', 'greek'];
+    if (m === 'ang')      return ['ang', 'none'];
+    if (m === 'ang-en')   return ['ang', 'en'];
+    if (m === 'ang-gk')   return ['greek', 'ang'];
+    if (m === 'ang-lat')  return ['latin', 'ang'];
+    return [ACTIVE_LANGS[0] || 'greek', 'en'];
+  }
+  function pairToMode(pri, cmp) {
+    if (cmp === 'none') return soloModeId(pri, false);
+    if (cmp === 'en')   return soloModeId(pri, true);
+    if (cmp === pri)    return soloModeId(pri, false);
+    return pairModeId(pri, cmp);
+  }
   function applyMode() {
     Object.keys(ALL_MODE_DEFS).forEach(function (k) { document.body.classList.toggle('mode-' + k, MODE === k); });
     document.body.classList.toggle('mode-lat', latinFamily(MODE));
     document.body.classList.toggle('mode-ang-fam', angFamily(MODE));
     document.querySelectorAll('.modebar button').forEach(function (bt) { bt.setAttribute('aria-pressed', bt.dataset.mode === MODE ? 'true' : 'false'); });
-    var sel = document.getElementById('modeSelect');
-    if (sel && sel.value !== MODE) sel.value = MODE;
+    var pSel = document.getElementById('modePri'), cSel = document.getElementById('modeCmp');
+    if (pSel && cSel) {
+      var pr = modeToPair(MODE);
+      if (pSel.value !== pr[0]) pSel.value = pr[0];
+      if (cSel.value !== pr[1]) cSel.value = pr[1];
+    }
   }
   function modeBar() {
     if (ACTIVE_LANGS.length >= 3) {
-      return '<div class="modestrip"><div class="modebar-sel"><label for="modeSelect" class="msel-lbl">View</label><select id="modeSelect" aria-label="Reading mode">' +
-        MODES.map(function (x) { return '<option value="' + x[0] + '"' + (MODE === x[0] ? ' selected' : '') + '>' + esc(x[1]) + '</option>'; }).join('') +
-        '</select><a class="msel-cfg" href="#/settings" title="Choose active languages">Languages ⚙</a></div></div>';
+      var pr = modeToPair(MODE), pri = pr[0], cmp = pr[1];
+      var priOpts = ACTIVE_LANGS.map(function (l) {
+        return '<option value="' + l + '"' + (pri === l ? ' selected' : '') + '>' + esc(LANG_META[l].name) + '</option>';
+      }).join('');
+      var cmpOpts = '<option value="none"' + (cmp === 'none' ? ' selected' : '') + '>Solo</option>' +
+        '<option value="en"' + (cmp === 'en' ? ' selected' : '') + '>English</option>' +
+        ACTIVE_LANGS.filter(function (l) { return l !== pri; }).map(function (l) {
+          return '<option value="' + l + '"' + (cmp === l ? ' selected' : '') + '>' + esc(LANG_META[l].name) + '</option>';
+        }).join('');
+      return '<div class="modestrip"><div class="modebar-sel">' +
+        '<select id="modePri" aria-label="Primary language">' + priOpts + '</select>' +
+        '<span class="msel-plus">+</span>' +
+        '<select id="modeCmp" aria-label="Compare with">' + cmpOpts + '</select>' +
+        '<a class="msel-cfg" href="#/settings" title="Turn languages on or off">⚙</a></div></div>';
     }
     return '<div class="modestrip"><div class="modebar" role="group" aria-label="Reading mode">' + MODES.map(function (x) {
       return '<button type="button" data-mode="' + x[0] + '" aria-pressed="' + (MODE === x[0]) + '" aria-label="' + esc(x[1]) + '" title="' + esc(x[3]) + '"><span class="ml">' + esc(x[1]) + '</span><span class="ms">' + esc(x[2]) + '</span></button>';
@@ -620,7 +653,22 @@
   }
 
   document.addEventListener('click', function (e) { var bt = e.target.closest && e.target.closest('.modebar button'); if (bt) setMode(bt.dataset.mode); });
-  document.addEventListener('change', function (e) { if (e.target && e.target.id === 'modeSelect') setMode(e.target.value); });
+  document.addEventListener('change', function (e) {
+    if (!e.target || (e.target.id !== 'modePri' && e.target.id !== 'modeCmp')) return;
+    var pSel = document.getElementById('modePri'), cSel = document.getElementById('modeCmp');
+    if (!pSel || !cSel) return;
+    var pri = pSel.value, cmp = cSel.value;
+    if (cmp === pri) cmp = 'en';
+    var next = pairToMode(pri, cmp);
+    setMode(next);
+    // Refresh compare options so Primary doesn't appear inside Compare
+    var newCmp = modeToPair(MODE)[1];
+    cSel.innerHTML = '<option value="none"' + (newCmp === 'none' ? ' selected' : '') + '>Solo</option>' +
+      '<option value="en"' + (newCmp === 'en' ? ' selected' : '') + '>English</option>' +
+      ACTIVE_LANGS.filter(function (l) { return l !== pri; }).map(function (l) {
+        return '<option value="' + l + '"' + (newCmp === l ? ' selected' : '') + '>' + esc(LANG_META[l].name) + '</option>';
+      }).join('');
+  });
   applyMode();
   /* ---------- the word panel ---------- */
   var VB_NAMES = { Jer: 'Jeremiah (the LXX chapter order differs from the Vulgate)', Sir: 'Sirach (Vulgate follows a different text and order)', TobBA: 'Tobit (the Vulgate was made from a different original)', TobS: 'Tobit (the Vulgate was made from a different original)', Jdt: 'Judith (the Vulgate was made from a different original)' };
