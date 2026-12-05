@@ -291,7 +291,7 @@
   }
 
   function practiceFor(data, id) {
-    if (id === "eimi") return data.eimi.practice || [];
+    if (id === "eimi") return (data.eimi && data.eimi.practice) || [];
     return data.lessons[id]?.practice || [];
   }
 

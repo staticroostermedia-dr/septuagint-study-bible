@@ -126,21 +126,42 @@
     );
   }
 
-  function getData() {
-    if (window.GALLICANTUS_DATA) return Promise.resolve(window.GALLICANTUS_DATA);
-    return fetch("data/unit1.json").then((res) => {
-      if (!res.ok) throw new Error("Could not load data/unit1.json");
-      return res.json();
-    });
+  const COURSES = {
+    greek: { label: "Greek · 50 Lessons", file: "data/unit1.json" },
+    latin: { label: "Latin · 20 Lessons (Beta)", file: "data/latin_unit1.json" },
+  };
+  let activeCourse = (() => {
+    try {
+      const q = new URLSearchParams(window.location.search).get("course");
+      if (q && COURSES[q]) return q;
+      const saved = localStorage.getItem("gallicantus-wb-course");
+      if (saved && COURSES[saved]) return saved;
+    } catch {}
+    return "greek";
+  })();
+
+  function loadCourse(courseId) {
+    activeCourse = COURSES[courseId] ? courseId : "greek";
+    try { localStorage.setItem("gallicantus-wb-course", activeCourse); } catch {}
+    const file = COURSES[activeCourse].file;
+    fetch(file)
+      .then((res) => {
+        if (!res.ok) throw new Error("Could not load " + file);
+        return res.json();
+      })
+      .then(start)
+      .catch((err) => {
+        $root.replaceChildren(
+          el("div", { class: "error" }, text("The workbook data did not load. Open this folder through a simple static server (see README.md), or make sure js/data.js is present."), el("pre", null, String(err))),
+        );
+      });
   }
 
-  getData()
-    .then(start)
-    .catch((err) => {
-      $root.replaceChildren(
-        el("div", { class: "error" }, text("The workbook data did not load. Open this folder through a simple static server (see README.md), or make sure js/data.js is present."), el("pre", null, String(err))),
-      );
-    });
+  if (window.GALLICANTUS_DATA && activeCourse === "greek") {
+    start(window.GALLICANTUS_DATA);
+  } else {
+    loadCourse(activeCourse);
+  }
 
   function start(data) {
     const storage = typeof localStorage !== "undefined" ? localStorage : null;
@@ -494,7 +515,7 @@
       }
       if (!token) return null;
       const info = E.enrich(token, data.glossParse);
-      const tr = translitGreek(info.word);
+      const tr = data.lang === "latin" ? "" : translitGreek(info.word);
       const loose = (s) =>
         String(s || "")
           .normalize("NFD")
@@ -761,13 +782,27 @@
           el("span", { class: "toc-go", "aria-hidden": "true" }, unlocked ? "›" : "🔒"),
         );
       });
+      const isLatin = data.lang === "latin";
       return section({
         heading: "Contents",
         children: [
-          callout(
-            "Beta Preview · All 50 lessons open",
-            "Every lesson is open during beta so you can jump into any level and help us test and polish it. When the App Store & Google Play version launches, Lessons I–X will remain free and XI–L will be part of the full version.",
+          segmented(
+            [
+              { value: "greek", label: COURSES.greek.label },
+              { value: "latin", label: COURSES.latin.label },
+            ],
+            activeCourse,
+            (nextCourse) => loadCourse(nextCourse),
           ),
+          isLatin
+            ? callout(
+                "Beta · Reading John in Latin (Lessons I–XX)",
+                "Lessons I–XX walk through the entire first chapter of the Gospel of John (John 1:1–51) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922).",
+              )
+            : callout(
+                "Beta Preview · All 50 lessons open",
+                "Every lesson is open during beta so you can jump into any level and help us test and polish it. When the App Store & Google Play version launches, Lessons I–X will remain free and XI–L will be part of the full version.",
+              ),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
         ],
@@ -808,12 +843,13 @@
       const built = builtLesson();
       const heading = inEimi ? "Words in this lesson" : `Words in ${built.verses}`;
       const rows = inEimi ? data.eimi.words : built.words;
+      const langCol = data.langLabel || "Greek";
       return section({
         heading,
         children: [
-          table(["Greek", "Meaning"], rows),
+          table([langCol, "Meaning"], rows),
           !inEimi && built.phrases
-            ? [h2("Phrases"), table(["Greek", "English"], built.phrases)]
+            ? [h2("Phrases"), table([langCol, "English"], built.phrases)]
             : null,
         ].flat(),
       });
@@ -1141,8 +1177,10 @@
                     : `${score} of ${list.length} (${pct}%). Score at least 70% to unlock the next lesson.`,
                 ),
             properties(recordRows),
-            passedEver && key === String(FREE_MAX_LESSON)
-              ? callout("All 50 lessons complete!", "You’ve finished the entire Gospel of John Greek Workbook.")
+            passedEver && key === String(data.johnLessons.length)
+              ? data.lang === "latin"
+                ? callout("Chapter 1 complete!", "You’ve finished Lessons I–XX (John 1:1–51) in the Latin Vulgate.")
+                : callout("All 50 lessons complete!", "You’ve finished the entire Gospel of John Greek Workbook.")
               : null,
             wrap(
               canGoNext
@@ -1370,12 +1408,15 @@
         );
       }
 
+      const isLatin = data.lang === "latin";
       const pageTitle =
         view === "lesson"
-          ? `John · Lesson ${progress.lessonId}`
+          ? `${isLatin ? "John (Latin)" : "John"} · Lesson ${progress.lessonId}`
           : view === "eimi"
             ? "John · εἰμί"
-            : "Reading John";
+            : isLatin
+              ? "Reading John · Latin"
+              : "Reading John";
 
       $root.replaceChildren(
         el(
