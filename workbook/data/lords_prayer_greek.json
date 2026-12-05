@@ -1,0 +1,1106 @@
+{
+  "version": 1,
+  "lang": "greek",
+  "langLabel": "Greek",
+  "storageKey": "gallicantus-wb-lp-grc-v1",
+  "title": "Learn the Lord’s Prayer (Greek)",
+  "summary": "5-lesson inductive mini-course on the Lord’s Prayer in original Greek (Matthew 6:9–13).",
+  "lessonSteps": 1,
+  "eimiSteps": 0,
+  "lessonQuiz": [],
+  "eimiQuiz": [],
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "unitMap": [
+    {
+      "lesson": "I",
+      "verses": "Matt 6:9a",
+      "about": "Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς — vocative, possessive, article",
+      "status": "Ready"
+    },
+    {
+      "lesson": "II",
+      "verses": "Matt 6:9b–10",
+      "about": "Ἁγιασθήτω · Ἐλθέτω · Γενηθήτω — 3rd-person imperatives",
+      "status": "Ready"
+    },
+    {
+      "lesson": "III",
+      "verses": "Matt 6:11",
+      "about": "Τὸν ἄρτον τὸν ἐπιούσιον δὸς ἡμῖν — dative, ἐπιούσιος",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IV",
+      "verses": "Matt 6:12",
+      "about": "Ἄφες ἡμῖν τὰ ὀφειλήματα — ἀφίημι, debts & debtors",
+      "status": "Ready"
+    },
+    {
+      "lesson": "V",
+      "verses": "Matt 6:13",
+      "about": "Μὴ εἰσενέγκῃς · ῥῦσαι ἡμᾶς — prohibition & deliverance",
+      "status": "Ready"
+    }
+  ],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς “Our Father in heaven”",
+      "verses": "Matthew 6:9a",
+      "passages": [
+        {
+          "ref": "Matthew 6:9a",
+          "tokens": [
+            {
+              "word": "Πάτερ",
+              "gloss": "Father (voc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῶν",
+              "gloss": "of us / our (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ὁ",
+              "gloss": "the [One] (nom. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "ἐν",
+              "gloss": "in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "τοῖς",
+              "gloss": "the (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "οὐρανοῖς",
+              "gloss": "heavens (dat. pl.)",
+              "after": "·"
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "πατήρ, πατρός (voc. πάτερ)",
+          "father"
+        ],
+        [
+          "ἡμῶν",
+          "our, of us (gen. pl. of ἐγώ)"
+        ],
+        [
+          "ὁ, ἡ, τό",
+          "the (here substantival: “the One who is”)"
+        ],
+        [
+          "ἐν (+ dat.)",
+          "in, among"
+        ],
+        [
+          "οὐρανός, -οῦ (ὁ)",
+          "heaven, sky (often plural in Matthew: τοῖς οὐρανοῖς)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "pater_voc",
+          "label": "Addressing God: Vocative Case (Πάτερ)",
+          "columns": [
+            "Case",
+            "Form & Meaning"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "ὁ πατήρ (“the father”)"
+            ],
+            [
+              "Vocative",
+              "πάτερ (“O Father!” — short ε, accent pulls back!)"
+            ],
+            [
+              "Genitive",
+              "τοῦ πατρός (“of the father”)"
+            ]
+          ],
+          "note": "In Greek, the vocative is the case of direct address. Notice how the accent pulls back from πατήρ to πάτερ!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Vocative Direct Address (Πάτερ ἡμῶν)",
+          "rule": "Πάτερ is the vocative singular of πατήρ (“Father!”). Possessive pronouns like ἡμῶν (“of us / our”) follow the noun in Greek."
+        },
+        {
+          "title": "The Article Without a Verb (ὁ ἐν τοῖς οὐρανοῖς)",
+          "rule": "Literally “the [One] in the heavens” — Greek places the article ὁ right before a prepositional phrase (ἐν τοῖς οὐρανοῖς) to mean “who art in heaven.”"
+        }
+      ],
+      "practiceTitle": "Matthew 6:9a",
+      "practice": [
+        {
+          "id": "lpg1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father who art in heaven.",
+            "The Father of the heavens.",
+            "Our Father came from heaven.",
+            "Give thanks to our Father in heaven."
+          ],
+          "answer": "Our Father who art in heaven.",
+          "yes": "Yes. Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς. = Our Father who art in heaven.",
+          "no": "Check the Greek: Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς. = Our Father who art in heaven."
+        },
+        {
+          "id": "lpg1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ἐν τοῖς οὐρανοῖς",
+          "prompt": "Translate into English:",
+          "options": [
+            "in the heavens",
+            "from heaven",
+            "into heaven",
+            "above the earth"
+          ],
+          "answer": "in the heavens",
+          "yes": "Yes. ἐν τοῖς οὐρανοῖς = in the heavens",
+          "no": "Check the Greek: ἐν τοῖς οὐρανοῖς = in the heavens"
+        },
+        {
+          "id": "lpg1_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Our Father who art in heaven.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "πάτερ",
+            "ἡμῶν",
+            "ὁ",
+            "ἐν",
+            "τοῖς",
+            "οὐρανοῖς"
+          ],
+          "target": [
+            "πάτερ",
+            "ἡμῶν",
+            "ὁ",
+            "ἐν",
+            "τοῖς",
+            "οὐρανοῖς"
+          ],
+          "yes": "Yes. πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς.",
+          "no": "Order: πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς.",
+          "clauses": [
+            [
+              [
+                "πάτερ",
+                "ἡμῶν"
+              ]
+            ],
+            [
+              [
+                "ὁ",
+                "ἐν",
+                "τοῖς",
+                "οὐρανοῖς"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "Ἁγιασθήτω · Ἐλθέτω · Γενηθήτω “Thy name, kingdom, and will”",
+      "verses": "Matthew 6:9b–10",
+      "passages": [
+        {
+          "ref": "Matthew 6:9b–10",
+          "tokens": [
+            {
+              "word": "ἁγιασθήτω",
+              "gloss": "let be hallowed / kept holy (3rd sg. aor. pass. impv.)",
+              "after": " "
+            },
+            {
+              "word": "τὸ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ὄνομά",
+              "gloss": "name (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "σου",
+              "gloss": "your",
+              "after": "· "
+            },
+            {
+              "word": "ἐλθέτω",
+              "gloss": "let come (3rd sg. aor. act. impv.)",
+              "after": " "
+            },
+            {
+              "word": "ἡ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "βασιλεία",
+              "gloss": "kingdom (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "σου",
+              "gloss": "your",
+              "after": "· "
+            },
+            {
+              "word": "γενηθήτω",
+              "gloss": "let be done (3rd sg. aor. pass. impv.)",
+              "after": " "
+            },
+            {
+              "word": "τὸ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "θέλημά",
+              "gloss": "will (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "σου",
+              "gloss": "your",
+              "after": ", "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "ἐν",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "οὐρανῷ",
+              "gloss": "heaven (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "also / so",
+              "after": " "
+            },
+            {
+              "word": "ἐπὶ",
+              "gloss": "upon (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "γῆς",
+              "gloss": "earth (gen. sg.)",
+              "after": "·"
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἁγιάζω (aor. pass. impv. ἁγιασθήτω)",
+          "I make holy, hallow, sanctify"
+        ],
+        [
+          "ὄνομα, -ατος (τό)",
+          "name"
+        ],
+        [
+          "ἔρχομαι (aor. impv. ἐλθέτω)",
+          "I come"
+        ],
+        [
+          "βασιλεία, -ας (ἡ)",
+          "kingdom, reign"
+        ],
+        [
+          "γίνομαι (aor. pass. impv. γενηθήτω)",
+          "I become, happen, be done"
+        ],
+        [
+          "θέλημα, -ατος (τό)",
+          "will, desire"
+        ],
+        [
+          "γῆ, γῆς (ἡ)",
+          "earth, land"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "impv3_lp",
+          "label": "Three Parallel 3rd-Person Imperatives (-τω)",
+          "columns": [
+            "Greek Verb",
+            "Voice & Meaning"
+          ],
+          "rows": [
+            [
+              "ἁγιασθήτω",
+              "Aorist Passive Impv. — “may [your name] be hallowed”"
+            ],
+            [
+              "ἐλθέτω",
+              "Aorist Active Impv. — “may [your kingdom] come”"
+            ],
+            [
+              "γενηθήτω",
+              "Aorist Passive Impv. — “may [your will] be done”"
+            ]
+          ],
+          "note": "Notice the crisp rhythmic symmetry: three 3rd-person aorist imperatives ending in -τω, each followed by [article + noun + σου]!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Third-Person Imperative as Prayer (“May … / Let …”)",
+          "rule": "Greek uses the 3rd-person singular aorist imperative (-τω / -θήτω) for solemn petitions to God: ἁγιασθήτω (“hallowed be”), ἐλθέτω (“come”), γενηθήτω (“be done”)."
+        },
+        {
+          "title": "Ὡς … καί (“As … So Also”)",
+          "rule": "Ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς literally reads “as in heaven, also upon earth” — notice how καί after ὡς means “so also.”"
+        }
+      ],
+      "practiceTitle": "Matthew 6:9b–10",
+      "practice": [
+        {
+          "id": "lpg2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Hallowed be your name; your kingdom come.",
+            "Your name is holy and your kingdom has come.",
+            "We hallow your name in your kingdom.",
+            "Let us enter your holy kingdom."
+          ],
+          "answer": "Hallowed be your name; your kingdom come.",
+          "yes": "Yes. Ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου. = Hallowed be your name; your kingdom come.",
+          "no": "Check the Greek: Ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου. = Hallowed be your name; your kingdom come."
+        },
+        {
+          "id": "lpg2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Your will be done, as in heaven, so also on earth.",
+            "Your will was done in heaven before the earth.",
+            "Do the will of God on earth.",
+            "As heaven is above the earth, so is your will."
+          ],
+          "answer": "Your will be done, as in heaven, so also on earth.",
+          "yes": "Yes. Γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς. = Your will be done, as in heaven, so also on earth.",
+          "no": "Check the Greek: Γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς. = Your will be done, as in heaven, so also on earth."
+        },
+        {
+          "id": "lpg2_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Hallowed be your name.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἁγιασθήτω",
+            "τὸ",
+            "ὄνομά",
+            "σου"
+          ],
+          "target": [
+            "ἁγιασθήτω",
+            "τὸ",
+            "ὄνομά",
+            "σου"
+          ],
+          "yes": "Yes. ἁγιασθήτω τὸ ὄνομά σου.",
+          "no": "Order: ἁγιασθήτω τὸ ὄνομά σου.",
+          "clauses": [
+            [
+              [
+                "ἁγιασθήτω"
+              ]
+            ],
+            [
+              [
+                "τὸ",
+                "ὄνομά",
+                "σου"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "lpg2_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Your kingdom come.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐλθέτω",
+            "ἡ",
+            "βασιλεία",
+            "σου"
+          ],
+          "target": [
+            "ἐλθέτω",
+            "ἡ",
+            "βασιλεία",
+            "σου"
+          ],
+          "yes": "Yes. ἐλθέτω ἡ βασιλεία σου.",
+          "no": "Order: ἐλθέτω ἡ βασιλεία σου.",
+          "clauses": [
+            [
+              [
+                "ἐλθέτω"
+              ]
+            ],
+            [
+              [
+                "ἡ",
+                "βασιλεία",
+                "σου"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον “Our daily bread”",
+      "verses": "Matthew 6:11",
+      "passages": [
+        {
+          "ref": "Matthew 6:11",
+          "tokens": [
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ἄρτον",
+              "gloss": "bread (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῶν",
+              "gloss": "our",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ἐπιούσιον",
+              "gloss": "daily / for today (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "δὸς",
+              "gloss": "give! (2nd sg. aor. impv. of δίδωμι)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῖν",
+              "gloss": "to us (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "σήμερον",
+              "gloss": "today (adv.)",
+              "after": "·"
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἄρτος, -ου (ὁ)",
+          "bread, loaf, food"
+        ],
+        [
+          "ἐπιούσιος, -ον",
+          "daily, sufficient for today / the coming day"
+        ],
+        [
+          "δίδωμι (aor. impv. δός)",
+          "I give"
+        ],
+        [
+          "ἡμῖν",
+          "to us (dative plural of ἐγώ)"
+        ],
+        [
+          "σήμερον",
+          "today, this day"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "ego_pl_lp",
+          "label": "First-Person Plural Pronoun (“We / Us”)",
+          "columns": [
+            "Case",
+            "Form in the Lord’s Prayer"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "ἡμεῖς (“we” — 6:12)"
+            ],
+            [
+              "Genitive",
+              "ἡμῶν (“our / of us” — Πάτερ ἡμῶν)"
+            ],
+            [
+              "Dative",
+              "ἡμῖν (“to us” — δὸς ἡμῖν, ἄφες ἡμῖν)"
+            ],
+            [
+              "Accusative",
+              "ἡμᾶς (“us” — ῥῦσαι ἡμᾶς)"
+            ]
+          ],
+          "note": "All four cases of “we/us” appear right inside the 5 verses of the Lord’s Prayer!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "The Famous Word ἐπιούσιον",
+          "rule": "Ἐπιούσιος appears in the entire Bible ONLY in the Lord’s Prayer (Matt 6:11 & Luke 11:3). Built from ἐπί + εἰμί / εἶμι, it means “for today’s sustenance” or “for the coming day” — rendered “daily” (and in Jerome’s Vulgate Matthew, supersubstantialem)."
+        },
+        {
+          "title": "Repeated Article for Emphasis (τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον)",
+          "rule": "Repeating the article τόν before the adjective places the bread front-and-center in the sentence before the short punchy imperative δός (“give!”)."
+        }
+      ],
+      "practiceTitle": "Matthew 6:11",
+      "practice": [
+        {
+          "id": "lpg3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Give us today our daily bread.",
+            "We give thanks for our daily bread today.",
+            "Our bread was given to us yesterday.",
+            "Do not worry about bread today."
+          ],
+          "answer": "Give us today our daily bread.",
+          "yes": "Yes. Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον. = Give us today our daily bread.",
+          "no": "Check the Greek: Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον. = Give us today our daily bread."
+        },
+        {
+          "id": "lpg3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "δὸς ἡμῖν σήμερον",
+          "prompt": "Translate into English:",
+          "options": [
+            "give to us today",
+            "forgive us today",
+            "deliver us today",
+            "you gave us today"
+          ],
+          "answer": "give to us today",
+          "yes": "Yes. δὸς ἡμῖν σήμερον = give to us today",
+          "no": "Check the Greek: δὸς ἡμῖν σήμερον = give to us today"
+        },
+        {
+          "id": "lpg3_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Give us today our daily bread.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "τὸν",
+            "ἄρτον",
+            "ἡμῶν",
+            "τὸν",
+            "ἐπιούσιον",
+            "δὸς",
+            "ἡμῖν",
+            "σήμερον"
+          ],
+          "target": [
+            "τὸν",
+            "ἄρτον",
+            "ἡμῶν",
+            "τὸν",
+            "ἐπιούσιον",
+            "δὸς",
+            "ἡμῖν",
+            "σήμερον"
+          ],
+          "yes": "Yes. τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον.",
+          "no": "Order: τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον.",
+          "clauses": [
+            [
+              [
+                "τὸν",
+                "ἄρτον",
+                "ἡμῶν",
+                "τὸν",
+                "ἐπιούσιον"
+              ]
+            ],
+            [
+              [
+                "δὸς",
+                "ἡμῖν",
+                "σήμερον"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "Ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν “Forgive us our debts”",
+      "verses": "Matthew 6:12",
+      "passages": [
+        {
+          "ref": "Matthew 6:12",
+          "tokens": [
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἄφες",
+              "gloss": "forgive! (2nd sg. aor. impv. of ἀφίημι)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῖν",
+              "gloss": "to us (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "τὰ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ὀφειλήματα",
+              "gloss": "debts (acc. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῶν",
+              "gloss": "our",
+              "after": ", "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "also",
+              "after": " "
+            },
+            {
+              "word": "ἡμεῖς",
+              "gloss": "we (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ἀφήκαμεν",
+              "gloss": "have forgiven (1st pl. aor. of ἀφίημι)",
+              "after": " "
+            },
+            {
+              "word": "τοῖς",
+              "gloss": "to the",
+              "after": " "
+            },
+            {
+              "word": "ὀφειλέταις",
+              "gloss": "debtors (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῶν",
+              "gloss": "our",
+              "after": "·"
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἀφίημι (impv. ἄφες, aor. ἀφήκαμεν)",
+          "I release, cancel (a debt), forgive"
+        ],
+        [
+          "ὀφείλημα, -ατος (τό)",
+          "debt, obligation, sin"
+        ],
+        [
+          "ἡμεῖς",
+          "we (nominative plural)"
+        ],
+        [
+          "ὀφειλέτης, -ου (ὁ)",
+          "debtor (one who owes)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "aphiemi_lp",
+          "label": "The Verb ἀφίημι (“Release / Forgive”)",
+          "columns": [
+            "Form in 6:12",
+            "Parsing & Meaning"
+          ],
+          "rows": [
+            [
+              "ἄφες",
+              "2nd sg. aor. act. imperative — “forgive! / cancel!”"
+            ],
+            [
+              "ἀφήκαμεν",
+              "1st pl. aor. act. indicative — “we have forgiven”"
+            ]
+          ],
+          "note": "Notice the exact wordplay: ὀφειλήματα (“debts”) and ὀφειλέταις (“debtors”) share the same root, and ἀφίημι literally means “to release / cancel a debt.”"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Dative of the Person Forgiven",
+          "rule": "Ἀφίημι takes the DATIVE of the person forgiven (ἡμῖν = “us”; τοῖς ὀφειλέταις ἡμῶν = “our debtors”) and the ACCUSATIVE of the debt cancelled (τὰ ὀφειλήματα)."
+        },
+        {
+          "title": "Why Emphatic ἡμεῖς Is Included",
+          "rule": "Since ἀφήκαμεν already means “we forgave,” adding the explicit pronoun ἡμεῖς highlights the parallel: “as WE ALSO have forgiven our debtors.”"
+        }
+      ],
+      "practiceTitle": "Matthew 6:12",
+      "practice": [
+        {
+          "id": "lpg4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And forgive us our debts.",
+            "And remember our debts.",
+            "And pay our debts today.",
+            "And deliver us from our debtors."
+          ],
+          "answer": "And forgive us our debts.",
+          "yes": "Yes. Καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν. = And forgive us our debts.",
+          "no": "Check the Greek: Καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν. = And forgive us our debts."
+        },
+        {
+          "id": "lpg4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "As we also have forgiven our debtors.",
+            "As our debtors have forgiven us.",
+            "If we forgive our enemies.",
+            "Because we owe nothing to anyone."
+          ],
+          "answer": "As we also have forgiven our debtors.",
+          "yes": "Yes. Ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν. = As we also have forgiven our debtors.",
+          "no": "Check the Greek: Ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν. = As we also have forgiven our debtors."
+        },
+        {
+          "id": "lpg4_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“And forgive us our debts.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "καὶ",
+            "ἄφες",
+            "ἡμῖν",
+            "τὰ",
+            "ὀφειλήματα",
+            "ἡμῶν"
+          ],
+          "target": [
+            "καὶ",
+            "ἄφες",
+            "ἡμῖν",
+            "τὰ",
+            "ὀφειλήματα",
+            "ἡμῶν"
+          ],
+          "yes": "Yes. καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν.",
+          "no": "Order: καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν.",
+          "clauses": [
+            [
+              [
+                "καὶ",
+                "ἄφες",
+                "ἡμῖν"
+              ]
+            ],
+            [
+              [
+                "τὰ",
+                "ὀφειλήματα",
+                "ἡμῶν"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "Μὴ εἰσενέγκῃς · Ἀλλὰ ῥῦσαι ἡμᾶς “Deliver us from evil”",
+      "verses": "Matthew 6:13",
+      "passages": [
+        {
+          "ref": "Matthew 6:13",
+          "tokens": [
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "μὴ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "εἰσενέγκῃς",
+              "gloss": "lead / bring into (2nd sg. aor. subj.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμᾶς",
+              "gloss": "us (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "εἰς",
+              "gloss": "into (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "πειρασμόν",
+              "gloss": "temptation / testing (acc. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ἀλλὰ",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "ῥῦσαι",
+              "gloss": "deliver / rescue! (2nd sg. aor. mid. impv.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμᾶς",
+              "gloss": "us (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ἀπὸ",
+              "gloss": "from (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "πονηροῦ",
+              "gloss": "evil [one] (gen. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "εἰσφέρω (aor. subj. εἰσενέγκῃς)",
+          "I bring into, lead into"
+        ],
+        [
+          "πειρασμός, -οῦ (ὁ)",
+          "testing, trial, temptation"
+        ],
+        [
+          "ἀλλά",
+          "but (strong contrast)"
+        ],
+        [
+          "ῥύομαι (aor. mid. impv. ῥῦσαι)",
+          "I rescue, deliver (deponent)"
+        ],
+        [
+          "πονηρός, -ά, -όν",
+          "evil, wicked (τοῦ πονηροῦ = “evil” or “the evil one”)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "prohib_lp5",
+          "label": "Prohibition vs. Positive Command in 6:13",
+          "columns": [
+            "Form",
+            "Grammar & Meaning"
+          ],
+          "rows": [
+            [
+              "μὴ εἰσενέγκῃς",
+              "μή + Aorist Subjunctive — “do not lead [us] into…”"
+            ],
+            [
+              "ῥῦσαι",
+              "Aorist Middle Imperative — “deliver [us]!”"
+            ]
+          ],
+          "note": "Congratulations! You can now read and understand every single word of the Lord’s Prayer in original Greek (Matthew 6:9–13)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Prohibition: μή + Aorist Subjunctive (μὴ εἰσενέγκῃς)",
+          "rule": "Greek does not negate an aorist imperative — to say “do not lead us,” it uses μή + the aorist subjunctive (εἰσενέγκῃς, from the irregular verb εἰσφέρω)."
+        },
+        {
+          "title": "Ἀπὸ τοῦ πονηροῦ (“From Evil” or “From the Evil One”)",
+          "rule": "Because masculine and neuter genitive singular are identical (τοῦ πονηροῦ), this closing phrase can mean either “from evil” (neuter) or “from the evil one” (masculine)!"
+        }
+      ],
+      "practiceTitle": "Matthew 6:13",
+      "practice": [
+        {
+          "id": "lpg5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And lead us not into temptation.",
+            "And guard us during temptation.",
+            "And we did not enter into temptation.",
+            "And forgive us our temptations."
+          ],
+          "answer": "And lead us not into temptation.",
+          "yes": "Yes. Καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν. = And lead us not into temptation.",
+          "no": "Check the Greek: Καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν. = And lead us not into temptation."
+        },
+        {
+          "id": "lpg5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.",
+          "prompt": "Translate into English:",
+          "options": [
+            "But deliver us from evil.",
+            "And lead us away from the world.",
+            "For you delivered us from evil.",
+            "But keep us in the kingdom."
+          ],
+          "answer": "But deliver us from evil.",
+          "yes": "Yes. Ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ. = But deliver us from evil.",
+          "no": "Check the Greek: Ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ. = But deliver us from evil."
+        },
+        {
+          "id": "lpg5_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“But deliver us from evil.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἀλλὰ",
+            "ῥῦσαι",
+            "ἡμᾶς",
+            "ἀπὸ",
+            "τοῦ",
+            "πονηροῦ"
+          ],
+          "target": [
+            "ἀλλὰ",
+            "ῥῦσαι",
+            "ἡμᾶς",
+            "ἀπὸ",
+            "τοῦ",
+            "πονηροῦ"
+          ],
+          "yes": "Yes. ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.",
+          "no": "Order: ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.",
+          "clauses": [
+            [
+              [
+                "ἀλλὰ",
+                "ῥῦσαι",
+                "ἡμᾶς"
+              ]
+            ],
+            [
+              [
+                "ἀπὸ",
+                "τοῦ",
+                "πονηροῦ"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "eimi": null,
+  "sources": {
+    "text": "Based on the Greek New Testament (Matthew 6:9–13) and classic inductive primers by Harper & Weidner (1889) and J. Gresham Machen (1923, public domain).",
+    "links": []
+  }
+}
