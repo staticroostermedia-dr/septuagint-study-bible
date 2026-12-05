@@ -1,0 +1,1273 @@
+{
+  "version": 1,
+  "lang": "ang",
+  "langLabel": "Old English",
+  "storageKey": "gallicantus-wb-oe-v1",
+  "title": "Reading Old English (Anglo-Saxon)",
+  "summary": "5-lesson inductive Old English gateway workbook: Fæder ūre (Lord’s Prayer) & West Saxon John 1:1–3 (grounded in Henry Sweet, 1882).",
+  "lessonSteps": 1,
+  "eimiSteps": 0,
+  "lessonQuiz": [],
+  "eimiQuiz": [],
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "unitMap": [
+    {
+      "lesson": "I",
+      "verses": "Fæder ūre 1",
+      "about": "Fæder ūre, þū þe eart on heofonum — æ/þ/ð, dative plural -um",
+      "status": "Ready"
+    },
+    {
+      "lesson": "II",
+      "verses": "Fæder ūre 2",
+      "about": "Sī þīn nama gehālgod — subjunctive wishes & ge- participles",
+      "status": "Ready"
+    },
+    {
+      "lesson": "III",
+      "verses": "Fæder ūre 3",
+      "about": "Ūrne gedæghwāmlīcan hlāf syle ūs — acc. -ne, hlāf & sellan",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IV",
+      "verses": "Fæder ūre 4–5",
+      "about": "Forgyf ūs ūre gyltas · ālȳs ūs of yfele — plural -að & of + dat.",
+      "status": "Ready"
+    },
+    {
+      "lesson": "V",
+      "verses": "John 1:1–3 (OE)",
+      "about": "On fruman wæs Word — West Saxon John & the 3-language Rosetta Stone",
+      "status": "Ready"
+    }
+  ],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "Fæder ūre, þū þe eart on heofonum “Our Father in heaven”",
+      "verses": "Fæder ūre · Part 1",
+      "passages": [
+        {
+          "ref": "West Saxon Matt 6:9a",
+          "tokens": [
+            {
+              "word": "Fæder",
+              "gloss": "Father (voc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ūre",
+              "gloss": "our (gen. pl. poss.)",
+              "after": ", "
+            },
+            {
+              "word": "þū",
+              "gloss": "thou / you (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "þe",
+              "gloss": "who (indecl. rel. particle)",
+              "after": " "
+            },
+            {
+              "word": "eart",
+              "gloss": "art / are (2nd sg. pres. of bēon)",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "heofonum",
+              "gloss": "the heavens (dat. pl.)",
+              "after": ","
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "fæder (m.)",
+          "father (æ = “a” in “cat”)"
+        ],
+        [
+          "ūre",
+          "our (possessive)"
+        ],
+        [
+          "þū",
+          "thou, you (singular; þ = “th”)"
+        ],
+        [
+          "þe",
+          "who, which, that (relative particle)"
+        ],
+        [
+          "eart",
+          "art, are (2nd sg. of bēon / wesan “to be”)"
+        ],
+        [
+          "on (+ dat.)",
+          "in, on"
+        ],
+        [
+          "heofon, -es (m., dat. pl. heofonum)",
+          "heaven, sky"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "oe_letters",
+          "label": "Three Old English Letters You Already Know the Sound Of",
+          "columns": [
+            "Letter",
+            "Name & Sound"
+          ],
+          "rows": [
+            [
+              "æ / Æ",
+              "Ash — “a” as in “cat” (fæder, wæs)"
+            ],
+            [
+              "þ / Þ",
+              "Thorn — “th” as in “thin” or “this” (þū, þīn)"
+            ],
+            [
+              "ð / Ð",
+              "Eth — also “th” (used interchangeably with þ: gewurðe)"
+            ]
+          ],
+          "note": "Old English (c. 450–1100 AD) is the ancestor of Modern English — once you recognize æ, þ, and ð, you can hear the familiar words immediately!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Old English Had Cases Just Like Greek and Latin!",
+          "rule": "In on heofonum (“in the heavens”), the ending -um is the dative plural — Old English inflected nouns for nominative, accusative, genitive, and dative cases just like Latin and Greek."
+        },
+        {
+          "title": "Þū þe (“Thou Who”)",
+          "rule": "Old English combines the pronoun þū (“you/thou”) with the indeclinable relative particle þe (“who”) to form “who art in heaven.”"
+        }
+      ],
+      "practiceTitle": "Fæder ūre · Part 1",
+      "practice": [
+        {
+          "id": "oe1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Fæder ūre, þū þe eart on heofonum.",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "Our Father, who art in heaven.",
+            "Our Father came from heaven.",
+            "The Father of earth and heaven.",
+            "Give thanks to our Father in heaven."
+          ],
+          "answer": "Our Father, who art in heaven.",
+          "yes": "Yes. Fæder ūre, þū þe eart on heofonum. = Our Father, who art in heaven.",
+          "no": "Check the Old English: Fæder ūre, þū þe eart on heofonum. = Our Father, who art in heaven."
+        },
+        {
+          "id": "oe1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "on heofonum",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "in the heavens",
+            "from heaven",
+            "on earth",
+            "above the sky"
+          ],
+          "answer": "in the heavens",
+          "yes": "Yes. on heofonum = in the heavens",
+          "no": "Check the Old English: on heofonum = in the heavens"
+        },
+        {
+          "id": "oe1_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Our Father, who art in heaven.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "fæder",
+            "ūre",
+            "þū",
+            "þe",
+            "eart",
+            "on",
+            "heofonum"
+          ],
+          "target": [
+            "fæder",
+            "ūre",
+            "þū",
+            "þe",
+            "eart",
+            "on",
+            "heofonum"
+          ],
+          "yes": "Yes. fæder ūre þū þe eart on heofonum.",
+          "no": "Order: fæder ūre þū þe eart on heofonum.",
+          "clauses": [
+            [
+              [
+                "fæder",
+                "ūre"
+              ]
+            ],
+            [
+              [
+                "þū",
+                "þe",
+                "eart",
+                "on",
+                "heofonum"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "Sī þīn nama gehālgod “Hallowed be thy name”",
+      "verses": "Fæder ūre · Part 2",
+      "passages": [
+        {
+          "ref": "West Saxon Matt 6:9b–10",
+          "tokens": [
+            {
+              "word": "sī",
+              "gloss": "may [it] be (3rd sg. pres. subj. of bēon)",
+              "after": " "
+            },
+            {
+              "word": "þīn",
+              "gloss": "thy / your",
+              "after": " "
+            },
+            {
+              "word": "nama",
+              "gloss": "name (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "gehālgod",
+              "gloss": "hallowed / made holy (past part.)",
+              "after": ". "
+            },
+            {
+              "word": "Tōbecume",
+              "gloss": "may [it] come (3rd sg. pres. subj.)",
+              "after": " "
+            },
+            {
+              "word": "þīn",
+              "gloss": "your",
+              "after": " "
+            },
+            {
+              "word": "rīce",
+              "gloss": "kingdom (nom. sg. neut.)",
+              "after": ". "
+            },
+            {
+              "word": "Gewurðe",
+              "gloss": "may [it] be done / come to pass (3rd sg. pres. subj.)",
+              "after": " "
+            },
+            {
+              "word": "þīn",
+              "gloss": "your",
+              "after": " "
+            },
+            {
+              "word": "willa",
+              "gloss": "will (nom. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "on",
+              "gloss": "on",
+              "after": " "
+            },
+            {
+              "word": "eorðan",
+              "gloss": "earth (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "swā swā",
+              "gloss": "just as",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "heofonum",
+              "gloss": "heaven (dat. pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "sī",
+          "may be (present subjunctive of bēon “to be”)"
+        ],
+        [
+          "þīn",
+          "thy, your (singular)"
+        ],
+        [
+          "nama, -an (m.)",
+          "name (weak declension)"
+        ],
+        [
+          "gehālgod",
+          "hallowed, sanctified (prefix ge- marks past participle!)"
+        ],
+        [
+          "tōbecuman",
+          "to arrive, come"
+        ],
+        [
+          "rīce, -es (n.)",
+          "kingdom, realm (cf. German Reich, English “bishop-ric”)"
+        ],
+        [
+          "geweorðan (subj. gewurðe)",
+          "to happen, become, be done"
+        ],
+        [
+          "eorðe, -an (f.)",
+          "earth (dative singular eorðan)"
+        ],
+        [
+          "swā swā",
+          "just as, so as"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "oe_subj",
+          "label": "Subjunctive Wishes in Old English (-e)",
+          "columns": [
+            "Old English",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "sī þīn nama gehālgod",
+              "may your name be hallowed!"
+            ],
+            [
+              "tōbecume þīn rīce",
+              "may your kingdom come!"
+            ],
+            [
+              "gewurðe þīn willa",
+              "may your will be done!"
+            ]
+          ],
+          "note": "Just like Latin (sanctificetur, adveniat, fiat), Old English uses the present subjunctive (ending in -e, or irregular sī) for prayers and wishes!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "The Past Participle Prefix ge- (gehālgod)",
+          "rule": "Old English regularly adds ge- to form past participles (ge-hālgod = “hallowed”) — identical to Modern German ge- (geheiligt) and archaic English “y-clept”!"
+        },
+        {
+          "title": "Weak Nouns Ending in -a / -e (nama, willa, eorðe)",
+          "rule": "Old English “weak” nouns end in -a (masculine: nama, willa) or -e (feminine: eorðe) in the nominative, and take -an in the other singular cases (on eorðan = “on earth”)."
+        }
+      ],
+      "practiceTitle": "Fæder ūre · Part 2",
+      "practice": [
+        {
+          "id": "oe2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Sī þīn nama gehālgod. Tōbecume þīn rīce.",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "Hallowed be your name. Your kingdom come.",
+            "Your name is holy in heaven.",
+            "Your kingdom has arrived on earth.",
+            "Let us praise your holy name."
+          ],
+          "answer": "Hallowed be your name. Your kingdom come.",
+          "yes": "Yes. Sī þīn nama gehālgod. Tōbecume þīn rīce. = Hallowed be your name. Your kingdom come.",
+          "no": "Check the Old English: Sī þīn nama gehālgod. Tōbecume þīn rīce. = Hallowed be your name. Your kingdom come."
+        },
+        {
+          "id": "oe2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Gewurðe þīn willa, on eorðan swā swā on heofonum.",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "Your will be done, on earth as it is in heaven.",
+            "Your will was made in heaven before earth.",
+            "Heaven and earth are your kingdom.",
+            "Do your will on earth today."
+          ],
+          "answer": "Your will be done, on earth as it is in heaven.",
+          "yes": "Yes. Gewurðe þīn willa, on eorðan swā swā on heofonum. = Your will be done, on earth as it is in heaven.",
+          "no": "Check the Old English: Gewurðe þīn willa, on eorðan swā swā on heofonum. = Your will be done, on earth as it is in heaven."
+        },
+        {
+          "id": "oe2_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Hallowed be your name.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "sī",
+            "þīn",
+            "nama",
+            "gehālgod"
+          ],
+          "target": [
+            "sī",
+            "þīn",
+            "nama",
+            "gehālgod"
+          ],
+          "yes": "Yes. sī þīn nama gehālgod.",
+          "no": "Order: sī þīn nama gehālgod.",
+          "clauses": [
+            [
+              [
+                "sī",
+                "þīn",
+                "nama",
+                "gehālgod"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "oe2_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Your kingdom come.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "tōbecume",
+            "þīn",
+            "rīce"
+          ],
+          "target": [
+            "tōbecume",
+            "þīn",
+            "rīce"
+          ],
+          "yes": "Yes. tōbecume þīn rīce.",
+          "no": "Order: tōbecume þīn rīce.",
+          "clauses": [
+            [
+              [
+                "tōbecume",
+                "þīn",
+                "rīce"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "Ūrne gedæghwāmlīcan hlāf syle ūs tō dæg “Our daily bread”",
+      "verses": "Fæder ūre · Part 3",
+      "passages": [
+        {
+          "ref": "West Saxon Matt 6:11",
+          "tokens": [
+            {
+              "word": "Ūrne",
+              "gloss": "our (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "gedæghwāmlīcan",
+              "gloss": "daily (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "hlāf",
+              "gloss": "loaf / bread (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "syle",
+              "gloss": "give! (2nd sg. impv. of sellan)",
+              "after": " "
+            },
+            {
+              "word": "ūs",
+              "gloss": "to us (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "tō",
+              "gloss": "to / for",
+              "after": " "
+            },
+            {
+              "word": "dæg",
+              "gloss": "day [today] (dat. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ūrne",
+          "our (masculine accusative singular: -ne!)"
+        ],
+        [
+          "gedæghwāmlīc",
+          "daily (dæg “day” + hwām “every” + līc “-ly”)"
+        ],
+        [
+          "hlāf, -es (m.)",
+          "bread, loaf (source of Modern English “loaf” & “lord” = hlāf-weard!)"
+        ],
+        [
+          "sellan (impv. syle)",
+          "to give, hand over (later shifted to “sell”!)"
+        ],
+        [
+          "ūs",
+          "to us / us (dative & accusative plural)"
+        ],
+        [
+          "tō dæg",
+          "today (literally “for [this] day”)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "oe_acc_ne",
+          "label": "Masculine Accusative Singular (-ne)",
+          "columns": [
+            "Case",
+            "Form of “our” (ūre)"
+          ],
+          "rows": [
+            [
+              "Nominative / Voc.",
+              "ūre fæder (“our Father”)"
+            ],
+            [
+              "Accusative Masc. Sg.",
+              "ūrne hlāf (“our bread” — direct object!)"
+            ],
+            [
+              "Accusative Plural",
+              "ūre gyltas (“our debts/guilts”)"
+            ]
+          ],
+          "note": "The masculine accusative singular ending -ne on adjectives and pronouns (ūrne, þīnne, gōdne) is one of the easiest signals of a direct object in Old English!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Fascinating Word History: hlāf → “Loaf” and “Lord”",
+          "rule": "Old English hlāf meant “bread / loaf” — and a household master was the hlāf-weard (“loaf-ward / bread-guardian”), which shortened over centuries into Modern English “Lord”!"
+        },
+        {
+          "title": "False Friend: sellan Meant “Give”",
+          "rule": "In Old English, sellan (imperative syle) simply meant “to give / bestow” (with no money involved) — syle ūs tō dæg = “give us today.”"
+        }
+      ],
+      "practiceTitle": "Fæder ūre · Part 3",
+      "practice": [
+        {
+          "id": "oe3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ūrne gedæghwāmlīcan hlāf syle ūs tō dæg.",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "Give us today our daily bread.",
+            "Sell us bread for the day.",
+            "We give thanks for our loaf today.",
+            "Our bread was given to us yesterday."
+          ],
+          "answer": "Give us today our daily bread.",
+          "yes": "Yes. Ūrne gedæghwāmlīcan hlāf syle ūs tō dæg. = Give us today our daily bread.",
+          "no": "Check the Old English: Ūrne gedæghwāmlīcan hlāf syle ūs tō dæg. = Give us today our daily bread."
+        },
+        {
+          "id": "oe3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "syle ūs tō dæg",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "give to us today",
+            "forgive us today",
+            "deliver us today",
+            "lead us today"
+          ],
+          "answer": "give to us today",
+          "yes": "Yes. syle ūs tō dæg = give to us today",
+          "no": "Check the Old English: syle ūs tō dæg = give to us today"
+        },
+        {
+          "id": "oe3_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Give us today our daily bread.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "ūrne",
+            "gedæghwāmlīcan",
+            "hlāf",
+            "syle",
+            "ūs",
+            "tō",
+            "dæg"
+          ],
+          "target": [
+            "ūrne",
+            "gedæghwāmlīcan",
+            "hlāf",
+            "syle",
+            "ūs",
+            "tō",
+            "dæg"
+          ],
+          "yes": "Yes. ūrne gedæghwāmlīcan hlāf syle ūs tō dæg.",
+          "no": "Order: ūrne gedæghwāmlīcan hlāf syle ūs tō dæg.",
+          "clauses": [
+            [
+              [
+                "ūrne",
+                "gedæghwāmlīcan",
+                "hlāf"
+              ]
+            ],
+            [
+              [
+                "syle",
+                "ūs",
+                "tō",
+                "dæg"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "Forgyf ūs ūre gyltas · Ālȳs ūs of yfele “Forgive & deliver us”",
+      "verses": "Fæder ūre · Parts 4–5",
+      "passages": [
+        {
+          "ref": "West Saxon Matt 6:12–13",
+          "tokens": [
+            {
+              "word": "And",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "forgyf",
+              "gloss": "forgive! (2nd sg. impv.)",
+              "after": " "
+            },
+            {
+              "word": "ūs",
+              "gloss": "to us (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ūre",
+              "gloss": "our",
+              "after": " "
+            },
+            {
+              "word": "gyltas",
+              "gloss": "debts / guilts (acc. pl. masc.)",
+              "after": ", "
+            },
+            {
+              "word": "swā swā",
+              "gloss": "just as",
+              "after": " "
+            },
+            {
+              "word": "wē",
+              "gloss": "we",
+              "after": " "
+            },
+            {
+              "word": "forgyfað",
+              "gloss": "forgive (1st pl. pres.)",
+              "after": " "
+            },
+            {
+              "word": "ūrum",
+              "gloss": "to our (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "gyltendum",
+              "gloss": "debtors / offenders (dat. pl.)",
+              "after": ". "
+            },
+            {
+              "word": "And",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ne",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "gelǣd",
+              "gloss": "lead! (2nd sg. impv.)",
+              "after": " "
+            },
+            {
+              "word": "þū",
+              "gloss": "thou",
+              "after": " "
+            },
+            {
+              "word": "ūs",
+              "gloss": "us (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "into (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "costnunge",
+              "gloss": "temptation / testing (acc. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ac",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "ālȳs",
+              "gloss": "deliver / release! (2nd sg. impv.)",
+              "after": " "
+            },
+            {
+              "word": "ūs",
+              "gloss": "us",
+              "after": " "
+            },
+            {
+              "word": "of",
+              "gloss": "from (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "yfele",
+              "gloss": "evil (dat. sg. neut.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "forgyfan (impv. forgyf)",
+          "to forgive"
+        ],
+        [
+          "gylt, -es (m., pl. gyltas)",
+          "debt, guilt, trespass"
+        ],
+        [
+          "gyltend, -es (m., dat. pl. gyltendum)",
+          "debtor, offender"
+        ],
+        [
+          "ne",
+          "not (placed right before the verb!)"
+        ],
+        [
+          "gelǣdan (impv. gelǣd)",
+          "to lead, bring"
+        ],
+        [
+          "costnung, -e (f.)",
+          "testing, temptation"
+        ],
+        [
+          "ac",
+          "but"
+        ],
+        [
+          "ālȳsan (impv. ālȳs)",
+          "to loosen, free, deliver"
+        ],
+        [
+          "yfel, -es (n., dat. yfele)",
+          "evil, harm"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "oe_pl_ath",
+          "label": "Present Plural Verbs End in -að (forgyfað)",
+          "columns": [
+            "Person",
+            "Old English Present"
+          ],
+          "rows": [
+            [
+              "1st pl. wē",
+              "forgyfað (“we forgive”)"
+            ],
+            [
+              "2nd pl. gē",
+              "forgyfað (“you all forgive”)"
+            ],
+            [
+              "3rd pl. hīe",
+              "forgyfað (“they forgive”)"
+            ]
+          ],
+          "note": "Good news for beginners: in Old English, ALL THREE plural persons (we, you-all, they) share ONE single present-tense ending: -að!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Dative Plural -um Everywhere (ūrum gyltendum)",
+          "rule": "Notice how both the adjective ūrum (“our”) and the noun gyltendum (“debtors”) carry the unmistakable -um dative plural ending — just like on heofonum in Lesson 1!"
+        },
+        {
+          "title": "Of + Dative = “From” (of yfele)",
+          "rule": "In Old English, of meant “from / out of” (taking the dative case yfele) — so ālȳs ūs of yfele literally means “release/deliver us from evil.”"
+        }
+      ],
+      "practiceTitle": "Fæder ūre · Parts 4–5",
+      "practice": [
+        {
+          "id": "oe4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "And forgyf ūs ūre gyltas, swā swā wē forgyfað ūrum gyltendum.",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "And forgive us our debts, just as we forgive our debtors.",
+            "And remember our debts as our debtors remember us.",
+            "Because we owe no debts, forgive our debtors.",
+            "And deliver us from our debtors."
+          ],
+          "answer": "And forgive us our debts, just as we forgive our debtors.",
+          "yes": "Yes. And forgyf ūs ūre gyltas, swā swā wē forgyfað ūrum gyltendum. = And forgive us our debts, just as we forgive our debtors.",
+          "no": "Check the Old English: And forgyf ūs ūre gyltas, swā swā wē forgyfað ūrum gyltendum. = And forgive us our debts, just as we forgive our debtors."
+        },
+        {
+          "id": "oe4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "And ne gelǣd þū ūs on costnunge, ac ālȳs ūs of yfele.",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "And lead us not into temptation, but deliver us from evil.",
+            "And lead us into testing so we may overcome evil.",
+            "Do not forgive evil in times of testing.",
+            "And guard us in heaven from evil."
+          ],
+          "answer": "And lead us not into temptation, but deliver us from evil.",
+          "yes": "Yes. And ne gelǣd þū ūs on costnunge, ac ālȳs ūs of yfele. = And lead us not into temptation, but deliver us from evil.",
+          "no": "Check the Old English: And ne gelǣd þū ūs on costnunge, ac ālȳs ūs of yfele. = And lead us not into temptation, but deliver us from evil."
+        },
+        {
+          "id": "oe4_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“But deliver us from evil.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "ac",
+            "ālȳs",
+            "ūs",
+            "of",
+            "yfele"
+          ],
+          "target": [
+            "ac",
+            "ālȳs",
+            "ūs",
+            "of",
+            "yfele"
+          ],
+          "yes": "Yes. ac ālȳs ūs of yfele.",
+          "no": "Order: ac ālȳs ūs of yfele.",
+          "clauses": [
+            [
+              [
+                "ac",
+                "ālȳs",
+                "ūs"
+              ]
+            ],
+            [
+              [
+                "of",
+                "yfele"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "On fruman wæs Word “In the beginning was the Word”",
+      "verses": "West Saxon John 1:1–3",
+      "passages": [
+        {
+          "ref": "West Saxon John 1:1–3",
+          "tokens": [
+            {
+              "word": "On",
+              "gloss": "in (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "fruman",
+              "gloss": "the beginning (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "wæs",
+              "gloss": "was (3rd sg. past)",
+              "after": " "
+            },
+            {
+              "word": "Word",
+              "gloss": "the Word (nom. sg. neut.)",
+              "after": ", "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "þæt",
+              "gloss": "that / the (neut. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Word",
+              "gloss": "Word",
+              "after": " "
+            },
+            {
+              "word": "wæs",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "mid",
+              "gloss": "with (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "Gode",
+              "gloss": "God (dat. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "and",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "God",
+              "gloss": "God (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "wæs",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "þæt",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Word",
+              "gloss": "Word",
+              "after": ". "
+            },
+            {
+              "word": "Þæt",
+              "gloss": "that [One]",
+              "after": " "
+            },
+            {
+              "word": "wæs",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "on",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "fruman",
+              "gloss": "the beginning",
+              "after": " "
+            },
+            {
+              "word": "mid",
+              "gloss": "with",
+              "after": " "
+            },
+            {
+              "word": "Gode",
+              "gloss": "God",
+              "after": ". "
+            },
+            {
+              "word": "Ealle",
+              "gloss": "all (nom. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "þing",
+              "gloss": "things (nom. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "wǣron",
+              "gloss": "were (3rd pl. past)",
+              "after": " "
+            },
+            {
+              "word": "geworhte",
+              "gloss": "made / wrought (past part.)",
+              "after": " "
+            },
+            {
+              "word": "þurh",
+              "gloss": "through (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "hyne",
+              "gloss": "him (acc. sg. masc.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "fruma, -an (m.)",
+          "beginning, origin (dat. fruman)"
+        ],
+        [
+          "wæs / wǣron",
+          "was / were (past tense of wesan “to be”)"
+        ],
+        [
+          "word, -es (n.)",
+          "word (neuter noun, so it takes þæt!)"
+        ],
+        [
+          "mid (+ dat.)",
+          "with, among (cf. German mit)"
+        ],
+        [
+          "God, -es (m., dat. Gode)",
+          "God"
+        ],
+        [
+          "eall (pl. ealle)",
+          "all"
+        ],
+        [
+          "þing, -es (n., pl. þing)",
+          "thing, things (unchanged in plural!)"
+        ],
+        [
+          "wyrcan (past part. geworht)",
+          "to work, make, fashion (→ Modern “wrought”)"
+        ],
+        [
+          "þurh (+ acc.)",
+          "through"
+        ],
+        [
+          "hyne (= hine)",
+          "him (accusative singular masculine)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "oe_rosetta",
+          "label": "The Gallicantus Rosetta Stone: John 1:1 Across 3 Languages",
+          "columns": [
+            "Language",
+            "John 1:1"
+          ],
+          "rows": [
+            [
+              "Greek (1st c.)",
+              "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν…"
+            ],
+            [
+              "Latin (4th c.)",
+              "In principio erat Verbum, et Verbum erat apud Deum…"
+            ],
+            [
+              "Old English (10th c.)",
+              "On fruman wæs Word, and þæt Word wæs mid Gode…"
+            ]
+          ],
+          "note": "Congratulations! You just read the exact same opening verse in Greek, Latin, and Old English — noticing how all three use cases (dative fruman / Gode, ablative principio, dative ἀρχῇ)!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Why þæt Word Uses “That”",
+          "rule": "Old English had grammatical gender: word is NEUTER, so its definite article (“the / that”) is þæt (masculine is sē, feminine is sēo) — just like Greek τό and Latin hoc!"
+        },
+        {
+          "title": "Mid + Dative (mid Gode)",
+          "rule": "In Old English, mid meant “with” (like German mit), whereas wið meant “against” (preserved in Modern English “withstand” = stand against!)."
+        }
+      ],
+      "practiceTitle": "West Saxon John 1:1–3",
+      "practice": [
+        {
+          "id": "oe5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "On fruman wæs Word, and þæt Word wæs mid Gode, and God wæs þæt Word.",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "In the beginning was the Word, and the Word was with God, and God was the Word.",
+            "In the beginning God spoke a word from heaven.",
+            "The Word came from God at the end of time.",
+            "All words were made by God in the beginning."
+          ],
+          "answer": "In the beginning was the Word, and the Word was with God, and God was the Word.",
+          "yes": "Yes. On fruman wæs Word, and þæt Word wæs mid Gode, and God wæs þæt Word. = In the beginning was the Word, and the Word was with God, and God was the Word.",
+          "no": "Check the Old English: On fruman wæs Word, and þæt Word wæs mid Gode, and God wæs þæt Word. = In the beginning was the Word, and the Word was with God, and God was the Word."
+        },
+        {
+          "id": "oe5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ealle þing wǣron geworhte þurh hyne.",
+          "prompt": "Translate into Modern English:",
+          "options": [
+            "All things were made through him.",
+            "He worked on all things with them.",
+            "All things were spoken by him.",
+            "Nothing was made without him."
+          ],
+          "answer": "All things were made through him.",
+          "yes": "Yes. Ealle þing wǣron geworhte þurh hyne. = All things were made through him.",
+          "no": "Check the Old English: Ealle þing wǣron geworhte þurh hyne. = All things were made through him."
+        },
+        {
+          "id": "oe5_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“In the beginning was the Word, and the Word was with God.”",
+          "prompt": "Translate into Old English:",
+          "tiles": [
+            "on",
+            "fruman",
+            "wæs",
+            "word",
+            "and",
+            "þæt",
+            "word",
+            "wæs",
+            "mid",
+            "Gode"
+          ],
+          "target": [
+            "on",
+            "fruman",
+            "wæs",
+            "word",
+            "and",
+            "þæt",
+            "word",
+            "wæs",
+            "mid",
+            "Gode"
+          ],
+          "yes": "Yes. on fruman wæs word and þæt word wæs mid Gode.",
+          "no": "Order: on fruman wæs word and þæt word wæs mid Gode.",
+          "clauses": [
+            [
+              [
+                "on",
+                "fruman",
+                "wæs",
+                "word"
+              ]
+            ],
+            [
+              [
+                "and",
+                "þæt",
+                "word",
+                "wæs",
+                "mid",
+                "Gode"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "eimi": null,
+  "sources": {
+    "text": "Based on the West Saxon Gospels (c. 1000 AD, public domain) and Henry Sweet, An Anglo-Saxon Primer (1882, public domain).",
+    "links": []
+  }
+}

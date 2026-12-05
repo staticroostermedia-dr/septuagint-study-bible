@@ -132,6 +132,7 @@
     didache: { label: "Didache · 16", file: "data/didache_unit1.json" },
     "lp-grc": { label: "Lord’s Prayer Gk · 5", file: "data/lords_prayer_greek.json" },
     "lp-lat": { label: "Lord’s Prayer Lat · 5", file: "data/lords_prayer_latin.json" },
+    "oe-lp": { label: "Old English · 5 (Dev)", file: "data/old_english_unit1.json" },
   };
   let activeCourse = (() => {
     try {
@@ -945,11 +946,17 @@
               { value: "didache", label: COURSES.didache.label },
               { value: "lp-grc", label: COURSES["lp-grc"].label },
               { value: "lp-lat", label: COURSES["lp-lat"].label },
+              { value: "oe-lp", label: COURSES["oe-lp"].label },
             ],
             activeCourse,
             (nextCourse) => loadCourse(nextCourse),
           ),
-          activeCourse === "lp-grc"
+          activeCourse === "oe-lp"
+            ? callout(
+                "Dev Prototype · Old English Scripture (Henry Sweet, 1882)",
+                "5 short lessons on the West Saxon Lord’s Prayer (Fæder ūre) and John 1:1–3 — exploring Old English as a future polyglot Bible language.",
+              )
+            : activeCourse === "lp-grc"
             ? callout(
                 "Learn by Heart · The Lord’s Prayer in Greek (Lessons I–V)",
                 "5 short lessons walking petition-by-petition through Matthew 6:9–13 in original Koine Greek — tap any word or dotted grammar term as you learn to read and pray it.",
@@ -1583,12 +1590,15 @@
       const isDidache = activeCourse === "didache";
       const isLpGrc = activeCourse === "lp-grc";
       const isLpLat = activeCourse === "lp-lat";
+      const isOe = activeCourse === "oe-lp";
       const pageTitle =
         view === "lesson"
-          ? `${isLpGrc ? "Lord’s Prayer (Gk)" : isLpLat ? "Pater Noster" : isDidache ? "Didache" : isLatin ? "John (Latin)" : "John"} · Lesson ${progress.lessonId}`
+          ? `${isOe ? "Old English" : isLpGrc ? "Lord’s Prayer (Gk)" : isLpLat ? "Pater Noster" : isDidache ? "Didache" : isLatin ? "John (Latin)" : "John"} · Lesson ${progress.lessonId}`
           : view === "eimi"
             ? "John · εἰμί"
-            : isLpGrc
+            : isOe
+              ? "Reading Old English"
+              : isLpGrc
               ? "The Lord’s Prayer (Greek)"
               : isLpLat
                 ? "Pater Noster (Latin)"
