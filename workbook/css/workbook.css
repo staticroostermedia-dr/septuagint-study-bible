@@ -545,6 +545,84 @@ table.data tr:last-child td { border-bottom: 0; }
   color: var(--primary-fg);
 }
 
+/* Inline tappable grammar terms & definition card */
+.g-term {
+  display: inline;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  padding: 0 2px;
+  margin: 0;
+  border: 0;
+  border-bottom: 1.5px dotted var(--accent);
+  border-radius: 3px 3px 0 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.g-term:hover {
+  background: var(--accent-soft);
+  filter: none;
+}
+.g-term.on {
+  background: var(--accent);
+  color: var(--primary-fg);
+  border-bottom-color: transparent;
+  border-radius: 4px;
+}
+.gram-card {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  border-left: 3.5px solid var(--accent);
+  background: var(--bg-elev);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.gram-card .gram-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+.gram-card .gram-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--accent);
+}
+.gram-card .gram-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-2);
+}
+.gram-card .gram-def {
+  font-size: 0.94rem;
+  line-height: 1.48;
+  color: var(--text);
+}
+.gram-card .gram-ex {
+  margin-top: 4px;
+  font-size: 0.88rem;
+  color: var(--text-2);
+  font-style: italic;
+}
+.gram-card .gram-jump {
+  margin-top: 8px;
+}
+.gram-card .gram-jump button {
+  font-size: 0.84rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .page { padding: 16px 14px 32px; border: 0; }
