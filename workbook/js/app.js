@@ -127,8 +127,9 @@
   }
 
   const COURSES = {
-    greek: { label: "Greek · 50 Lessons", file: "data/unit1.json" },
-    latin: { label: "Latin · 20 Lessons (Beta)", file: "data/latin_unit1.json" },
+    greek: { label: "John Gk · 50", file: "data/unit1.json" },
+    latin: { label: "John Lat · 20", file: "data/latin_unit1.json" },
+    didache: { label: "Didache · 16", file: "data/didache_unit1.json" },
   };
   let activeCourse = (() => {
     try {
@@ -939,19 +940,25 @@
             [
               { value: "greek", label: COURSES.greek.label },
               { value: "latin", label: COURSES.latin.label },
+              { value: "didache", label: COURSES.didache.label },
             ],
             activeCourse,
             (nextCourse) => loadCourse(nextCourse),
           ),
-          isLatin
+          activeCourse === "didache"
             ? callout(
-                "Beta · Reading John in Latin (Lessons I–XX)",
-                "Lessons I–XX walk through the entire first chapter of the Gospel of John (John 1:1–51) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922).",
+                "Complete · Reading the Didache (Lessons I–XVI)",
+                "Lessons I–XVI cover the entire Didache (Chapters 1–16) — the earliest Christian church manual: the Two Ways, Baptism, Fasting, the Lord’s Prayer, Eucharist, Church Order, and the Apocalyptic Finale.",
               )
-            : callout(
-                "Beta Preview · All 50 lessons open",
-                "Every lesson is open during beta so you can jump into any level and help us test and polish it. When the App Store & Google Play version launches, Lessons I–X will remain free and XI–L will be part of the full version.",
-              ),
+            : isLatin
+              ? callout(
+                  "Beta · Reading John in Latin (Lessons I–XX)",
+                  "Lessons I–XX walk through the entire first chapter of the Gospel of John (John 1:1–51) in the Clementine Vulgate, grounded in Allen & Greenough (1903) and H. P. V. Nunn (1922).",
+                )
+              : callout(
+                  "Beta Preview · All 50 lessons open",
+                  "Every lesson is open during beta so you can jump into any level and help us test and polish it. When the App Store & Google Play version launches, Lessons I–X will remain free and XI–L will be part of the full version.",
+                ),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
         ],
@@ -1559,14 +1566,17 @@
       }
 
       const isLatin = data.lang === "latin";
+      const isDidache = activeCourse === "didache";
       const pageTitle =
         view === "lesson"
-          ? `${isLatin ? "John (Latin)" : "John"} · Lesson ${progress.lessonId}`
+          ? `${isDidache ? "Didache" : isLatin ? "John (Latin)" : "John"} · Lesson ${progress.lessonId}`
           : view === "eimi"
             ? "John · εἰμί"
-            : isLatin
-              ? "Reading John · Latin"
-              : "Reading John";
+            : isDidache
+              ? "Reading the Didache"
+              : isLatin
+                ? "Reading John · Latin"
+                : "Reading John";
 
       $root.replaceChildren(
         el(
