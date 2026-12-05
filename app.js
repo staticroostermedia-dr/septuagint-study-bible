@@ -568,7 +568,8 @@
   }
   function showWord(form, lid, mi, ref, omi, wi, wkl, part) {
     if (!LEX[lid]) {   /* no dictionary form found for this word: show the word and, if there is one, Brenton's likely word — nothing else */
-      $('#panelBody').innerHTML = '<div class="sum"><div class="srow"><span class="slem" lang="grc">' + esc(form) + '</span></div><div class="sbw" id="sbw" hidden></div><div class="slx" id="slx" hidden></div></div>';
+      var fbPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, 'greek') : '';
+      $('#panelBody').innerHTML = '<div class="sum"><div class="srow"><span class="slem" lang="grc">' + esc(form) + '</span>' + (fbPron ? '<span class="tr">(' + esc(fbPron) + ')</span>' : '') + '</div><div class="sbw" id="sbw" hidden></div><div class="slx" id="slx" hidden></div></div>';
       $('#panel').hidden = false; $('#panel').scrollTop = 0; document.body.classList.add('pop'); setExp(false);
       $('#panelBody').onclick = null;
       var tk = (showWord.tok = {}); brentonWord(ref, wi, 0, '', function () { return showWord.tok === tk; }); lxxLine(ref, function () { return showWord.tok === tk; });
@@ -583,9 +584,11 @@
     var src = L[6] || '', alts = L[7] || [], fix = src === 'R' && GFIX && GFIX[lid];
     function slab(c) { return SRC[c] ? ' <span class="gsrc">' + SRC[c] + '</span>' : ''; }
     var prs = M[1].indexOf(':') >= 0 ? M[1].replace(/^[^:]+: ?/, '') : '', pl = posName.toLowerCase() + (prs && prs.toLowerCase() !== posName.toLowerCase() ? ': ' + prs : '');
-    var h = '<div class="sum"><div class="srow"><span class="slem" lang="grc">' + esc(lemma) + '</span><span class="tr">' + esc(L[3]) + '</span></div>' +
+    var gPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(lemma, 'greek') : '';
+    var fPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, 'greek') : '';
+    var h = '<div class="sum"><div class="srow"><span class="slem" lang="grc">' + esc(lemma) + '</span><span class="tr">' + esc(gPron ? '(' + gPron + ')' : L[3]) + '</span></div>' +
       (L[1] ? '<div class="sdef">' + esc(L[1]) + '</div>' : '') + (xrefs(L, true) ? '<div class="sxref small">See also ' + xrefs(L, true) + '</div>' : '') + '<div class="scx" id="scx" hidden></div>' +
-      '<div class="sparse"><span lang="grc" class="sform">' + esc(form) + '</span> ' + esc(pl) + '</div>' +
+      '<div class="sparse"><span lang="grc" class="sform">' + esc(form) + '</span>' + (fPron && fPron.toLowerCase() !== gPron.toLowerCase() ? ' <span class="tr">(' + esc(fPron) + ')</span>' : '') + ' ' + esc(pl) + '</div>' +
       '<div class="sla" id="sla" hidden></div><div class="slx" id="slx" hidden></div>' +
       '<button class="more" id="moreBtn" aria-expanded="false">More ▾</button></div>' +
       '<div id="more" hidden>' +
@@ -863,13 +866,15 @@
     if (li == null) {
       if (fx) {   /* a fill whose dictionary form is not an app lemma: lemma + meaning, no count or forms */
         var lem0 = fx[1] || form;
-        open('<div class="sum lat"><div class="srow"><span class="slem" lang="la">' + esc(lem0) + '</span></div>' + fillLine(fx) +
+        var lPron0 = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(lem0, 'latin') : '';
+        open('<div class="sum lat"><div class="srow"><span class="slem" lang="la">' + esc(lem0) + '</span>' + (lPron0 ? '<span class="tr">(' + esc(lPron0) + ')</span>' : '') + '</div>' + fillLine(fx) +
           '<div class="src">Dictionary form: from the Latin pass (tagger checked against Whitaker’s Words).' + fillSrc(fx) + '</div>' +
           '<div class="links"><a target="_blank" rel="noopener" href="https://www.perseus.tufts.edu/hopper/morph?la=la&amp;l=' + enc(form) + '">Lewis &amp; Short (Perseus)</a><a target="_blank" rel="noopener" href="https://logeion.uchicago.edu/' + enc(lem0) + '">Logeion</a>' +
           '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(lem0) + '#Latin">Wiktionary</a></div></div>');
         return;
       }
-      open('<div class="sum lat"><div class="srow"><span class="slem" lang="la">' + esc(form) + '</span></div><div class="sdef sub">' +
+      var lPronFb = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, 'latin') : '';
+      open('<div class="sum lat"><div class="srow"><span class="slem" lang="la">' + esc(form) + '</span>' + (lPronFb ? '<span class="tr">(' + esc(lPronFb) + ')</span>' : '') + '</div><div class="sdef sub">' +
         (appx ? 'No dictionary form is shown for this word yet: in this newly added book, only word forms tagged the same way elsewhere in the Vulgate are linked.'
           : 'No dictionary form is shown for this word: the automatic Latin tagger and Whitaker’s Words did not agree, so nothing is guessed.') + '</div>' +
         '<div class="links"><a target="_blank" rel="noopener" href="https://www.perseus.tufts.edu/hopper/morph?la=la&amp;l=' + encodeURIComponent(form) + '">Perseus (word study)</a></div></div>');
@@ -891,11 +896,13 @@
           var key = GRAM[low] ? low : (low === '1st' ? '1st person' : low === '2nd' ? '2nd person' : low === '3rd' ? '3rd person' : '');
           return key ? chip(key, tok) : '<span>' + esc(tok) + '</span>';
         }).join(' ') : '';
-        open('<div class="sum lat"><div class="srow"><span class="slem" lang="la">' + esc(lem) + '</span>' + (ls ? '<span class="tr" lang="la">' + esc(ls[0]) + '</span>' : '') + '</div>' +
+        var lPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(ls ? ls[0] : lem, 'latin') : '';
+        var lfPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, 'latin') : '';
+        open('<div class="sum lat"><div class="srow"><span class="slem" lang="la">' + esc(lem) + '</span>' + (lPron ? '<span class="tr">(' + esc(lPron) + ')</span>' : (ls ? '<span class="tr" lang="la">' + esc(ls[0]) + '</span>' : '')) + '</div>' +
           (own ? fillLine(fx)
             : shortMean ? '<div class="sdef">' + esc(shortMean) + '</div>'
             : X[1] === 'PROPN' ? '<div class="sdef sub">Name.</div>' : '<div class="sdef sub">No short meaning shown yet.</div>') +
-          '<div class="sparse"><span lang="la" class="sform">' + esc(form) + '</span> ' + (lpChips || esc(lpStr)) + '</div>' +
+          '<div class="sparse"><span lang="la" class="sform">' + esc(form) + '</span>' + (lfPron && lfPron.toLowerCase() !== lPron.toLowerCase() ? ' <span class="tr">(' + esc(lfPron) + ')</span>' : '') + ' ' + (lpChips || esc(lpStr)) + '</div>' +
           '<div class="ghelp" id="lghelp" hidden></div>' +
           '<div class="sla" id="sgk" hidden></div>' +
           '<button class="more" id="moreBtn" aria-expanded="false">More ▾</button></div>' +
