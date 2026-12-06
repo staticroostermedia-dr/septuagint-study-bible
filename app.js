@@ -546,7 +546,7 @@
       id: 'chu',
       name: 'Church Slavonic',
       short: 'Slav',
-      sub: 'Church Slavonic Bible (expanding to full 1751 Elizabeth Bible)',
+      sub: 'Complete Church Slavonic Bible (77 books, 1,335 chapters: 1751 Elizabeth Bible + Apocrypha)',
       dir: 'ltr',
       base: 'data/chu',
       normQuery: function (h) { return h.trim(); },
