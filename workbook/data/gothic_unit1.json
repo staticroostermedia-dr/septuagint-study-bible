@@ -160,43 +160,41 @@
           "id": "gt1_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“Our Father, thou in heaven.”",
+          "english": "“May our Father be hallowed.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "Atta",
-            "unsar",
-            "þu",
-            "in",
-            "himinam"
+            "weihnai",
+            "atta",
+            "unsar"
           ],
           "target": [
-            "Atta",
-            "unsar",
-            "þu",
-            "in",
-            "himinam"
+            "weihnai",
+            "atta",
+            "unsar"
           ],
-          "yes": "Yes. Atta unsar þu in himinam",
-          "no": "Order: Atta unsar þu in himinam"
+          "yes": "Yes. weihnai atta unsar",
+          "no": "Order: weihnai atta unsar"
         },
         {
           "id": "gt1_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“Hallowed be thy name.”",
+          "english": "“Our name in heaven.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "weihnai",
             "namo",
-            "þein"
+            "unsar",
+            "in",
+            "himinam"
           ],
           "target": [
-            "weihnai",
             "namo",
-            "þein"
+            "unsar",
+            "in",
+            "himinam"
           ],
-          "yes": "Yes. weihnai namo þein",
-          "no": "Order: weihnai namo þein"
+          "yes": "Yes. namo unsar in himinam",
+          "no": "Order: namo unsar in himinam"
         }
       ]
     },
@@ -348,45 +346,47 @@
           "id": "gt2_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“May thy kingdom come.”",
+          "english": "“May our will be done on earth.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "Qimai",
-            "þiudinassus",
-            "þeins"
+            "Wairþai",
+            "wilja",
+            "unsar",
+            "ana",
+            "airþai"
           ],
           "target": [
-            "Qimai",
-            "þiudinassus",
-            "þeins"
+            "Wairþai",
+            "wilja",
+            "unsar",
+            "ana",
+            "airþai"
           ],
-          "yes": "Yes. Qimai þiudinassus þeins",
-          "no": "Order: Qimai þiudinassus þeins"
+          "yes": "Yes. Wairþai wilja unsar ana airþai",
+          "no": "Order: Wairþai wilja unsar ana airþai"
         },
         {
           "id": "gt2_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“As in heaven also on earth.”",
+          "english": "“May our Father come on earth.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "swe",
-            "in",
-            "himina",
-            "jah",
+            "Qimai",
+            "atta",
+            "unsar",
             "ana",
             "airþai"
           ],
           "target": [
-            "swe",
-            "in",
-            "himina",
-            "jah",
+            "Qimai",
+            "atta",
+            "unsar",
             "ana",
             "airþai"
           ],
-          "yes": "Yes. swe in himina jah ana airþai",
-          "no": "Order: swe in himina jah ana airþai"
+          "yes": "Yes. Qimai atta unsar ana airþai",
+          "no": "Order: Qimai atta unsar ana airþai"
         }
       ]
     },
@@ -513,30 +513,28 @@
           "id": "gt3_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“Give us our daily bread today.”",
+          "english": "“Our Father, give us bread today.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "Hlaif",
-            "unsarana",
-            "þana",
-            "sinteinan",
+            "Atta",
+            "unsar",
             "gif",
             "unsis",
+            "hlaif",
             "himma",
             "daga"
           ],
           "target": [
-            "Hlaif",
-            "unsarana",
-            "þana",
-            "sinteinan",
+            "Atta",
+            "unsar",
             "gif",
             "unsis",
+            "hlaif",
             "himma",
             "daga"
           ],
-          "yes": "Yes. Hlaif unsarana þana sinteinan gif unsis himma daga",
-          "no": "Order: Hlaif unsarana þana sinteinan gif unsis himma daga"
+          "yes": "Yes. Atta unsar gif unsis hlaif himma daga",
+          "no": "Order: Atta unsar gif unsis hlaif himma daga"
         }
       ]
     },
@@ -688,10 +686,11 @@
           "id": "gt4_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“But deliver us from the evil one.”",
+          "english": "“Our Father, deliver us from the evil one.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "ak",
+            "Atta",
+            "unsar",
             "lausei",
             "uns",
             "af",
@@ -699,15 +698,16 @@
             "ubilin"
           ],
           "target": [
-            "ak",
+            "Atta",
+            "unsar",
             "lausei",
             "uns",
             "af",
             "þamma",
             "ubilin"
           ],
-          "yes": "Yes. ak lausei uns af þamma ubilin",
-          "no": "Order: ak lausei uns af þamma ubilin"
+          "yes": "Yes. Atta unsar lausei uns af þamma ubilin",
+          "no": "Order: Atta unsar lausei uns af þamma ubilin"
         }
       ]
     },
@@ -854,22 +854,24 @@
           "id": "gt5_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“Glory to God in the highest.”",
+          "english": "“Peace on earth among people.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "Wulþus",
+            "gawairþi",
+            "ana",
+            "airþai",
             "in",
-            "hauhistjam",
-            "Guda"
+            "mannam"
           ],
           "target": [
-            "Wulþus",
+            "gawairþi",
+            "ana",
+            "airþai",
             "in",
-            "hauhistjam",
-            "Guda"
+            "mannam"
           ],
-          "yes": "Yes. Wulþus in hauhistjam Guda",
-          "no": "Order: Wulþus in hauhistjam Guda"
+          "yes": "Yes. gawairþi ana airþai in mannam",
+          "no": "Order: gawairþi ana airþai in mannam"
         }
       ]
     }

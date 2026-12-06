@@ -176,77 +176,91 @@
           "id": "oe1_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Fæder ūre, þū þe eart on heofonum.",
-          "prompt": "Translate into Modern English:",
+          "greek": "Þū eart ūre Fæder.",
+          "prompt": "Translate into English:",
           "options": [
-            "Our Father, who art in heaven.",
-            "Our Father came from heaven.",
-            "The Father of earth and heaven.",
-            "Give thanks to our Father in heaven."
+            "Thou art our Father.",
+            "Thou art in heaven.",
+            "Our Father is not here.",
+            "Who art in heaven."
           ],
-          "answer": "Our Father, who art in heaven.",
-          "yes": "Yes. Fæder ūre, þū þe eart on heofonum. = Our Father, who art in heaven.",
-          "no": "Check the Old English: Fæder ūre, þū þe eart on heofonum. = Our Father, who art in heaven."
+          "answer": "Thou art our Father.",
+          "yes": "Yes. Þū eart ūre Fæder. = Thou art our Father.",
+          "no": "Check the text: Þū eart ūre Fæder. = Thou art our Father."
         },
         {
           "id": "oe1_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "on heofonum",
-          "prompt": "Translate into Modern English:",
+          "greek": "Ūre Fæder, þū eart on heofonum.",
+          "prompt": "Translate into English:",
           "options": [
-            "in the heavens",
-            "from heaven",
-            "on earth",
-            "above the sky"
+            "Our Father, thou art in the heavens.",
+            "Thou art our heaven.",
+            "In the heavens is our name.",
+            "Our Father came from heaven."
           ],
-          "answer": "in the heavens",
-          "yes": "Yes. on heofonum = in the heavens",
-          "no": "Check the Old English: on heofonum = in the heavens"
+          "answer": "Our Father, thou art in the heavens.",
+          "yes": "Yes. Ūre Fæder, þū eart on heofonum. = Our Father, thou art in the heavens.",
+          "no": "Check the text: Ūre Fæder, þū eart on heofonum. = Our Father, thou art in the heavens."
         },
         {
           "id": "oe1_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Fæder, þū þe on heofonum eart.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Father, thou who art in heaven.",
+            "Father, our heaven is here.",
+            "Who is our Father?",
+            "Thou art not in heaven."
+          ],
+          "answer": "Father, thou who art in heaven.",
+          "yes": "Yes. Fæder, þū þe on heofonum eart. = Father, thou who art in heaven.",
+          "no": "Check the text: Fæder, þū þe on heofonum eart. = Father, thou who art in heaven."
+        },
+        {
+          "id": "oe1_4",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Our Father, who art in heaven.”",
-          "prompt": "Translate into Old English:",
+          "ref": "Exercise 2.4",
+          "english": "“Thou art our Father.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "fæder",
-            "ūre",
             "þū",
-            "þe",
+            "eart",
+            "ūre",
+            "Fæder"
+          ],
+          "target": [
+            "þū",
+            "eart",
+            "ūre",
+            "Fæder"
+          ],
+          "yes": "Yes. þū eart ūre Fæder",
+          "no": "Order: þū eart ūre Fæder"
+        },
+        {
+          "id": "oe1_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“Thou art in the heavens.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "þū",
             "eart",
             "on",
             "heofonum"
           ],
           "target": [
-            "fæder",
-            "ūre",
             "þū",
-            "þe",
             "eart",
             "on",
             "heofonum"
           ],
-          "yes": "Yes. fæder ūre þū þe eart on heofonum.",
-          "no": "Order: fæder ūre þū þe eart on heofonum.",
-          "clauses": [
-            [
-              [
-                "fæder",
-                "ūre"
-              ]
-            ],
-            [
-              [
-                "þū",
-                "þe",
-                "eart",
-                "on",
-                "heofonum"
-              ]
-            ]
-          ]
+          "yes": "Yes. þū eart on heofonum",
+          "no": "Order: þū eart on heofonum"
         }
       ]
     },
@@ -415,92 +429,109 @@
           "id": "oe2_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Sī þīn nama gehālgod. Tōbecume þīn rīce.",
-          "prompt": "Translate into Modern English:",
+          "greek": "Sī ūre Fæder gehālgod on eorðan.",
+          "prompt": "Translate into English:",
           "options": [
-            "Hallowed be your name. Your kingdom come.",
-            "Your name is holy in heaven.",
-            "Your kingdom has arrived on earth.",
-            "Let us praise your holy name."
+            "May our Father be hallowed on earth.",
+            "May thy kingdom come in heaven.",
+            "May our will be done on earth.",
+            "Thy name is in heaven."
           ],
-          "answer": "Hallowed be your name. Your kingdom come.",
-          "yes": "Yes. Sī þīn nama gehālgod. Tōbecume þīn rīce. = Hallowed be your name. Your kingdom come.",
-          "no": "Check the Old English: Sī þīn nama gehālgod. Tōbecume þīn rīce. = Hallowed be your name. Your kingdom come."
+          "answer": "May our Father be hallowed on earth.",
+          "yes": "Yes. Sī ūre Fæder gehālgod on eorðan. = May our Father be hallowed on earth.",
+          "no": "Check the text: Sī ūre Fæder gehālgod on eorðan. = May our Father be hallowed on earth."
         },
         {
           "id": "oe2_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "Gewurðe þīn willa, on eorðan swā swā on heofonum.",
-          "prompt": "Translate into Modern English:",
+          "greek": "Tōbecume þīn willa on heofonum.",
+          "prompt": "Translate into English:",
           "options": [
-            "Your will be done, on earth as it is in heaven.",
-            "Your will was made in heaven before earth.",
-            "Heaven and earth are your kingdom.",
-            "Do your will on earth today."
+            "May thy will come in heaven.",
+            "May thy kingdom come on earth.",
+            "Thy will is hallowed on earth.",
+            "Our kingdom is in heaven."
           ],
-          "answer": "Your will be done, on earth as it is in heaven.",
-          "yes": "Yes. Gewurðe þīn willa, on eorðan swā swā on heofonum. = Your will be done, on earth as it is in heaven.",
-          "no": "Check the Old English: Gewurðe þīn willa, on eorðan swā swā on heofonum. = Your will be done, on earth as it is in heaven."
+          "answer": "May thy will come in heaven.",
+          "yes": "Yes. Tōbecume þīn willa on heofonum. = May thy will come in heaven.",
+          "no": "Check the text: Tōbecume þīn willa on heofonum. = May thy will come in heaven."
         },
         {
           "id": "oe2_3",
-          "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Hallowed be your name.”",
-          "prompt": "Translate into Old English:",
-          "tiles": [
-            "sī",
-            "þīn",
-            "nama",
-            "gehālgod"
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Gewurðe þīn rīce on eorðan.",
+          "prompt": "Translate into English:",
+          "options": [
+            "May thy kingdom come to pass on earth.",
+            "May our name be hallowed on earth.",
+            "Thy will is in heaven.",
+            "Our kingdom came from heaven."
           ],
-          "target": [
-            "sī",
-            "þīn",
-            "nama",
-            "gehālgod"
-          ],
-          "yes": "Yes. sī þīn nama gehālgod.",
-          "no": "Order: sī þīn nama gehālgod.",
-          "clauses": [
-            [
-              [
-                "sī",
-                "þīn",
-                "nama",
-                "gehālgod"
-              ]
-            ]
-          ]
+          "answer": "May thy kingdom come to pass on earth.",
+          "yes": "Yes. Gewurðe þīn rīce on eorðan. = May thy kingdom come to pass on earth.",
+          "no": "Check the text: Gewurðe þīn rīce on eorðan. = May thy kingdom come to pass on earth."
         },
         {
           "id": "oe2_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Þīn nama is on heofonum swā swā on eorðan.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Thy name is in heaven just as on earth.",
+            "Thy kingdom is on earth without heaven.",
+            "Our Father hallowed the earth.",
+            "Thy will is not on earth."
+          ],
+          "answer": "Thy name is in heaven just as on earth.",
+          "yes": "Yes. Þīn nama is on heofonum swā swā on eorðan. = Thy name is in heaven just as on earth.",
+          "no": "Check the text: Þīn nama is on heofonum swā swā on eorðan. = Thy name is in heaven just as on earth."
+        },
+        {
+          "id": "oe2_5",
           "kind": "tiles",
-          "ref": "Exercise 2.2",
-          "english": "“Your kingdom come.”",
-          "prompt": "Translate into Old English:",
+          "ref": "Exercise 2.5",
+          "english": "“May thy will be hallowed.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "sī",
+            "þīn",
+            "willa",
+            "gehālgod"
+          ],
+          "target": [
+            "sī",
+            "þīn",
+            "willa",
+            "gehālgod"
+          ],
+          "yes": "Yes. sī þīn willa gehālgod",
+          "no": "Order: sī þīn willa gehālgod"
+        },
+        {
+          "id": "oe2_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“May thy kingdom come on earth.”",
+          "prompt": "Build the sentence:",
           "tiles": [
             "tōbecume",
             "þīn",
-            "rīce"
+            "rīce",
+            "on",
+            "eorðan"
           ],
           "target": [
             "tōbecume",
             "þīn",
-            "rīce"
+            "rīce",
+            "on",
+            "eorðan"
           ],
-          "yes": "Yes. tōbecume þīn rīce.",
-          "no": "Order: tōbecume þīn rīce.",
-          "clauses": [
-            [
-              [
-                "tōbecume",
-                "þīn",
-                "rīce"
-              ]
-            ]
-          ]
+          "yes": "Yes. tōbecume þīn rīce on eorðan",
+          "no": "Order: tōbecume þīn rīce on eorðan"
         }
       ]
     },
@@ -617,77 +648,97 @@
           "id": "oe3_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Ūrne gedæghwāmlīcan hlāf syle ūs tō dæg.",
-          "prompt": "Translate into Modern English:",
+          "greek": "Fæder ūre, syle ūs hlāf on eorðan.",
+          "prompt": "Translate into English:",
           "options": [
-            "Give us today our daily bread.",
-            "Sell us bread for the day.",
-            "We give thanks for our loaf today.",
-            "Our bread was given to us yesterday."
+            "Our Father, give us bread on earth.",
+            "Our Father, give us heaven today.",
+            "Give our daily kingdom today.",
+            "Our bread is hallowed in heaven."
           ],
-          "answer": "Give us today our daily bread.",
-          "yes": "Yes. Ūrne gedæghwāmlīcan hlāf syle ūs tō dæg. = Give us today our daily bread.",
-          "no": "Check the Old English: Ūrne gedæghwāmlīcan hlāf syle ūs tō dæg. = Give us today our daily bread."
+          "answer": "Our Father, give us bread on earth.",
+          "yes": "Yes. Fæder ūre, syle ūs hlāf on eorðan. = Our Father, give us bread on earth.",
+          "no": "Check the text: Fæder ūre, syle ūs hlāf on eorðan. = Our Father, give us bread on earth."
         },
         {
           "id": "oe3_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "syle ūs tō dæg",
-          "prompt": "Translate into Modern English:",
+          "greek": "Syle ūs þīn rīce tō dæg.",
+          "prompt": "Translate into English:",
           "options": [
-            "give to us today",
-            "forgive us today",
-            "deliver us today",
-            "lead us today"
+            "Give us thy kingdom today.",
+            "Give us our daily bread today.",
+            "May thy kingdom come tomorrow.",
+            "Give us thy name in heaven."
           ],
-          "answer": "give to us today",
-          "yes": "Yes. syle ūs tō dæg = give to us today",
-          "no": "Check the Old English: syle ūs tō dæg = give to us today"
+          "answer": "Give us thy kingdom today.",
+          "yes": "Yes. Syle ūs þīn rīce tō dæg. = Give us thy kingdom today.",
+          "no": "Check the text: Syle ūs þīn rīce tō dæg. = Give us thy kingdom today."
         },
         {
           "id": "oe3_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Ūre hlāf is on eorðan tō dæg.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our bread is on earth today.",
+            "Give us bread in heaven.",
+            "Our daily will is done.",
+            "Thy bread came from earth."
+          ],
+          "answer": "Our bread is on earth today.",
+          "yes": "Yes. Ūre hlāf is on eorðan tō dæg. = Our bread is on earth today.",
+          "no": "Check the text: Ūre hlāf is on eorðan tō dæg. = Our bread is on earth today."
+        },
+        {
+          "id": "oe3_4",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Give us today our daily bread.”",
-          "prompt": "Translate into Old English:",
+          "ref": "Exercise 2.4",
+          "english": "“Give us bread today.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "ūrne",
-            "gedæghwāmlīcan",
-            "hlāf",
             "syle",
             "ūs",
+            "hlāf",
             "tō",
             "dæg"
           ],
           "target": [
-            "ūrne",
-            "gedæghwāmlīcan",
-            "hlāf",
             "syle",
             "ūs",
+            "hlāf",
             "tō",
             "dæg"
           ],
-          "yes": "Yes. ūrne gedæghwāmlīcan hlāf syle ūs tō dæg.",
-          "no": "Order: ūrne gedæghwāmlīcan hlāf syle ūs tō dæg.",
-          "clauses": [
-            [
-              [
-                "ūrne",
-                "gedæghwāmlīcan",
-                "hlāf"
-              ]
-            ],
-            [
-              [
-                "syle",
-                "ūs",
-                "tō",
-                "dæg"
-              ]
-            ]
-          ]
+          "yes": "Yes. syle ūs hlāf tō dæg",
+          "no": "Order: syle ūs hlāf tō dæg"
+        },
+        {
+          "id": "oe3_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“Our Father, give us thy kingdom.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "Fæder",
+            "ūre",
+            "syle",
+            "ūs",
+            "þīn",
+            "rīce"
+          ],
+          "target": [
+            "Fæder",
+            "ūre",
+            "syle",
+            "ūs",
+            "þīn",
+            "rīce"
+          ],
+          "yes": "Yes. Fæder ūre syle ūs þīn rīce",
+          "no": "Order: Fæder ūre syle ūs þīn rīce"
         }
       ]
     },
@@ -891,71 +942,111 @@
           "id": "oe4_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "And forgyf ūs ūre gyltas, swā swā wē forgyfað ūrum gyltendum.",
-          "prompt": "Translate into Modern English:",
+          "greek": "Fæder ūre, ālȳs ūs of costnunge tō dæg.",
+          "prompt": "Translate into English:",
           "options": [
-            "And forgive us our debts, just as we forgive our debtors.",
-            "And remember our debts as our debtors remember us.",
-            "Because we owe no debts, forgive our debtors.",
-            "And deliver us from our debtors."
+            "Our Father, deliver us from temptation today.",
+            "Our Father, lead us into temptation today.",
+            "Forgive our debtors from evil.",
+            "Give us bread from temptation."
           ],
-          "answer": "And forgive us our debts, just as we forgive our debtors.",
-          "yes": "Yes. And forgyf ūs ūre gyltas, swā swā wē forgyfað ūrum gyltendum. = And forgive us our debts, just as we forgive our debtors.",
-          "no": "Check the Old English: And forgyf ūs ūre gyltas, swā swā wē forgyfað ūrum gyltendum. = And forgive us our debts, just as we forgive our debtors."
+          "answer": "Our Father, deliver us from temptation today.",
+          "yes": "Yes. Fæder ūre, ālȳs ūs of costnunge tō dæg. = Our Father, deliver us from temptation today.",
+          "no": "Check the text: Fæder ūre, ālȳs ūs of costnunge tō dæg. = Our Father, deliver us from temptation today."
         },
         {
           "id": "oe4_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "And ne gelǣd þū ūs on costnunge, ac ālȳs ūs of yfele.",
-          "prompt": "Translate into Modern English:",
+          "greek": "Wē forgyfað ūrum gyltendum on eorðan.",
+          "prompt": "Translate into English:",
           "options": [
-            "And lead us not into temptation, but deliver us from evil.",
-            "And lead us into testing so we may overcome evil.",
-            "Do not forgive evil in times of testing.",
-            "And guard us in heaven from evil."
+            "We forgive our debtors on earth.",
+            "Our debtors forgive us in heaven.",
+            "We do not forgive our debts.",
+            "Deliver us from our debtors."
           ],
-          "answer": "And lead us not into temptation, but deliver us from evil.",
-          "yes": "Yes. And ne gelǣd þū ūs on costnunge, ac ālȳs ūs of yfele. = And lead us not into temptation, but deliver us from evil.",
-          "no": "Check the Old English: And ne gelǣd þū ūs on costnunge, ac ālȳs ūs of yfele. = And lead us not into temptation, but deliver us from evil."
+          "answer": "We forgive our debtors on earth.",
+          "yes": "Yes. Wē forgyfað ūrum gyltendum on eorðan. = We forgive our debtors on earth.",
+          "no": "Check the text: Wē forgyfað ūrum gyltendum on eorðan. = We forgive our debtors on earth."
         },
         {
           "id": "oe4_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Ne gelǣd þū ūs on yfel, ac syle ūs hlāf.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Lead us not into evil, but give us bread.",
+            "Lead us into evil and forgive us.",
+            "Deliver us from bread and temptation.",
+            "Forgive us not today."
+          ],
+          "answer": "Lead us not into evil, but give us bread.",
+          "yes": "Yes. Ne gelǣd þū ūs on yfel, ac syle ūs hlāf. = Lead us not into evil, but give us bread.",
+          "no": "Check the text: Ne gelǣd þū ūs on yfel, ac syle ūs hlāf. = Lead us not into evil, but give us bread."
+        },
+        {
+          "id": "oe4_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Forgyf ūs tō dæg, Fæder ūre.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Forgive us today, our Father.",
+            "Deliver our debtors today.",
+            "Lead us into thy kingdom today.",
+            "We forgive thy name today."
+          ],
+          "answer": "Forgive us today, our Father.",
+          "yes": "Yes. Forgyf ūs tō dæg, Fæder ūre. = Forgive us today, our Father.",
+          "no": "Check the text: Forgyf ūs tō dæg, Fæder ūre. = Forgive us today, our Father."
+        },
+        {
+          "id": "oe4_5",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“But deliver us from evil.”",
-          "prompt": "Translate into Old English:",
+          "ref": "Exercise 2.5",
+          "english": "“Deliver us from temptation.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "ac",
             "ālȳs",
             "ūs",
             "of",
-            "yfele"
+            "costnunge"
           ],
           "target": [
-            "ac",
             "ālȳs",
             "ūs",
             "of",
-            "yfele"
+            "costnunge"
           ],
-          "yes": "Yes. ac ālȳs ūs of yfele.",
-          "no": "Order: ac ālȳs ūs of yfele.",
-          "clauses": [
-            [
-              [
-                "ac",
-                "ālȳs",
-                "ūs"
-              ]
-            ],
-            [
-              [
-                "of",
-                "yfele"
-              ]
-            ]
-          ]
+          "yes": "Yes. ālȳs ūs of costnunge",
+          "no": "Order: ālȳs ūs of costnunge"
+        },
+        {
+          "id": "oe4_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“We forgive our debtors today.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "wē",
+            "forgyfað",
+            "ūrum",
+            "gyltendum",
+            "tō",
+            "dæg"
+          ],
+          "target": [
+            "wē",
+            "forgyfað",
+            "ūrum",
+            "gyltendum",
+            "tō",
+            "dæg"
+          ],
+          "yes": "Yes. wē forgyfað ūrum gyltendum tō dæg",
+          "no": "Order: wē forgyfað ūrum gyltendum tō dæg"
         }
       ]
     },
@@ -1188,86 +1279,117 @@
           "id": "oe5_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "On fruman wæs Word, and þæt Word wæs mid Gode, and God wæs þæt Word.",
-          "prompt": "Translate into Modern English:",
+          "greek": "On fruman wæs God on heofonum.",
+          "prompt": "Translate into English:",
           "options": [
-            "In the beginning was the Word, and the Word was with God, and God was the Word.",
-            "In the beginning God spoke a word from heaven.",
-            "The Word came from God at the end of time.",
-            "All words were made by God in the beginning."
+            "In the beginning God was in heaven.",
+            "In the beginning was the Word.",
+            "God was made through the Word.",
+            "Without God all things were made."
           ],
-          "answer": "In the beginning was the Word, and the Word was with God, and God was the Word.",
-          "yes": "Yes. On fruman wæs Word, and þæt Word wæs mid Gode, and God wæs þæt Word. = In the beginning was the Word, and the Word was with God, and God was the Word.",
-          "no": "Check the Old English: On fruman wæs Word, and þæt Word wæs mid Gode, and God wæs þæt Word. = In the beginning was the Word, and the Word was with God, and God was the Word."
+          "answer": "In the beginning God was in heaven.",
+          "yes": "Yes. On fruman wæs God on heofonum. = In the beginning God was in heaven.",
+          "no": "Check the text: On fruman wæs God on heofonum. = In the beginning God was in heaven."
         },
         {
           "id": "oe5_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "Ealle þing wǣron geworhte þurh hyne.",
-          "prompt": "Translate into Modern English:",
+          "greek": "Þurh God wǣron ealle þing geworhte on eorðan.",
+          "prompt": "Translate into English:",
           "options": [
-            "All things were made through him.",
-            "He worked on all things with them.",
-            "All things were spoken by him.",
-            "Nothing was made without him."
+            "Through God all things were made on earth.",
+            "Without God all things were made on earth.",
+            "The earth was before God in the beginning.",
+            "Nothing was made through God."
           ],
-          "answer": "All things were made through him.",
-          "yes": "Yes. Ealle þing wǣron geworhte þurh hyne. = All things were made through him.",
-          "no": "Check the Old English: Ealle þing wǣron geworhte þurh hyne. = All things were made through him."
+          "answer": "Through God all things were made on earth.",
+          "yes": "Yes. Þurh God wǣron ealle þing geworhte on eorðan. = Through God all things were made on earth.",
+          "no": "Check the text: Þurh God wǣron ealle þing geworhte on eorðan. = Through God all things were made on earth."
         },
         {
           "id": "oe5_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Nān þing næs geworht būtan þām Worde.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Nothing was made without the Word.",
+            "All things were made without the Word.",
+            "The Word was made on earth.",
+            "God was without the Word in the beginning."
+          ],
+          "answer": "Nothing was made without the Word.",
+          "yes": "Yes. Nān þing næs geworht būtan þām Worde. = Nothing was made without the Word.",
+          "no": "Check the text: Nān þing næs geworht būtan þām Worde. = Nothing was made without the Word."
+        },
+        {
+          "id": "oe5_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Þæt Word wæs on fruman, and ealle þing wǣron mid Gode.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Word was in the beginning, and all things were with God.",
+            "The Word was made in heaven without God.",
+            "All things were in the beginning without the Word.",
+            "God was not with the Word."
+          ],
+          "answer": "The Word was in the beginning, and all things were with God.",
+          "yes": "Yes. Þæt Word wæs on fruman, and ealle þing wǣron mid Gode. = The Word was in the beginning, and all things were with God.",
+          "no": "Check the text: Þæt Word wæs on fruman, and ealle þing wǣron mid Gode. = The Word was in the beginning, and all things were with God."
+        },
+        {
+          "id": "oe5_5",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“In the beginning was the Word, and the Word was with God.”",
-          "prompt": "Translate into Old English:",
+          "ref": "Exercise 2.5",
+          "english": "“In the beginning God was with the Word.”",
+          "prompt": "Build the sentence:",
           "tiles": [
             "on",
             "fruman",
             "wæs",
-            "word",
-            "and",
-            "þæt",
-            "word",
-            "wæs",
+            "God",
             "mid",
-            "Gode"
+            "þām",
+            "Worde"
           ],
           "target": [
             "on",
             "fruman",
             "wæs",
-            "word",
-            "and",
-            "þæt",
-            "word",
-            "wæs",
+            "God",
             "mid",
-            "Gode"
+            "þām",
+            "Worde"
           ],
-          "yes": "Yes. on fruman wæs word and þæt word wæs mid Gode.",
-          "no": "Order: on fruman wæs word and þæt word wæs mid Gode.",
-          "clauses": [
-            [
-              [
-                "on",
-                "fruman",
-                "wæs",
-                "word"
-              ]
-            ],
-            [
-              [
-                "and",
-                "þæt",
-                "word",
-                "wæs",
-                "mid",
-                "Gode"
-              ]
-            ]
-          ]
+          "yes": "Yes. on fruman wæs God mid þām Worde",
+          "no": "Order: on fruman wæs God mid þām Worde"
+        },
+        {
+          "id": "oe5_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6",
+          "english": "“All things were made through God.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "ealle",
+            "þing",
+            "wǣron",
+            "geworhte",
+            "þurh",
+            "God"
+          ],
+          "target": [
+            "ealle",
+            "þing",
+            "wǣron",
+            "geworhte",
+            "þurh",
+            "God"
+          ],
+          "yes": "Yes. ealle þing wǣron geworhte þurh God",
+          "no": "Order: ealle þing wǣron geworhte þurh God"
         }
       ]
     },
@@ -1479,45 +1601,47 @@
           "id": "oe6_5",
           "kind": "tiles",
           "ref": "Exercise 2.5",
-          "english": "“The light shines in darkness.”",
-          "prompt": "Translate into Old English:",
+          "english": "“God’s light shines in heaven.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "þæt",
+            "Godes",
             "lēoht",
             "scīnþ",
             "on",
-            "þȳstrum"
+            "heofonum"
           ],
           "target": [
-            "þæt",
+            "Godes",
             "lēoht",
             "scīnþ",
             "on",
-            "þȳstrum"
+            "heofonum"
           ],
-          "yes": "Yes. þæt lēoht scīnþ on þȳstrum.",
-          "no": "Order: þæt lēoht scīnþ on þȳstrum."
+          "yes": "Yes. Godes lēoht scīnþ on heofonum",
+          "no": "Order: Godes lēoht scīnþ on heofonum"
         },
         {
           "id": "oe6_6",
           "kind": "tiles",
           "ref": "Exercise 2.6",
-          "english": "“Life was the light of men.”",
-          "prompt": "Translate into Old English:",
+          "english": "“The darkness did not grasp the Word.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "līf",
-            "wæs",
-            "manna",
-            "lēoht"
+            "þȳstro",
+            "ne",
+            "ġenāmon",
+            "þæt",
+            "word"
           ],
           "target": [
-            "līf",
-            "wæs",
-            "manna",
-            "lēoht"
+            "þȳstro",
+            "ne",
+            "ġenāmon",
+            "þæt",
+            "word"
           ],
-          "yes": "Yes. līf wæs manna lēoht.",
-          "no": "Order: līf wæs manna lēoht."
+          "yes": "Yes. þȳstro ne ġenāmon þæt word",
+          "no": "Order: þȳstro ne ġenāmon þæt word"
         }
       ]
     },
@@ -1735,43 +1859,49 @@
           "id": "oe7_5",
           "kind": "tiles",
           "ref": "Exercise 2.5",
-          "english": "“He was in the world.”",
-          "prompt": "Translate into Old English:",
+          "english": "“God gave men light in the world.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "hē",
-            "wæs",
+            "God",
+            "sealde",
+            "mannum",
+            "lēoht",
             "on",
             "middanġearde"
           ],
           "target": [
-            "hē",
-            "wæs",
+            "God",
+            "sealde",
+            "mannum",
+            "lēoht",
             "on",
             "middanġearde"
           ],
-          "yes": "Yes. hē wæs on middanġearde.",
-          "no": "Order: hē wæs on middanġearde."
+          "yes": "Yes. God sealde mannum lēoht on middanġearde",
+          "no": "Order: God sealde mannum lēoht on middanġearde"
         },
         {
           "id": "oe7_6",
           "kind": "tiles",
           "ref": "Exercise 2.6",
-          "english": "“He gave them power.”",
-          "prompt": "Translate into Old English:",
+          "english": "“The world did not know the light.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "hē",
-            "sealde",
-            "him",
-            "anweald"
+            "middanġeard",
+            "þæt",
+            "lēoht",
+            "ne",
+            "ġecnēow"
           ],
           "target": [
-            "hē",
-            "sealde",
-            "him",
-            "anweald"
+            "middanġeard",
+            "þæt",
+            "lēoht",
+            "ne",
+            "ġecnēow"
           ],
-          "yes": "Yes. hē sealde him anweald.",
-          "no": "Order: hē sealde him anweald."
+          "yes": "Yes. middanġeard þæt lēoht ne ġecnēow",
+          "no": "Order: middanġeard þæt lēoht ne ġecnēow"
         }
       ]
     },
@@ -1999,45 +2129,49 @@
           "id": "oe8_5",
           "kind": "tiles",
           "ref": "Exercise 2.5",
-          "english": "“The Word became flesh.”",
-          "prompt": "Translate into Old English:",
+          "english": "“We saw God’s glory on earth.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "þæt",
-            "word",
-            "wæs",
-            "flǣsc",
-            "ġeworden"
+            "wē",
+            "ġesāwon",
+            "Godes",
+            "wuldor",
+            "on",
+            "eorþan"
           ],
           "target": [
-            "þæt",
-            "word",
-            "wæs",
-            "flǣsc",
-            "ġeworden"
+            "wē",
+            "ġesāwon",
+            "Godes",
+            "wuldor",
+            "on",
+            "eorþan"
           ],
-          "yes": "Yes. þæt word wæs flǣsc ġeworden.",
-          "no": "Order: þæt word wæs flǣsc ġeworden."
+          "yes": "Yes. wē ġesāwon Godes wuldor on eorþan",
+          "no": "Order: wē ġesāwon Godes wuldor on eorþan"
         },
         {
           "id": "oe8_6",
           "kind": "tiles",
           "ref": "Exercise 2.6",
-          "english": "“We saw his glory.”",
-          "prompt": "Translate into Old English:",
+          "english": "“The light dwelt among us.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "wē",
-            "ġesāwon",
-            "hys",
-            "wuldor"
+            "þæt",
+            "lēoht",
+            "eardode",
+            "on",
+            "ūs"
           ],
           "target": [
-            "wē",
-            "ġesāwon",
-            "hys",
-            "wuldor"
+            "þæt",
+            "lēoht",
+            "eardode",
+            "on",
+            "ūs"
           ],
-          "yes": "Yes. wē ġesāwon hys wuldor.",
-          "no": "Order: wē ġesāwon hys wuldor."
+          "yes": "Yes. þæt lēoht eardode on ūs",
+          "no": "Order: þæt lēoht eardode on ūs"
         }
       ]
     },
@@ -2245,51 +2379,53 @@
           "id": "oe9_5",
           "kind": "tiles",
           "ref": "Exercise 2.5",
-          "english": "“In the beginning God created heaven and earth.”",
-          "prompt": "Translate into Old English:",
+          "english": "“God created the light in the beginning.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "on",
-            "angynne",
-            "ġesceōp",
             "God",
-            "heofenan",
-            "and",
-            "eorþan"
+            "ġesceōp",
+            "þæt",
+            "lēoht",
+            "on",
+            "angynne"
           ],
           "target": [
-            "on",
-            "angynne",
-            "ġesceōp",
             "God",
-            "heofenan",
-            "and",
-            "eorþan"
+            "ġesceōp",
+            "þæt",
+            "lēoht",
+            "on",
+            "angynne"
           ],
-          "yes": "Yes. on angynne ġesceōp God heofenan and eorþan.",
-          "no": "Order: on angynne ġesceōp God heofenan and eorþan."
+          "yes": "Yes. God ġesceōp þæt lēoht on angynne",
+          "no": "Order: God ġesceōp þæt lēoht on angynne"
         },
         {
           "id": "oe9_6",
           "kind": "tiles",
           "ref": "Exercise 2.6",
-          "english": "“Then God said: Let there be light.”",
-          "prompt": "Translate into Old English:",
+          "english": "“God saw that the light was good.”",
+          "prompt": "Build the sentence:",
           "tiles": [
             "God",
-            "cwæþ",
-            "þā",
-            "ġewurþe",
-            "lēoht"
+            "ġeseah",
+            "þæt",
+            "þæt",
+            "lēoht",
+            "gōd",
+            "wæs"
           ],
           "target": [
             "God",
-            "cwæþ",
-            "þā",
-            "ġewurþe",
-            "lēoht"
+            "ġeseah",
+            "þæt",
+            "þæt",
+            "lēoht",
+            "gōd",
+            "wæs"
           ],
-          "yes": "Yes. God cwæþ þā ġewurþe lēoht.",
-          "no": "Order: God cwæþ þā ġewurþe lēoht."
+          "yes": "Yes. God ġeseah þæt þæt lēoht gōd wæs",
+          "no": "Order: God ġeseah þæt þæt lēoht gōd wæs"
         }
       ]
     },
@@ -2517,53 +2653,55 @@
           "id": "oe10_5",
           "kind": "tiles",
           "ref": "Exercise 2.5",
-          "english": "“The Lord guides me.”",
-          "prompt": "Translate into Old English:",
+          "english": "“I do not fear darkness, for thou art with me.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "Drihten",
-            "mē",
-            "rǣt"
+            "ne",
+            "ondrǣde",
+            "iċ",
+            "þȳstro",
+            "forþām",
+            "þū",
+            "eart",
+            "mid",
+            "mē"
           ],
           "target": [
-            "Drihten",
-            "mē",
-            "rǣt"
+            "ne",
+            "ondrǣde",
+            "iċ",
+            "þȳstro",
+            "forþām",
+            "þū",
+            "eart",
+            "mid",
+            "mē"
           ],
-          "yes": "Yes. Drihten mē rǣt.",
-          "no": "Order: Drihten mē rǣt."
+          "yes": "Yes. ne ondrǣde iċ þȳstro forþām þū eart mid mē",
+          "no": "Order: ne ondrǣde iċ þȳstro forþām þū eart mid mē"
         },
         {
           "id": "oe10_6",
           "kind": "tiles",
           "ref": "Exercise 2.6",
-          "english": "“I fear no evil, for thou art with me.”",
-          "prompt": "Translate into Old English:",
+          "english": "“I dwell in the Lord’s house.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "ne",
-            "ondrǣde",
             "iċ",
-            "nān",
-            "yfel",
-            "forþām",
-            "þū",
-            "eart",
-            "mid",
-            "mē"
+            "eardie",
+            "on",
+            "Drihtnes",
+            "hūse"
           ],
           "target": [
-            "ne",
-            "ondrǣde",
             "iċ",
-            "nān",
-            "yfel",
-            "forþām",
-            "þū",
-            "eart",
-            "mid",
-            "mē"
+            "eardie",
+            "on",
+            "Drihtnes",
+            "hūse"
           ],
-          "yes": "Yes. ne ondrǣde iċ nān yfel forþām þū eart mid mē.",
-          "no": "Order: ne ondrǣde iċ nān yfel forþām þū eart mid mē."
+          "yes": "Yes. iċ eardie on Drihtnes hūse",
+          "no": "Order: iċ eardie on Drihtnes hūse"
         }
       ]
     },
@@ -2806,43 +2944,57 @@
           "id": "oe11_5",
           "kind": "tiles",
           "ref": "Exercise 2.5",
-          "english": "“God loved the world.”",
-          "prompt": "Translate into Old English:",
+          "english": "“God sent his Son into the world.”",
+          "prompt": "Build the sentence:",
           "tiles": [
             "God",
-            "lufode",
+            "sende",
+            "his",
+            "Sunu",
+            "on",
             "middanġeard"
           ],
           "target": [
             "God",
-            "lufode",
+            "sende",
+            "his",
+            "Sunu",
+            "on",
             "middanġeard"
           ],
-          "yes": "Yes. God lufode middanġeard.",
-          "no": "Order: God lufode middanġeard."
+          "yes": "Yes. God sende his Sunu on middanġeard",
+          "no": "Order: God sende his Sunu on middanġeard"
         },
         {
           "id": "oe11_6",
           "kind": "tiles",
           "ref": "Exercise 2.6",
-          "english": "“He gave his only-begotten Son.”",
-          "prompt": "Translate into Old English:",
+          "english": "“He who believes in the Son has eternal life.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "hē",
-            "sealde",
-            "his",
-            "āncennedan",
-            "Sunu"
+            "se",
+            "þe",
+            "on",
+            "þone",
+            "Sunu",
+            "ġelȳfþ",
+            "hæfþ",
+            "ēċe",
+            "līf"
           ],
           "target": [
-            "hē",
-            "sealde",
-            "his",
-            "āncennedan",
-            "Sunu"
+            "se",
+            "þe",
+            "on",
+            "þone",
+            "Sunu",
+            "ġelȳfþ",
+            "hæfþ",
+            "ēċe",
+            "līf"
           ],
-          "yes": "Yes. hē sealde his āncennedan Sunu.",
-          "no": "Order: hē sealde his āncennedan Sunu."
+          "yes": "Yes. se þe on þone Sunu ġelȳfþ hæfþ ēċe līf",
+          "no": "Order: se þe on þone Sunu ġelȳfþ hæfþ ēċe līf"
         }
       ]
     },
@@ -3050,57 +3202,59 @@
           "id": "oe12_5",
           "kind": "tiles",
           "ref": "Exercise 2.5",
-          "english": "“Blessed are the pure in heart, for they shall see God.”",
-          "prompt": "Translate into Old English:",
+          "english": "“Blessed are they who believe in God’s Word.”",
+          "prompt": "Build the sentence:",
           "tiles": [
             "ēadiġe",
             "synd",
             "þā",
-            "clǣnheortan",
-            "forþām",
-            "hiġ",
-            "God",
-            "ġesēoþ"
+            "þe",
+            "on",
+            "Godes",
+            "word",
+            "ġelȳfaþ"
           ],
           "target": [
             "ēadiġe",
             "synd",
             "þā",
-            "clǣnheortan",
-            "forþām",
-            "hiġ",
-            "God",
-            "ġesēoþ"
+            "þe",
+            "on",
+            "Godes",
+            "word",
+            "ġelȳfaþ"
           ],
-          "yes": "Yes. ēadiġe synd þā clǣnheortan forþām hiġ God ġesēoþ.",
-          "no": "Order: ēadiġe synd þā clǣnheortan forþām hiġ God ġesēoþ."
+          "yes": "Yes. ēadiġe synd þā þe on Godes word ġelȳfaþ",
+          "no": "Order: ēadiġe synd þā þe on Godes word ġelȳfaþ"
         },
         {
           "id": "oe12_6",
           "kind": "tiles",
           "ref": "Exercise 2.6",
-          "english": "“I am the way, and the truth, and the life.”",
-          "prompt": "Translate into Old English:",
+          "english": "“The good shepherd gives his life for his sheep.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "iċ",
-            "eom",
-            "weg",
-            "and",
-            "sōþfæstness",
-            "and",
-            "līf"
+            "gōd",
+            "hyrde",
+            "sylþ",
+            "his",
+            "līf",
+            "for",
+            "his",
+            "scēapum"
           ],
           "target": [
-            "iċ",
-            "eom",
-            "weg",
-            "and",
-            "sōþfæstness",
-            "and",
-            "līf"
+            "gōd",
+            "hyrde",
+            "sylþ",
+            "his",
+            "līf",
+            "for",
+            "his",
+            "scēapum"
           ],
-          "yes": "Yes. iċ eom weg and sōþfæstness and līf.",
-          "no": "Order: iċ eom weg and sōþfæstness and līf."
+          "yes": "Yes. gōd hyrde sylþ his līf for his scēapum",
+          "no": "Order: gōd hyrde sylþ his līf for his scēapum"
         }
       ]
     }

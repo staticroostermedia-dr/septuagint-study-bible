@@ -130,22 +130,18 @@
           "id": "sy1_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“Our Father who art in heaven, hallowed be thy name.”",
+          "english": "“May our Father be hallowed.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "ܐܒܘܢ",
-            "ܕܒܫܡܝܐ",
             "ܢܬܩܕܫ",
-            "ܫܡܟ"
+            "ܐܒܘܢ"
           ],
           "target": [
-            "ܐܒܘܢ",
-            "ܕܒܫܡܝܐ",
             "ܢܬܩܕܫ",
-            "ܫܡܟ"
+            "ܐܒܘܢ"
           ],
-          "yes": "Yes. ܐܒܘܢ ܕܒܫܡܝܐ ܢܬܩܕܫ ܫܡܟ",
-          "no": "Order: ܐܒܘܢ ܕܒܫܡܝܐ ܢܬܩܕܫ ܫܡܟ"
+          "yes": "Yes. ܢܬܩܕܫ ܐܒܘܢ",
+          "no": "Order: ܢܬܩܕܫ ܐܒܘܢ"
         }
       ]
     },
@@ -262,22 +258,20 @@
           "id": "sy2_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“Thy kingdom come; thy will be done.”",
+          "english": "“May thy will be done on earth.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "ܬܐܬܐ",
-            "ܡܠܟܘܬܟ",
             "ܢܗܘܐ",
-            "ܨܒܝܢܟ"
+            "ܨܒܝܢܟ",
+            "ܒܐܪܥܐ"
           ],
           "target": [
-            "ܬܐܬܐ",
-            "ܡܠܟܘܬܟ",
             "ܢܗܘܐ",
-            "ܨܒܝܢܟ"
+            "ܨܒܝܢܟ",
+            "ܒܐܪܥܐ"
           ],
-          "yes": "Yes. ܬܐܬܐ ܡܠܟܘܬܟ ܢܗܘܐ ܨܒܝܢܟ",
-          "no": "Order: ܬܐܬܐ ܡܠܟܘܬܟ ܢܗܘܐ ܨܒܝܢܟ"
+          "yes": "Yes. ܢܗܘܐ ܨܒܝܢܟ ܒܐܪܥܐ",
+          "no": "Order: ܢܗܘܐ ܨܒܝܢܟ ܒܐܪܥܐ"
         }
       ]
     },
@@ -404,24 +398,24 @@
           "id": "sy3_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“Give us today our daily bread.”",
+          "english": "“Our Father, give us bread today.”",
           "prompt": "Build the sentence:",
           "tiles": [
+            "ܐܒܘܢ",
             "ܗܒ",
             "ܠܢ",
             "ܠܚܡܐ",
-            "ܕܣܘܢܩܢܢ",
             "ܝܘܡܢܐ"
           ],
           "target": [
+            "ܐܒܘܢ",
             "ܗܒ",
             "ܠܢ",
             "ܠܚܡܐ",
-            "ܕܣܘܢܩܢܢ",
             "ܝܘܡܢܐ"
           ],
-          "yes": "Yes. ܗܒ ܠܢ ܠܚܡܐ ܕܣܘܢܩܢܢ ܝܘܡܢܐ",
-          "no": "Order: ܗܒ ܠܢ ܠܚܡܐ ܕܣܘܢܩܢܢ ܝܘܡܢܐ"
+          "yes": "Yes. ܐܒܘܢ ܗܒ ܠܢ ܠܚܡܐ ܝܘܡܢܐ",
+          "no": "Order: ܐܒܘܢ ܗܒ ܠܢ ܠܚܡܐ ܝܘܡܢܐ"
         }
       ]
     },
@@ -533,22 +527,20 @@
           "id": "sy4_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“In the beginning was the Word.”",
+          "english": "“The Word with God.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "ܒܪܫܝܬ",
-            "ܐܝܬܘܗܝ",
-            "ܗܘܐ",
-            "ܡܠܬܐ"
+            "ܡܠܬܐ",
+            "ܠܘܬ",
+            "ܐܠܗܐ"
           ],
           "target": [
-            "ܒܪܫܝܬ",
-            "ܐܝܬܘܗܝ",
-            "ܗܘܐ",
-            "ܡܠܬܐ"
+            "ܡܠܬܐ",
+            "ܠܘܬ",
+            "ܐܠܗܐ"
           ],
-          "yes": "Yes. ܒܪܫܝܬ ܐܝܬܘܗܝ ܗܘܐ ܡܠܬܐ",
-          "no": "Order: ܒܪܫܝܬ ܐܝܬܘܗܝ ܗܘܐ ܡܠܬܐ"
+          "yes": "Yes. ܡܠܬܐ ܠܘܬ ܐܠܗܐ",
+          "no": "Order: ܡܠܬܐ ܠܘܬ ܐܠܗܐ"
         }
       ]
     },
@@ -675,20 +667,22 @@
           "id": "sy5_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“The light shines in darkness.”",
+          "english": "“Life and light with God.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "ܢܘܗܪܐ",
-            "ܒܚܫܘܟܐ",
-            "ܡܢܗܪ"
+            "ܚܝܐ",
+            "ܘܢܘܗܪܐ",
+            "ܠܘܬ",
+            "ܐܠܗܐ"
           ],
           "target": [
-            "ܢܘܗܪܐ",
-            "ܒܚܫܘܟܐ",
-            "ܡܢܗܪ"
+            "ܚܝܐ",
+            "ܘܢܘܗܪܐ",
+            "ܠܘܬ",
+            "ܐܠܗܐ"
           ],
-          "yes": "Yes. ܢܘܗܪܐ ܒܚܫܘܟܐ ܡܢܗܪ",
-          "no": "Order: ܢܘܗܪܐ ܒܚܫܘܟܐ ܡܢܗܪ"
+          "yes": "Yes. ܚܝܐ ܘܢܘܗܪܐ ܠܘܬ ܐܠܗܐ",
+          "no": "Order: ܚܝܐ ܘܢܘܗܪܐ ܠܘܬ ܐܠܗܐ"
         }
       ]
     }

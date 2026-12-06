@@ -165,26 +165,22 @@
           "id": "cs1_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“Our Father, who art in heaven.”",
+          "english": "“Our Father in the heavens.”",
           "prompt": "Build the sentence:",
           "tiles": [
             "Отьче",
             "нашь",
-            "иже",
-            "еси",
             "на",
             "небесѣхъ"
           ],
           "target": [
             "Отьче",
             "нашь",
-            "иже",
-            "еси",
             "на",
             "небесѣхъ"
           ],
-          "yes": "Yes. Отьче нашь иже еси на небесѣхъ",
-          "no": "Order: Отьче нашь иже еси на небесѣхъ"
+          "yes": "Yes. Отьче нашь на небесѣхъ",
+          "no": "Order: Отьче нашь на небесѣхъ"
         }
       ]
     },
@@ -336,22 +332,26 @@
           "id": "cs2_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“May thy kingdom come.”",
+          "english": "“May thy will be done on earth.”",
           "prompt": "Build the sentence:",
           "tiles": [
             "Да",
-            "придетъ",
-            "цѣсарьствие",
-            "твое"
+            "бѫдетъ",
+            "волѧ",
+            "твоя",
+            "на",
+            "земли"
           ],
           "target": [
             "Да",
-            "придетъ",
-            "цѣсарьствие",
-            "твое"
+            "бѫдетъ",
+            "волѧ",
+            "твоя",
+            "на",
+            "земли"
           ],
-          "yes": "Yes. Да придетъ цѣсарьствие твое",
-          "no": "Order: Да придетъ цѣсарьствие твое"
+          "yes": "Yes. Да бѫдетъ волѧ твоя на земли",
+          "no": "Order: Да бѫдетъ волѧ твоя на земли"
         }
       ]
     },
@@ -493,26 +493,26 @@
           "id": "cs3_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“Give us today our daily bread.”",
+          "english": "“Our Father, give us bread today.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "Хлѣбъ",
+            "Отьче",
             "нашь",
-            "насѫщьныи",
             "даждь",
             "намъ",
+            "хлѣбъ",
             "дьньсь"
           ],
           "target": [
-            "Хлѣбъ",
+            "Отьче",
             "нашь",
-            "насѫщьныи",
             "даждь",
             "намъ",
+            "хлѣбъ",
             "дьньсь"
           ],
-          "yes": "Yes. Хлѣбъ нашь насѫщьныи даждь намъ дьньсь",
-          "no": "Order: Хлѣбъ нашь насѫщьныи даждь намъ дьньсь"
+          "yes": "Yes. Отьче нашь даждь намъ хлѣбъ дьньсь",
+          "no": "Order: Отьче нашь даждь намъ хлѣбъ дьньсь"
         }
       ]
     },
@@ -654,20 +654,20 @@
           "id": "cs4_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“In the beginning was the Word.”",
+          "english": "“In the beginning was God.”",
           "prompt": "Build the sentence:",
           "tiles": [
             "Искони",
             "бѣ",
-            "Слово"
+            "Богъ"
           ],
           "target": [
             "Искони",
             "бѣ",
-            "Слово"
+            "Богъ"
           ],
-          "yes": "Yes. Искони бѣ Слово",
-          "no": "Order: Искони бѣ Слово"
+          "yes": "Yes. Искони бѣ Богъ",
+          "no": "Order: Искони бѣ Богъ"
         }
       ]
     },
@@ -799,26 +799,26 @@
           "id": "cs5_3",
           "kind": "tiles",
           "ref": "Exercise 2.3",
-          "english": "“And the light shines in darkness.”",
+          "english": "“God’s light shines in darkness.”",
           "prompt": "Build the sentence:",
           "tiles": [
-            "И",
             "свѣтъ",
+            "Божии",
             "въ",
             "тьмѣ",
             "свѣтитъ",
             "сѧ"
           ],
           "target": [
-            "И",
             "свѣтъ",
+            "Божии",
             "въ",
             "тьмѣ",
             "свѣтитъ",
             "сѧ"
           ],
-          "yes": "Yes. И свѣтъ въ тьмѣ свѣтитъ сѧ",
-          "no": "Order: И свѣтъ въ тьмѣ свѣтитъ сѧ"
+          "yes": "Yes. свѣтъ Божии въ тьмѣ свѣтитъ сѧ",
+          "no": "Order: свѣтъ Божии въ тьмѣ свѣтитъ сѧ"
         }
       ]
     }

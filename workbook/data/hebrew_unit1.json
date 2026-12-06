@@ -181,7 +181,7 @@
           "kind": "tiles",
           "ref": "Exercise 2.4",
           "english": "“God created the earth.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "prompt": "Build the sentence:",
           "tiles": [
             "בָּרָא",
             "אֱלֹהִים",
@@ -202,7 +202,7 @@
           "kind": "tiles",
           "ref": "Exercise 2.5",
           "english": "“In the beginning God created the heavens.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "prompt": "Build the sentence:",
           "tiles": [
             "בְּרֵאשִׁית",
             "בָּרָא",
@@ -385,22 +385,22 @@
           "id": "hb2_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“The Spirit of God over the waters.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“The Spirit of God is over the earth.”",
+          "prompt": "Build the sentence:",
           "tiles": [
             "רוּחַ",
             "אֱלֹהִים",
             "עַל־פְּנֵי",
-            "הַמָּיִם"
+            "הָאָרֶץ"
           ],
           "target": [
             "רוּחַ",
             "אֱלֹהִים",
             "עַל־פְּנֵי",
-            "הַמָּיִם"
+            "הָאָרֶץ"
           ],
-          "yes": "Yes. רוּחַ אֱלֹהִים עַל־פְּנֵי הַמָּיִם",
-          "no": "Order: רוּחַ אֱלֹהִים עַל־פְּנֵי הַמָּיִם"
+          "yes": "Yes. רוּחַ אֱלֹהִים עַל־פְּנֵי הָאָרֶץ",
+          "no": "Order: רוּחַ אֱלֹהִים עַל־פְּנֵי הָאָרֶץ"
         }
       ]
     },
@@ -552,22 +552,22 @@
           "id": "hb3_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“And God said: Let there be light.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“And God saw the earth, that it was good.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "וַיֹּאמֶר",
+            "וַיַּרְא",
             "אֱלֹהִים",
-            "יְהִי",
-            "אוֹר"
+            "אֶת־הָאָרֶץ",
+            "כִּי־טוֹב"
           ],
           "target": [
-            "וַיֹּאמֶר",
+            "וַיַּרְא",
             "אֱלֹהִים",
-            "יְהִי",
-            "אוֹר"
+            "אֶת־הָאָרֶץ",
+            "כִּי־טוֹב"
           ],
-          "yes": "Yes. וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר",
-          "no": "Order: וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר"
+          "yes": "Yes. וַיַּרְא אֱלֹהִים אֶת־הָאָרֶץ כִּי־טוֹב",
+          "no": "Order: וַיַּרְא אֱלֹהִים אֶת־הָאָרֶץ כִּי־טוֹב"
         }
       ]
     },
@@ -730,22 +730,22 @@
           "id": "hb4_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“And there was evening and there was morning, day one.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“God created the day and the night.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "וַיְהִי־עֶרֶב",
-            "וַיְהִי־בֹקֶר",
-            "יוֹם",
-            "אֶחָד"
+            "בָּרָא",
+            "אֱלֹהִים",
+            "אֶת־הַיּוֹם",
+            "וְאֶת־הַלָּיְלָה"
           ],
           "target": [
-            "וַיְהִי־עֶרֶב",
-            "וַיְהִי־בֹקֶר",
-            "יוֹם",
-            "אֶחָד"
+            "בָּרָא",
+            "אֱלֹהִים",
+            "אֶת־הַיּוֹם",
+            "וְאֶת־הַלָּיְלָה"
           ],
-          "yes": "Yes. וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד",
-          "no": "Order: וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד"
+          "yes": "Yes. בָּרָא אֱלֹהִים אֶת־הַיּוֹם וְאֶת־הַלָּיְלָה",
+          "no": "Order: בָּרָא אֱלֹהִים אֶת־הַיּוֹם וְאֶת־הַלָּיְלָה"
         }
       ]
     },
@@ -903,26 +903,22 @@
           "id": "hb5_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“Hear, O Israel: the LORD our God, the LORD is one.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“The LORD our God created the heavens.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "שְׁמַע",
-            "יִשְׂרָאֵל",
             "יְהוָה",
             "אֱלֹהֵינוּ",
-            "יְהוָה",
-            "אֶחָד"
+            "בָּרָא",
+            "אֶת־הַשָּׁמַיִם"
           ],
           "target": [
-            "שְׁמַע",
-            "יִשְׂרָאֵל",
             "יְהוָה",
             "אֱלֹהֵינוּ",
-            "יְהוָה",
-            "אֶחָד"
+            "בָּרָא",
+            "אֶת־הַשָּׁמַיִם"
           ],
-          "yes": "Yes. שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
-          "no": "Order: שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד"
+          "yes": "Yes. יְהוָה אֱלֹהֵינוּ בָּרָא אֶת־הַשָּׁמַיִם",
+          "no": "Order: יְהוָה אֱלֹהֵינוּ בָּרָא אֶת־הַשָּׁמַיִם"
         }
       ]
     },
@@ -1065,22 +1061,18 @@
           "id": "hb6_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“The LORD is my shepherd; I shall not want.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“Our God is my shepherd.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "יְהוָה",
-            "רֹעִי",
-            "לֹא",
-            "אֶחְסָר"
+            "אֱלֹהֵינוּ",
+            "רֹעִי"
           ],
           "target": [
-            "יְהוָה",
-            "רֹעִי",
-            "לֹא",
-            "אֶחְסָר"
+            "אֱלֹהֵינוּ",
+            "רֹעִי"
           ],
-          "yes": "Yes. יְהוָה רֹעִי לֹא אֶחְסָר",
-          "no": "Order: יְהוָה רֹעִי לֹא אֶחְסָר"
+          "yes": "Yes. אֱלֹהֵינוּ רֹעִי",
+          "no": "Order: אֱלֹהֵינוּ רֹעִי"
         }
       ]
     },
@@ -1238,22 +1230,22 @@
           "id": "hb7_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“I will not fear evil, for you are with me.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“I will not fear darkness, for you are with me.”",
+          "prompt": "Build the sentence:",
           "tiles": [
             "לֹא־אִירָא",
-            "רָע",
+            "חֹשֶׁךְ",
             "כִּי־אַתָּה",
             "עִמָּדִי"
           ],
           "target": [
             "לֹא־אִירָא",
-            "רָע",
+            "חֹשֶׁךְ",
             "כִּי־אַתָּה",
             "עִמָּדִי"
           ],
-          "yes": "Yes. לֹא־אִירָא רָע כִּי־אַתָּה עִמָּדִי",
-          "no": "Order: לֹא־אִירָא רָע כִּי־אַתָּה עִמָּדִי"
+          "yes": "Yes. לֹא־אִירָא חֹשֶׁךְ כִּי־אַתָּה עִמָּדִי",
+          "no": "Order: לֹא־אִירָא חֹשֶׁךְ כִּי־אַתָּה עִמָּדִי"
         }
       ]
     },
@@ -1406,22 +1398,22 @@
           "id": "hb8_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“For the LORD knows the way of the righteous.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“God knows the way of the man.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "כִּי־יוֹדֵעַ",
-            "יְהוָה",
-            "דֶּרֶךְ",
-            "צַדִּיקִים"
+            "יוֹדֵעַ",
+            "אֱלֹהִים",
+            "אֶת־דֶּרֶךְ",
+            "הָאִישׁ"
           ],
           "target": [
-            "כִּי־יוֹדֵעַ",
-            "יְהוָה",
-            "דֶּרֶךְ",
-            "צַדִּיקִים"
+            "יוֹדֵעַ",
+            "אֱלֹהִים",
+            "אֶת־דֶּרֶךְ",
+            "הָאִישׁ"
           ],
-          "yes": "Yes. כִּי־יוֹדֵעַ יְהוָה דֶּרֶךְ צַדִּיקִים",
-          "no": "Order: כִּי־יוֹדֵעַ יְהוָה דֶּרֶךְ צַדִּיקִים"
+          "yes": "Yes. יוֹדֵעַ אֱלֹהִים אֶת־דֶּרֶךְ הָאִישׁ",
+          "no": "Order: יוֹדֵעַ אֱלֹהִים אֶת־דֶּרֶךְ הָאִישׁ"
         }
       ]
     },
@@ -1569,26 +1561,22 @@
           "id": "hb9_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“My help is from the LORD, maker of heaven and earth.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“The LORD guards my soul from all evil.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "עֶזְרִי",
-            "מֵעִם",
             "יְהוָה",
-            "עֹשֵׂה",
-            "שָׁמַיִם",
-            "וָאָרֶץ"
+            "שֹׁמֵר",
+            "אֶת־נַפְשִׁי",
+            "מִכָּל־רָע"
           ],
           "target": [
-            "עֶזְרִי",
-            "מֵעִם",
             "יְהוָה",
-            "עֹשֵׂה",
-            "שָׁמַיִם",
-            "וָאָרֶץ"
+            "שֹׁמֵר",
+            "אֶת־נַפְשִׁי",
+            "מִכָּל־רָע"
           ],
-          "yes": "Yes. עֶזְרִי מֵעִם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ",
-          "no": "Order: עֶזְרִי מֵעִם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ"
+          "yes": "Yes. יְהוָה שֹׁמֵר אֶת־נַפְשִׁי מִכָּל־רָע",
+          "no": "Order: יְהוָה שֹׁמֵר אֶת־נַפְשִׁי מִכָּל־רָע"
         }
       ]
     },
@@ -1741,22 +1729,24 @@
           "id": "hb10_4",
           "kind": "tiles",
           "ref": "Exercise 2.4",
-          "english": "“The LORD will keep your soul from all evil.”",
-          "prompt": "Build the Hebrew sentence (first word on the left in tile order):",
+          "english": "“Hear, O Israel: the LORD is your keeper forever.”",
+          "prompt": "Build the sentence:",
           "tiles": [
+            "שְׁמַע",
+            "יִשְׂרָאֵל",
             "יְהוָה",
-            "יִשְׁמֹר",
-            "אֶת־נַפְשֶׁךָ",
-            "מִכָּל־רָע"
+            "שֹׁמְרֶךָ",
+            "עַד־עוֹלָם"
           ],
           "target": [
+            "שְׁמַע",
+            "יִשְׂרָאֵל",
             "יְהוָה",
-            "יִשְׁמֹר",
-            "אֶת־נַפְשֶׁךָ",
-            "מִכָּל־רָע"
+            "שֹׁמְרֶךָ",
+            "עַד־עוֹלָם"
           ],
-          "yes": "Yes. יְהוָה יִשְׁמֹר אֶת־נַפְשֶׁךָ מִכָּל־רָע",
-          "no": "Order: יְהוָה יִשְׁמֹר אֶת־נַפְשֶׁךָ מִכָּל־רָע"
+          "yes": "Yes. שְׁמַע יִשְׂרָאֵל יְהוָה שֹׁמְרֶךָ עַד־עוֹלָם",
+          "no": "Order: שְׁמַע יִשְׂרָאֵל יְהוָה שֹׁמְרֶךָ עַד־עוֹלָם"
         }
       ]
     }

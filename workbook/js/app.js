@@ -132,11 +132,11 @@
     didache: { label: "Didache · 16", file: "data/didache_unit1.json" },
     "lp-grc": { label: "Lord’s Prayer Gk · 5", file: "data/lords_prayer_greek.json" },
     "lp-lat": { label: "Lord’s Prayer Lat · 5", file: "data/lords_prayer_latin.json" },
-    "oe-lp": { label: "Old English · 12 (Dev)", file: "data/old_english_unit1.json?v=2" },
-    "heb": { label: "Hebrew · 10 (Dev)", file: "data/hebrew_unit1.json?v=1" },
-    "got": { label: "Gothic · 5 (Dev)", file: "data/gothic_unit1.json?v=1" },
-    "syr": { label: "Syriac · 5 (Dev)", file: "data/syriac_unit1.json?v=1" },
-    "chu": { label: "Slavonic · 5 (Dev)", file: "data/slavonic_unit1.json?v=1" },
+    "oe-lp": { label: "Old English · 12 (Dev)", file: "data/old_english_unit1.json?v=3" },
+    "heb": { label: "Hebrew · 10 (Dev)", file: "data/hebrew_unit1.json?v=2" },
+    "got": { label: "Gothic · 5 (Dev)", file: "data/gothic_unit1.json?v=2" },
+    "syr": { label: "Syriac · 5 (Dev)", file: "data/syriac_unit1.json?v=2" },
+    "chu": { label: "Slavonic · 5 (Dev)", file: "data/slavonic_unit1.json?v=2" },
   };
   let activeCourse = (() => {
     try {
