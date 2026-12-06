@@ -553,6 +553,19 @@
       extLinks: function (q, enc) {
         return '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Old_Church_Slavonic">Wiktionary</a>';
       }
+    },
+    enm: {
+      id: 'enm',
+      name: 'Middle English',
+      short: 'ME',
+      sub: 'Complete Wycliffe Bible (76 books, 1,333 chapters: c. 1395 OT + Apocrypha + NT)',
+      dir: 'ltr',
+      base: 'data/enm',
+      normQuery: function (h) { return h.split('/')[0].trim().replace(/[^A-Za-z]/g, ''); },
+      extLinks: function (q, enc) {
+        return '<a target="_blank" rel="noopener" href="https://quod.lib.umich.edu/m/middle-english-dictionary/dictionary?utf8=%E2%9C%93&search_field=hnf&q=' + enc(q) + '">Middle English Dict</a>' +
+          '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Middle_English">Wiktionary</a>';
+      }
     }
   };
   function isPack(id) { return !!PACK_REGISTRY[id]; }
