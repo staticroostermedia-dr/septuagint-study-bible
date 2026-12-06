@@ -562,7 +562,7 @@
       id: 'syr',
       name: 'Syriac',
       short: 'Syr',
-      sub: 'Peshitta Aramaic · RTL (Matt 6 Lord’s Prayer, John 1 Prologue)',
+      sub: 'Complete Syriac Peshitta NT · RTL (27 books, 260 chapters · ETCBC / SEDRA)',
       dir: 'rtl',
       base: 'data/syr',
       normQuery: function (h) { return h.trim(); },
