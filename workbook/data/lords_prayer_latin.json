@@ -156,74 +156,58 @@
           "id": "lpl1_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Pater noster, qui es in caelis.",
+          "greek": "Tu es Pater noster in caelis.",
           "prompt": "Translate into English:",
           "options": [
-            "Our Father, who art in heaven.",
-            "Our Father came from heaven.",
-            "The Father of heaven and earth.",
-            "We pray to the Father in heaven."
+            "You are our Father in heaven.",
+            "Our Father is on earth.",
+            "Who is in heaven?",
+            "Your name is in heaven."
           ],
-          "answer": "Our Father, who art in heaven.",
-          "yes": "Yes. Pater noster, qui es in caelis. = Our Father, who art in heaven.",
-          "no": "Check the Latin: Pater noster, qui es in caelis. = Our Father, who art in heaven."
+          "answer": "You are our Father in heaven.",
+          "yes": "Yes. Tu es Pater noster in caelis. = You are our Father in heaven.",
+          "no": "Check the text: Tu es Pater noster in caelis. = You are our Father in heaven."
         },
         {
           "id": "lpl1_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "qui es in caelis",
+          "greek": "Pater, qui in caelis es.",
           "prompt": "Translate into English:",
           "options": [
-            "who art in heaven",
-            "who was in heaven",
-            "who is on earth",
-            "into heaven"
+            "Father, who are in the heavens.",
+            "Father, give us heaven.",
+            "Our heaven is with you.",
+            "Your kingdom in heaven."
           ],
-          "answer": "who art in heaven",
-          "yes": "Yes. qui es in caelis = who art in heaven",
-          "no": "Check the Latin: qui es in caelis = who art in heaven"
+          "answer": "Father, who are in the heavens.",
+          "yes": "Yes. Pater, qui in caelis es. = Father, who are in the heavens.",
+          "no": "Check the text: Pater, qui in caelis es. = Father, who are in the heavens."
         },
         {
           "id": "lpl1_3",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Our Father, who art in heaven.”",
-          "prompt": "Translate into Latin:",
+          "ref": "Exercise 2.3",
+          "english": "“You are our Father in heaven.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "pater",
-            "noster",
-            "qui",
+            "tu",
             "es",
+            "Pater",
+            "noster",
             "in",
             "caelis"
           ],
           "target": [
-            "pater",
-            "noster",
-            "qui",
+            "tu",
             "es",
+            "Pater",
+            "noster",
             "in",
             "caelis"
           ],
-          "yes": "Yes. pater noster qui es in caelis.",
-          "no": "Order: pater noster qui es in caelis.",
-          "clauses": [
-            [
-              [
-                "pater",
-                "noster"
-              ]
-            ],
-            [
-              [
-                "qui",
-                "es",
-                "in",
-                "caelis"
-              ]
-            ]
-          ]
+          "yes": "Yes. tu es Pater noster in caelis",
+          "no": "Order: tu es Pater noster in caelis"
         }
       ]
     },
@@ -388,89 +372,91 @@
           "id": "lpl2_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Sanctificetur nomen tuum; adveniat regnum tuum.",
+          "greek": "Sanctificetur regnum tuum in terra.",
           "prompt": "Translate into English:",
           "options": [
-            "Hallowed be your name; your kingdom come.",
-            "Your name is holy in your kingdom.",
-            "We sanctify your name and kingdom.",
-            "Your kingdom has come in heaven."
+            "May your kingdom be hallowed on earth.",
+            "May your name come in heaven.",
+            "May your will be done in heaven.",
+            "Our kingdom is in heaven."
           ],
-          "answer": "Hallowed be your name; your kingdom come.",
-          "yes": "Yes. Sanctificetur nomen tuum; adveniat regnum tuum. = Hallowed be your name; your kingdom come.",
-          "no": "Check the Latin: Sanctificetur nomen tuum; adveniat regnum tuum. = Hallowed be your name; your kingdom come."
+          "answer": "May your kingdom be hallowed on earth.",
+          "yes": "Yes. Sanctificetur regnum tuum in terra. = May your kingdom be hallowed on earth.",
+          "no": "Check the text: Sanctificetur regnum tuum in terra. = May your kingdom be hallowed on earth."
         },
         {
           "id": "lpl2_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "Fiat voluntas tua, sicut in caelo et in terra.",
+          "greek": "Adveniat voluntas tua in caelo.",
           "prompt": "Translate into English:",
           "options": [
-            "Your will be done, on earth as it is in heaven.",
-            "Your will was made in heaven and on earth.",
-            "We do your will on earth.",
-            "Heaven and earth obey your will."
+            "May your will come in heaven.",
+            "May your kingdom come on earth.",
+            "Your name is hallowed on earth.",
+            "Our will is in heaven."
           ],
-          "answer": "Your will be done, on earth as it is in heaven.",
-          "yes": "Yes. Fiat voluntas tua, sicut in caelo et in terra. = Your will be done, on earth as it is in heaven.",
-          "no": "Check the Latin: Fiat voluntas tua, sicut in caelo et in terra. = Your will be done, on earth as it is in heaven."
+          "answer": "May your will come in heaven.",
+          "yes": "Yes. Adveniat voluntas tua in caelo. = May your will come in heaven.",
+          "no": "Check the text: Adveniat voluntas tua in caelo. = May your will come in heaven."
         },
         {
           "id": "lpl2_3",
-          "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Hallowed be your name.”",
-          "prompt": "Translate into Latin:",
-          "tiles": [
-            "sanctificetur",
-            "nomen",
-            "tuum"
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Fiat nomen tuum in terra sicut in caelo.",
+          "prompt": "Translate into English:",
+          "options": [
+            "May your name be done on earth as in heaven.",
+            "May your kingdom be in heaven without earth.",
+            "Our Father hallowed the earth.",
+            "Give us bread on earth."
           ],
-          "target": [
-            "sanctificetur",
-            "nomen",
-            "tuum"
-          ],
-          "yes": "Yes. sanctificetur nomen tuum.",
-          "no": "Order: sanctificetur nomen tuum.",
-          "clauses": [
-            [
-              [
-                "sanctificetur",
-                "nomen",
-                "tuum"
-              ]
-            ]
-          ]
+          "answer": "May your name be done on earth as in heaven.",
+          "yes": "Yes. Fiat nomen tuum in terra sicut in caelo. = May your name be done on earth as in heaven.",
+          "no": "Check the text: Fiat nomen tuum in terra sicut in caelo. = May your name be done on earth as in heaven."
         },
         {
           "id": "lpl2_4",
           "kind": "tiles",
-          "ref": "Exercise 2.2",
-          "english": "“Your will be done.”",
-          "prompt": "Translate into Latin:",
+          "ref": "Exercise 2.4",
+          "english": "“May your kingdom come on earth.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "fiat",
+            "adveniat",
+            "regnum",
+            "tuum",
+            "in",
+            "terra"
+          ],
+          "target": [
+            "adveniat",
+            "regnum",
+            "tuum",
+            "in",
+            "terra"
+          ],
+          "yes": "Yes. adveniat regnum tuum in terra",
+          "no": "Order: adveniat regnum tuum in terra"
+        },
+        {
+          "id": "lpl2_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“May your will be hallowed.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "sanctificetur",
             "voluntas",
             "tua"
           ],
           "target": [
-            "fiat",
+            "sanctificetur",
             "voluntas",
             "tua"
           ],
-          "yes": "Yes. fiat voluntas tua.",
-          "no": "Order: fiat voluntas tua.",
-          "clauses": [
-            [
-              [
-                "fiat",
-                "voluntas",
-                "tua"
-              ]
-            ]
-          ]
+          "yes": "Yes. sanctificetur voluntas tua",
+          "no": "Order: sanctificetur voluntas tua"
         }
       ]
     },
@@ -578,74 +564,58 @@
           "id": "lpl3_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Panem nostrum quotidianum da nobis hodie.",
+          "greek": "Pater noster, da nobis panem in terra.",
           "prompt": "Translate into English:",
           "options": [
-            "Give us this day our daily bread.",
-            "We eat our daily bread today.",
-            "Our bread was given to us today.",
-            "Give bread to the poor today."
+            "Our Father, give us bread on earth.",
+            "Our Father, give us heaven today.",
+            "Give us our kingdom in heaven.",
+            "Our daily bread is in heaven."
           ],
-          "answer": "Give us this day our daily bread.",
-          "yes": "Yes. Panem nostrum quotidianum da nobis hodie. = Give us this day our daily bread.",
-          "no": "Check the Latin: Panem nostrum quotidianum da nobis hodie. = Give us this day our daily bread."
+          "answer": "Our Father, give us bread on earth.",
+          "yes": "Yes. Pater noster, da nobis panem in terra. = Our Father, give us bread on earth.",
+          "no": "Check the text: Pater noster, da nobis panem in terra. = Our Father, give us bread on earth."
         },
         {
           "id": "lpl3_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "da nobis hodie",
+          "greek": "Da nobis regnum tuum hodie.",
           "prompt": "Translate into English:",
           "options": [
-            "give to us today",
-            "forgive us today",
-            "deliver us today",
-            "remain with us today"
+            "Give us your kingdom today.",
+            "Give us our daily bread today.",
+            "May your kingdom come tomorrow.",
+            "Forgive us today."
           ],
-          "answer": "give to us today",
-          "yes": "Yes. da nobis hodie = give to us today",
-          "no": "Check the Latin: da nobis hodie = give to us today"
+          "answer": "Give us your kingdom today.",
+          "yes": "Yes. Da nobis regnum tuum hodie. = Give us your kingdom today.",
+          "no": "Check the text: Da nobis regnum tuum hodie. = Give us your kingdom today."
         },
         {
           "id": "lpl3_3",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Give us this day our daily bread.”",
-          "prompt": "Translate into Latin:",
+          "ref": "Exercise 2.3",
+          "english": "“Our Father, give us bread today.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "panem",
-            "nostrum",
-            "quotidianum",
+            "Pater",
+            "noster",
             "da",
             "nobis",
+            "panem",
             "hodie"
           ],
           "target": [
-            "panem",
-            "nostrum",
-            "quotidianum",
+            "Pater",
+            "noster",
             "da",
             "nobis",
+            "panem",
             "hodie"
           ],
-          "yes": "Yes. panem nostrum quotidianum da nobis hodie.",
-          "no": "Order: panem nostrum quotidianum da nobis hodie.",
-          "clauses": [
-            [
-              [
-                "panem",
-                "nostrum",
-                "quotidianum"
-              ]
-            ],
-            [
-              [
-                "da",
-                "nobis",
-                "hodie"
-              ]
-            ]
-          ]
+          "yes": "Yes. Pater noster da nobis panem hodie",
+          "no": "Order: Pater noster da nobis panem hodie"
         }
       ]
     },
@@ -766,71 +736,56 @@
           "id": "lpl4_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Et dimitte nobis debita nostra.",
+          "greek": "Nos dimittimus debitoribus nostris hodie.",
           "prompt": "Translate into English:",
           "options": [
-            "And forgive us our debts.",
-            "And remember our debts.",
-            "And send away our debtors.",
-            "And pay our debts for us."
+            "We forgive our debtors today.",
+            "Our debtors forgive us today.",
+            "Give bread to our debtors today.",
+            "We do not forgive our debts."
           ],
-          "answer": "And forgive us our debts.",
-          "yes": "Yes. Et dimitte nobis debita nostra. = And forgive us our debts.",
-          "no": "Check the Latin: Et dimitte nobis debita nostra. = And forgive us our debts."
+          "answer": "We forgive our debtors today.",
+          "yes": "Yes. Nos dimittimus debitoribus nostris hodie. = We forgive our debtors today.",
+          "no": "Check the text: Nos dimittimus debitoribus nostris hodie. = We forgive our debtors today."
         },
         {
           "id": "lpl4_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "Sicut et nos dimittimus debitoribus nostris.",
+          "greek": "Pater noster, dimitte nobis hodie.",
           "prompt": "Translate into English:",
           "options": [
-            "As we also forgive our debtors.",
-            "As our debtors forgive us.",
-            "Because we have no debtors.",
-            "So that our debtors may forgive us."
+            "Our Father, forgive us today.",
+            "Our Father, deliver us today.",
+            "Give us your kingdom today.",
+            "We forgive your name."
           ],
-          "answer": "As we also forgive our debtors.",
-          "yes": "Yes. Sicut et nos dimittimus debitoribus nostris. = As we also forgive our debtors.",
-          "no": "Check the Latin: Sicut et nos dimittimus debitoribus nostris. = As we also forgive our debtors."
+          "answer": "Our Father, forgive us today.",
+          "yes": "Yes. Pater noster, dimitte nobis hodie. = Our Father, forgive us today.",
+          "no": "Check the text: Pater noster, dimitte nobis hodie. = Our Father, forgive us today."
         },
         {
           "id": "lpl4_3",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“And forgive us our debts.”",
-          "prompt": "Translate into Latin:",
+          "ref": "Exercise 2.3",
+          "english": "“We forgive our debtors today.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "et",
-            "dimitte",
-            "nobis",
-            "debita",
-            "nostra"
+            "nos",
+            "dimittimus",
+            "debitoribus",
+            "nostris",
+            "hodie"
           ],
           "target": [
-            "et",
-            "dimitte",
-            "nobis",
-            "debita",
-            "nostra"
+            "nos",
+            "dimittimus",
+            "debitoribus",
+            "nostris",
+            "hodie"
           ],
-          "yes": "Yes. et dimitte nobis debita nostra.",
-          "no": "Order: et dimitte nobis debita nostra.",
-          "clauses": [
-            [
-              [
-                "et",
-                "dimitte",
-                "nobis"
-              ]
-            ],
-            [
-              [
-                "debita",
-                "nostra"
-              ]
-            ]
-          ]
+          "yes": "Yes. nos dimittimus debitoribus nostris hodie",
+          "no": "Order: nos dimittimus debitoribus nostris hodie"
         }
       ]
     },
@@ -968,71 +923,58 @@
           "id": "lpl5_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Et ne nos inducas in tentationem.",
+          "greek": "Pater noster, libera nos a tentatione.",
           "prompt": "Translate into English:",
           "options": [
-            "And lead us not into temptation.",
-            "And guard us in temptation.",
-            "And forgive us our temptations.",
-            "And deliver us into peace."
+            "Our Father, deliver us from temptation.",
+            "Our Father, lead us into temptation.",
+            "Deliver us from bread today.",
+            "Forgive the evil one."
           ],
-          "answer": "And lead us not into temptation.",
-          "yes": "Yes. Et ne nos inducas in tentationem. = And lead us not into temptation.",
-          "no": "Check the Latin: Et ne nos inducas in tentationem. = And lead us not into temptation."
+          "answer": "Our Father, deliver us from temptation.",
+          "yes": "Yes. Pater noster, libera nos a tentatione. = Our Father, deliver us from temptation.",
+          "no": "Check the text: Pater noster, libera nos a tentatione. = Our Father, deliver us from temptation."
         },
         {
           "id": "lpl5_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "Sed libera nos a malo. Amen.",
+          "greek": "Ne nos inducas in malum, sed da nobis panem.",
           "prompt": "Translate into English:",
           "options": [
-            "But deliver us from evil. Amen.",
-            "And keep us in the world. Amen.",
-            "For you freed us from evil. Amen.",
-            "But forgive us our evil. Amen."
+            "Lead us not into evil, but give us bread.",
+            "Lead us into evil and forgive us.",
+            "Deliver us from bread and temptation.",
+            "Forgive us not today."
           ],
-          "answer": "But deliver us from evil. Amen.",
-          "yes": "Yes. Sed libera nos a malo. Amen. = But deliver us from evil. Amen.",
-          "no": "Check the Latin: Sed libera nos a malo. Amen. = But deliver us from evil. Amen."
+          "answer": "Lead us not into evil, but give us bread.",
+          "yes": "Yes. Ne nos inducas in malum, sed da nobis panem. = Lead us not into evil, but give us bread.",
+          "no": "Check the text: Ne nos inducas in malum, sed da nobis panem. = Lead us not into evil, but give us bread."
         },
         {
           "id": "lpl5_3",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“But deliver us from evil.”",
-          "prompt": "Translate into Latin:",
+          "ref": "Exercise 2.3",
+          "english": "“Our Father, deliver us from evil.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "sed",
+            "Pater",
+            "noster",
             "libera",
             "nos",
             "a",
             "malo"
           ],
           "target": [
-            "sed",
+            "Pater",
+            "noster",
             "libera",
             "nos",
             "a",
             "malo"
           ],
-          "yes": "Yes. sed libera nos a malo.",
-          "no": "Order: sed libera nos a malo.",
-          "clauses": [
-            [
-              [
-                "sed",
-                "libera",
-                "nos"
-              ]
-            ],
-            [
-              [
-                "a",
-                "malo"
-              ]
-            ]
-          ]
+          "yes": "Yes. Pater noster libera nos a malo",
+          "no": "Order: Pater noster libera nos a malo"
         }
       ]
     }

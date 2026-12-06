@@ -156,74 +156,54 @@
           "id": "lpg1_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς.",
+          "greek": "Ὁ πατὴρ ἡμῶν ἐν τοῖς οὐρανοῖς.",
           "prompt": "Translate into English:",
           "options": [
-            "Our Father who art in heaven.",
-            "The Father of the heavens.",
-            "Our Father came from heaven.",
-            "Give thanks to our Father in heaven."
+            "Our Father in the heavens.",
+            "Our heavens in the Father.",
+            "Your Father on earth.",
+            "The heavens are not ours."
           ],
-          "answer": "Our Father who art in heaven.",
-          "yes": "Yes. Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς. = Our Father who art in heaven.",
-          "no": "Check the Greek: Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς. = Our Father who art in heaven."
+          "answer": "Our Father in the heavens.",
+          "yes": "Yes. Ὁ πατὴρ ἡμῶν ἐν τοῖς οὐρανοῖς. = Our Father in the heavens.",
+          "no": "Check the text: Ὁ πατὴρ ἡμῶν ἐν τοῖς οὐρανοῖς. = Our Father in the heavens."
         },
         {
           "id": "lpg1_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "ἐν τοῖς οὐρανοῖς",
+          "greek": "Πάτερ, ἐν τοῖς οὐρανοῖς.",
           "prompt": "Translate into English:",
           "options": [
-            "in the heavens",
-            "from heaven",
-            "into heaven",
-            "above the earth"
+            "Father, in the heavens.",
+            "Father, on the earth.",
+            "Our bread in heaven.",
+            "May your name come."
           ],
-          "answer": "in the heavens",
-          "yes": "Yes. ἐν τοῖς οὐρανοῖς = in the heavens",
-          "no": "Check the Greek: ἐν τοῖς οὐρανοῖς = in the heavens"
+          "answer": "Father, in the heavens.",
+          "yes": "Yes. Πάτερ, ἐν τοῖς οὐρανοῖς. = Father, in the heavens.",
+          "no": "Check the text: Πάτερ, ἐν τοῖς οὐρανοῖς. = Father, in the heavens."
         },
         {
           "id": "lpg1_3",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Our Father who art in heaven.”",
-          "prompt": "Translate into Greek:",
+          "ref": "Exercise 2.3",
+          "english": "“Father, in the heavens.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "πάτερ",
-            "ἡμῶν",
-            "ὁ",
+            "Πάτερ",
             "ἐν",
             "τοῖς",
             "οὐρανοῖς"
           ],
           "target": [
-            "πάτερ",
-            "ἡμῶν",
-            "ὁ",
+            "Πάτερ",
             "ἐν",
             "τοῖς",
             "οὐρανοῖς"
           ],
-          "yes": "Yes. πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς.",
-          "no": "Order: πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς.",
-          "clauses": [
-            [
-              [
-                "πάτερ",
-                "ἡμῶν"
-              ]
-            ],
-            [
-              [
-                "ὁ",
-                "ἐν",
-                "τοῖς",
-                "οὐρανοῖς"
-              ]
-            ]
-          ]
+          "yes": "Yes. Πάτερ ἐν τοῖς οὐρανοῖς",
+          "no": "Order: Πάτερ ἐν τοῖς οὐρανοῖς"
         }
       ]
     },
@@ -399,103 +379,95 @@
           "id": "lpg2_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου.",
+          "greek": "Ἁγιασθήτω ἡ βασιλεία σου ἐπὶ γῆς.",
           "prompt": "Translate into English:",
           "options": [
-            "Hallowed be your name; your kingdom come.",
-            "Your name is holy and your kingdom has come.",
-            "We hallow your name in your kingdom.",
-            "Let us enter your holy kingdom."
+            "May your kingdom be hallowed on earth.",
+            "May your name come in heaven.",
+            "May your will be hallowed.",
+            "Our kingdom is on earth."
           ],
-          "answer": "Hallowed be your name; your kingdom come.",
-          "yes": "Yes. Ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου. = Hallowed be your name; your kingdom come.",
-          "no": "Check the Greek: Ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου. = Hallowed be your name; your kingdom come."
+          "answer": "May your kingdom be hallowed on earth.",
+          "yes": "Yes. Ἁγιασθήτω ἡ βασιλεία σου ἐπὶ γῆς. = May your kingdom be hallowed on earth.",
+          "no": "Check the text: Ἁγιασθήτω ἡ βασιλεία σου ἐπὶ γῆς. = May your kingdom be hallowed on earth."
         },
         {
           "id": "lpg2_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "Γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς.",
+          "greek": "Ἐλθέτω τὸ θέλημά σου ἐν οὐρανῷ.",
           "prompt": "Translate into English:",
           "options": [
-            "Your will be done, as in heaven, so also on earth.",
-            "Your will was done in heaven before the earth.",
-            "Do the will of God on earth.",
-            "As heaven is above the earth, so is your will."
+            "May your will come in heaven.",
+            "May your kingdom come on earth.",
+            "Your name is in heaven.",
+            "Your will was on earth."
           ],
-          "answer": "Your will be done, as in heaven, so also on earth.",
-          "yes": "Yes. Γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς. = Your will be done, as in heaven, so also on earth.",
-          "no": "Check the Greek: Γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς. = Your will be done, as in heaven, so also on earth."
+          "answer": "May your will come in heaven.",
+          "yes": "Yes. Ἐλθέτω τὸ θέλημά σου ἐν οὐρανῷ. = May your will come in heaven.",
+          "no": "Check the text: Ἐλθέτω τὸ θέλημά σου ἐν οὐρανῷ. = May your will come in heaven."
         },
         {
           "id": "lpg2_3",
-          "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Hallowed be your name.”",
-          "prompt": "Translate into Greek:",
-          "tiles": [
-            "ἁγιασθήτω",
-            "τὸ",
-            "ὄνομά",
-            "σου"
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Γενηθήτω τὸ ὄνομά σου ἐπὶ γῆς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "May your name come to pass on earth.",
+            "May your will be done in heaven.",
+            "May your kingdom be hallowed.",
+            "Our Father is on earth."
           ],
-          "target": [
-            "ἁγιασθήτω",
-            "τὸ",
-            "ὄνομά",
-            "σου"
-          ],
-          "yes": "Yes. ἁγιασθήτω τὸ ὄνομά σου.",
-          "no": "Order: ἁγιασθήτω τὸ ὄνομά σου.",
-          "clauses": [
-            [
-              [
-                "ἁγιασθήτω"
-              ]
-            ],
-            [
-              [
-                "τὸ",
-                "ὄνομά",
-                "σου"
-              ]
-            ]
-          ]
+          "answer": "May your name come to pass on earth.",
+          "yes": "Yes. Γενηθήτω τὸ ὄνομά σου ἐπὶ γῆς. = May your name come to pass on earth.",
+          "no": "Check the text: Γενηθήτω τὸ ὄνομά σου ἐπὶ γῆς. = May your name come to pass on earth."
         },
         {
           "id": "lpg2_4",
           "kind": "tiles",
-          "ref": "Exercise 2.2",
-          "english": "“Your kingdom come.”",
-          "prompt": "Translate into Greek:",
+          "ref": "Exercise 2.4",
+          "english": "“May your kingdom come on earth.”",
+          "prompt": "Build the sentence:",
           "tiles": [
             "ἐλθέτω",
             "ἡ",
             "βασιλεία",
-            "σου"
+            "σου",
+            "ἐπὶ",
+            "γῆς"
           ],
           "target": [
             "ἐλθέτω",
             "ἡ",
             "βασιλεία",
+            "σου",
+            "ἐπὶ",
+            "γῆς"
+          ],
+          "yes": "Yes. ἐλθέτω ἡ βασιλεία σου ἐπὶ γῆς",
+          "no": "Order: ἐλθέτω ἡ βασιλεία σου ἐπὶ γῆς"
+        },
+        {
+          "id": "lpg2_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.5",
+          "english": "“May your will be hallowed.”",
+          "prompt": "Build the sentence:",
+          "tiles": [
+            "ἁγιασθήτω",
+            "τὸ",
+            "θέλημά",
             "σου"
           ],
-          "yes": "Yes. ἐλθέτω ἡ βασιλεία σου.",
-          "no": "Order: ἐλθέτω ἡ βασιλεία σου.",
-          "clauses": [
-            [
-              [
-                "ἐλθέτω"
-              ]
-            ],
-            [
-              [
-                "ἡ",
-                "βασιλεία",
-                "σου"
-              ]
-            ]
-          ]
+          "target": [
+            "ἁγιασθήτω",
+            "τὸ",
+            "θέλημά",
+            "σου"
+          ],
+          "yes": "Yes. ἁγιασθήτω τὸ θέλημά σου",
+          "no": "Order: ἁγιασθήτω τὸ θέλημά σου"
         }
       ]
     },
@@ -617,80 +589,58 @@
           "id": "lpg3_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον.",
+          "greek": "Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον ἐπὶ γῆς.",
           "prompt": "Translate into English:",
           "options": [
-            "Give us today our daily bread.",
-            "We give thanks for our daily bread today.",
-            "Our bread was given to us yesterday.",
-            "Do not worry about bread today."
+            "Our Father, give us bread on earth.",
+            "Our Father, give us heaven today.",
+            "Give our kingdom to earth.",
+            "Our bread is in heaven."
           ],
-          "answer": "Give us today our daily bread.",
-          "yes": "Yes. Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον. = Give us today our daily bread.",
-          "no": "Check the Greek: Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον. = Give us today our daily bread."
+          "answer": "Our Father, give us bread on earth.",
+          "yes": "Yes. Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον ἐπὶ γῆς. = Our Father, give us bread on earth.",
+          "no": "Check the text: Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον ἐπὶ γῆς. = Our Father, give us bread on earth."
         },
         {
           "id": "lpg3_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "δὸς ἡμῖν σήμερον",
+          "greek": "Δὸς ἡμῖν τὴν βασιλείαν σου σήμερον.",
           "prompt": "Translate into English:",
           "options": [
-            "give to us today",
-            "forgive us today",
-            "deliver us today",
-            "you gave us today"
+            "Give us your kingdom today.",
+            "Give us our daily bread today.",
+            "May your kingdom come in heaven.",
+            "Hallowed be your name today."
           ],
-          "answer": "give to us today",
-          "yes": "Yes. δὸς ἡμῖν σήμερον = give to us today",
-          "no": "Check the Greek: δὸς ἡμῖν σήμερον = give to us today"
+          "answer": "Give us your kingdom today.",
+          "yes": "Yes. Δὸς ἡμῖν τὴν βασιλείαν σου σήμερον. = Give us your kingdom today.",
+          "no": "Check the text: Δὸς ἡμῖν τὴν βασιλείαν σου σήμερον. = Give us your kingdom today."
         },
         {
           "id": "lpg3_3",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“Give us today our daily bread.”",
-          "prompt": "Translate into Greek:",
+          "ref": "Exercise 2.3",
+          "english": "“Our Father, give us bread today.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "τὸν",
-            "ἄρτον",
+            "Πάτερ",
             "ἡμῶν",
-            "τὸν",
-            "ἐπιούσιον",
             "δὸς",
             "ἡμῖν",
+            "ἄρτον",
             "σήμερον"
           ],
           "target": [
-            "τὸν",
-            "ἄρτον",
+            "Πάτερ",
             "ἡμῶν",
-            "τὸν",
-            "ἐπιούσιον",
             "δὸς",
             "ἡμῖν",
+            "ἄρτον",
             "σήμερον"
           ],
-          "yes": "Yes. τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον.",
-          "no": "Order: τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον.",
-          "clauses": [
-            [
-              [
-                "τὸν",
-                "ἄρτον",
-                "ἡμῶν",
-                "τὸν",
-                "ἐπιούσιον"
-              ]
-            ],
-            [
-              [
-                "δὸς",
-                "ἡμῖν",
-                "σήμερον"
-              ]
-            ]
-          ]
+          "yes": "Yes. Πάτερ ἡμῶν δὸς ἡμῖν ἄρτον σήμερον",
+          "no": "Order: Πάτερ ἡμῶν δὸς ἡμῖν ἄρτον σήμερον"
         }
       ]
     },
@@ -825,74 +775,58 @@
           "id": "lpg4_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν.",
+          "greek": "Ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον.",
           "prompt": "Translate into English:",
           "options": [
-            "And forgive us our debts.",
-            "And remember our debts.",
-            "And pay our debts today.",
-            "And deliver us from our debtors."
+            "We have forgiven our debtors today.",
+            "Our debtors have forgiven us today.",
+            "Give bread to our debtors today.",
+            "We have not forgiven our debtors."
           ],
-          "answer": "And forgive us our debts.",
-          "yes": "Yes. Καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν. = And forgive us our debts.",
-          "no": "Check the Greek: Καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν. = And forgive us our debts."
+          "answer": "We have forgiven our debtors today.",
+          "yes": "Yes. Ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον. = We have forgiven our debtors today.",
+          "no": "Check the text: Ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον. = We have forgiven our debtors today."
         },
         {
           "id": "lpg4_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "Ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν.",
+          "greek": "Πάτερ ἡμῶν, ἄφες ἡμῖν σήμερον.",
           "prompt": "Translate into English:",
           "options": [
-            "As we also have forgiven our debtors.",
-            "As our debtors have forgiven us.",
-            "If we forgive our enemies.",
-            "Because we owe nothing to anyone."
+            "Our Father, forgive us today.",
+            "Our Father, give us bread today.",
+            "Forgive our kingdom today.",
+            "We forgive your name."
           ],
-          "answer": "As we also have forgiven our debtors.",
-          "yes": "Yes. Ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν. = As we also have forgiven our debtors.",
-          "no": "Check the Greek: Ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν. = As we also have forgiven our debtors."
+          "answer": "Our Father, forgive us today.",
+          "yes": "Yes. Πάτερ ἡμῶν, ἄφες ἡμῖν σήμερον. = Our Father, forgive us today.",
+          "no": "Check the text: Πάτερ ἡμῶν, ἄφες ἡμῖν σήμερον. = Our Father, forgive us today."
         },
         {
           "id": "lpg4_3",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“And forgive us our debts.”",
-          "prompt": "Translate into Greek:",
+          "ref": "Exercise 2.3",
+          "english": "“We forgive our debtors today.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "καὶ",
-            "ἄφες",
-            "ἡμῖν",
-            "τὰ",
-            "ὀφειλήματα",
-            "ἡμῶν"
+            "ἡμεῖς",
+            "ἀφήκαμεν",
+            "τοῖς",
+            "ὀφειλέταις",
+            "ἡμῶν",
+            "σήμερον"
           ],
           "target": [
-            "καὶ",
-            "ἄφες",
-            "ἡμῖν",
-            "τὰ",
-            "ὀφειλήματα",
-            "ἡμῶν"
+            "ἡμεῖς",
+            "ἀφήκαμεν",
+            "τοῖς",
+            "ὀφειλέταις",
+            "ἡμῶν",
+            "σήμερον"
           ],
-          "yes": "Yes. καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν.",
-          "no": "Order: καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν.",
-          "clauses": [
-            [
-              [
-                "καὶ",
-                "ἄφες",
-                "ἡμῖν"
-              ]
-            ],
-            [
-              [
-                "τὰ",
-                "ὀφειλήματα",
-                "ἡμῶν"
-              ]
-            ]
-          ]
+          "yes": "Yes. ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον",
+          "no": "Order: ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον"
         }
       ]
     },
@@ -1026,42 +960,43 @@
           "id": "lpg5_1",
           "kind": "choose",
           "ref": "Exercise 1.1",
-          "greek": "Καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν.",
+          "greek": "Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ πειρασμοῦ.",
           "prompt": "Translate into English:",
           "options": [
-            "And lead us not into temptation.",
-            "And guard us during temptation.",
-            "And we did not enter into temptation.",
-            "And forgive us our temptations."
+            "Our Father, deliver us from temptation.",
+            "Our Father, lead us into temptation.",
+            "Deliver us from bread today.",
+            "Forgive the evil one."
           ],
-          "answer": "And lead us not into temptation.",
-          "yes": "Yes. Καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν. = And lead us not into temptation.",
-          "no": "Check the Greek: Καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν. = And lead us not into temptation."
+          "answer": "Our Father, deliver us from temptation.",
+          "yes": "Yes. Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ πειρασμοῦ. = Our Father, deliver us from temptation.",
+          "no": "Check the text: Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ πειρασμοῦ. = Our Father, deliver us from temptation."
         },
         {
           "id": "lpg5_2",
           "kind": "choose",
           "ref": "Exercise 1.2",
-          "greek": "Ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.",
+          "greek": "Μὴ εἰσενέγκῃς ἡμᾶς εἰς τὸν πονηρόν, ἀλλὰ δὸς ἡμῖν ἄρτον.",
           "prompt": "Translate into English:",
           "options": [
-            "But deliver us from evil.",
-            "And lead us away from the world.",
-            "For you delivered us from evil.",
-            "But keep us in the kingdom."
+            "Lead us not into the evil one, but give us bread.",
+            "Lead us into temptation and give us bread.",
+            "Deliver us from bread and temptation.",
+            "Forgive us not today."
           ],
-          "answer": "But deliver us from evil.",
-          "yes": "Yes. Ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ. = But deliver us from evil.",
-          "no": "Check the Greek: Ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ. = But deliver us from evil."
+          "answer": "Lead us not into the evil one, but give us bread.",
+          "yes": "Yes. Μὴ εἰσενέγκῃς ἡμᾶς εἰς τὸν πονηρόν, ἀλλὰ δὸς ἡμῖν ἄρτον. = Lead us not into the evil one, but give us bread.",
+          "no": "Check the text: Μὴ εἰσενέγκῃς ἡμᾶς εἰς τὸν πονηρόν, ἀλλὰ δὸς ἡμῖν ἄρτον. = Lead us not into the evil one, but give us bread."
         },
         {
           "id": "lpg5_3",
           "kind": "tiles",
-          "ref": "Exercise 2.1",
-          "english": "“But deliver us from evil.”",
-          "prompt": "Translate into Greek:",
+          "ref": "Exercise 2.3",
+          "english": "“Our Father, deliver us from the evil one.”",
+          "prompt": "Build the sentence:",
           "tiles": [
-            "ἀλλὰ",
+            "Πάτερ",
+            "ἡμῶν",
             "ῥῦσαι",
             "ἡμᾶς",
             "ἀπὸ",
@@ -1069,31 +1004,16 @@
             "πονηροῦ"
           ],
           "target": [
-            "ἀλλὰ",
+            "Πάτερ",
+            "ἡμῶν",
             "ῥῦσαι",
             "ἡμᾶς",
             "ἀπὸ",
             "τοῦ",
             "πονηροῦ"
           ],
-          "yes": "Yes. ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.",
-          "no": "Order: ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.",
-          "clauses": [
-            [
-              [
-                "ἀλλὰ",
-                "ῥῦσαι",
-                "ἡμᾶς"
-              ]
-            ],
-            [
-              [
-                "ἀπὸ",
-                "τοῦ",
-                "πονηροῦ"
-              ]
-            ]
-          ]
+          "yes": "Yes. Πάτερ ἡμῶν ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ",
+          "no": "Order: Πάτερ ἡμῶν ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ"
         }
       ]
     }
