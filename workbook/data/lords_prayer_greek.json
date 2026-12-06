@@ -155,55 +155,108 @@
         {
           "id": "lpg1_1",
           "kind": "choose",
-          "ref": "Exercise 1.1",
-          "greek": "Ὁ πατὴρ ἡμῶν ἐν τοῖς οὐρανοῖς.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 1.1 · Vocative Form",
+          "greek": "___ ἡμῶν, ὁ ἐν τοῖς οὐρανοῖς.",
+          "prompt": "Choose the VOCATIVE form to directly address God (“O Father!”):",
           "options": [
-            "Our Father in the heavens.",
-            "Our heavens in the Father.",
-            "Your Father on earth.",
-            "The heavens are not ours."
+            "Πάτερ",
+            "Ὁ πατήρ",
+            "Τοῦ πατρός",
+            "Τῷ πατρί"
           ],
-          "answer": "Our Father in the heavens.",
-          "yes": "Yes. Ὁ πατὴρ ἡμῶν ἐν τοῖς οὐρανοῖς. = Our Father in the heavens.",
-          "no": "Check the text: Ὁ πατὴρ ἡμῶν ἐν τοῖς οὐρανοῖς. = Our Father in the heavens."
+          "answer": "Πάτερ",
+          "yes": "Yes! Πάτερ is the vocative singular — notice the short ε and the accent pulling back from πατήρ to πάτερ.",
+          "no": "Direct address uses the vocative singular: Πάτερ (with short ε and retracted accent)."
         },
         {
           "id": "lpg1_2",
           "kind": "choose",
-          "ref": "Exercise 1.2",
-          "greek": "Πάτερ, ἐν τοῖς οὐρανοῖς.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 1.2 · Genitive Form",
+          "greek": "Οἱ οὐρανοὶ τοῦ πατρὸς ἡμῶν.",
+          "prompt": "Translate this fresh phrase using the GENITIVE form τοῦ πατρός:",
           "options": [
-            "Father, in the heavens.",
-            "Father, on the earth.",
-            "Our bread in heaven.",
-            "May your name come."
+            "The heavens of our Father.",
+            "Our Father is in the heavens.",
+            "O Father, in the heavens.",
+            "To our Father in heaven."
           ],
-          "answer": "Father, in the heavens.",
-          "yes": "Yes. Πάτερ, ἐν τοῖς οὐρανοῖς. = Father, in the heavens.",
-          "no": "Check the text: Πάτερ, ἐν τοῖς οὐρανοῖς. = Father, in the heavens."
+          "answer": "The heavens of our Father.",
+          "yes": "Yes! Οἱ οὐρανοὶ (nom. pl. “the heavens”) + τοῦ πατρὸς ἡμῶν (gen. sg. “of our Father”).",
+          "no": "Look at the case of τοῦ πατρός: genitive means “of the Father” → “The heavens of our Father.”"
         },
         {
           "id": "lpg1_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3 · Nominative vs. Vocative",
+          "greek": "Ὁ πατὴρ ἡμῶν ἐν τοῖς οὐρανοῖς ἐστιν.",
+          "prompt": "What case is ὁ πατήρ here, and what does the sentence mean?",
+          "options": [
+            "Nominative (subject) — “Our Father is in the heavens.”",
+            "Vocative (direct address) — “O Father in the heavens!”",
+            "Genitive (possession) — “Of our Father in the heavens.”",
+            "Dative (location) — “In our Father of heaven.”"
+          ],
+          "answer": "Nominative (subject) — “Our Father is in the heavens.”",
+          "yes": "Yes! With the article ὁ and long η, ὁ πατήρ is the nominative subject (“Our Father is in the heavens”).",
+          "no": "Ὁ πατήρ (with article ὁ and long η) is nominative subject, not vocative Πάτερ."
+        },
+        {
+          "id": "lpg1_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4 · Fill the Case",
+          "greek": "Τὸ ὄνομα ___ ἡμῶν ἐν τοῖς οὐρανοῖς.",
+          "prompt": "Complete “The name OF OUR FATHER is in the heavens”:",
+          "options": [
+            "τοῦ πατρός",
+            "ὁ πατήρ",
+            "πάτερ",
+            "τοῖς οὐρανοῖς"
+          ],
+          "answer": "τοῦ πατρός",
+          "yes": "Yes! “of the Father” requires the genitive singular: τοῦ πατρός.",
+          "no": "To express “of the Father,” use the genitive singular: τοῦ πατρός."
+        },
+        {
+          "id": "lpg1_5",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
-          "english": "“Father, in the heavens.”",
-          "prompt": "Build the sentence:",
+          "ref": "Exercise 1.5 · Build with Genitive",
+          "english": "“The heavens of our Father.”",
+          "prompt": "Build the Greek phrase using the genitive τοῦ πατρός:",
+          "tiles": [
+            "Οἱ",
+            "οὐρανοὶ",
+            "τοῦ",
+            "πατρὸς",
+            "ἡμῶν"
+          ],
+          "target": [
+            "Οἱ",
+            "οὐρανοὶ",
+            "τοῦ",
+            "πατρὸς",
+            "ἡμῶν"
+          ],
+          "yes": "Yes! Οἱ οὐρανοὶ τοῦ πατρὸς ἡμῶν = “The heavens of our Father.”",
+          "no": "Order: Οἱ οὐρανοὶ (the heavens) τοῦ πατρὸς ἡμῶν (of our Father)."
+        },
+        {
+          "id": "lpg1_6",
+          "kind": "tiles",
+          "ref": "Exercise 1.6 · Build with Vocative",
+          "english": "“O Father of the heavens!”",
+          "prompt": "Build this fresh Greek invocation:",
           "tiles": [
             "Πάτερ",
-            "ἐν",
-            "τοῖς",
-            "οὐρανοῖς"
+            "τῶν",
+            "οὐρανῶν"
           ],
           "target": [
             "Πάτερ",
-            "ἐν",
-            "τοῖς",
-            "οὐρανοῖς"
+            "τῶν",
+            "οὐρανῶν"
           ],
-          "yes": "Yes. Πάτερ ἐν τοῖς οὐρανοῖς",
-          "no": "Order: Πάτερ ἐν τοῖς οὐρανοῖς"
+          "yes": "Yes! Πάτερ (voc.) τῶν οὐρανῶν (gen. pl.) = “O Father of the heavens!”",
+          "no": "Order: Πάτερ (vocative) τῶν οὐρανῶν (of the heavens)."
         }
       ]
     },
@@ -378,96 +431,120 @@
         {
           "id": "lpg2_1",
           "kind": "choose",
-          "ref": "Exercise 1.1",
-          "greek": "Ἁγιασθήτω ἡ βασιλεία σου ἐπὶ γῆς.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 2.1 · Choose the -τω Imperative",
+          "greek": "___ τὸ θέλημά σου ἐν οὐρανῷ.",
+          "prompt": "Complete “May your will BE DONE in heaven”:",
           "options": [
-            "May your kingdom be hallowed on earth.",
-            "May your name come in heaven.",
-            "May your will be hallowed.",
-            "Our kingdom is on earth."
+            "Γενηθήτω",
+            "Ἐλθέτω",
+            "Ἁγιασθήτω",
+            "Πάτερ"
           ],
-          "answer": "May your kingdom be hallowed on earth.",
-          "yes": "Yes. Ἁγιασθήτω ἡ βασιλεία σου ἐπὶ γῆς. = May your kingdom be hallowed on earth.",
-          "no": "Check the text: Ἁγιασθήτω ἡ βασιλεία σου ἐπὶ γῆς. = May your kingdom be hallowed on earth."
+          "answer": "Γενηθήτω",
+          "yes": "Yes! Γενηθήτω (3sg. aor. pass. impv. of γίνομαι) = “may it be done / come to pass.”",
+          "no": "Γενηθήτω means “may it be done”; ἐλθέτω = “may it come”; ἁγιασθήτω = “may it be hallowed.”"
         },
         {
           "id": "lpg2_2",
           "kind": "choose",
-          "ref": "Exercise 1.2",
-          "greek": "Ἐλθέτω τὸ θέλημά σου ἐν οὐρανῷ.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 2.2 · Active vs. Passive -τω",
+          "greek": "ἁγιασθήτω · ἐλθέτω · γενηθήτω",
+          "prompt": "Which of these three 3rd-person imperatives is ACTIVE (“may it come”) rather than passive?",
           "options": [
-            "May your will come in heaven.",
-            "May your kingdom come on earth.",
-            "Your name is in heaven.",
-            "Your will was on earth."
+            "ἐλθέτω",
+            "ἁγιασθήτω",
+            "γενηθήτω",
+            "All three are passive"
           ],
-          "answer": "May your will come in heaven.",
-          "yes": "Yes. Ἐλθέτω τὸ θέλημά σου ἐν οὐρανῷ. = May your will come in heaven.",
-          "no": "Check the text: Ἐλθέτω τὸ θέλημά σου ἐν οὐρανῷ. = May your will come in heaven."
+          "answer": "ἐλθέτω",
+          "yes": "Yes! Ἐλθέτω (from ἔρχομαι) is aorist active imperative; notice ἁγιασ-θή-τω and γενη-θή-τω both carry the passive -θη- marker!",
+          "no": "Look for the passive -θη- marker in ἁγιασθήτω and γενηθήτω; ἐλθέτω is active (“let it come”)."
         },
         {
           "id": "lpg2_3",
           "kind": "choose",
-          "ref": "Exercise 1.3",
-          "greek": "Γενηθήτω τὸ ὄνομά σου ἐπὶ γῆς.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 2.3 · Fresh Recombination",
+          "greek": "Ἁγιασθήτω ἡ βασιλεία τοῦ πατρὸς ἡμῶν ἐπὶ γῆς.",
+          "prompt": "Translate this fresh sentence combining Lessons 1 & 2:",
           "options": [
-            "May your name come to pass on earth.",
-            "May your will be done in heaven.",
-            "May your kingdom be hallowed.",
-            "Our Father is on earth."
+            "May the kingdom of our Father be hallowed on earth.",
+            "May your name come in heaven.",
+            "Our Father is king of the earth.",
+            "May the earth be hallowed in heaven."
           ],
-          "answer": "May your name come to pass on earth.",
-          "yes": "Yes. Γενηθήτω τὸ ὄνομά σου ἐπὶ γῆς. = May your name come to pass on earth.",
-          "no": "Check the text: Γενηθήτω τὸ ὄνομά σου ἐπὶ γῆς. = May your name come to pass on earth."
+          "answer": "May the kingdom of our Father be hallowed on earth.",
+          "yes": "Yes! Ἁγιασθήτω (“may be hallowed”) + ἡ βασιλεία τοῦ πατρὸς ἡμῶν (“the kingdom of our Father”) + ἐπὶ γῆς (“on earth”).",
+          "no": "Break it down: ἁγιασθήτω (be hallowed) + ἡ βασιλεία (kingdom) + τοῦ πατρὸς ἡμῶν (of our Father) + ἐπὶ γῆς (on earth)."
         },
         {
           "id": "lpg2_4",
-          "kind": "tiles",
-          "ref": "Exercise 2.4",
-          "english": "“May your kingdom come on earth.”",
-          "prompt": "Build the sentence:",
-          "tiles": [
-            "ἐλθέτω",
-            "ἡ",
-            "βασιλεία",
-            "σου",
-            "ἐπὶ",
-            "γῆς"
+          "kind": "choose",
+          "ref": "Exercise 2.4 · Fresh Recombination",
+          "greek": "Ἐλθέτω τὸ θέλημα τοῦ πατρὸς ἡμῶν ἐν οὐρανῷ.",
+          "prompt": "Translate into English:",
+          "options": [
+            "May the will of our Father come in heaven.",
+            "May the name of our Father be done on earth.",
+            "Your kingdom is in heaven.",
+            "May our Father come from heaven."
           ],
-          "target": [
-            "ἐλθέτω",
-            "ἡ",
-            "βασιλεία",
-            "σου",
-            "ἐπὶ",
-            "γῆς"
-          ],
-          "yes": "Yes. ἐλθέτω ἡ βασιλεία σου ἐπὶ γῆς",
-          "no": "Order: ἐλθέτω ἡ βασιλεία σου ἐπὶ γῆς"
+          "answer": "May the will of our Father come in heaven.",
+          "yes": "Yes! Ἐλθέτω (“may come”) + τὸ θέλημα τοῦ πατρὸς ἡμῶν (“the will of our Father”) + ἐν οὐρανῷ (“in heaven”).",
+          "no": "Ἐλθέτω = may come; τὸ θέλημα = the will; τοῦ πατρὸς ἡμῶν = of our Father; ἐν οὐρανῷ = in heaven."
         },
         {
           "id": "lpg2_5",
           "kind": "tiles",
-          "ref": "Exercise 2.5",
-          "english": "“May your will be hallowed.”",
-          "prompt": "Build the sentence:",
+          "ref": "Exercise 2.5 · Build Fresh Sentence",
+          "english": "“May the name of our Father be hallowed on earth.”",
+          "prompt": "Build the Greek sentence:",
           "tiles": [
-            "ἁγιασθήτω",
+            "Ἁγιασθήτω",
             "τὸ",
-            "θέλημά",
-            "σου"
+            "ὄνομα",
+            "τοῦ",
+            "πατρὸς",
+            "ἡμῶν",
+            "ἐπὶ",
+            "γῆς"
           ],
           "target": [
-            "ἁγιασθήτω",
+            "Ἁγιασθήτω",
             "τὸ",
-            "θέλημά",
-            "σου"
+            "ὄνομα",
+            "τοῦ",
+            "πατρὸς",
+            "ἡμῶν",
+            "ἐπὶ",
+            "γῆς"
           ],
-          "yes": "Yes. ἁγιασθήτω τὸ θέλημά σου",
-          "no": "Order: ἁγιασθήτω τὸ θέλημά σου"
+          "yes": "Yes! Ἁγιασθήτω τὸ ὄνομα τοῦ πατρὸς ἡμῶν ἐπὶ γῆς.",
+          "no": "Order: Ἁγιασθήτω τὸ ὄνομα τοῦ πατρὸς ἡμῶν ἐπὶ γῆς."
+        },
+        {
+          "id": "lpg2_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.6 · Build Fresh Sentence",
+          "english": "“May your kingdom come on earth.”",
+          "prompt": "Build the Greek sentence:",
+          "tiles": [
+            "Ἐλθέτω",
+            "ἡ",
+            "βασιλεία",
+            "σου",
+            "ἐπὶ",
+            "γῆς"
+          ],
+          "target": [
+            "Ἐλθέτω",
+            "ἡ",
+            "βασιλεία",
+            "σου",
+            "ἐπὶ",
+            "γῆς"
+          ],
+          "yes": "Yes! Ἐλθέτω ἡ βασιλεία σου ἐπὶ γῆς.",
+          "no": "Order: Ἐλθέτω ἡ βασιλεία σου ἐπὶ γῆς."
         }
       ]
     },
@@ -588,44 +665,76 @@
         {
           "id": "lpg3_1",
           "kind": "choose",
-          "ref": "Exercise 1.1",
-          "greek": "Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον ἐπὶ γῆς.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 3.1 · Dative Pronoun (ἡμῖν)",
+          "greek": "Πάτερ ἡμῶν, δὸς ___ τὸν ἄρτον σήμερον.",
+          "prompt": "Choose the DATIVE form meaning “to us”:",
           "options": [
-            "Our Father, give us bread on earth.",
-            "Our Father, give us heaven today.",
-            "Give our kingdom to earth.",
-            "Our bread is in heaven."
+            "ἡμῖν",
+            "ἡμεῖς",
+            "ἡμῶν",
+            "ἡμᾶς"
           ],
-          "answer": "Our Father, give us bread on earth.",
-          "yes": "Yes. Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον ἐπὶ γῆς. = Our Father, give us bread on earth.",
-          "no": "Check the text: Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον ἐπὶ γῆς. = Our Father, give us bread on earth."
+          "answer": "ἡμῖν",
+          "yes": "Yes! Ἡμῖν is dative plural (“to us” — indirect object of δός “give”).",
+          "no": "The indirect object “to us” takes the dative plural: ἡμῖν."
         },
         {
           "id": "lpg3_2",
           "kind": "choose",
-          "ref": "Exercise 1.2",
-          "greek": "Δὸς ἡμῖν τὴν βασιλείαν σου σήμερον.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 3.2 · Genitive Pronoun (ἡμῶν)",
+          "greek": "Δὸς ἡμῖν τὸν ἄρτον ___ σήμερον.",
+          "prompt": "Choose the GENITIVE form meaning “our / of us”:",
           "options": [
-            "Give us your kingdom today.",
-            "Give us our daily bread today.",
-            "May your kingdom come in heaven.",
-            "Hallowed be your name today."
+            "ἡμῶν",
+            "ἡμεῖς",
+            "ἡμῖν",
+            "ἡμᾶς"
           ],
-          "answer": "Give us your kingdom today.",
-          "yes": "Yes. Δὸς ἡμῖν τὴν βασιλείαν σου σήμερον. = Give us your kingdom today.",
-          "no": "Check the text: Δὸς ἡμῖν τὴν βασιλείαν σου σήμερον. = Give us your kingdom today."
+          "answer": "ἡμῶν",
+          "yes": "Yes! Ἡμῶν is genitive plural (“of us / our”).",
+          "no": "Possession (“our / of us”) uses the genitive plural: ἡμῶν."
         },
         {
           "id": "lpg3_3",
+          "kind": "choose",
+          "ref": "Exercise 3.3 · Contrast Two Cases",
+          "greek": "Δὸς ἡμῖν τὴν βασιλείαν τοῦ πατρὸς ἡμῶν.",
+          "prompt": "Identify the cases of ἡμῖν and ἡμῶν in order:",
+          "options": [
+            "Dative (“to us”), then Genitive (“our / of us”)",
+            "Genitive (“of us”), then Accusative (“us”)",
+            "Nominative (“we”), then Dative (“to us”)",
+            "Accusative (“us”), then Nominative (“we”)"
+          ],
+          "answer": "Dative (“to us”), then Genitive (“our / of us”)",
+          "yes": "Yes! Δὸς ἡμῖν (“give to us” — dative) + τοῦ πατρὸς ἡμῶν (“of our Father” — genitive).",
+          "no": "Ἡμῖν = dative (“to us”); ἡμῶν = genitive (“our / of us”)."
+        },
+        {
+          "id": "lpg3_4",
+          "kind": "choose",
+          "ref": "Exercise 3.4 · Fresh Sentence",
+          "greek": "Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον ἐπὶ γῆς σήμερον.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father, give us bread on earth today.",
+            "We give bread to our Father on earth.",
+            "Our bread is in the heavens today.",
+            "May our Father come to earth today."
+          ],
+          "answer": "Our Father, give us bread on earth today.",
+          "yes": "Yes! Πάτερ ἡμῶν (voc. + gen.) + δὸς ἡμῖν (impv. + dat.) + ἄρτον ἐπὶ γῆς σήμερον.",
+          "no": "Check each form: Πάτερ ἡμῶν (Our Father), δὸς ἡμῖν (give us), ἄρτον (bread), ἐπὶ γῆς (on earth), σήμερον (today)."
+        },
+        {
+          "id": "lpg3_5",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
+          "ref": "Exercise 3.5 · Build with Genitive + Dative",
           "english": "“Our Father, give us bread today.”",
-          "prompt": "Build the sentence:",
+          "prompt": "Build the Greek sentence:",
           "tiles": [
             "Πάτερ",
-            "ἡμῶν",
+            "ἡμῶν,",
             "δὸς",
             "ἡμῖν",
             "ἄρτον",
@@ -633,14 +742,41 @@
           ],
           "target": [
             "Πάτερ",
-            "ἡμῶν",
+            "ἡμῶν,",
             "δὸς",
             "ἡμῖν",
             "ἄρτον",
             "σήμερον"
           ],
-          "yes": "Yes. Πάτερ ἡμῶν δὸς ἡμῖν ἄρτον σήμερον",
-          "no": "Order: Πάτερ ἡμῶν δὸς ἡμῖν ἄρτον σήμερον"
+          "yes": "Yes! Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον σήμερον.",
+          "no": "Order: Πάτερ ἡμῶν, δὸς ἡμῖν ἄρτον σήμερον."
+        },
+        {
+          "id": "lpg3_6",
+          "kind": "tiles",
+          "ref": "Exercise 3.6 · Build Fresh Sentence",
+          "english": "“Give us your kingdom today, Father.”",
+          "prompt": "Build the Greek sentence:",
+          "tiles": [
+            "Δὸς",
+            "ἡμῖν",
+            "τὴν",
+            "βασιλείαν",
+            "σου",
+            "σήμερον,",
+            "Πάτερ"
+          ],
+          "target": [
+            "Δὸς",
+            "ἡμῖν",
+            "τὴν",
+            "βασιλείαν",
+            "σου",
+            "σήμερον,",
+            "Πάτερ"
+          ],
+          "yes": "Yes! Δὸς ἡμῖν τὴν βασιλείαν σου σήμερον, Πάτερ.",
+          "no": "Order: Δὸς ἡμῖν τὴν βασιλείαν σου σήμερον, Πάτερ."
         }
       ]
     },
@@ -774,43 +910,75 @@
         {
           "id": "lpg4_1",
           "kind": "choose",
-          "ref": "Exercise 1.1",
-          "greek": "Ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 4.1 · Imperative Form (ἄφες)",
+          "greek": "___ ἡμῖν τὰ ὀφειλήματα ἡμῶν, Πάτερ.",
+          "prompt": "Choose the 2nd sg. aorist IMPERATIVE (“Forgive!”):",
           "options": [
-            "We have forgiven our debtors today.",
-            "Our debtors have forgiven us today.",
-            "Give bread to our debtors today.",
-            "We have not forgiven our debtors."
+            "Ἄφες",
+            "Ἀφήκαμεν",
+            "Δός",
+            "Ἐλθέτω"
           ],
-          "answer": "We have forgiven our debtors today.",
-          "yes": "Yes. Ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον. = We have forgiven our debtors today.",
-          "no": "Check the text: Ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον. = We have forgiven our debtors today."
+          "answer": "Ἄφες",
+          "yes": "Yes! Ἄφες is the 2nd sg. aorist active imperative of ἀφίημι (“forgive / cancel!”).",
+          "no": "Ἄφες = imperative (“forgive!”); ἀφήκαμεν = 1st pl. indicative (“we have forgiven”)."
         },
         {
           "id": "lpg4_2",
           "kind": "choose",
-          "ref": "Exercise 1.2",
-          "greek": "Πάτερ ἡμῶν, ἄφες ἡμῖν σήμερον.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 4.2 · Indicative Form (ἀφήκαμεν)",
+          "greek": "Καὶ ἡμεῖς ___ τοῖς ὀφειλέταις ἡμῶν σήμερον.",
+          "prompt": "Choose the 1st pl. aorist INDICATIVE (“we have forgiven”):",
           "options": [
-            "Our Father, forgive us today.",
-            "Our Father, give us bread today.",
-            "Forgive our kingdom today.",
-            "We forgive your name."
+            "ἀφήκαμεν",
+            "ἄφες",
+            "γενηθήτω",
+            "ἁγιασθήτω"
           ],
-          "answer": "Our Father, forgive us today.",
-          "yes": "Yes. Πάτερ ἡμῶν, ἄφες ἡμῖν σήμερον. = Our Father, forgive us today.",
-          "no": "Check the text: Πάτερ ἡμῶν, ἄφες ἡμῖν σήμερον. = Our Father, forgive us today."
+          "answer": "ἀφήκαμεν",
+          "yes": "Yes! Ἡμεῖς (nom. “we”) pairs with ἀφήκαμεν (1st pl. aorist indicative “we have forgiven”).",
+          "no": "With subject ἡμεῖς (“we”), use the 1st plural indicative: ἀφήκαμεν."
         },
         {
           "id": "lpg4_3",
+          "kind": "choose",
+          "ref": "Exercise 4.3 · Dative Plural Recognition",
+          "greek": "τοῖς ὀφειλέταις ἡμῶν",
+          "prompt": "Why is τοῖς ὀφειλέταις (“our debtors”) in the DATIVE PLURAL?",
+          "options": [
+            "Because ἀφίημι takes the person forgiven in the dative (“to our debtors”).",
+            "Because it is the subject of the sentence.",
+            "Because it means “in our debtors.”",
+            "Because it is a vocative direct address."
+          ],
+          "answer": "Because ἀφίημι takes the person forgiven in the dative (“to our debtors”).",
+          "yes": "Yes! Just like ἄφες ἡμῖν (“forgive TO US”), ἀφίημι takes the person forgiven in the dative case.",
+          "no": "Notice the parallel with ἄφες ἡμῖν (“forgive TO US”): ἀφίημι takes the person forgiven in the dative."
+        },
+        {
+          "id": "lpg4_4",
+          "kind": "choose",
+          "ref": "Exercise 4.4 · Fresh Recombination",
+          "greek": "Πάτερ ἡμῶν, ἄφες ἡμῖν σήμερον, ὡς καὶ ἡμεῖς ἀφήκαμεν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father, forgive us today, as we also have forgiven.",
+            "We ask our debtors to forgive our Father today.",
+            "Our Father has given bread to our debtors today.",
+            "May our debts come on earth today."
+          ],
+          "answer": "Our Father, forgive us today, as we also have forgiven.",
+          "yes": "Yes! Notice the contrast: ἄφες (impv. “forgive!”) vs. ἡμεῖς ἀφήκαμεν (ind. “we have forgiven”).",
+          "no": "Ἄφες ἡμῖν = forgive us; ὡς καὶ ἡμεῖς ἀφήκαμεν = as we also have forgiven."
+        },
+        {
+          "id": "lpg4_5",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
-          "english": "“We forgive our debtors today.”",
-          "prompt": "Build the sentence:",
+          "ref": "Exercise 4.5 · Build with Indicative",
+          "english": "“We have forgiven our debtors today.”",
+          "prompt": "Build the Greek sentence using ἡμεῖς + ἀφήκαμεν:",
           "tiles": [
-            "ἡμεῖς",
+            "Ἡμεῖς",
             "ἀφήκαμεν",
             "τοῖς",
             "ὀφειλέταις",
@@ -818,15 +986,36 @@
             "σήμερον"
           ],
           "target": [
-            "ἡμεῖς",
+            "Ἡμεῖς",
             "ἀφήκαμεν",
             "τοῖς",
             "ὀφειλέταις",
             "ἡμῶν",
             "σήμερον"
           ],
-          "yes": "Yes. ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον",
-          "no": "Order: ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον"
+          "yes": "Yes! Ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον.",
+          "no": "Order: Ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν σήμερον."
+        },
+        {
+          "id": "lpg4_6",
+          "kind": "tiles",
+          "ref": "Exercise 4.6 · Build with Imperative",
+          "english": "“Father, forgive us today.”",
+          "prompt": "Build the Greek sentence using Πάτερ + ἄφες:",
+          "tiles": [
+            "Πάτερ,",
+            "ἄφες",
+            "ἡμῖν",
+            "σήμερον"
+          ],
+          "target": [
+            "Πάτερ,",
+            "ἄφες",
+            "ἡμῖν",
+            "σήμερον"
+          ],
+          "yes": "Yes! Πάτερ, ἄφες ἡμῖν σήμερον.",
+          "no": "Order: Πάτερ, ἄφες ἡμῖν σήμερον."
         }
       ]
     },
@@ -959,44 +1148,76 @@
         {
           "id": "lpg5_1",
           "kind": "choose",
-          "ref": "Exercise 1.1",
-          "greek": "Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ πειρασμοῦ.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 5.1 · Prohibition Grammar",
+          "greek": "μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν",
+          "prompt": "Why does Greek use εἰσενέγκῃς (aorist SUBJUNCTIVE) here instead of an aorist imperative?",
           "options": [
-            "Our Father, deliver us from temptation.",
-            "Our Father, lead us into temptation.",
-            "Deliver us from bread today.",
-            "Forgive the evil one."
+            "Greek prohibitions of a specific action use μή + aorist subjunctive (“do not lead”).",
+            "Greek has no imperative mood for verbs.",
+            "Because the sentence is in the past tense.",
+            "Because ἡμᾶς is nominative plural."
           ],
-          "answer": "Our Father, deliver us from temptation.",
-          "yes": "Yes. Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ πειρασμοῦ. = Our Father, deliver us from temptation.",
-          "no": "Check the text: Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ πειρασμοῦ. = Our Father, deliver us from temptation."
+          "answer": "Greek prohibitions of a specific action use μή + aorist subjunctive (“do not lead”).",
+          "yes": "Yes! Standard Koine Greek rule: a positive command uses the aorist imperative (ῥῦσαι), while a prohibition uses μή + aorist subjunctive (μὴ εἰσενέγκῃς).",
+          "no": "In Greek, a specific prohibition (“do not…”) uses μή + aorist subjunctive rather than an aorist imperative."
         },
         {
           "id": "lpg5_2",
           "kind": "choose",
-          "ref": "Exercise 1.2",
-          "greek": "Μὴ εἰσενέγκῃς ἡμᾶς εἰς τὸν πονηρόν, ἀλλὰ δὸς ἡμῖν ἄρτον.",
-          "prompt": "Translate into English:",
+          "ref": "Exercise 5.2 · Accusative Pronoun (ἡμᾶς)",
+          "greek": "Πάτερ ἡμῶν, ῥῦσαι ___ ἀπὸ τοῦ πονηροῦ.",
+          "prompt": "Choose the ACCUSATIVE direct object (“us”):",
           "options": [
-            "Lead us not into the evil one, but give us bread.",
-            "Lead us into temptation and give us bread.",
-            "Deliver us from bread and temptation.",
-            "Forgive us not today."
+            "ἡμᾶς",
+            "ἡμεῖς",
+            "ἡμῖν",
+            "ἡμῶν"
           ],
-          "answer": "Lead us not into the evil one, but give us bread.",
-          "yes": "Yes. Μὴ εἰσενέγκῃς ἡμᾶς εἰς τὸν πονηρόν, ἀλλὰ δὸς ἡμῖν ἄρτον. = Lead us not into the evil one, but give us bread.",
-          "no": "Check the text: Μὴ εἰσενέγκῃς ἡμᾶς εἰς τὸν πονηρόν, ἀλλὰ δὸς ἡμῖν ἄρτον. = Lead us not into the evil one, but give us bread."
+          "answer": "ἡμᾶς",
+          "yes": "Yes! Ἡμᾶς is accusative plural — the direct object of ῥῦσαι (“deliver us!”).",
+          "no": "Direct object (“deliver US”) takes the accusative plural: ἡμᾶς."
         },
         {
           "id": "lpg5_3",
+          "kind": "choose",
+          "ref": "Exercise 5.3 · Fresh Recombination",
+          "greek": "Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ πειρασμοῦ καὶ δὸς ἡμῖν ἄρτον σήμερον.",
+          "prompt": "Translate this fresh sentence combining Lessons 3 & 5:",
+          "options": [
+            "Our Father, deliver us from temptation and give us bread today.",
+            "Lead us into temptation and forgive our debts.",
+            "We deliver our debtors from the evil one today.",
+            "May your kingdom deliver bread from heaven."
+          ],
+          "answer": "Our Father, deliver us from temptation and give us bread today.",
+          "yes": "Yes! Notice the three pronoun cases in one sentence: ἡμῶν (gen.), ἡμᾶς (acc.), ἡμῖν (dat.)!",
+          "no": "ῥῦσαι ἡμᾶς ἀπὸ πειρασμοῦ = deliver us from temptation; δὸς ἡμῖν ἄρτον σήμερον = give us bread today."
+        },
+        {
+          "id": "lpg5_4",
+          "kind": "choose",
+          "ref": "Exercise 5.4 · Fresh Recombination",
+          "greek": "Μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ γενηθήτω τὸ θέλημά σου.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Do not lead us into temptation, but may your will be done.",
+            "Deliver us from earth, and may your name come.",
+            "We have not led our debtors into temptation.",
+            "Our Father leads us into his kingdom."
+          ],
+          "answer": "Do not lead us into temptation, but may your will be done.",
+          "yes": "Yes! Μὴ εἰσενέγκῃς (prohibition) + ἀλλὰ γενηθήτω τὸ θέλημά σου (3sg. imperative).",
+          "no": "Μὴ εἰσενέγκῃς = do not lead; ἀλλὰ = but; γενηθήτω τὸ θέλημά σου = may your will be done."
+        },
+        {
+          "id": "lpg5_5",
           "kind": "tiles",
-          "ref": "Exercise 2.3",
+          "ref": "Exercise 5.5 · Build Positive Command",
           "english": "“Our Father, deliver us from the evil one.”",
-          "prompt": "Build the sentence:",
+          "prompt": "Build the Greek sentence using ῥῦσαι + ἡμᾶς:",
           "tiles": [
             "Πάτερ",
-            "ἡμῶν",
+            "ἡμῶν,",
             "ῥῦσαι",
             "ἡμᾶς",
             "ἀπὸ",
@@ -1005,15 +1226,40 @@
           ],
           "target": [
             "Πάτερ",
-            "ἡμῶν",
+            "ἡμῶν,",
             "ῥῦσαι",
             "ἡμᾶς",
             "ἀπὸ",
             "τοῦ",
             "πονηροῦ"
           ],
-          "yes": "Yes. Πάτερ ἡμῶν ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ",
-          "no": "Order: Πάτερ ἡμῶν ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ"
+          "yes": "Yes! Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.",
+          "no": "Order: Πάτερ ἡμῶν, ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ."
+        },
+        {
+          "id": "lpg5_6",
+          "kind": "tiles",
+          "ref": "Exercise 5.6 · Build Prohibition",
+          "english": "“Do not lead us into temptation, Father.”",
+          "prompt": "Build the Greek prohibition using Μὴ + εἰσενέγκῃς:",
+          "tiles": [
+            "Μὴ",
+            "εἰσενέγκῃς",
+            "ἡμᾶς",
+            "εἰς",
+            "πειρασμόν,",
+            "Πάτερ"
+          ],
+          "target": [
+            "Μὴ",
+            "εἰσενέγκῃς",
+            "ἡμᾶς",
+            "εἰς",
+            "πειρασμόν,",
+            "Πάτερ"
+          ],
+          "yes": "Yes! Μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, Πάτερ.",
+          "no": "Order: Μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, Πάτερ."
         }
       ]
     }
