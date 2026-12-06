@@ -287,6 +287,60 @@ ME_GLOSSARY = [
     (["salm", "psalm"], "salm", "psalm", "noun"),
     (["amen"], "amen", "amen, truly", "particle"),
     (["alleluya"], "alleluya", "Alleluia (praise the LORD)", "interjection"),
+    # High-frequency Wycliffe words & biblical proper names
+    (["a", "an"], "a / an", "a, an (indefinite article)", "article"),
+    (["thing", "thingis", "thyng", "thyngis"], "thing", "thing, matter, deed", "noun"),
+    (["out", "oute"], "out", "out, forth", "adverb"),
+    (["these", "thise"], "these", "these", "demonstrative"),
+    (["dai", "daies", "dayes"], "dai", "day, days", "noun"),
+    (["ayens", "agens", "ayen"], "ayens / ayen", "against; again, back", "preposition"),
+    (["therof", "therynne", "therto", "therwith", "therbi", "therfro"], "therof", "thereof, therein, thereto", "adverb"),
+    (["doun", "down"], "doun", "down", "adverb"),
+    (["awei", "away", "awey"], "awei", "away", "adverb"),
+    (["forth"], "forth", "forth, forward, out", "adverb"),
+    (["bifor", "bifore", "before"], "bifore", "before, in front of", "preposition"),
+    (["aftir", "after"], "aftir", "after, according to", "preposition"),
+    (["silf", "self", "himsilf", "hymsilf", "themsilf", "hemsilf", "mysilf", "thisilf"], "silf", "self (himself, myself, themselves)", "pronoun"),
+    (["togidere", "togider", "togidre"], "togidere", "together", "adverb"),
+    (["yyue", "yyueth", "yyuen", "yaf", "youun"], "yyuen", "to give (OE giefan)", "verb"),
+    (["ful", "full", "fulli"], "ful", "full, very, fully", "adjective"),
+    (["whether", "whethir"], "whether", "whether", "conjunction"),
+    (["yeer", "yeeris", "yer", "yeris"], "yeer", "year, years", "noun"),
+    (["ony", "eny", "any"], "ony", "any", "pronoun"),
+    (["more", "moore", "mo"], "more", "more, greater", "adverb"),
+    (["hundrid", "hundred", "hundridis"], "hundrid", "hundred", "numeral"),
+    (["thousynde", "thousand", "thousyndis"], "thousynde", "thousand", "numeral"),
+    (["o"], "O", "O! (vocative interjection)", "interjection"),
+    (["lijf", "lyf", "liif"], "lijf", "life", "noun"),
+    (["drede", "dredde", "dredden", "dredith", "dredeful"], "drede", "fear, dread, reverence; to fear", "noun / verb"),
+    (["vois", "voys", "voices"], "vois", "voice, sound", "noun"),
+    (["deed", "deede", "dede"], "deed", "dead; deed", "adjective"),
+    (["siyt", "siyte", "sight"], "siyt", "sight, vision, presence", "noun"),
+    (["yede", "yeden"], "yeden", "went (ME past tense of goon, OE ēode)", "verb"),
+    (["seruaunt", "seruauntis", "seruant"], "seruaunt", "servant, bondservant", "noun"),
+    (["weie", "weies", "wey"], "weie", "way, road, path", "noun"),
+    (["israel", "israels"], "Israel", "Israel", "proper noun"),
+    (["dauid", "dauith"], "Dauid", "David", "proper noun"),
+    (["jerusalem", "ierusalem"], "Jerusalem", "Jerusalem", "proper noun"),
+    (["juda", "iuda", "judas"], "Juda", "Judah, Judas", "proper noun"),
+    (["moises", "moyses"], "Moises", "Moses", "proper noun"),
+    (["egipt", "egypt"], "Egipt", "Egypt", "proper noun"),
+    (["jhesu", "jhesus", "iesu", "iesus"], "Jhesu", "Jesus", "proper noun"),
+    (["abraham", "abram"], "Abraham", "Abraham", "proper noun"),
+    (["jacob", "iacob"], "Jacob", "Jacob, James", "proper noun"),
+    (["isaac", "ysaac"], "Isaac", "Isaac", "proper noun"),
+    (["saul"], "Saul", "Saul", "proper noun"),
+    (["salomon", "solomon"], "Salomon", "Solomon", "proper noun"),
+    (["aaron"], "Aaron", "Aaron", "proper noun"),
+    (["joseph", "ioseph"], "Joseph", "Joseph", "proper noun"),
+    (["babiloyne", "babilon"], "Babiloyne", "Babylon", "proper noun"),
+    (["petir", "petre", "peter"], "Petir", "Peter", "proper noun"),
+    (["poul", "paul"], "Poul", "Paul", "proper noun"),
+    (["joon", "iohn", "john"], "Joon", "John", "proper noun"),
+    (["marie", "mary"], "Marie", "Mary", "proper noun"),
+    (["galilee", "galile"], "Galilee", "Galilee", "proper noun"),
+    (["judee", "iudee"], "Judee", "Judea", "proper noun"),
+    (["farisees", "fariseis"], "Farisees", "Pharisees", "proper noun"),
 ]
 
 
@@ -302,8 +356,79 @@ def load_english_verses(book, ch):
     return {str(row[0]): row[2] for row in data if len(row) >= 3}
 
 
+def load_modern_english_dict():
+    words = set()
+    p = "/usr/share/dict/words"
+    if os.path.exists(p):
+        with open(p, "r", encoding="utf-8", errors="ignore") as f:
+            for line in f:
+                w = line.strip().lower()
+                if len(w) >= 2 and w.isalpha():
+                    words.add(w)
+    return words
+
+
+def normalize_me_to_modern(w, eng_dict):
+    """Map a Middle English spelling to a verified Modern English word if unambiguous."""
+    if w in eng_dict:
+        return w
+    cands = []
+    # Common systematic Middle English -> Modern English spelling shifts
+    base = w.replace("ij", "i").replace("sch", "sh")
+    cands.append(base)
+    cands.append(base.replace("y", "i"))
+    # Verb & plural endings
+    if base.endswith("is") and len(base) > 3:
+        cands.extend([base[:-2] + "s", base[:-2] + "es", base[:-2]])
+    if base.endswith("ith") and len(base) > 4:
+        cands.extend([base[:-3] + "s", base[:-3] + "es", base[:-3] + "e", base[:-3]])
+    if base.endswith("eth") and len(base) > 4:
+        cands.extend([base[:-3] + "s", base[:-3] + "es", base[:-3] + "e", base[:-3]])
+    if base.endswith("ide") and len(base) > 4:
+        cands.extend([base[:-3] + "ed", base[:-3] + "d", base[:-3] + "e", base[:-3]])
+    if base.endswith("ede") and len(base) > 4:
+        cands.extend([base[:-3] + "ed", base[:-3] + "e", base[:-3]])
+    if base.endswith("ynge") and len(base) > 5:
+        cands.extend([base[:-4] + "ing", base[:-4] + "e", base[:-4]])
+    if base.endswith("inge") and len(base) > 5:
+        cands.extend([base[:-4] + "ing", base[:-4]])
+    if base.endswith("cioun") and len(base) > 6:
+        cands.append(base[:-5] + "tion")
+    if base.endswith("tioun") and len(base) > 6:
+        cands.append(base[:-5] + "tion")
+    if base.endswith("oun") and len(base) > 4:
+        cands.append(base[:-3] + "on")
+    if base.endswith("e") and len(base) > 3:
+        cands.append(base[:-1])
+    if "u" in base:
+        cands.append(base.replace("u", "v"))
+    if "ou" in base:
+        cands.append(base.replace("ou", "ow"))
+    if "oo" in base:
+        cands.append(base.replace("oo", "o"))
+    if "ee" in base:
+        cands.append(base.replace("ee", "e"))
+    if "ei" in base:
+        cands.append(base.replace("ei", "ay"))
+    if "iyt" in base:
+        cands.append(base.replace("iyt", "ight"))
+    if "yyt" in base:
+        cands.append(base.replace("yyt", "ight"))
+    if "uy" in base:
+        cands.append(base.replace("uy", "igh"))
+    for c in cands:
+        if c in eng_dict and len(c) >= 2:
+            return c
+        c2 = c.replace("y", "i")
+        if c2 in eng_dict and len(c2) >= 2:
+            return c2
+    return None
+
+
 def main():
     os.makedirs(ENM_DIR, exist_ok=True)
+    eng_dict = load_modern_english_dict()
+    print(f"Loaded {len(eng_dict)} Modern English dictionary words.")
     lex = {}
     surf_map = {}
     next_id = 1
@@ -315,13 +440,40 @@ def main():
         for f in forms:
             surf_map[norm_me(f)] = (lid, pos)
 
-    HONEST_FB = 9999
+    HONEST_FB = 99999
     lex[str(HONEST_FB)] = [
         "Middle English",
         "Wycliffe Middle English word (tap Middle English Dictionary below)",
         "word",
         "John Wycliffe & John Purvey (c. 1395, translated from the Latin Vulgate).",
     ]
+
+    mod_to_lid = {}
+    auto_matched = 0
+
+    def resolve_me(tok):
+        nonlocal next_id, auto_matched
+        nm = norm_me(tok)
+        if not nm:
+            return HONEST_FB, ""
+        if nm in surf_map:
+            return surf_map[nm]
+        mod = normalize_me_to_modern(nm, eng_dict)
+        if mod:
+            if mod not in mod_to_lid:
+                lid = next_id
+                next_id += 1
+                lex[str(lid)] = [
+                    nm,
+                    f"Modern English: “{mod}”",
+                    "word",
+                    f"Middle English spelling of “{mod}” (Wycliffe 1395).",
+                ]
+                mod_to_lid[mod] = lid
+            surf_map[nm] = (mod_to_lid[mod], "ME")
+            auto_matched += 1
+            return mod_to_lid[mod], "ME"
+        return HONEST_FB, "ME"
 
     wyc = json.load(open(WYCLIFFE_JSON, "r", encoding="utf-8"))
     books_json = json.load(open(os.path.join(DATA_DIR, "books.json"), "r", encoding="utf-8"))
@@ -363,13 +515,11 @@ def main():
                     continue
                 wlist = []
                 for tok in text.split():
-                    nm = norm_me(tok)
-                    if nm in surf_map:
-                        lid, m = surf_map[nm]
-                        matched += 1
-                    else:
-                        lid, m = HONEST_FB, "ME"
+                    lid, m = resolve_me(tok)
+                    if lid == HONEST_FB:
                         fallback += 1
+                    else:
+                        matched += 1
                     wlist.append([tok, lid, m])
                 if wlist:
                     chapters[(t_book, t_ch)][v_num].extend(wlist)
