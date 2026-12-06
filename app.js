@@ -537,7 +537,7 @@
       id: 'heb',
       name: 'Hebrew',
       short: 'Heb',
-      sub: 'Complete Biblical Hebrew Old Testament · RTL (39 books, 929 chapters, WLC/OSHB)',
+      sub: 'Complete Hebrew Bible · RTL (66 books, 1,189 chapters: OT WLC + NT Delitzsch)',
       dir: 'rtl',
       base: 'data/hebrew',
       normQuery: function (h) { return h.replace(/[\u0591-\u05c7]/g, '').trim(); },
