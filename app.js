@@ -533,7 +533,7 @@
       id: 'syr',
       name: 'Syriac',
       short: 'Syr',
-      sub: 'Complete Syriac Peshitta NT · RTL (27 books, 260 chapters · ETCBC / SEDRA)',
+      sub: 'Complete Syriac Peshitta Bible · RTL (80 books, 1,372 chapters: OT + Apocrypha + NT)',
       dir: 'rtl',
       base: 'data/syr',
       normQuery: function (h) { return h.trim(); },
