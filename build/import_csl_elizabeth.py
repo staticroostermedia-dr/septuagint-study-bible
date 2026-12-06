@@ -237,6 +237,72 @@ SLAV_EXTRA = [
     ("иже", "иже", "who, which, that (rel.)", "relative"),
     ("еже", "иже", "which, that (neut. rel.)", "relative"),
     ("яже", "иже", "who, which (fem. rel.)", "relative"),
+    # Top 50+ Church Slavonic OT/NT high-frequency words & full-spelled nomina sacra
+    ("убо", "убо", "therefore, then, indeed", "conjunction"),
+    ("сие", "сей", "this (nom./acc. sg. n.)", "demonstrative"),
+    ("сия", "сей", "these (pl. n./f.)", "demonstrative"),
+    ("сего", "сей", "of this (gen. sg.)", "demonstrative"),
+    ("сему", "сей", "to this (dat. sg.)", "demonstrative"),
+    ("глаголя", "глаголати", "saying, speaking (ptcp.)", "verb"),
+    ("быша", "быти", "were, became (aor. 3pl.)", "verb"),
+    ("бяше", "быти", "was (impf. 3sg.)", "verb"),
+    ("бяху", "быти", "were (impf. 3pl.)", "verb"),
+    ("будет", "быти", "will be (fut. 3sg.)", "verb"),
+    ("будут", "быти", "will be (fut. 3pl.)", "verb"),
+    ("прииде", "приити", "came, arrived (aor. 3sg.)", "verb"),
+    ("приидоша", "приити", "came, arrived (aor. 3pl.)", "verb"),
+    ("изыде", "изыти", "went out, departed (aor. 3sg.)", "verb"),
+    ("изыдоша", "изыти", "went out (aor. 3pl.)", "verb"),
+    ("даде", "дати", "gave (aor. 3sg.)", "verb"),
+    ("даша", "дати", "gave (aor. 3pl.)", "verb"),
+    ("взя", "взяти", "took, received (aor. 3sg.)", "verb"),
+    ("взяша", "взяти", "took (aor. 3pl.)", "verb"),
+    ("реша", "рещи", "said, spoke (aor. 3pl.)", "verb"),
+    ("сотвориша", "сотворити", "did, made (aor. 3pl.)", "verb"),
+    ("елика", "елик", "as many as, whatever, as much as", "pronoun"),
+    ("елико", "елик", "as much as, whatever", "pronoun"),
+    ("окрест", "окрест", "around, round about", "preposition"),
+    ("посреде", "посреде", "in the midst of, among", "preposition"),
+    ("между", "между", "between, among", "preposition"),
+    ("вслед", "вслед", "after, following behind", "preposition"),
+    ("аки", "аки", "as, like, as if", "conjunction"),
+    ("ктому", "ктому", "anymore, any longer, further", "adverb"),
+    ("кийждо", "кийждо", "each, every one", "pronoun"),
+    ("тысяшт", "тысяща", "thousand", "numeral"),
+    ("божия", "божий", "of God, divine (adj.)", "adjective"),
+    ("божий", "божий", "of God, divine (adj.)", "adjective"),
+    ("божию", "божий", "of God, divine (adj.)", "adjective"),
+    ("господен", "господень", "of the Lord, the Lord's (adj.)", "adjective"),
+    ("господня", "господень", "of the Lord, the Lord's (adj.)", "adjective"),
+    ("господню", "господень", "of the Lord, the Lord's (adj.)", "adjective"),
+    ("давид", "Давид", "David", "proper noun"),
+    ("моисей", "Моисей", "Moses", "proper noun"),
+    ("моисея", "Моисей", "Moses (gen./acc.)", "proper noun"),
+    ("израил", "Израиль", "Israel", "proper noun"),
+    ("израилев", "Израилев", "of Israel, Israelite", "adjective"),
+    ("иерусалим", "Иерусалим", "Jerusalem", "proper noun"),
+    ("иуда", "Иуда", "Judah, Judas", "proper noun"),
+    ("иудей", "Иудей", "Jew, Judean", "proper noun"),
+    ("египет", "Египет", "Egypt", "proper noun"),
+    ("вавилон", "Вавилон", "Babylon", "proper noun"),
+    ("авраам", "Авраам", "Abraham", "proper noun"),
+    ("иаков", "Иаков", "Jacob, James", "proper noun"),
+    ("исаак", "Исаак", "Isaac", "proper noun"),
+    ("саул", "Саул", "Saul", "proper noun"),
+    ("соломон", "Соломон", "Solomon", "proper noun"),
+    ("аарон", "Аарон", "Aaron", "proper noun"),
+    ("иосиф", "Иосиф", "Joseph", "proper noun"),
+    ("муж", "муж", "man, husband", "noun"),
+    ("рука", "рука", "hand, arm", "noun"),
+    ("око", "око", "eye", "noun"),
+    ("ухо", "ухо", "ear", "noun"),
+    ("глава", "глава", "head", "noun"),
+    ("тело", "тело", "body", "noun"),
+    ("един", "един", "one, alone", "numeral"),
+    ("два", "два", "two", "numeral"),
+    ("три", "три", "three", "numeral"),
+    ("седм", "седмь", "seven", "numeral"),
+    ("десят", "десять", "ten", "numeral"),
 ]
 
 
@@ -249,23 +315,27 @@ def load_english_verses(book, ch):
 
 
 def main():
-    # 1. Build surface + lemma lookup from existing PROIEL Codex Marianus (57,556 words)
+    # 1. Build surface + stem lookup from pristine PROIEL Codex Marianus in Classics (57,556 words)
     lex_path = os.path.join(CHU_DIR, "lex.json")
     old_idx_path = os.path.join(CHU_DIR, "index.json")
-    lex = json.load(open(lex_path, "r", encoding="utf-8")) if os.path.exists(lex_path) else {}
-    old_idx = json.load(open(old_idx_path, "r", encoding="utf-8")) if os.path.exists(old_idx_path) else {"chapters": []}
+    cl_chu_lex = json.load(open("/Users/babble/.gemini/antigravity/scratch/gallicantus-classics/data/lex_chu.json", "r", encoding="utf-8"))
+    lex = {}
+    for k, e in cl_chu_lex["lex"].items():
+        lex[k] = [e["l"], e["g"], e["p"].lower(), e.get("e", "")]
     max_lid = max((int(k) for k in lex.keys()), default=0)
 
     surf_votes = defaultdict(Counter)
-    for c in old_idx.get("chapters", []):
-        p = os.path.join(CHU_DIR, c["book"], f"{c['ch']}.json")
-        if not os.path.exists(p):
+    cm_dir = "/Users/babble/.gemini/antigravity/scratch/gallicantus-classics/data/works/codex-marianus"
+    m_list = cl_chu_lex.get("morph", [""])
+    for fn in os.listdir(cm_dir):
+        if not fn.endswith(".json"):
             continue
-        d = json.load(open(p, "r", encoding="utf-8"))
-        for v in d.get("verses", []):
-            for surf, lid, morph in v[1]:
+        d = json.load(open(os.path.join(cm_dir, fn), "r", encoding="utf-8"))
+        for v in d:
+            for surf, _trail, lid, mid in v[1]:
                 ns = norm_slav(surf)
                 if ns:
+                    morph = m_list[mid] if mid < len(m_list) else ""
                     surf_votes[ns][(lid, morph)] += 1
 
     # Also seed from lex headwords
@@ -282,6 +352,29 @@ def main():
         lex[str(max_lid)] = [hw, gl, pos, "Church Slavonic Bible (1751 Elizabeth edition)."]
         surf_map[nk] = (max_lid, pos)
 
+    # Build Slavic stem lookup from all headwords & SLAV_EXTRA (min stem len 4 to avoid false hits)
+    SLAV_ENDINGS = (
+        "ове", "еве", "ами", "ями", "еви", "ови", "аго", "яго", "ому", "ему", "ыми", "ими",
+        "оша", "аша", "иша", "еша", "сте", "ити", "ати", "ети", "яти", "ути", "ыти",
+        "ов", "ев", "ом", "ем", "ах", "ях", "ых", "их", "их", "ей", "ий", "ый", "ой", "ая", "яя", "ое", "ее", "ые", "ие", "ую", "юю",
+        "ша", "ше", "ху", "ет", "ит", "ут", "ют", "ат", "ят", "ши", "ти",
+        "а", "я", "у", "ю", "ы", "и", "е", "о",
+    )
+    stem_map = {}
+    for k, entry in lex.items():
+        lid = int(k)
+        ns = norm_slav(entry[0])
+        if len(ns) >= 4:
+            stem_map.setdefault(ns, (lid, entry[2]))
+            for end in SLAV_ENDINGS:
+                if ns.endswith(end) and len(ns) - len(end) >= 4:
+                    stem_map.setdefault(ns[:-len(end)], (lid, entry[2]))
+    # Ensure SLAV_EXTRA stems override
+    for nk, hw, gl, pos in SLAV_EXTRA:
+        lid = surf_map[nk][0]
+        if len(nk) >= 4:
+            stem_map[nk] = (lid, pos)
+
     HONEST_FB = 9999
     lex[str(HONEST_FB)] = [
         "Church Slavonic",
@@ -289,7 +382,7 @@ def main():
         "word",
         "1751/1757 Church Slavonic Elizabeth Bible.",
     ]
-    print(f"Slavonic lookup ready: {len(surf_map)} normalized forms, {len(lex)} lemmas.")
+    print(f"Slavonic lookup ready: {len(surf_map)} surface forms, {len(stem_map)} stems, {len(lex)} lemmas.")
 
     def lookup_slav(tok):
         ns = norm_slav(tok)
@@ -297,6 +390,16 @@ def main():
             return HONEST_FB, ""
         if ns in surf_map:
             return surf_map[ns]
+        if len(ns) >= 4:
+            if ns in stem_map:
+                return stem_map[ns]
+            for end in SLAV_ENDINGS:
+                if ns.endswith(end) and len(ns) - len(end) >= 4:
+                    st = ns[:-len(end)]
+                    if st in stem_map:
+                        return stem_map[st]
+                    if st in surf_map:
+                        return surf_map[st]
         return HONEST_FB, "Slav."
 
     # 2. Parse CSlElizabeth.json
