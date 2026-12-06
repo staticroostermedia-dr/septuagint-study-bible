@@ -516,23 +516,6 @@
   }
   /* ---------- generic language pack registry & dynamic reading modes ---------- */
   var PACK_REGISTRY = {
-    ang: {
-      id: 'ang',
-      name: 'Old English',
-      short: 'OE',
-      sub: 'West Saxon Scripture (31 chapters: complete Mark 1–16 + Matthew, Luke, John, Gen 1, Ps 23)',
-      dir: 'ltr',
-      base: 'data/ang',
-      normQuery: function (h) {
-        return h.split('/')[0].trim().replace(/[āēīōūȳǣċġ]/g, function (c) {
-          return { 'ā':'a','ē':'e','ī':'i','ō':'o','ū':'u','ȳ':'y','ǣ':'æ','ċ':'c','ġ':'g' }[c] || c;
-        });
-      },
-      extLinks: function (q, enc) {
-        return '<a target="_blank" rel="noopener" href="https://bosworthtoller.com/search?q=' + enc(q) + '">Bosworth-Toller</a>' +
-          '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Old_English">Wiktionary</a>';
-      }
-    },
     heb: {
       id: 'heb',
       name: 'Hebrew',
@@ -544,18 +527,6 @@
       extLinks: function (q, enc) {
         return '<a target="_blank" rel="noopener" href="https://www.stepbible.org/?q=version=WLC|strong=' + enc(q) + '">STEP Bible</a>' +
           '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Hebrew">Wiktionary</a>';
-      }
-    },
-    got: {
-      id: 'got',
-      name: 'Gothic',
-      short: 'Got',
-      sub: 'Wulfila’s 4th-c. Bible (136 surviving chapters across 17 NT books · PROIEL)',
-      dir: 'ltr',
-      base: 'data/got',
-      normQuery: function (h) { return h.split('/')[0].trim(); },
-      extLinks: function (q, enc) {
-        return '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' + enc(q) + '#Gothic">Wiktionary</a>';
       }
     },
     syr: {
@@ -573,9 +544,9 @@
     },
     chu: {
       id: 'chu',
-      name: 'Old Church Slavonic',
-      short: 'OCS',
-      sub: 'Codex Marianus 11th-c. Gospels (85 chapters: Matthew, Mark, Luke, John · PROIEL)',
+      name: 'Church Slavonic',
+      short: 'Slav',
+      sub: 'Church Slavonic Bible (expanding to full 1751 Elizabeth Bible)',
       dir: 'ltr',
       base: 'data/chu',
       normQuery: function (h) { return h.trim(); },
