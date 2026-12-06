@@ -43,7 +43,7 @@ def norm_cons(s):
 NT_GLOSSARY = [
     (9101, "יֵשׁוּעַ", "Jesus (Yeshua — 'the LORD saves')", "proper noun", "Hebrew name of Jesus; shortened form of Yehoshua (Joshua)."),
     (9102, "פֶּטְרוֹס", "Peter", "proper noun", "Greek Petros ('rock'); Aramaic Cephas."),
-    (9103, "פָּאוּלוֹס", "Paul", "proper noun", "The Apostle Paul (Saul of Tarsus)."),
+    (9103, "פּוֹלוֹס", "Paul", "proper noun", "The Apostle Paul (Saul of Tarsus)."),
     (9104, "יוֹחָנָן", "John", "proper noun", "Hebrew Yochanan ('YHWH is gracious')."),
     (9105, "שָׁלִיחַ", "apostle, messenger, emissary", "noun", "Hebrew shaliach ('one sent'); corresponds to Greek apostolos."),
     (9106, "שְׁלִיחִים", "apostles, emissaries", "noun", "Plural of shaliach ('one sent')."),
@@ -121,6 +121,41 @@ NT_GLOSSARY = [
     (9178, "כָּךְ", "so, thus", "adverb", "Adverb 'thus, so'."),
     (9179, "כְּמוֹ", "like, as", "preposition", "Preposition 'like, as' (Strong's H3644)."),
     (9180, "אֵצֶל", "beside, near, at", "preposition", "Preposition (Strong's H681)."),
+    (9181, "יְרוּשָׁלַיִם", "Jerusalem", "proper noun", "Strong's H3389 (plene spelling ירושלים)."),
+    (9182, "טִימוֹתִיּוֹס", "Timothy", "proper noun", "Timothy, companion of Paul."),
+    (9183, "פֶסְטוֹס", "Festus (Porcius Festus)", "proper noun", "Roman procurator of Judea."),
+    (9184, "אַגְרִפַּס", "Agrippa (Herod Agrippa)", "proper noun", "King Herod Agrippa."),
+    (9185, "רְשׁוּת", "authority, power, permission", "noun", "Mishnaic/NT Hebrew reshut; corresponds to Greek exousia."),
+    (9186, "מִילָה", "circumcision", "noun", "Hebrew milah; corresponds to Greek peritomē."),
+    (9187, "רָאוּי", "worthy, fitting, proper", "adjective", "Passive participle of ra'ah; corresponds to Greek axios."),
+    (9188, "יָדִיד", "beloved, dear friend", "adjective", "Strong's H3039 ('beloved')."),
+    (9189, "חָבִיב", "beloved, dear", "adjective", "Mishnaic Hebrew chaviv ('beloved')."),
+    (9190, "קִבֵּל", "to receive, accept", "verb", "Piel of qaval (Strong's H6901)."),
+    (9191, "כְּנֵסִיָּה", "church, assembly, congregation", "noun", "Hebrew kenesiyyah; corresponds to Greek ekklēsia."),
+    (9192, "חַיָּב", "guilty, obligated, debtor", "adjective", "Mishnaic Hebrew chayyav ('liable, guilty, owing')."),
+    (9193, "חוֹלֶה", "sick, ill person", "adjective", "Participle of chalah ('to be weak, sick')."),
+    (9194, "גּוּף", "body", "noun", "Hebrew guf (Strong's H1480); corresponds to Greek sōma."),
+    (9195, "אֵבָר", "limb, member (of body)", "noun", "Mishnaic Hebrew evar; corresponds to Greek melos."),
+    (9196, "צָרִיךְ", "necessary, needing, must", "adjective", "Mishnaic Hebrew tzarikh ('in need of')."),
+    (9197, "דִּינָר", "denarius (silver coin)", "noun", "Roman silver coin (a day's wage)."),
+    (9198, "נִסָּיוֹן", "temptation, trial, testing", "noun", "From nasah ('to test'); corresponds to Greek peirasmos."),
+    (9199, "תְּחִיָּה", "resurrection, revival, life", "noun", "From chayah ('to live'); corresponds to Greek anastasis."),
+    (9200, "מָסַר", "to hand over, deliver, betray", "verb", "Strong's H4560; corresponds to Greek paradidōmi."),
+    (9201, "סָלַח", "to forgive, pardon", "verb", "Strong's H5545; corresponds to Greek aphiēmi."),
+    (9202, "פֵּלִיקְס", "Felix (Antonius Felix)", "proper noun", "Roman procurator of Judea."),
+    (9203, "סִילָא", "Silas (Silvanus)", "proper noun", "Companion of Paul."),
+    (9204, "אַפּוֹלוֹס", "Apollos", "proper noun", "Alexandrian Jewish believer and teacher."),
+    (9205, "תִּקְוָה", "hope, expectation", "noun", "Strong's H8615; corresponds to Greek elpis."),
+    (9206, "עוֹלָם", "world, age, eternity", "noun", "Strong's H5769; corresponds to Greek aiōn / kosmos."),
+    (9207, "שְׁלִיחוּת", "apostleship, mission", "noun", "From shalach ('to send')."),
+    (9208, "מַעֲשֶׂה", "work, deed, act", "noun", "Strong's H4639; corresponds to Greek ergon."),
+    (9209, "חֶשְׁבּוֹן", "account, reckoning", "noun", "Strong's H2808; corresponds to Greek logos ('account')."),
+    (9210, "הִתְפַּלֵּל", "to pray", "verb", "Hithpael of palal (Strong's H6419)."),
+    (9211, "הִגִּיעַ", "to reach, arrive, draw near", "verb", "Hiphil of naga (Strong's H5060)."),
+    (9212, "דָּאַג", "to be anxious, worry", "verb", "Strong's H1672 ('to be anxious')."),
+    (9213, "אֵיזוֹ", "which? what? (fem.)", "interrogative", "Mishnaic Hebrew interrogative pronoun."),
+    (9214, "אֵיזֶה", "which? what? (masc.)", "interrogative", "Mishnaic Hebrew interrogative pronoun."),
+    (9215, "הִנְּכֶם", "behold you (pl.)", "particle", "Hinnen + 2mp suffix."),
 ]
 
 # Prefixes we can safely strip in Hebrew (consonant -> chip label)
@@ -263,6 +298,29 @@ def main():
 
     vow_map, cons_map = build_oshb_lookup(idx, lex)
 
+    def match_stem(stem):
+        if stem in nt_cons:
+            return nt_cons[stem]
+        if stem in cons_map:
+            return cons_map[stem]
+        suffixes = [
+            ("יהם", "+ suf. 3mp"), ("יהן", "+ suf. 3fp"), ("יכם", "+ suf. 2mp"), ("יכן", "+ suf. 2fp"),
+            ("ינו", "+ suf. 1cp"), ("יו", "+ suf. 3ms"), ("כם", "+ suf. 2mp"), ("כן", "+ suf. 2fp"),
+            ("הם", "+ suf. 3mp"), ("הן", "+ suf. 3fp"), ("נו", "+ suf. 1cp"), ("ים", "pl."),
+            ("ות", "f. pl."), ("ת", "f./cs."), ("ו", "+ suf. 3ms"), ("ה", "f./suf."), ("י", "pl./1cs"), ("ך", "+ suf. 2s"),
+        ]
+        for suf, slab in suffixes:
+            if stem.endswith(suf) and len(stem) - len(suf) >= 2:
+                base = stem[:-len(suf)]
+                for cand in (base, base + "ה", base + "ת"):
+                    if cand in nt_cons:
+                        lid, m = nt_cons[cand]
+                        return lid, f"{m} {slab}".strip()
+                    if cand in cons_map:
+                        lid, m = cons_map[cand]
+                        return lid, f"{m} {slab}".strip()
+        return None
+
     def lookup_word(surf):
         nv = norm_vow(surf)
         nc = norm_cons(surf)
@@ -279,15 +337,17 @@ def main():
         # 3. Exact consonantal OSHB match
         if nc in cons_map:
             return cons_map[nc]
-        # 4. Strip Hebrew inseparable prefixes and match stem
+        # 4. Stem/suffix match on full word
+        hit = match_stem(nc)
+        if hit:
+            return hit
+        # 5. Strip Hebrew inseparable prefixes and match stem/suffix
         for pref, plabel in HEB_PREFIXES:
             if nc.startswith(pref) and len(nc) - len(pref) >= 2:
                 stem = nc[len(pref):]
-                if stem in nt_cons:
-                    lid, m = nt_cons[stem]
-                    return lid, f"{plabel} {m}".strip()
-                if stem in cons_map:
-                    lid, m = cons_map[stem]
+                hit = match_stem(stem)
+                if hit:
+                    lid, m = hit
                     return lid, f"{plabel} {m}".strip()
         return HONEST_FALLBACK_ID, "NT Heb."
 
