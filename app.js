@@ -520,7 +520,7 @@
       id: 'ang',
       name: 'Old English',
       short: 'OE',
-      sub: 'West Saxon Scripture (16 chapters: Gospels, Gen 1, Ps 23)',
+      sub: 'West Saxon Scripture (31 chapters: complete Mark 1–16 + Matthew, Luke, John, Gen 1, Ps 23)',
       dir: 'ltr',
       base: 'data/ang',
       normQuery: function (h) {
