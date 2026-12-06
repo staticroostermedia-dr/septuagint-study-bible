@@ -8,6 +8,7 @@ import csv
 import json
 import os
 import re
+import unicodedata
 from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -101,7 +102,12 @@ SYR_PREFIXES = [
 
 
 def norm_syr(s):
-    return SYR_DIAC_RE.sub("", s or "").strip()
+    if not s:
+        return ""
+    # Strip ALL Unicode combining marks (including U+0308 seyame, U+0307/U+0323 diacritic dots!) + Syriac marks
+    s = unicodedata.normalize("NFD", s)
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return SYR_DIAC_RE.sub("", s).strip()
 
 
 def sedra_to_syr(s):
@@ -271,17 +277,38 @@ def main():
         surf_map[norm_syr(ohw)] = (olid, opos)
     print(f"Syriac lookup ready: {len(surf_map)} forms, {len(lex)} lemmas.")
 
+    SYR_SUFFIXES = [
+        ("ܝܗܘܢ", "+ suf. 3mp"), ("ܝܗܝܢ", "+ suf. 3fp"), ("ܝܟܘܢ", "+ suf. 2mp"),
+        ("ܗܘܢ", "+ suf. 3mp"), ("ܗܝܢ", "+ suf. 3fp"), ("ܟܘܢ", "+ suf. 2mp"), ("ܟܝܢ", "+ suf. 2fp"),
+        ("ܬܐ", "f. pl./emph."), ("ܝܢ", "pl."), ("ܘܢ", "pl."), ("ܗ", "+ suf. 3s"),
+        ("ܟ", "+ suf. 2s"), ("ܢ", "+ suf. 1cp"), ("ܝ", "+ suf. 1cs / pl."), ("ܐ", "emph."),
+    ]
+
+    def match_syr_stem(stem):
+        if stem in surf_map:
+            return surf_map[stem]
+        for suf, slab in SYR_SUFFIXES:
+            if stem.endswith(suf) and len(stem) - len(suf) >= 2:
+                base = stem[:-len(suf)]
+                for cand in (base, base + "ܐ", base + "ܬܐ"):
+                    if cand in surf_map:
+                        lid, m = surf_map[cand]
+                        return lid, f"{m} {slab}".strip()
+        return None
+
     def lookup_syr(surf):
         ns = norm_syr(surf)
         if not ns:
             return HONEST_FB, ""
-        if ns in surf_map:
-            return surf_map[ns]
+        hit = match_syr_stem(ns)
+        if hit:
+            return hit
         for pref, plab in SYR_PREFIXES:
             if ns.startswith(pref) and len(ns) - len(pref) >= 2:
                 stem = ns[len(pref):]
-                if stem in surf_map:
-                    lid, m = surf_map[stem]
+                hit = match_syr_stem(stem)
+                if hit:
+                    lid, m = hit
                     return lid, f"{plab} {m}".strip()
         return HONEST_FB, "Peshitta"
 
