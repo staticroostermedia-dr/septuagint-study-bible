@@ -537,7 +537,7 @@
       id: 'heb',
       name: 'Hebrew',
       short: 'Heb',
-      sub: 'Biblical Hebrew · RTL (8 chapters: Gen 1–2, Exod 20, Deut 6, Ps 1/23/121, Jonah 1)',
+      sub: 'Complete Biblical Hebrew Old Testament · RTL (39 books, 929 chapters, WLC/OSHB)',
       dir: 'rtl',
       base: 'data/hebrew',
       normQuery: function (h) { return h.replace(/[\u0591-\u05c7]/g, '').trim(); },
