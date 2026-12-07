@@ -128,7 +128,7 @@
 
   const COURSES = {
     greek: { label: "Greek · 50 Lessons", file: "data/unit1.json" },
-    latin: { label: "Latin · 20 Lessons", file: "data/latin_unit1.json?v=2" },
+    latin: { label: "Latin · 50 Lessons", file: "data/latin_unit1.json?v=3" },
   };
   let activeCourse = (() => {
     try {
@@ -1320,7 +1320,7 @@
             properties(recordRows),
             passedEver && key === String(data.johnLessons.length)
               ? data.lang === "latin"
-                ? callout("Chapter 1 complete!", "You’ve finished Lessons I–XX (John 1:1–51) in the Latin Vulgate.")
+                ? callout("All 50 lessons complete!", "You’ve finished Lessons I–L (John 1:1–21:25) in the Latin Vulgate.")
                 : callout("All 50 lessons complete!", "You’ve finished the entire Gospel of John Greek Workbook.")
               : null,
             wrap(
