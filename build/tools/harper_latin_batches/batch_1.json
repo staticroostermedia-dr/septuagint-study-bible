@@ -1,0 +1,2007 @@
+{
+  "1": [
+    {
+      "id": "hl1_1",
+      "kind": "choose",
+      "ref": "John 1:1",
+      "greek": "In ___ erat Verbum.",
+      "prompt": "Complete the Latin for \"In the beginning was the Word\":",
+      "options": [
+        "principium",
+        "principio",
+        "principia",
+        "principii"
+      ],
+      "answer": "principio",
+      "yes": "Right! The preposition in ('in, on') governs the ablative case: 2nd-declension neuter principium becomes principio (-o).",
+      "no": "After in ('in, on'), a 2nd-declension neuter noun takes the ablative singular ending -o (principio), not nominative/accusative -um, genitive -ii, or plural -a."
+    },
+    {
+      "id": "hl1_2",
+      "kind": "choose",
+      "ref": "John 1:1",
+      "greek": "Et Verbum erat apud ___.",
+      "prompt": "Complete the Latin for \"And the Word was with God\":",
+      "options": [
+        "Deus",
+        "Dei",
+        "Deo",
+        "Deum"
+      ],
+      "answer": "Deum",
+      "yes": "Correct! apud ('with, beside') always governs the accusative case: masculine 2nd-declension Deus becomes Deum (-um).",
+      "no": "apud requires the accusative singular (-um: Deum). Deus is nominative, Deo is ablative/dative, and Dei is genitive."
+    },
+    {
+      "id": "hl1_3",
+      "kind": "choose",
+      "ref": "John 1:1",
+      "greek": "Et ___ erat Verbum.",
+      "prompt": "Complete the Latin for \"And the Word was God\":",
+      "options": [
+        "Dei",
+        "Deo",
+        "Deum",
+        "Deus"
+      ],
+      "answer": "Deus",
+      "yes": "Spot on! The linking verb erat ('was') equates two nominatives — never a nominative and an accusative — so masculine Deus stays in the nominative (-us).",
+      "no": "Linking verbs like erat ('was') take the nominative on both sides (Deus erat Verbum), not the accusative Deum."
+    },
+    {
+      "id": "hl1_4",
+      "kind": "choose",
+      "ref": "John 1:2",
+      "greek": "___ erat in principio apud Deum.",
+      "prompt": "Complete the Latin for \"This one (the Word) was in the beginning with God\":",
+      "options": [
+        "Hic",
+        "His",
+        "Hoc",
+        "Haec"
+      ],
+      "answer": "Hoc",
+      "yes": "Yes! Verbum is 2nd-declension neuter singular, so the demonstrative 'this' takes its neuter nominative singular form Hoc.",
+      "no": "Because Verbum is neuter singular, it is picked up by the neuter singular demonstrative Hoc (not masculine Hic, feminine Haec, or plural His)."
+    },
+    {
+      "id": "hl1_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Deus erat in principio, et hoc Verbum erat apud Deum.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "God was in the beginning, and this Word was with God.",
+        "The Word was in the beginning, and this God was with the Word.",
+        "God was with the beginning, and this Word was in God.",
+        "This beginning was in God, and God was with the Word."
+      ],
+      "answer": "God was in the beginning, and this Word was with God.",
+      "yes": "Clean reading! in principio (ablative) = 'in the beginning', while apud Deum (accusative) = 'with God', and hoc agrees with neuter Verbum.",
+      "no": "Watch the prepositions and nominative subjects: Deus is subject of in principio ('in the beginning'), and hoc Verbum is subject of apud Deum ('with God')."
+    },
+    {
+      "id": "hl1_6",
+      "kind": "tiles",
+      "ref": "John 1:1",
+      "english": "In the beginning was the Word.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Verbum.",
+        "erat",
+        "principio",
+        "In"
+      ],
+      "target": [
+        "In",
+        "principio",
+        "erat",
+        "Verbum."
+      ],
+      "yes": "Well done! in + ablative (principio), followed by linking verb erat and neuter nominative Verbum.",
+      "no": "Put the prepositional phrase In principio first, then erat Verbum."
+    },
+    {
+      "id": "hl1_7",
+      "kind": "tiles",
+      "ref": "John 1:1",
+      "english": "And the Word was with God.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Et",
+        "Deum.",
+        "Verbum",
+        "erat",
+        "apud"
+      ],
+      "target": [
+        "Et",
+        "Verbum",
+        "erat",
+        "apud",
+        "Deum."
+      ],
+      "yes": "Exact! Verbum (nominative) + erat + apud Deum (accusative).",
+      "no": "Order: Et + Verbum (subject) + erat + apud Deum (preposition + accusative)."
+    },
+    {
+      "id": "hl1_8",
+      "kind": "tiles",
+      "ref": "John 1:2",
+      "english": "This was in the beginning with God.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "in",
+        "Hoc",
+        "principio",
+        "apud",
+        "erat",
+        "Deum."
+      ],
+      "target": [
+        "Hoc",
+        "erat",
+        "in",
+        "principio",
+        "apud",
+        "Deum."
+      ],
+      "yes": "Nicely assembled! Neuter Hoc + erat + in principio (ablative) + apud Deum (accusative).",
+      "no": "Start with Hoc erat, then in principio, then apud Deum."
+    },
+    {
+      "id": "hl1_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "God was in the beginning, and this Word was God.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Deus.",
+        "Deus",
+        "hoc",
+        "erat",
+        "Verbum",
+        "principio,",
+        "erat",
+        "et",
+        "in"
+      ],
+      "target": [
+        "Deus",
+        "erat",
+        "in",
+        "principio,",
+        "et",
+        "hoc",
+        "Verbum",
+        "erat",
+        "Deus."
+      ],
+      "yes": "Great! Both clauses use linking verb erat with nominatives (Deus, hoc Verbum, Deus) and in + ablative (principio).",
+      "no": "First clause: Deus erat in principio, — second clause: et hoc Verbum erat Deus."
+    }
+  ],
+  "2": [
+    {
+      "id": "hl2_1",
+      "kind": "choose",
+      "ref": "John 1:3",
+      "greek": "Omnia per ___ facta sunt.",
+      "prompt": "Complete the Latin for \"All things were made through him\":",
+      "options": [
+        "ipse",
+        "ipsum",
+        "ipsi",
+        "ipso"
+      ],
+      "answer": "ipsum",
+      "yes": "Correct! per ('through') always governs the accusative case: masculine ipse becomes ipsum (-um).",
+      "no": "per takes the accusative (ipsum), whereas ipso is ablative (used after sine or in), ipse is nominative, and ipsi is dative/plural."
+    },
+    {
+      "id": "hl2_2",
+      "kind": "choose",
+      "ref": "John 1:3",
+      "greek": "Sine ___ factum est nihil.",
+      "prompt": "Complete the Latin for \"Without him nothing was made\":",
+      "options": [
+        "ipso",
+        "ipsum",
+        "ipse",
+        "ipsi"
+      ],
+      "answer": "ipso",
+      "yes": "Right! sine ('without') always governs the ablative case: sine ipso (-o).",
+      "no": "Unlike per (+ accusative ipsum), sine takes the ablative singular ipso (-o)."
+    },
+    {
+      "id": "hl2_3",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Omnia per Verbum ___ sunt.",
+      "prompt": "Complete the Latin for \"All things were made through the Word\":",
+      "options": [
+        "factum",
+        "facta",
+        "factus",
+        "facti"
+      ],
+      "answer": "facta",
+      "yes": "Spot on! In the two-word perfect passive, the participle agrees with its subject: neuter plural Omnia requires neuter plural facta (-a).",
+      "no": "Omnia ('all things') is neuter plural, so the perfect passive participle must also be neuter plural (-a: facta sunt), not singular factum."
+    },
+    {
+      "id": "hl2_4",
+      "kind": "choose",
+      "ref": "John 1:4",
+      "greek": "Vita erat lux ___.",
+      "prompt": "Complete the Latin for \"The life was the light of men\":",
+      "options": [
+        "hominibus",
+        "homo",
+        "hominum",
+        "hominem"
+      ],
+      "answer": "hominum",
+      "yes": "Yes! hominum is the 3rd-declension genitive plural of homo, hominis ('of men').",
+      "no": "To express 'of men', use the 3rd-declension genitive plural hominum (not nominative homo, accusative hominem, or dative/ablative hominibus)."
+    },
+    {
+      "id": "hl2_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Sine Deo nihil factum est, et in ipso vita erat.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "Without God nothing was made, and in him was life.",
+        "Without God nothing was made, and he was in life.",
+        "Without God all things were made, and in him was life.",
+        "Through God nothing was made, and with him was life."
+      ],
+      "answer": "Without God nothing was made, and in him was life.",
+      "yes": "Exact! sine Deo (ablative) = 'without God', nihil factum est (neuter singular perfect passive) = 'nothing was made', and in ipso (ablative) = 'in him' with nominative vita.",
+      "no": "Check each phrase: sine = 'without', nihil = 'nothing', in ipso = 'in him', and vita is the nominative subject of erat."
+    },
+    {
+      "id": "hl2_6",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Per Verbum omnia facta sunt, et in Verbo erat lux hominum.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "Without the Word all things were made, and in the Word was the light of men.",
+        "Through the Word nothing was made, and in men was the light of the Word.",
+        "In the Word all things were made, and through the Word was the light of men.",
+        "Through the Word all things were made, and in the Word was the light of men."
+      ],
+      "answer": "Through the Word all things were made, and in the Word was the light of men.",
+      "yes": "Great reading! per Verbum (accusative) = 'through the Word', omnia facta sunt (neuter plural) = 'all things were made', and in Verbo (ablative) = 'in the Word'.",
+      "no": "Keep per ('through') and in ('in') straight, and notice that hominum ('of men') is genitive plural modifying lux."
+    },
+    {
+      "id": "hl2_7",
+      "kind": "tiles",
+      "ref": "John 1:3",
+      "english": "All things were made through him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Omnia",
+        "facta",
+        "per",
+        "sunt.",
+        "ipsum"
+      ],
+      "target": [
+        "Omnia",
+        "per",
+        "ipsum",
+        "facta",
+        "sunt."
+      ],
+      "yes": "Clean! Neuter plural Omnia agrees with perfect passive facta sunt, with per + accusative ipsum.",
+      "no": "Start with Omnia, then per ipsum, and end with the two-word perfect passive facta sunt."
+    },
+    {
+      "id": "hl2_8",
+      "kind": "tiles",
+      "ref": "John 1:4",
+      "english": "In him was life, and the life was the light of men.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "In",
+        "erat",
+        "vita",
+        "erat,",
+        "lux",
+        "vita",
+        "ipso",
+        "et",
+        "hominum."
+      ],
+      "target": [
+        "In",
+        "ipso",
+        "vita",
+        "erat,",
+        "et",
+        "vita",
+        "erat",
+        "lux",
+        "hominum."
+      ],
+      "yes": "Well done! in ipso (ablative) + vita erat, then et vita erat lux hominum (genitive plural).",
+      "no": "First clause: In ipso vita erat, — second clause: et vita erat lux hominum."
+    },
+    {
+      "id": "hl2_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "Without the Word nothing was made, and in God was life.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Verbo",
+        "Deo",
+        "in",
+        "et",
+        "est",
+        "nihil,",
+        "erat",
+        "factum",
+        "Sine",
+        "vita."
+      ],
+      "target": [
+        "Sine",
+        "Verbo",
+        "factum",
+        "est",
+        "nihil,",
+        "et",
+        "in",
+        "Deo",
+        "erat",
+        "vita."
+      ],
+      "yes": "Exact! sine Verbo (ablative) + neuter singular factum est nihil, then in Deo (ablative) erat vita.",
+      "no": "Use Sine Verbo factum est nihil, followed by et in Deo erat vita."
+    }
+  ],
+  "3": [
+    {
+      "id": "hl3_1",
+      "kind": "choose",
+      "ref": "John 1:5",
+      "greek": "Lux in ___ lucet.",
+      "prompt": "Complete the Latin for \"The light shines in the darkness\":",
+      "options": [
+        "tenebris",
+        "tenebras",
+        "tenebrae",
+        "tenebrarum"
+      ],
+      "answer": "tenebris",
+      "yes": "Correct! tenebrae ('darkness') is always 1st-declension plural, so after in ('in') it takes the ablative plural ending -is: in tenebris.",
+      "no": "tenebrae is plural-only, and in ('in, on') takes the ablative plural -is (tenebris), not nominative -ae, accusative -as, or genitive -arum."
+    },
+    {
+      "id": "hl3_2",
+      "kind": "choose",
+      "ref": "John 1:6",
+      "greek": "Fuit homo missus a ___.",
+      "prompt": "Complete the Latin for \"There was a man sent from God\":",
+      "options": [
+        "Dei",
+        "Deus",
+        "Deum",
+        "Deo"
+      ],
+      "answer": "Deo",
+      "yes": "Right! The preposition a/ab ('from, by') always governs the ablative case: a Deo (-o).",
+      "no": "a/ab takes the ablative (Deo), whereas Deus is nominative, Deum is accusative, and Dei is genitive."
+    },
+    {
+      "id": "hl3_3",
+      "kind": "choose",
+      "ref": "John 1:6",
+      "greek": "Fuit homo ___ nomen erat Joannes.",
+      "prompt": "Complete the Latin for \"There was a man whose name was John\":",
+      "options": [
+        "quod",
+        "qui",
+        "cui",
+        "quem"
+      ],
+      "answer": "cui",
+      "yes": "Yes! Latin expresses possession of a name with the dative of possession: cui nomen erat Joannes (literally 'to whom the name was John').",
+      "no": "With sum + nomen, Latin uses the dative relative pronoun cui ('to whom'), not nominative qui/quod or accusative quem."
+    },
+    {
+      "id": "hl3_4",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Tenebrae lucem non ___.",
+      "prompt": "Complete the Latin for \"The darkness did not grasp the light\":",
+      "options": [
+        "comprehenderunt",
+        "comprehendunt",
+        "comprehendit",
+        "comprehendere"
+      ],
+      "answer": "comprehenderunt",
+      "yes": "Spot on! Because tenebrae is grammatically plural in Latin, the 3rd-person plural perfect takes -erunt: comprehenderunt.",
+      "no": "tenebrae is always plural in Latin and the action is past ('did not grasp'), requiring 3rd-person plural perfect comprehenderunt (-erunt)."
+    },
+    {
+      "id": "hl3_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Lux in tenebris lucet, et tenebrae eam non comprehenderunt.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "The light shines in the darkness, and it did not comprehend the darkness.",
+        "The light shone in the darkness, and the darkness does not comprehend it.",
+        "The light shines in the darkness, and the darkness did not comprehend it.",
+        "The darkness shines in the light, and the light did not comprehend it."
+      ],
+      "answer": "The light shines in the darkness, and the darkness did not comprehend it.",
+      "yes": "Exact! lucet (-t) is present tense ('shines'), comprehenderunt (-erunt) is perfect tense ('comprehended'), and feminine accusative eam refers back to feminine lux.",
+      "no": "Check tense and case: lucet is present ('shines'), comprehenderunt is perfect ('comprehended'), and tenebrae (nominative) is the subject while eam (accusative) is the object."
+    },
+    {
+      "id": "hl3_6",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Fuit homo a Deo missus, et in ipso lux non erat.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "There was a man sent from God, and he was not in the light.",
+        "A man sent God, and the light was not in him.",
+        "There is a man sent to God, and the light was not in him.",
+        "There was a man sent from God, and the light was not in him."
+      ],
+      "answer": "There was a man sent from God, and the light was not in him.",
+      "yes": "Clean reading! Fuit (perfect of sum) = 'there was', missus a Deo (passive participle + ablative of agent) = 'sent from God', and lux (nominative) was not in ipso ('in him').",
+      "no": "Watch the passive participle missus a Deo ('sent from God') and the nominative subject lux in the second clause ('the light was not in him')."
+    },
+    {
+      "id": "hl3_7",
+      "kind": "tiles",
+      "ref": "John 1:5",
+      "english": "The light shines in the darkness.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Lux",
+        "lucet.",
+        "tenebris",
+        "in"
+      ],
+      "target": [
+        "Lux",
+        "in",
+        "tenebris",
+        "lucet."
+      ],
+      "yes": "Well done! Nominative Lux + in tenebris (ablative plural) + present verb lucet.",
+      "no": "Order: Lux (subject) + in tenebris + lucet (verb)."
+    },
+    {
+      "id": "hl3_8",
+      "kind": "tiles",
+      "ref": "John 1:6",
+      "english": "There was a man sent from God, whose name was John.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "a",
+        "Fuit",
+        "Joannes.",
+        "homo",
+        "Deo,",
+        "erat",
+        "cui",
+        "nomen",
+        "missus"
+      ],
+      "target": [
+        "Fuit",
+        "homo",
+        "missus",
+        "a",
+        "Deo,",
+        "cui",
+        "nomen",
+        "erat",
+        "Joannes."
+      ],
+      "yes": "Nicely done! Fuit homo missus a Deo (ablative), followed by the dative of possession cui nomen erat Joannes.",
+      "no": "First clause: Fuit homo missus a Deo, — second clause: cui nomen erat Joannes."
+    },
+    {
+      "id": "hl3_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "In the darkness the light of men shines, and the darkness did not grasp it.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "hominum",
+        "lux",
+        "In",
+        "comprehenderunt.",
+        "lucet,",
+        "tenebris",
+        "non",
+        "et",
+        "eam",
+        "tenebrae"
+      ],
+      "target": [
+        "In",
+        "tenebris",
+        "lux",
+        "hominum",
+        "lucet,",
+        "et",
+        "tenebrae",
+        "eam",
+        "non",
+        "comprehenderunt."
+      ],
+      "yes": "Great recombination! in tenebris (ablative plural), lux hominum (genitive plural), present lucet, and plural perfect comprehenderunt with feminine accusative eam.",
+      "no": "First clause: In tenebris lux hominum lucet, — second clause: et tenebrae eam non comprehenderunt."
+    }
+  ],
+  "4": [
+    {
+      "id": "hl4_1",
+      "kind": "choose",
+      "ref": "John 1:7",
+      "greek": "Hic venit in ___ de lumine.",
+      "prompt": "Complete the Latin for \"This man came for a witness concerning the light\":",
+      "options": [
+        "testimonio",
+        "testimonia",
+        "testimonii",
+        "testimonium"
+      ],
+      "answer": "testimonium",
+      "yes": "Correct! With motion or purpose ('into, for'), in governs the accusative: neuter singular testimonium.",
+      "no": "Here in expresses purpose ('for a witness'), so it takes the accusative testimonium rather than the ablative testimonio (location)."
+    },
+    {
+      "id": "hl4_2",
+      "kind": "choose",
+      "ref": "John 1:7",
+      "greek": "Venit ut testimonium ___ de lumine.",
+      "prompt": "Complete the Latin for \"He came in order that he might bear witness concerning the light\":",
+      "options": [
+        "perhiberent",
+        "perhiberet",
+        "perhibet",
+        "perhibere"
+      ],
+      "answer": "perhiberet",
+      "yes": "Right! After past venit, a purpose clause with ut uses the imperfect subjunctive: infinitive perhibere + singular ending -t -> perhiberet.",
+      "no": "ut after a past verb takes the imperfect subjunctive (infinitive + personal ending): singular perhiberet, not present indicative perhibet or plural perhiberent."
+    },
+    {
+      "id": "hl4_3",
+      "kind": "choose",
+      "ref": "John 1:7",
+      "greek": "Venit ut omnes ___ per illum.",
+      "prompt": "Complete the Latin for \"He came in order that all might believe through him\":",
+      "options": [
+        "crederent",
+        "credidit",
+        "credunt",
+        "crederet"
+      ],
+      "answer": "crederent",
+      "yes": "Spot on! Plural omnes ('all') with ut after past venit takes the 3rd-person plural imperfect subjunctive: credere + -nt -> crederent.",
+      "no": "omnes is plural and follows ut after a past verb, so use imperfect subjunctive plural crederent (not singular crederet or indicative credunt/credidit)."
+    },
+    {
+      "id": "hl4_4",
+      "kind": "choose",
+      "ref": "John 1:8",
+      "greek": "Joannes testimonium perhiberet de ___.",
+      "prompt": "Complete the Latin for \"John might bear witness concerning the light\":",
+      "options": [
+        "lumen",
+        "lumina",
+        "lumine",
+        "luminis"
+      ],
+      "answer": "lumine",
+      "yes": "Yes! de ('concerning, about') always takes the ablative case: 3rd-declension neuter lumen, luminis has ablative singular lumine (-e).",
+      "no": "de governs the ablative singular: 3rd-declension lumine (-e), not nominative/accusative lumen, genitive luminis, or plural lumina."
+    },
+    {
+      "id": "hl4_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Hic homo venit in testimonium, sed non erat ille lux.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "This man came for a witness, but that one was not the light.",
+        "This man came for a witness, and that one was the light.",
+        "This man comes for a witness, but that one is not the light.",
+        "That man came in a witness, but this one was not the light."
+      ],
+      "answer": "This man came for a witness, but that one was not the light.",
+      "yes": "Exact! hic = 'this', ille = 'that (one)', in testimonium (accusative) = 'for a witness', sed = 'but', and venit/erat are past.",
+      "no": "Notice the contrast of demonstratives hic ('this') vs. ille ('that one'), the conjunction sed ('but'), and past tense venit/erat."
+    },
+    {
+      "id": "hl4_6",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Homo a Deo missus venit ut omnes crederent per illum.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "A man sent from God came so that he might believe through all.",
+        "A man sent from God came because all believed through him.",
+        "A man sent from God came so that all might believe through him.",
+        "A man sent from God comes so that all may believe without him."
+      ],
+      "answer": "A man sent from God came so that all might believe through him.",
+      "yes": "Clean! ut + imperfect subjunctive crederent expresses purpose ('so that all might believe'), and per illum (accusative) = 'through him'.",
+      "no": "ut + imperfect subjunctive (crederent) expresses purpose ('so that ... might'), with omnes as plural subject and per illum ('through him')."
+    },
+    {
+      "id": "hl4_7",
+      "kind": "tiles",
+      "ref": "John 1:8",
+      "english": "He was not the light, but (came) in order to bear witness concerning the light.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "lux,",
+        "ille",
+        "Non",
+        "sed",
+        "de",
+        "lumine.",
+        "perhiberet",
+        "testimonium",
+        "ut",
+        "erat"
+      ],
+      "target": [
+        "Non",
+        "erat",
+        "ille",
+        "lux,",
+        "sed",
+        "ut",
+        "testimonium",
+        "perhiberet",
+        "de",
+        "lumine."
+      ],
+      "yes": "Well done! Non erat ille lux, followed by sed ut testimonium perhiberet (imperfect subjunctive) de lumine (ablative).",
+      "no": "First clause: Non erat ille lux, — second clause: sed ut testimonium perhiberet de lumine."
+    },
+    {
+      "id": "hl4_8",
+      "kind": "tiles",
+      "ref": "John 1:7",
+      "english": "This man came for a witness so that all might believe through him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "ut",
+        "in",
+        "testimonium",
+        "venit",
+        "omnes",
+        "illum.",
+        "crederent",
+        "Hic",
+        "per"
+      ],
+      "target": [
+        "Hic",
+        "venit",
+        "in",
+        "testimonium",
+        "ut",
+        "omnes",
+        "crederent",
+        "per",
+        "illum."
+      ],
+      "yes": "Exact! in testimonium (accusative of purpose) + ut omnes crederent (imperfect subjunctive plural) + per illum (accusative).",
+      "no": "Order: Hic venit in testimonium + ut omnes crederent per illum."
+    },
+    {
+      "id": "hl4_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "John came from God in order that he might bear witness concerning the Word.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "ut",
+        "Verbo.",
+        "testimonium",
+        "a",
+        "venit",
+        "Joannes",
+        "perhiberet",
+        "Deo",
+        "de"
+      ],
+      "target": [
+        "Joannes",
+        "venit",
+        "a",
+        "Deo",
+        "ut",
+        "testimonium",
+        "perhiberet",
+        "de",
+        "Verbo."
+      ],
+      "yes": "Great! a Deo (ablative), ut testimonium perhiberet (imperfect subjunctive), and de Verbo (ablative).",
+      "no": "Start with Joannes venit a Deo, then the purpose clause ut testimonium perhiberet de Verbo."
+    }
+  ],
+  "5": [
+    {
+      "id": "hl5_1",
+      "kind": "choose",
+      "ref": "John 1:9",
+      "greek": "Erat lux ___, quae illuminat omnem hominem.",
+      "prompt": "Complete the Latin for \"There was the true light, which enlightens every man\":",
+      "options": [
+        "veri",
+        "vera",
+        "verus",
+        "verum"
+      ],
+      "answer": "vera",
+      "yes": "Correct! lux is feminine nominative singular, so the adjective verus, -a, -um must match it in gender, number, and case: vera.",
+      "no": "Adjectives agree with their noun in gender, number, and case: feminine singular lux requires feminine singular vera."
+    },
+    {
+      "id": "hl5_2",
+      "kind": "choose",
+      "ref": "John 1:10",
+      "greek": "Mundus per ipsum ___ est.",
+      "prompt": "Complete the Latin for \"The world was made through him\":",
+      "options": [
+        "facti",
+        "facta",
+        "factum",
+        "factus"
+      ],
+      "answer": "factus",
+      "yes": "Right! mundus is masculine nominative singular, so the perfect passive participle agrees as masculine singular factus (-us).",
+      "no": "Compare Verbum factum est (neuter) and omnia facta sunt (neuter plural) with masculine singular mundus factus est (-us)."
+    },
+    {
+      "id": "hl5_3",
+      "kind": "choose",
+      "ref": "John 1:9",
+      "greek": "Lux illuminat omnem hominem ___ in hunc mundum.",
+      "prompt": "Complete the Latin for \"The light enlightens every man coming into this world\":",
+      "options": [
+        "venit",
+        "venientem",
+        "venientes",
+        "veniens"
+      ],
+      "answer": "venientem",
+      "yes": "Spot on! omnem hominem is masculine accusative singular, so the present active participle veniens agrees in the accusative singular: venientem.",
+      "no": "The participle modifies omnem hominem (accusative singular), so it must also be accusative singular: venientem (not nominative veniens or plural venientes)."
+    },
+    {
+      "id": "hl5_4",
+      "kind": "choose",
+      "ref": "John 1:11",
+      "greek": "In ___ venit, et sui eum non receperunt.",
+      "prompt": "Complete the Latin for \"He came unto his own home, and his own people did not receive him\":",
+      "options": [
+        "propria",
+        "proprius",
+        "proprii",
+        "proprio"
+      ],
+      "answer": "propria",
+      "yes": "Yes! Neuter plural propria is used as a substantive adjective ('his own things / his own home') in the accusative after in ('into, unto').",
+      "no": "in + accusative neuter plural propria means 'unto his own things/home', contrasting with masculine plural sui ('his own people')."
+    },
+    {
+      "id": "hl5_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Lux vera venit in hunc mundum, et mundus eam non cognovit.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "The true light came into this world, and the world did not recognize it.",
+        "This world came into the true light, and the light did not recognize it.",
+        "The true light came into this world, and the world recognized it.",
+        "The true light was in this world, and it did not recognize the world."
+      ],
+      "answer": "The true light came into this world, and the world did not recognize it.",
+      "yes": "Exact! in hunc mundum (accusative) = 'into this world', mundus (nominative) is subject of cognovit, and feminine accusative eam refers to lux vera.",
+      "no": "Check motion vs. location (in hunc mundum = 'into this world'), negation (non cognovit), and subject (mundus) vs. object (eam = 'it')."
+    },
+    {
+      "id": "hl5_6",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Verbum venit in propria, sed sui ipsum non receperunt.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "His own people came into the Word, but he did not receive his own home.",
+        "The Word came unto his own people, but his own home did not receive him.",
+        "The Word came unto his own home, but his own people did not receive him.",
+        "The Word was in his own home, and his own people received him."
+      ],
+      "answer": "The Word came unto his own home, but his own people did not receive him.",
+      "yes": "Clean reading! Neuter plural in propria = 'unto his own things/home', while masculine plural sui (nominative) = 'his own people', subject of receperunt.",
+      "no": "Distinguish the two substantive adjectives: neuter plural in propria ('unto his own home') vs. masculine plural sui ('his own people')."
+    },
+    {
+      "id": "hl5_7",
+      "kind": "tiles",
+      "ref": "John 1:10",
+      "english": "He was in the world, and the world was made through him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "ipsum",
+        "et",
+        "erat,",
+        "mundus",
+        "per",
+        "In",
+        "factus",
+        "mundo",
+        "est."
+      ],
+      "target": [
+        "In",
+        "mundo",
+        "erat,",
+        "et",
+        "mundus",
+        "per",
+        "ipsum",
+        "factus",
+        "est."
+      ],
+      "yes": "Well done! in mundo (ablative of location), then masculine singular mundus agreeing with factus est.",
+      "no": "First clause: In mundo erat, — second clause: et mundus per ipsum factus est."
+    },
+    {
+      "id": "hl5_8",
+      "kind": "tiles",
+      "ref": "John 1:11",
+      "english": "He came unto his own, and his own people did not receive him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "venit,",
+        "receperunt.",
+        "sui",
+        "In",
+        "eum",
+        "propria",
+        "et",
+        "non"
+      ],
+      "target": [
+        "In",
+        "propria",
+        "venit,",
+        "et",
+        "sui",
+        "eum",
+        "non",
+        "receperunt."
+      ],
+      "yes": "Exact! in propria (accusative neuter plural) venit, et sui (nominative masculine plural) eum non receperunt.",
+      "no": "First clause: In propria venit, — second clause: et sui eum non receperunt."
+    },
+    {
+      "id": "hl5_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "The true light enlightens every man coming into this world.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "hunc",
+        "illuminat",
+        "omnem",
+        "in",
+        "vera",
+        "Lux",
+        "venientem",
+        "hominem",
+        "mundum."
+      ],
+      "target": [
+        "Lux",
+        "vera",
+        "illuminat",
+        "omnem",
+        "hominem",
+        "venientem",
+        "in",
+        "hunc",
+        "mundum."
+      ],
+      "yes": "Great! lux vera (feminine nominative), omnem hominem venientem (masculine accusative + present participle), and in hunc mundum (accusative of motion).",
+      "no": "Order: Lux vera + illuminat + omnem hominem venientem + in hunc mundum."
+    }
+  ],
+  "6": [
+    {
+      "id": "hl6_1",
+      "kind": "choose",
+      "ref": "John 1:12",
+      "greek": "Quotquot receperunt eum, dedit ___ potestatem.",
+      "prompt": "Complete the Latin for \"As many as received him, to them he gave power\":",
+      "options": [
+        "ei",
+        "eos",
+        "eis",
+        "eorum"
+      ],
+      "answer": "eis",
+      "yes": "Correct! Verbs of giving (do, dedit) take the dative indirect object for the recipient: plural eis ('to them').",
+      "no": "Use the dative plural eis ('to them') as the indirect object of dedit (not accusative eos, genitive eorum, or singular ei)."
+    },
+    {
+      "id": "hl6_2",
+      "kind": "choose",
+      "ref": "John 1:12",
+      "greek": "Dedit eis potestatem ___ Dei fieri.",
+      "prompt": "Complete the Latin for \"He gave to them power to become sons of God\":",
+      "options": [
+        "filiorum",
+        "filius",
+        "filii",
+        "filios"
+      ],
+      "answer": "filios",
+      "yes": "Right! With the infinitive fieri ('to become'), the predicate noun takes the accusative plural: filios Dei fieri.",
+      "no": "In John 1:12 the Vulgate uses accusative plural filios before the infinitive fieri ('to become sons of God')."
+    },
+    {
+      "id": "hl6_3",
+      "kind": "choose",
+      "ref": "John 1:13",
+      "greek": "Non ex ___ carnis, sed ex Deo nati sunt.",
+      "prompt": "Complete the Latin for \"They were born not of the will of the flesh, but of God\":",
+      "options": [
+        "voluntatis",
+        "voluntate",
+        "voluntatem",
+        "voluntas"
+      ],
+      "answer": "voluntate",
+      "yes": "Spot on! ex ('out of, from') always takes the ablative: 3rd-declension voluntas, voluntatis -> ablative singular voluntate (-e).",
+      "no": "ex governs the ablative case: 3rd-declension voluntate (-e), not nominative voluntas, accusative voluntatem, or genitive voluntatis."
+    },
+    {
+      "id": "hl6_4",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Qui credunt in nomine ejus ex Deo ___ sunt.",
+      "prompt": "Complete the Latin for \"Those who believe in his name are born of God\":",
+      "options": [
+        "nata",
+        "nati",
+        "natum",
+        "natus"
+      ],
+      "answer": "nati",
+      "yes": "Yes! Deponent nascor ('to be born') agrees with its masculine plural subject qui ('those who'): nati sunt.",
+      "no": "qui credunt is masculine plural, so the participle of deponent nascor must be masculine plural nati (nati sunt)."
+    },
+    {
+      "id": "hl6_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Deus dedit eis potestatem, qui credunt in nomine Verbi.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "God received power from those who believe in the name of the Word.",
+        "God gave power to him who believed in the name of the Word.",
+        "Those who believe in the name of the Word gave power to God.",
+        "God gave power to those who believe in the name of the Word."
+      ],
+      "answer": "God gave power to those who believe in the name of the Word.",
+      "yes": "Exact! Deus (nominative) dedit eis (dative plural) potestatem (accusative), and qui credunt in nomine Verbi uses the Vulgate idiom credere in + ablative.",
+      "no": "Watch the subject (Deus), dative plural indirect object (eis ... qui credunt, present plural), and direct object (potestatem)."
+    },
+    {
+      "id": "hl6_6",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Filii Dei non ex voluntate viri, sed ex Deo nati sunt.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "The sons of man were born not from the will of God, but from man.",
+        "The son of God was born not from the will of man, but from God.",
+        "The sons of God were born from the will of man, and not from God.",
+        "The sons of God were born not from the will of man, but from God."
+      ],
+      "answer": "The sons of God were born not from the will of man, but from God.",
+      "yes": "Clean reading! Filii Dei (nominative plural) agrees with deponent nati sunt, contrasting non ex voluntate viri ('not from the will of man') with sed ex Deo ('but from God').",
+      "no": "Check plural Filii Dei ('sons of God'), genitive viri ('of man'), and the negation non ... sed ('not ... but')."
+    },
+    {
+      "id": "hl6_7",
+      "kind": "tiles",
+      "ref": "John 1:12",
+      "english": "He gave them power to become sons of God.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "potestatem",
+        "filios",
+        "eis",
+        "fieri.",
+        "Dei",
+        "Dedit"
+      ],
+      "target": [
+        "Dedit",
+        "eis",
+        "potestatem",
+        "filios",
+        "Dei",
+        "fieri."
+      ],
+      "yes": "Well done! dedit + dative eis + accusative potestatem + filios Dei fieri.",
+      "no": "Start with Dedit eis potestatem, then filios Dei fieri."
+    },
+    {
+      "id": "hl6_8",
+      "kind": "tiles",
+      "ref": "John 1:13",
+      "english": "They were born not of the will of the flesh, but of God.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "nati",
+        "ex",
+        "sed",
+        "Deo",
+        "Non",
+        "carnis,",
+        "voluntate",
+        "ex",
+        "sunt."
+      ],
+      "target": [
+        "Non",
+        "ex",
+        "voluntate",
+        "carnis,",
+        "sed",
+        "ex",
+        "Deo",
+        "nati",
+        "sunt."
+      ],
+      "yes": "Exact! ex + ablative (voluntate, Deo), genitive carnis ('of the flesh'), and deponent nati sunt.",
+      "no": "First half: Non ex voluntate carnis, — second half: sed ex Deo nati sunt."
+    },
+    {
+      "id": "hl6_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "To those who believe in his name he gave power to become sons of God.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "nomine",
+        "filios",
+        "ejus",
+        "in",
+        "fieri.",
+        "credunt",
+        "Dei",
+        "dedit",
+        "potestatem",
+        "qui",
+        "His"
+      ],
+      "target": [
+        "His",
+        "qui",
+        "credunt",
+        "in",
+        "nomine",
+        "ejus",
+        "dedit",
+        "potestatem",
+        "filios",
+        "Dei",
+        "fieri."
+      ],
+      "yes": "Great synthesis! Dative plural His qui credunt in nomine ejus + dedit potestatem filios Dei fieri.",
+      "no": "Put His qui credunt in nomine ejus first, then dedit potestatem filios Dei fieri."
+    }
+  ],
+  "7": [
+    {
+      "id": "hl7_1",
+      "kind": "choose",
+      "ref": "John 1:14",
+      "greek": "Et ___ gloriam ejus.",
+      "prompt": "Complete the Latin for \"And we saw his glory\":",
+      "options": [
+        "viderunt",
+        "vidimus",
+        "vidi",
+        "vidit"
+      ],
+      "answer": "vidimus",
+      "yes": "Correct! The universal 1st-person plural perfect ending is -imus: vidimus ('we saw').",
+      "no": "Use -imus for 'we' in the perfect tense (vidimus), not -i ('I'), -it ('he/she'), or -erunt ('they')."
+    },
+    {
+      "id": "hl7_2",
+      "kind": "choose",
+      "ref": "John 1:14",
+      "greek": "Verbum habitavit in ___.",
+      "prompt": "Complete the Latin for \"The Word dwelt among us\":",
+      "options": [
+        "nos",
+        "nostri",
+        "nostrum",
+        "nobis"
+      ],
+      "answer": "nobis",
+      "yes": "Right! in ('in, among') governs the ablative case: the ablative of nos ('we') is nobis (in nobis = 'among us').",
+      "no": "After in ('among'), nos takes its ablative form nobis (not nominative/accusative nos or genitive nostri/nostrum)."
+    },
+    {
+      "id": "hl7_3",
+      "kind": "choose",
+      "ref": "John 1:14",
+      "greek": "Verbum habitavit in nobis, plenum gratiae et ___.",
+      "prompt": "Complete the Latin for \"The Word dwelt among us, full of grace and of truth\":",
+      "options": [
+        "veritatem",
+        "veritate",
+        "veritatis",
+        "veritas"
+      ],
+      "answer": "veritatis",
+      "yes": "Spot on! Adjectives of fullness like plenus govern the genitive case: 3rd-declension veritas -> genitive singular veritatis ('of truth').",
+      "no": "plenus ('full of') takes the genitive case: 1st-declension gratiae and 3rd-declension veritatis (-is)."
+    },
+    {
+      "id": "hl7_4",
+      "kind": "choose",
+      "ref": "John 1:15",
+      "greek": "Joannes testimonium perhibet de ipso, et clamat ___.",
+      "prompt": "Complete the Latin for \"John bears witness concerning him, and cries out saying\":",
+      "options": [
+        "dicere",
+        "dicentem",
+        "dicens",
+        "dixit"
+      ],
+      "answer": "dicens",
+      "yes": "Yes! The present active participle dicens ('saying') is nominative singular, agreeing with the subject Joannes.",
+      "no": "To agree with nominative subject Joannes, use the nominative singular present participle dicens (not accusative dicentem, perfect dixit, or infinitive dicere)."
+    },
+    {
+      "id": "hl7_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Joannes testimonium perhibet de Verbo, et vidimus gloriam Patris.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "John bears witness concerning the Father, and we saw the glory of the Word.",
+        "John might bear witness concerning the Word, and he saw the glory of the Father.",
+        "John bears witness concerning the Word, and we saw the glory of the Father.",
+        "John bore witness concerning the Word, and they saw the glory of the Father."
+      ],
+      "answer": "John bears witness concerning the Word, and we saw the glory of the Father.",
+      "yes": "Exact! perhibet (-t) is present indicative ('bears witness', unlike Lesson 4's subjunctive perhiberet), and vidimus (-imus) is 1st-person plural perfect ('we saw').",
+      "no": "Check the verb endings: perhibet is present indicative ('bears witness'), vidimus is 'we saw' (-imus), and Patris is genitive ('of the Father')."
+    },
+    {
+      "id": "hl7_6",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Unigenitus a Patre habitavit in nobis, plenus gratiae et veritatis.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "We dwelt among the only-begotten from the Father, full of grace and truth.",
+        "The Father dwelt among the only-begotten, full of grace and truth.",
+        "The only-begotten from the Father dwells among us, without grace and truth.",
+        "The only-begotten from the Father dwelt among us, full of grace and truth."
+      ],
+      "answer": "The only-begotten from the Father dwelt among us, full of grace and truth.",
+      "yes": "Clean reading! Unigenitus (nominative) agrees with plenus, a Patre (ablative) = 'from the Father', habitavit (-it) = perfect 'dwelt', and in nobis = 'among us'.",
+      "no": "Match subject and prepositions: Unigenitus (subject) a Patre ('from the Father') habitavit (past 'dwelt') in nobis ('among us')."
+    },
+    {
+      "id": "hl7_7",
+      "kind": "tiles",
+      "ref": "John 1:14",
+      "english": "And the Word was made flesh, and dwelt among us.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Verbum",
+        "et",
+        "habitavit",
+        "in",
+        "est,",
+        "nobis.",
+        "Et",
+        "factum",
+        "caro"
+      ],
+      "target": [
+        "Et",
+        "Verbum",
+        "caro",
+        "factum",
+        "est,",
+        "et",
+        "habitavit",
+        "in",
+        "nobis."
+      ],
+      "yes": "Well done! Neuter Verbum agrees with factum est, followed by perfect habitavit + in nobis (ablative).",
+      "no": "First clause: Et Verbum caro factum est, — second clause: et habitavit in nobis."
+    },
+    {
+      "id": "hl7_8",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "The Word dwelt among us, full of grace and truth.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Verbum",
+        "et",
+        "plenum",
+        "gratiae",
+        "veritatis.",
+        "nobis,",
+        "in",
+        "habitavit"
+      ],
+      "target": [
+        "Verbum",
+        "habitavit",
+        "in",
+        "nobis,",
+        "plenum",
+        "gratiae",
+        "et",
+        "veritatis."
+      ],
+      "yes": "Exact! Neuter plenum agrees with Verbum and takes genitives gratiae et veritatis.",
+      "no": "Start with Verbum habitavit in nobis, then add plenum gratiae et veritatis."
+    },
+    {
+      "id": "hl7_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "John cries out saying and bears witness concerning the Father.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "dicens",
+        "clamat",
+        "Joannes",
+        "et",
+        "testimonium",
+        "perhibet",
+        "Patre.",
+        "de"
+      ],
+      "target": [
+        "Joannes",
+        "clamat",
+        "dicens",
+        "et",
+        "testimonium",
+        "perhibet",
+        "de",
+        "Patre."
+      ],
+      "yes": "Great! Nominative participle dicens agrees with Joannes, present perhibet, and de + ablative Patre.",
+      "no": "Order: Joannes clamat dicens + et testimonium perhibet de Patre."
+    }
+  ],
+  "8": [
+    {
+      "id": "hl8_1",
+      "kind": "choose",
+      "ref": "John 1:15",
+      "greek": "Qui post me ___ est, ante me factus est.",
+      "prompt": "Complete the Latin for \"He who is about to come after me was made before me\":",
+      "options": [
+        "veniens",
+        "venturum",
+        "venit",
+        "venturus"
+      ],
+      "answer": "venturus",
+      "yes": "Correct! The future active participle (-urus, -a, -um) + sum expresses what is about to happen: masculine nominative venturus est.",
+      "no": "Use the masculine nominative singular future active participle venturus with est ('is about to come'), agreeing with qui."
+    },
+    {
+      "id": "hl8_2",
+      "kind": "choose",
+      "ref": "John 1:17",
+      "greek": "Lex per Moysen ___ est.",
+      "prompt": "Complete the Latin for \"The law was given through Moses\":",
+      "options": [
+        "datus",
+        "datum",
+        "data",
+        "dati"
+      ],
+      "answer": "data",
+      "yes": "Right! lex, legis is feminine singular, so the perfect passive participle agrees in the feminine singular: data est.",
+      "no": "Compare Verbum factum est (neuter) and mundus factus est (masculine) with feminine singular lex data est (-a)."
+    },
+    {
+      "id": "hl8_3",
+      "kind": "choose",
+      "ref": "John 1:16",
+      "greek": "De ___ ejus nos omnes accepimus.",
+      "prompt": "Complete the Latin for \"Of his fulness we all have received\":",
+      "options": [
+        "plenitudinem",
+        "plenitudinis",
+        "plenitudo",
+        "plenitudine"
+      ],
+      "answer": "plenitudine",
+      "yes": "Spot on! de ('of, from') always takes the ablative: 3rd-declension plenitudo, plenitudinis -> ablative singular plenitudine (-e).",
+      "no": "After de, use the 3rd-declension ablative singular plenitudine (-e), not nominative plenitudo, accusative plenitudinem, or genitive plenitudinis."
+    },
+    {
+      "id": "hl8_4",
+      "kind": "choose",
+      "ref": "John 1:16",
+      "greek": "Accepimus gratiam pro ___.",
+      "prompt": "Complete the Latin for \"We have received grace for grace\":",
+      "options": [
+        "gratia",
+        "gratiae",
+        "gratiam",
+        "gratiis"
+      ],
+      "answer": "gratia",
+      "yes": "Yes! pro ('for, in place of') always governs the ablative case: 1st-declension ablative singular gratia (-a).",
+      "no": "The direct object gratiam is accusative, but after pro ('for, upon') 1st-declension gratia takes the ablative singular ending -a (gratia)."
+    },
+    {
+      "id": "hl8_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Qui post me venturus est, prior me erat.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "He who came before me is to come after me.",
+        "He who is to come before me was after me.",
+        "He who is coming after me will be before me.",
+        "He who is to come after me was before me."
+      ],
+      "answer": "He who is to come after me was before me.",
+      "yes": "Exact! post me (accusative) + venturus est (future active participle) = 'is to come after me', and prior me uses the ablative of comparison ('earlier than / before me').",
+      "no": "Check post ('after') vs. prior ('earlier, before'), future participle venturus est ('is to come'), and imperfect erat ('was')."
+    },
+    {
+      "id": "hl8_6",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Quia lex per Moysen data est, gratia autem per Jesum Christum facta est.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "Because the law was given through Moses, but grace was made through Jesus Christ.",
+        "Because Moses gave the law, and Jesus Christ received grace.",
+        "Because the law is given without Moses, but grace is made without Jesus Christ.",
+        "Because the law was made through Jesus Christ, but grace was given through Moses."
+      ],
+      "answer": "Because the law was given through Moses, but grace was made through Jesus Christ.",
+      "yes": "Clean reading! quia = 'because', lex data est and gratia facta est are both feminine singular perfect passives, and per (+ accusative) = 'through'.",
+      "no": "Match each passive verb and per-phrase: lex data est ('the law was given') per Moysen, gratia facta est ('grace was made') per Jesum Christum."
+    },
+    {
+      "id": "hl8_7",
+      "kind": "tiles",
+      "ref": "John 1:15",
+      "english": "He who is to come after me was made before me.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "factus",
+        "me",
+        "me",
+        "venturus",
+        "est.",
+        "est,",
+        "ante",
+        "post",
+        "Qui"
+      ],
+      "target": [
+        "Qui",
+        "post",
+        "me",
+        "venturus",
+        "est,",
+        "ante",
+        "me",
+        "factus",
+        "est."
+      ],
+      "yes": "Well done! Future active participle venturus est with post me (accusative), then ante me (accusative) + perfect passive factus est.",
+      "no": "First clause: Qui post me venturus est, — second clause: ante me factus est."
+    },
+    {
+      "id": "hl8_8",
+      "kind": "tiles",
+      "ref": "John 1:16",
+      "english": "Of his fulness we all have received.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "ejus",
+        "plenitudine",
+        "nos",
+        "omnes",
+        "accepimus.",
+        "De"
+      ],
+      "target": [
+        "De",
+        "plenitudine",
+        "ejus",
+        "nos",
+        "omnes",
+        "accepimus."
+      ],
+      "yes": "Exact! de plenitudine (ablative) ejus + nos omnes + 1st-person plural perfect accepimus (-imus).",
+      "no": "Start with De plenitudine ejus, then nos omnes accepimus."
+    },
+    {
+      "id": "hl8_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "The law was given through Moses, and truth was made through Jesus Christ.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "data",
+        "Lex",
+        "facta",
+        "Christum",
+        "per",
+        "est,",
+        "Jesum",
+        "est.",
+        "Moysen",
+        "et",
+        "veritas",
+        "per"
+      ],
+      "target": [
+        "Lex",
+        "per",
+        "Moysen",
+        "data",
+        "est,",
+        "et",
+        "veritas",
+        "per",
+        "Jesum",
+        "Christum",
+        "facta",
+        "est."
+      ],
+      "yes": "Great! Both feminine singular subjects (Lex, veritas) take feminine singular participles (data est, facta est) with per + accusative.",
+      "no": "First clause: Lex per Moysen data est, — second clause: et veritas per Jesum Christum facta est."
+    }
+  ],
+  "9": [
+    {
+      "id": "hl9_1",
+      "kind": "choose",
+      "ref": "John 1:18",
+      "greek": "___ nemo vidit umquam.",
+      "prompt": "Complete the Latin for \"No one has ever seen God\":",
+      "options": [
+        "Deus",
+        "Deo",
+        "Dei",
+        "Deum"
+      ],
+      "answer": "Deum",
+      "yes": "Correct! Even placed first for dramatic emphasis, 'God' is the direct object of vidit, so it must take the accusative ending -um: Deum.",
+      "no": "nemo ('no one') is the nominative subject; 'God' is the direct object, so it requires the accusative Deum (-um) despite standing first."
+    },
+    {
+      "id": "hl9_2",
+      "kind": "choose",
+      "ref": "John 1:18",
+      "greek": "Unigenitus Filius est in ___ Patris.",
+      "prompt": "Complete the Latin for \"The only-begotten Son is in the bosom of the Father\":",
+      "options": [
+        "sinum",
+        "sinui",
+        "sinu",
+        "sinus"
+      ],
+      "answer": "sinu",
+      "yes": "Right! sinus, -us is a 4th-declension noun, whose ablative singular after in ('in') ends in -u: in sinu Patris.",
+      "no": "4th-declension nouns form the ablative singular in -u (in sinu), not nominative -us, accusative -um, or dative -ui."
+    },
+    {
+      "id": "hl9_3",
+      "kind": "choose",
+      "ref": "John 1:19",
+      "greek": "Miserunt sacerdotes ad eum ut ___ eum.",
+      "prompt": "Complete the Latin for \"They sent priests to him in order that they might question him\":",
+      "options": [
+        "interrogant",
+        "interrogaret",
+        "interrogaverunt",
+        "interrogarent"
+      ],
+      "answer": "interrogarent",
+      "yes": "Spot on! After past miserunt, ut + imperfect subjunctive plural (infinitive interrogare + -nt -> interrogarent) expresses purpose.",
+      "no": "With plural subject ('they') after past miserunt + ut, use 3rd-person plural imperfect subjunctive interrogarent (not singular interrogaret or indicative)."
+    },
+    {
+      "id": "hl9_4",
+      "kind": "choose",
+      "ref": "John 1:19",
+      "greek": "Tu ___ es?",
+      "prompt": "Complete the Latin for \"Who are you?\":",
+      "options": [
+        "cui",
+        "quem",
+        "quid",
+        "quis"
+      ],
+      "answer": "quis",
+      "yes": "Yes! quis ('who?') is the masculine/feminine nominative singular interrogative pronoun paired with linking verb es ('are').",
+      "no": "Use nominative personal quis ('who?') with es (not neuter quid 'what?', accusative quem, or dative cui)."
+    },
+    {
+      "id": "hl9_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Deum nemo vidit umquam, sed unigenitus Filius ipse enarravit.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "No one has ever seen God, but the only-begotten Son himself has declared him.",
+        "God has never seen anyone, but the only-begotten Son himself has declared him.",
+        "No one has ever seen the Son, but God himself has declared him.",
+        "No one will ever see God, and the only-begotten Son did not declare him."
+      ],
+      "answer": "No one has ever seen God, but the only-begotten Son himself has declared him.",
+      "yes": "Exact! Accusative Deum is the direct object of vidit while nominative nemo ('no one') is the subject; unigenitus Filius ipse is subject of perfect enarravit.",
+      "no": "Do not let word order fool you: Deum (-um) is the object, nemo is the subject ('No one has ever seen God'), and sed introduces the Son's declaration."
+    },
+    {
+      "id": "hl9_6",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Sacerdotes et Levitas miserunt Judaei ad Joannem ut interrogarent eum.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "The priests and Levites sent the Jews to John in order that he might question them.",
+        "The Jews sent priests and Levites to John in order that they might question him.",
+        "John sent priests and Levites to the Jews in order that they might question him.",
+        "The Jews sent priests and Levites from John because they questioned him."
+      ],
+      "answer": "The Jews sent priests and Levites to John in order that they might question him.",
+      "yes": "Clean reading! Nominative plural Judaei is the subject of miserunt, Sacerdotes et Levitas (accusative) are the direct objects placed first for emphasis, ad Joannem = 'to John', and ut interrogarent eum = 'in order that they might question him'.",
+      "no": "Watch the case endings: Judaei (-i) is nominative subject, Sacerdotes et Levitas (-as) are accusative objects, and ad Joannem means 'to John'."
+    },
+    {
+      "id": "hl9_7",
+      "kind": "tiles",
+      "ref": "John 1:18",
+      "english": "No one has ever seen God.",
+      "prompt": "Build the Latin sentence (putting God first for emphasis):",
+      "tiles": [
+        "nemo",
+        "Deum",
+        "umquam.",
+        "vidit"
+      ],
+      "target": [
+        "Deum",
+        "nemo",
+        "vidit",
+        "umquam."
+      ],
+      "yes": "Well done! Emphatic object-first word order: Deum (accusative) + nemo (nominative) + vidit + umquam.",
+      "no": "Place emphatic Deum first, then nemo vidit umquam."
+    },
+    {
+      "id": "hl9_8",
+      "kind": "tiles",
+      "ref": "John 1:18",
+      "english": "The only-begotten Son, who is in the bosom of the Father, he has declared him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "enarravit.",
+        "sinu",
+        "Filius,",
+        "ipse",
+        "in",
+        "qui",
+        "Unigenitus",
+        "est",
+        "Patris,"
+      ],
+      "target": [
+        "Unigenitus",
+        "Filius,",
+        "qui",
+        "est",
+        "in",
+        "sinu",
+        "Patris,",
+        "ipse",
+        "enarravit."
+      ],
+      "yes": "Exact! 4th-declension ablative in sinu Patris, relative clause qui est ..., and emphatic ipse enarravit.",
+      "no": "Order: Unigenitus Filius, + qui est in sinu Patris, + ipse enarravit."
+    },
+    {
+      "id": "hl9_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "The Jews sent priests to John in order that they might question him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Miserunt",
+        "sacerdotes",
+        "eum.",
+        "ut",
+        "Judaei",
+        "Joannem",
+        "ad",
+        "interrogarent"
+      ],
+      "target": [
+        "Miserunt",
+        "Judaei",
+        "sacerdotes",
+        "ad",
+        "Joannem",
+        "ut",
+        "interrogarent",
+        "eum."
+      ],
+      "yes": "Great! Perfect plural Miserunt + Judaei + sacerdotes + ad Joannem (accusative) + ut interrogarent eum (imperfect subjunctive).",
+      "no": "First clause: Miserunt Judaei sacerdotes ad Joannem — purpose clause: ut interrogarent eum."
+    }
+  ],
+  "10": [
+    {
+      "id": "hl10_1",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Filius qui est in ___ Patris venit in hunc mundum.",
+      "prompt": "Complete the Latin for \"The Son who is in the bosom of the Father came into this world\":",
+      "options": [
+        "sinus",
+        "sinui",
+        "sinum",
+        "sinu"
+      ],
+      "answer": "sinu",
+      "yes": "Correct! Notice the contrast: in sinu Patris uses 4th-declension ablative (-u) for location ('in the bosom'), while in hunc mundum uses accusative for motion ('into this world').",
+      "no": "For location ('in the bosom'), in takes the 4th-declension ablative singular sinu (-u), contrasting with accusative in hunc mundum."
+    },
+    {
+      "id": "hl10_2",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Mundus per Verbum ___ est, sed lex per Moysen data est.",
+      "prompt": "Complete the Latin for \"The world was made through the Word, but the law was given through Moses\":",
+      "options": [
+        "facta",
+        "factum",
+        "facti",
+        "factus"
+      ],
+      "answer": "factus",
+      "yes": "Right! Perfect passive participles agree with their subject: masculine singular Mundus takes factus est, while feminine singular lex takes data est.",
+      "no": "Match the gender and number of Mundus (masculine singular -> factus est), contrasting with feminine lex data est and neuter Verbum factum est."
+    },
+    {
+      "id": "hl10_3",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Fuit homo cui nomen erat Joannes; hic venit ut omnes crederent per illum.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "There was a man who named John; this man came because all believed through him.",
+        "There was a man whose name was John; this man came so that all might believe through him.",
+        "There was a man whose name was John; this man came so that he might believe through all.",
+        "John was a man without a name; he came so that all might believe in him."
+      ],
+      "answer": "There was a man whose name was John; this man came so that all might believe through him.",
+      "yes": "Spot on! cui nomen erat Joannes is the dative of possession ('whose name was John'), and ut omnes crederent is a purpose clause with imperfect subjunctive plural ('so that all might believe').",
+      "no": "Recall the dative of possession (cui nomen erat = 'whose name was') and purpose clause ut + imperfect subjunctive plural crederent ('so that all might believe')."
+    },
+    {
+      "id": "hl10_4",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Qui post me venturus est, prior me erat, et de plenitudine ejus nos omnes accepimus.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "He who came before me is to come after me, and of our fulness he received all.",
+        "He who is to come after me was before me, and we gave all things to his fulness.",
+        "He who is to come before me was after me, and of his fulness we all have received.",
+        "He who is to come after me was before me, and of his fulness we all have received."
+      ],
+      "answer": "He who is to come after me was before me, and of his fulness we all have received.",
+      "yes": "Exact! venturus est (future active participle = 'is to come'), prior me (ablative of comparison = 'before me'), de plenitudine (ablative), and accepimus (-imus = 'we received').",
+      "no": "Check each structure: post me venturus est ('is to come after me'), prior me erat ('was before me'), and nos omnes accepimus ('we all have received')."
+    },
+    {
+      "id": "hl10_5",
+      "kind": "choose",
+      "ref": "Synthetic",
+      "greek": "Gloriam Patris vidimus, et filii Dei ex Deo nati sunt.",
+      "prompt": "Read the Latin carefully and choose the accurate translation:",
+      "options": [
+        "They saw the glory of the Father, and the son of God was born of God.",
+        "We saw the glory of the Father, and the sons of God were born of God.",
+        "The glory of the Father saw us, and God was born of the sons of God.",
+        "We saw the Father of glory, and the sons of God gave birth to God."
+      ],
+      "answer": "We saw the glory of the Father, and the sons of God were born of God.",
+      "yes": "Clean synthesis! Object-first Gloriam Patris + vidimus ('we saw'), followed by plural filii Dei + ex Deo (ablative) + deponent nati sunt ('were born').",
+      "no": "Watch endings: Gloriam (-am) is the direct object of vidimus ('we saw'), Patris is genitive ('of the Father'), and filii Dei ... nati sunt is plural deponent ('were born')."
+    },
+    {
+      "id": "hl10_6",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "In the beginning was the Word with God, and all things were made through him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "Verbum",
+        "apud",
+        "sunt.",
+        "facta",
+        "ipsum",
+        "In",
+        "et",
+        "Deum,",
+        "erat",
+        "omnia",
+        "per",
+        "principio"
+      ],
+      "target": [
+        "In",
+        "principio",
+        "erat",
+        "Verbum",
+        "apud",
+        "Deum,",
+        "et",
+        "omnia",
+        "per",
+        "ipsum",
+        "facta",
+        "sunt."
+      ],
+      "yes": "Well done! Combines in + ablative, apud + accusative, per + accusative, and neuter plural perfect passive omnia facta sunt.",
+      "no": "First clause: In principio erat Verbum apud Deum, — second clause: et omnia per ipsum facta sunt."
+    },
+    {
+      "id": "hl10_7",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "The true light shines in the darkness, and the darkness did not comprehend it.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "et",
+        "non",
+        "in",
+        "Lux",
+        "lucet,",
+        "vera",
+        "eam",
+        "tenebris",
+        "tenebrae",
+        "comprehenderunt."
+      ],
+      "target": [
+        "Lux",
+        "vera",
+        "in",
+        "tenebris",
+        "lucet,",
+        "et",
+        "tenebrae",
+        "eam",
+        "non",
+        "comprehenderunt."
+      ],
+      "yes": "Exact! Adjective agreement Lux vera, 1st-declension ablative plural in tenebris, present lucet, and plural perfect comprehenderunt.",
+      "no": "First clause: Lux vera in tenebris lucet, — second clause: et tenebrae eam non comprehenderunt."
+    },
+    {
+      "id": "hl10_8",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "John came for a witness so that all might believe through him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "in",
+        "per",
+        "illum.",
+        "ut",
+        "crederent",
+        "omnes",
+        "venit",
+        "Joannes",
+        "testimonium"
+      ],
+      "target": [
+        "Joannes",
+        "venit",
+        "in",
+        "testimonium",
+        "ut",
+        "omnes",
+        "crederent",
+        "per",
+        "illum."
+      ],
+      "yes": "Clean! in + accusative of purpose (in testimonium) + ut + imperfect subjunctive plural (crederent) + per illum.",
+      "no": "Order: Joannes venit in testimonium + ut omnes crederent per illum."
+    },
+    {
+      "id": "hl10_9",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "He gave power to become sons of God to those who believe in his name.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "in",
+        "ejus.",
+        "fieri,",
+        "qui",
+        "eis",
+        "credunt",
+        "Dei",
+        "Dedit",
+        "nomine",
+        "filios",
+        "potestatem"
+      ],
+      "target": [
+        "Dedit",
+        "eis",
+        "potestatem",
+        "filios",
+        "Dei",
+        "fieri,",
+        "qui",
+        "credunt",
+        "in",
+        "nomine",
+        "ejus."
+      ],
+      "yes": "Nicely done! Dative indirect object eis, infinitive clause filios Dei fieri, and Vulgate credunt in nomine ejus.",
+      "no": "First clause: Dedit eis potestatem filios Dei fieri, — relative clause: qui credunt in nomine ejus."
+    },
+    {
+      "id": "hl10_10",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "The Word was made flesh, and dwelt among us, full of grace and truth.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "caro",
+        "et",
+        "veritatis.",
+        "et",
+        "Verbum",
+        "gratiae",
+        "in",
+        "factum",
+        "habitavit",
+        "plenum",
+        "nobis,",
+        "est,"
+      ],
+      "target": [
+        "Verbum",
+        "caro",
+        "factum",
+        "est,",
+        "et",
+        "habitavit",
+        "in",
+        "nobis,",
+        "plenum",
+        "gratiae",
+        "et",
+        "veritatis."
+      ],
+      "yes": "Great! Neuter agreement Verbum ... factum est ... plenum, in nobis (ablative), and genitives gratiae et veritatis with plenum.",
+      "no": "Order: Verbum caro factum est, + et habitavit in nobis, + plenum gratiae et veritatis."
+    },
+    {
+      "id": "hl10_11",
+      "kind": "tiles",
+      "ref": "John 1:15",
+      "english": "He who is to come after me was made before me, because he was before me.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "venturus",
+        "est,",
+        "me",
+        "prior",
+        "quia",
+        "Qui",
+        "est,",
+        "ante",
+        "me",
+        "factus",
+        "me",
+        "erat.",
+        "post"
+      ],
+      "target": [
+        "Qui",
+        "post",
+        "me",
+        "venturus",
+        "est,",
+        "ante",
+        "me",
+        "factus",
+        "est,",
+        "quia",
+        "prior",
+        "me",
+        "erat."
+      ],
+      "yes": "Spot on! Future active participle venturus est, prepositions post/ante + accusative, quia, and ablative of comparison prior me.",
+      "no": "First: Qui post me venturus est, — second: ante me factus est, — third: quia prior me erat."
+    },
+    {
+      "id": "hl10_12",
+      "kind": "tiles",
+      "ref": "Synthetic",
+      "english": "No one has ever seen God: the Son in the bosom of the Father himself has declared him.",
+      "prompt": "Build the Latin sentence:",
+      "tiles": [
+        "umquam:",
+        "Filius",
+        "enarravit.",
+        "vidit",
+        "sinu",
+        "ipse",
+        "Patris",
+        "in",
+        "Deum",
+        "nemo"
+      ],
+      "target": [
+        "Deum",
+        "nemo",
+        "vidit",
+        "umquam:",
+        "Filius",
+        "in",
+        "sinu",
+        "Patris",
+        "ipse",
+        "enarravit."
+      ],
+      "yes": "Masterful! Object-first Deum nemo vidit umquam, 4th-declension ablative in sinu Patris, and emphatic ipse enarravit.",
+      "no": "First half: Deum nemo vidit umquam: — second half: Filius in sinu Patris ipse enarravit."
+    }
+  ]
+}

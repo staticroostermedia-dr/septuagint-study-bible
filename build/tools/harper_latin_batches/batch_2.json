@@ -1,0 +1,1943 @@
+{
+  "11": [
+    {
+      "id": "hl11_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Sacerdos veritatem ___ et non negavit.",
+      "prompt": "Complete the Latin for \"The priest confessed the truth and did not deny\":",
+      "options": [
+        "confitebitur",
+        "confessus est",
+        "confitebatur",
+        "confessi sunt"
+      ],
+      "answer": "confessus est",
+      "yes": "Correct! Deponent confiteor, confiteri, confessus sum uses passive form confessus est with active meaning ('he confessed'), agreeing in masculine singular with sacerdos.",
+      "no": "Use the 3rd-person singular perfect of deponent confiteor: confessus est ('he confessed'). confessi sunt is plural, confitebatur is imperfect, and confitebitur is future."
+    },
+    {
+      "id": "hl11_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Quis es tu, ut responsum ___ his qui miserunt nos?",
+      "prompt": "Complete the Latin for \"so that we may give an answer\":",
+      "options": [
+        "dedimus",
+        "demus",
+        "damus",
+        "dabimus"
+      ],
+      "answer": "demus",
+      "yes": "Spot on! In a purpose clause after ut following a present main verb, 1st-conjugation do, dare shifts its vowel from -a- to -e- for the present subjunctive: demus ('that we may give').",
+      "no": "After ut ('so that'), Latin requires the present subjunctive demus — not present indicative damus, future dabimus, or perfect dedimus."
+    },
+    {
+      "id": "hl11_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Joannes erat propheta ___ qui testimonium perhibuit.",
+      "prompt": "Complete the Latin for \"John was a true prophet who bore witness\":",
+      "options": [
+        "verum",
+        "vera",
+        "verus",
+        "veri"
+      ],
+      "answer": "verus",
+      "yes": "Right! Although propheta ends in -a (1st declension), it is masculine, so its adjective takes masculine singular verus.",
+      "no": "Watch the gender of propheta: it is a 1st-declension masculine noun, so it requires masculine nominative singular verus, not feminine vera or neuter verum."
+    },
+    {
+      "id": "hl11_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Prophetae confessi sunt quia non erant Christus.",
+      "prompt": "Translate into English:",
+      "options": [
+        "The prophets confessed that they were not the Christ.",
+        "The prophets were confessed because they were not the Christ.",
+        "The prophet confessed that he was not the Christ.",
+        "The prophets will confess that they are not the Christ."
+      ],
+      "answer": "The prophets confessed that they were not the Christ.",
+      "yes": "Yes! Plural prophetae + deponent perfect confessi sunt ('confessed', active meaning) + Vulgate quia ('that') introducing indirect speech.",
+      "no": "Check three things: prophetae is plural, confessi sunt is deponent (active meaning 'confessed', not passive), and Vulgate quia after a verb of saying means 'that'."
+    },
+    {
+      "id": "hl11_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Sacerdotes interrogant Levitam ut responsum eis det.",
+      "prompt": "Translate into English:",
+      "options": [
+        "The priests question the Levite so that they may give him an answer.",
+        "The priests questioned the Levite because he gave them an answer.",
+        "The priests question the Levite so that he may give them an answer.",
+        "The Levite questions the priests so that they may give him an answer."
+      ],
+      "answer": "The priests question the Levite so that he may give them an answer.",
+      "yes": "Exact! Sacerdotes (nom. pl.) is the subject of interrogant, Levitam (acc. sg.) is the object, and ut ... eis det is a purpose clause with 3rd sg. present subjunctive det ('so that he may give them').",
+      "no": "Trace the endings: nominative plural sacerdotes questions accusative singular Levitam, and ut ... det ('so that he may give') is singular present subjunctive."
+    },
+    {
+      "id": "hl11_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“The true prophet confessed and did not deny.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "propheta",
+        "negavit",
+        "confessus",
+        "non",
+        "est",
+        "verus",
+        "et"
+      ],
+      "target": [
+        "propheta",
+        "verus",
+        "confessus",
+        "est",
+        "et",
+        "non",
+        "negavit"
+      ],
+      "yes": "Clean! propheta verus (1st-declension masculine + masculine adjective) pairs deponent perfect confessus est with active perfect negavit.",
+      "no": "Order: propheta verus confessus est et non negavit."
+    },
+    {
+      "id": "hl11_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Therefore he answered that he was not the Christ.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "quia",
+        "erat",
+        "respondit",
+        "non",
+        "Christus",
+        "ergo"
+      ],
+      "target": [
+        "ergo",
+        "respondit",
+        "quia",
+        "non",
+        "erat",
+        "Christus"
+      ],
+      "yes": "Well done! Vulgate quia introduces indirect speech ('that') after respondit.",
+      "no": "Order: ergo respondit quia non erat Christus."
+    },
+    {
+      "id": "hl11_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“What do you say about yourself?”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "dicis",
+        "de",
+        "teipso",
+        "quid"
+      ],
+      "target": [
+        "quid",
+        "dicis",
+        "de",
+        "teipso"
+      ],
+      "yes": "Exact! de takes the ablative teipso ('about yourself').",
+      "no": "Order: quid dicis de teipso."
+    },
+    {
+      "id": "hl11_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“We question you so that we may give them an answer.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "responsum",
+        "interrogamus",
+        "eis",
+        "demus",
+        "ut",
+        "te"
+      ],
+      "target": [
+        "interrogamus",
+        "te",
+        "ut",
+        "responsum",
+        "eis",
+        "demus"
+      ],
+      "yes": "Right! ut + present subjunctive demus expresses purpose, with dative plural eis ('to them').",
+      "no": "Order: interrogamus te ut responsum eis demus."
+    }
+  ],
+  "12": [
+    {
+      "id": "hl12_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Erat vox ___ in deserto.",
+      "prompt": "Complete the Latin for \"It was the voice of one crying out in the wilderness\":",
+      "options": [
+        "clamantium",
+        "clamantem",
+        "clamantis",
+        "clamans"
+      ],
+      "answer": "clamantis",
+      "yes": "Correct! clamantis is the genitive singular of the present participle clamans, used substantively ('of one crying out').",
+      "no": "You need 'of one crying out' — the genitive singular present participle clamantis, not nominative clamans, accusative clamantem, or genitive plural clamantium."
+    },
+    {
+      "id": "hl12_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Propheta dicit hominibus: ___ viam Domini!",
+      "prompt": "Complete the command to a crowd (\"Make straight the way of the Lord!\"):",
+      "options": [
+        "Dirigunt",
+        "Dirigitis",
+        "Dirige",
+        "Dirigite"
+      ],
+      "answer": "Dirigite",
+      "yes": "Yes! Plural commands end in -te: dirigite ('make straight!', 2nd-person plural imperative).",
+      "no": "Addressing multiple people (hominibus) calls for the plural imperative ending in -te: Dirigite (Dirige is singular; Dirigitis and Dirigunt are indicative)."
+    },
+    {
+      "id": "hl12_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Sacerdotes qui ___ a Judaeis interrogaverunt Joannem.",
+      "prompt": "Complete the Latin for \"The priests who had been sent by the Jews questioned John\":",
+      "options": [
+        "missus fuerat",
+        "miserunt",
+        "missi fuerant",
+        "missi sunt"
+      ],
+      "answer": "missi fuerant",
+      "yes": "Spot on! Pluperfect passive missi fuerant ('had been sent') combines masculine plural participle missi with pluperfect fuerant.",
+      "no": "For 'had been sent' with plural subject sacerdotes, use pluperfect passive missi fuerant — not perfect passive missi sunt, singular missus fuerat, or active miserunt."
+    },
+    {
+      "id": "hl12_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Si tu non es propheta, quid ergo baptizas in deserto?",
+      "prompt": "Translate into English:",
+      "options": [
+        "If you are not a prophet, why then do you baptize in the wilderness?",
+        "If you are not prophets, why then do you all baptize in the wilderness?",
+        "If you were not a prophet, why then did you baptize in the wilderness?",
+        "Because you are not a prophet, you do not baptize in the wilderness."
+      ],
+      "answer": "If you are not a prophet, why then do you baptize in the wilderness?",
+      "yes": "Right! si ('if') + present singular es and baptizas ('are', 'do you baptize'), with quid ergo ('why then?').",
+      "no": "Check the conjunction and verb forms: si means 'if', and both es and baptizas are 2nd-person singular present indicative."
+    },
+    {
+      "id": "hl12_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Viri qui a Domino missi fuerant viam in deserto dirigunt.",
+      "prompt": "Translate into English:",
+      "options": [
+        "The man who had been sent by the Lord makes straight the way in the wilderness.",
+        "The men who had been sent by the Lord make straight the way in the wilderness.",
+        "The men who sent the Lord make straight the way in the wilderness.",
+        "The men who have been sent by the Lord made straight the way in the wilderness."
+      ],
+      "answer": "The men who had been sent by the Lord make straight the way in the wilderness.",
+      "yes": "Exact! Plural viri with pluperfect passive missi fuerant ('had been sent') + ablative of agent a Domino, and present active dirigunt ('make straight').",
+      "no": "Watch voice and tense: missi fuerant is pluperfect passive ('had been sent', not active 'sent'), and dirigunt is 3rd-person plural present."
+    },
+    {
+      "id": "hl12_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Make straight the way of the Lord in the wilderness.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "viam",
+        "dirigite",
+        "deserto",
+        "Domini",
+        "in"
+      ],
+      "target": [
+        "dirigite",
+        "viam",
+        "Domini",
+        "in",
+        "deserto"
+      ],
+      "yes": "Clean! Plural imperative dirigite takes accusative object viam Domini and ablative in deserto.",
+      "no": "Order: dirigite viam Domini in deserto."
+    },
+    {
+      "id": "hl12_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“The voice of one crying out says this, just as the prophet said.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "clamantis",
+        "ait",
+        "dixit",
+        "propheta",
+        "hoc",
+        "vox",
+        "sicut"
+      ],
+      "target": [
+        "vox",
+        "clamantis",
+        "hoc",
+        "ait",
+        "sicut",
+        "dixit",
+        "propheta"
+      ],
+      "yes": "Nice! Genitive present participle clamantis modifies vox, and sicut ('just as') links to dixit propheta.",
+      "no": "Order: vox clamantis hoc ait sicut dixit propheta."
+    },
+    {
+      "id": "hl12_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Those who had been sent were from the priests.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "fuerant",
+        "qui",
+        "ex",
+        "erant",
+        "missi",
+        "sacerdotibus"
+      ],
+      "target": [
+        "qui",
+        "missi",
+        "fuerant",
+        "erant",
+        "ex",
+        "sacerdotibus"
+      ],
+      "yes": "Exact! Pluperfect passive missi fuerant + imperfect erant + ex with ablative plural sacerdotibus.",
+      "no": "Order: qui missi fuerant erant ex sacerdotibus."
+    },
+    {
+      "id": "hl12_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Why do you baptize if you are not the Christ?”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "quid",
+        "Christus",
+        "si",
+        "es",
+        "baptizas",
+        "non",
+        "tu"
+      ],
+      "target": [
+        "quid",
+        "baptizas",
+        "si",
+        "tu",
+        "non",
+        "es",
+        "Christus"
+      ],
+      "yes": "Spot on! quid ('why?') + baptizas + conditional si tu non es Christus.",
+      "no": "Order: quid baptizas si tu non es Christus."
+    }
+  ],
+  "13": [
+    {
+      "id": "hl13_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Non sum dignus ut ___ corrigiam calceamenti ejus.",
+      "prompt": "Complete the Latin for \"I am not worthy to loose the strap of his sandal\":",
+      "options": [
+        "solvet",
+        "solvam",
+        "solvo",
+        "solvi"
+      ],
+      "answer": "solvam",
+      "yes": "Correct! In Vulgate Latin, dignus takes ut + present subjunctive: 3rd-conjugation solvo changes to -a- in the present subjunctive (solvam).",
+      "no": "After dignus ut, use the 1st-person singular present subjunctive solvam — not present indicative solvo, perfect solvi, or 3rd-person future solvet."
+    },
+    {
+      "id": "hl13_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "___ in deserto trans aquam facta sunt.",
+      "prompt": "Complete the Latin for \"These things were done in the wilderness across the water\":",
+      "options": [
+        "Haec",
+        "Hic",
+        "Hoc",
+        "Hunc"
+      ],
+      "answer": "Haec",
+      "yes": "Yes! Neuter nominative plural haec ('these things') agrees with neuter plural passive facta sunt.",
+      "no": "facta sunt is neuter plural, so its subject must be neuter nominative plural Haec ('these things'), not singular Hoc, masculine Hic, or accusative Hunc."
+    },
+    {
+      "id": "hl13_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Propheta medius ___ stetit, quem vos nescitis.",
+      "prompt": "Complete the Latin for \"A prophet has stood in the midst of you\":",
+      "options": [
+        "vestrum",
+        "vos",
+        "vobis",
+        "vestris"
+      ],
+      "answer": "vestrum",
+      "yes": "Spot on! vestrum is the partitive genitive plural of vos ('of you'), used with medius ('in the midst of you').",
+      "no": "With medius ('in the midst of'), Latin uses the partitive genitive plural vestrum ('of you'), not nominative/accusative vos or dative/ablative vobis."
+    },
+    {
+      "id": "hl13_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Non sumus digni ut solvamus corrigiam calceamenti Domini.",
+      "prompt": "Translate into English:",
+      "options": [
+        "I am not worthy to loose the strap of the Lord's sandal.",
+        "We are not worthy to loose the straps of the Lord's sandals.",
+        "We were not worthy because we loosed the strap of the Lord's sandal.",
+        "We are not worthy to loose the strap of the Lord's sandal."
+      ],
+      "answer": "We are not worthy to loose the strap of the Lord's sandal.",
+      "yes": "Right! 1st-person plural sumus digni + ut solvamus (present subjunctive) + singular corrigiam calceamenti.",
+      "no": "Check number and mood: sumus digni and solvamus are 1st-person plural ('we'), ut + subjunctive expresses 'to loose', and corrigiam calceamenti is singular."
+    },
+    {
+      "id": "hl13_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Haec facta sunt ubi erat propheta in aqua baptizans.",
+      "prompt": "Translate into English:",
+      "options": [
+        "These things were done where the prophets were baptizing in water.",
+        "These things are done where the prophet will baptize in water.",
+        "These things were done where the prophet was baptizing in water.",
+        "This thing was done where the prophet was baptizing in water."
+      ],
+      "answer": "These things were done where the prophet was baptizing in water.",
+      "yes": "Exact! Neuter plural Haec facta sunt ('these things were done') + ubi ('where') + singular propheta with imperfect erat ... baptizans ('was baptizing').",
+      "no": "Check number and tense: Haec facta sunt is neuter plural perfect passive ('these things were done'), and erat propheta baptizans is singular past progressive."
+    },
+    {
+      "id": "hl13_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“One whom you do not know has stood in the midst of you.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "quem",
+        "stetit",
+        "vestrum",
+        "vos",
+        "nescitis",
+        "medius"
+      ],
+      "target": [
+        "medius",
+        "vestrum",
+        "stetit",
+        "quem",
+        "vos",
+        "nescitis"
+      ],
+      "yes": "Clean! Partitive genitive vestrum follows medius, and accusative relative quem is the object of nescitis.",
+      "no": "Order: medius vestrum stetit quem vos nescitis."
+    },
+    {
+      "id": "hl13_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“I am not worthy to loose his sandal.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "sum",
+        "solvam",
+        "calceamentum",
+        "ejus",
+        "dignus",
+        "ut",
+        "non"
+      ],
+      "target": [
+        "non",
+        "sum",
+        "dignus",
+        "ut",
+        "solvam",
+        "calceamentum",
+        "ejus"
+      ],
+      "yes": "Exact! dignus ut + 1st sg. present subjunctive solvam.",
+      "no": "Order: non sum dignus ut solvam calceamentum ejus."
+    },
+    {
+      "id": "hl13_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“These things were done across the water.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "facta",
+        "haec",
+        "trans",
+        "aquam",
+        "sunt"
+      ],
+      "target": [
+        "haec",
+        "trans",
+        "aquam",
+        "facta",
+        "sunt"
+      ],
+      "yes": "Yes! Neuter plural haec agrees with facta sunt, and trans takes the accusative aquam.",
+      "no": "Order: haec trans aquam facta sunt."
+    },
+    {
+      "id": "hl13_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“He stood where John was baptizing in water.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "erat",
+        "baptizans",
+        "in",
+        "aqua",
+        "stetit",
+        "ubi",
+        "Joannes"
+      ],
+      "target": [
+        "stetit",
+        "ubi",
+        "erat",
+        "Joannes",
+        "in",
+        "aqua",
+        "baptizans"
+      ],
+      "yes": "Well done! stetit (perfect of sto) + ubi erat Joannes in aqua baptizans (periphrastic imperfect with present participle).",
+      "no": "Order: stetit ubi erat Joannes in aqua baptizans."
+    }
+  ],
+  "14": [
+    {
+      "id": "hl14_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Altera ___ vidit Joannes agnum Dei.",
+      "prompt": "Complete the Latin for \"On the next day John saw the Lamb of God\":",
+      "options": [
+        "dies",
+        "die",
+        "diem",
+        "dierum"
+      ],
+      "answer": "die",
+      "yes": "Correct! Latin expresses time when with the bare ablative (no preposition): 5th-declension ablative singular altera die ('on the next day').",
+      "no": "Time when ('on the next day') uses the ablative of time without a preposition: 5th-declension ablative singular die (agreeing with altera)."
+    },
+    {
+      "id": "hl14_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Ego eum ___, sed propterea veni in aqua baptizans.",
+      "prompt": "Complete the Latin for \"I did not know him\":",
+      "options": [
+        "nescio",
+        "nesciam",
+        "nesciebam",
+        "nesciebant"
+      ],
+      "answer": "nesciebam",
+      "yes": "Spot on! The -ba- tense sign marks the imperfect active: nesciebam ('I did not know', 1st-person singular).",
+      "no": "Look for the 1st-person singular imperfect with -ba-: nesciebam (nescio is present, nesciam is future/subjunctive, nesciebant is 3rd-person plural)."
+    },
+    {
+      "id": "hl14_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Propterea veni, ut Filius Dei in mundo ___.",
+      "prompt": "Complete the Latin for \"so that the Son of God may be revealed in the world\":",
+      "options": [
+        "manifestat",
+        "manifestetur",
+        "manifestantur",
+        "manifestet"
+      ],
+      "answer": "manifestetur",
+      "yes": "Yes! Passive ending -tur with subjunctive -e- gives 3rd-person singular present subjunctive passive manifestetur ('may be revealed').",
+      "no": "After ut, you need singular passive subjunctive manifestetur ('may be revealed'), not active indicative manifestat, active subjunctive manifestet, or plural manifestantur."
+    },
+    {
+      "id": "hl14_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Altera die homines nesciebant virum qui peccatum mundi tollit.",
+      "prompt": "Translate into English:",
+      "options": [
+        "On the next day the man did not know the men who take away the sin of the world.",
+        "On the next day the men did not know the man who takes away the sin of the world.",
+        "On the next day the men did not know the man whose sin takes away the world.",
+        "On the next day the men do not know the man who took away the sin of the world."
+      ],
+      "answer": "On the next day the men did not know the man who takes away the sin of the world.",
+      "yes": "Right! Ablative of time altera die + plural subject homines with imperfect nesciebant ('did not know') + singular object virum qui ... tollit ('who takes away').",
+      "no": "Check subject/object number and tenses: plural homines is the subject of imperfect nesciebant, while singular virum is the object described by present tollit."
+    },
+    {
+      "id": "hl14_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Propterea testimonium perhibeo, ut veritas Dei hominibus manifestetur.",
+      "prompt": "Translate into English:",
+      "options": [
+        "Therefore I bear witness, so that the truth of God may be revealed to men.",
+        "Therefore I bear witness, so that the truth of God may reveal men.",
+        "Therefore we bear witness, so that the truth of God may be revealed to men.",
+        "Therefore I bore witness, because the truth of God was revealed to men."
+      ],
+      "answer": "Therefore I bear witness, so that the truth of God may be revealed to men.",
+      "yes": "Exact! 1st sg. present perhibeo ('I bear') + purpose clause ut ... manifestetur (passive -tur: 'may be revealed') + dative plural hominibus ('to men').",
+      "no": "Watch the passive ending -tur in manifestetur ('may be revealed', not active 'may reveal') and 1st-person singular present perhibeo."
+    },
+    {
+      "id": "hl14_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“On the next day John saw Jesus coming.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "venientem",
+        "altera",
+        "Joannes",
+        "Jesum",
+        "die",
+        "vidit"
+      ],
+      "target": [
+        "altera",
+        "die",
+        "vidit",
+        "Joannes",
+        "Jesum",
+        "venientem"
+      ],
+      "yes": "Clean! Ablative of time altera die + accusative Jesum with agreeing present participle venientem.",
+      "no": "Order: altera die vidit Joannes Jesum venientem."
+    },
+    {
+      "id": "hl14_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Behold the Lamb of God who takes away the sin of the world.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "qui",
+        "peccatum",
+        "Dei",
+        "ecce",
+        "mundi",
+        "tollit",
+        "agnus"
+      ],
+      "target": [
+        "ecce",
+        "agnus",
+        "Dei",
+        "qui",
+        "tollit",
+        "peccatum",
+        "mundi"
+      ],
+      "yes": "Well done! ecce + nominative agnus Dei + relative clause qui tollit peccatum mundi.",
+      "no": "Order: ecce agnus Dei qui tollit peccatum mundi."
+    },
+    {
+      "id": "hl14_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“I did not know him, because he was before me.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "quia",
+        "prior",
+        "eum",
+        "me",
+        "nesciebam",
+        "erat",
+        "ego"
+      ],
+      "target": [
+        "ego",
+        "nesciebam",
+        "eum",
+        "quia",
+        "prior",
+        "me",
+        "erat"
+      ],
+      "yes": "Exact! Imperfect nesciebam (-ba-) + quia + comparative prior with ablative of comparison me.",
+      "no": "Order: ego nesciebam eum quia prior me erat."
+    },
+    {
+      "id": "hl14_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Therefore he came, so that the light may be revealed.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "venit",
+        "manifestetur",
+        "lux",
+        "propterea",
+        "ut"
+      ],
+      "target": [
+        "propterea",
+        "venit",
+        "ut",
+        "lux",
+        "manifestetur"
+      ],
+      "yes": "Spot on! propterea ('therefore') + ut + present subjunctive passive manifestetur.",
+      "no": "Order: propterea venit ut lux manifestetur."
+    }
+  ],
+  "15": [
+    {
+      "id": "hl15_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Vidimus Spiritum Sanctum ___ de caelo.",
+      "prompt": "Complete the Latin for \"We saw the Holy Spirit descending from heaven\":",
+      "options": [
+        "descendentis",
+        "descendentem",
+        "descendens",
+        "descendentes"
+      ],
+      "answer": "descendentem",
+      "yes": "Correct! After a verb of seeing (vidimus), the participle agrees with the accusative singular object Spiritum: descendentem.",
+      "no": "Spiritum is accusative singular, so the agreeing present participle must also be accusative singular: descendentem (not nominative descendens, plural descendentes, or genitive descendentis)."
+    },
+    {
+      "id": "hl15_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Hic est Filius Dei qui baptizat in ___ Sancto.",
+      "prompt": "Complete the Latin for \"who baptizes in the Holy Spirit\":",
+      "options": [
+        "Spiritu",
+        "Spiritui",
+        "Spiritum",
+        "Spiritus"
+      ],
+      "answer": "Spiritu",
+      "yes": "Yes! Spiritus, -us is 4th declension, so its ablative singular after in ('in') ends in -u: in Spiritu Sancto.",
+      "no": "After in ('in'), 4th-declension Spiritus takes the ablative singular ending -u: Spiritu (paired with 2nd-declension ablative Sancto)."
+    },
+    {
+      "id": "hl15_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Super quem ___ columbam manentem, ipse est Dominus.",
+      "prompt": "Complete the Latin for \"Upon whom you shall have seen the dove remaining\":",
+      "options": [
+        "videris",
+        "vidisti",
+        "vidit",
+        "vides"
+      ],
+      "answer": "videris",
+      "yes": "Spot on! videris is the 2nd-person singular future perfect of video ('you shall have seen').",
+      "no": "For 'you shall have seen', use the future perfect videris — not perfect vidisti ('you saw'), present vides ('you see'), or 3rd-person vidit ('he saw')."
+    },
+    {
+      "id": "hl15_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Pater misit me baptizare homines in aqua et testimonium perhibere.",
+      "prompt": "Translate into English:",
+      "options": [
+        "The Father sends me because I baptize men in water and bear witness.",
+        "I sent the Father to baptize men in water and to bear witness.",
+        "The Father sent me to baptize men in water and to bear witness.",
+        "The Father sent us to baptize a man in water and to bear witness."
+      ],
+      "answer": "The Father sent me to baptize men in water and to bear witness.",
+      "yes": "Right! Perfect misit ('sent') takes Vulgate infinitives of purpose baptizare ('to baptize') and perhibere ('to bear').",
+      "no": "Notice the Vulgate infinitive of purpose after a verb of sending (misit me baptizare ... et perhibere = 'sent me to baptize ... and to bear'), with singular me and plural homines."
+    },
+    {
+      "id": "hl15_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Vidimus columbam de caelo descendentem et super prophetam manentem.",
+      "prompt": "Translate into English:",
+      "options": [
+        "We saw a dove descending from heaven and remaining upon the prophet.",
+        "We see a dove descending from heaven and remaining upon the prophets.",
+        "I saw a dove descending from heaven and remaining upon the prophet.",
+        "We saw doves descending from heaven and remaining upon the prophet."
+      ],
+      "answer": "We saw a dove descending from heaven and remaining upon the prophet.",
+      "yes": "Exact! 1st-person plural perfect Vidimus ('we saw') + accusative singular columbam with two agreeing participles descendentem and manentem, plus singular prophetam.",
+      "no": "Check person, tense, and number: Vidimus is 1st-person plural perfect ('we saw'), while columbam and prophetam are both singular."
+    },
+    {
+      "id": "hl15_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“I saw the Spirit descending from heaven like a dove.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Spiritum",
+        "descendentem",
+        "columbam",
+        "vidi",
+        "quasi",
+        "caelo",
+        "de"
+      ],
+      "target": [
+        "vidi",
+        "Spiritum",
+        "descendentem",
+        "de",
+        "caelo",
+        "quasi",
+        "columbam"
+      ],
+      "yes": "Clean! Accusative Spiritum + agreeing participle descendentem + de caelo ('from heaven') + quasi columbam ('like a dove').",
+      "no": "Order: vidi Spiritum descendentem de caelo quasi columbam."
+    },
+    {
+      "id": "hl15_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“He baptizes in the Holy Spirit.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Sancto",
+        "ipse",
+        "in",
+        "Spiritu",
+        "baptizat"
+      ],
+      "target": [
+        "ipse",
+        "baptizat",
+        "in",
+        "Spiritu",
+        "Sancto"
+      ],
+      "yes": "Exact! 4th-declension ablative Spiritu pairs with 2nd-declension ablative Sancto.",
+      "no": "Order: ipse baptizat in Spiritu Sancto."
+    },
+    {
+      "id": "hl15_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“He who sent me to baptize said this to me.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "dixit",
+        "qui",
+        "baptizare",
+        "mihi",
+        "misit",
+        "me",
+        "hoc"
+      ],
+      "target": [
+        "qui",
+        "misit",
+        "me",
+        "baptizare",
+        "hoc",
+        "mihi",
+        "dixit"
+      ],
+      "yes": "Yes! Vulgate infinitive of purpose baptizare follows misit me, and dative mihi is the indirect object of dixit.",
+      "no": "Order: qui misit me baptizare hoc mihi dixit."
+    },
+    {
+      "id": "hl15_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“The Holy Spirit remained upon the Son of God.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Spiritus",
+        "Dei",
+        "Sanctus",
+        "mansit",
+        "super",
+        "Filium"
+      ],
+      "target": [
+        "Spiritus",
+        "Sanctus",
+        "mansit",
+        "super",
+        "Filium",
+        "Dei"
+      ],
+      "yes": "Well done! Perfect mansit (from maneo) + super with accusative Filium Dei.",
+      "no": "Order: Spiritus Sanctus mansit super Filium Dei."
+    }
+  ],
+  "16": [
+    {
+      "id": "hl16_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Duo discipuli Jesum ___ et secuti sunt eum.",
+      "prompt": "Complete the Latin for \"The two disciples heard Jesus and followed him\":",
+      "options": [
+        "audierunt",
+        "audivit",
+        "audiebant",
+        "audiunt"
+      ],
+      "answer": "audierunt",
+      "yes": "Correct! audierunt is the syncopated 3rd-person plural perfect of audio (= audiverunt, 'they heard'), matching past secuti sunt.",
+      "no": "Match the plural past narrative: syncopated perfect audierunt ('they heard', short for audiverunt) — not present audiunt, singular audivit, or imperfect audiebant."
+    },
+    {
+      "id": "hl16_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Conversus autem Magister vidit duos discipulos ___ se.",
+      "prompt": "Complete the Latin for \"the Teacher saw two disciples following him\":",
+      "options": [
+        "sequens",
+        "sequentem",
+        "sequentes",
+        "secutus"
+      ],
+      "answer": "sequentes",
+      "yes": "Yes! Deponent sequor forms an active-meaning present participle sequens; agreeing with accusative plural duos discipulos, it is sequentes.",
+      "no": "duos discipulos is accusative plural, so the agreeing present participle must be accusative plural sequentes (not singular sequens, sequentem, or secutus)."
+    },
+    {
+      "id": "hl16_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Audierunt prophetam de luce ___ in deserto.",
+      "prompt": "Complete the Latin for \"They heard the prophet speaking about the light in the wilderness\":",
+      "options": [
+        "loquentes",
+        "loquitur",
+        "loquentem",
+        "locutus est"
+      ],
+      "answer": "loquentem",
+      "yes": "Spot on! Accusative singular present participle loquentem (from deponent loquor) agrees with prophetam after audierunt.",
+      "no": "After audierunt + accusative singular prophetam, use the accusative singular present participle loquentem ('speaking'), not plural loquentes or finite verbs."
+    },
+    {
+      "id": "hl16_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Duo discipuli secuti sunt virum qui Magister dicitur.",
+      "prompt": "Translate into English:",
+      "options": [
+        "Two disciples followed the man who calls the Teacher.",
+        "Two disciples follow the man who was called Teacher.",
+        "Two disciples followed the man who is called Teacher.",
+        "Two disciples were followed by the man who is called Teacher."
+      ],
+      "answer": "Two disciples followed the man who is called Teacher.",
+      "yes": "Right! secuti sunt is deponent (passive form, active meaning: 'followed'), while dicitur (-tur) is a true passive ('is called').",
+      "no": "Distinguish deponent from true passive: secuti sunt (from sequor) is active in meaning ('followed'), whereas dicitur (from dico) is true passive ('is called')."
+    },
+    {
+      "id": "hl16_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Iterum stabat Joannes et respiciens Jesum ambulantem dicit: Ecce Agnus Dei.",
+      "prompt": "Translate into English:",
+      "options": [
+        "Again John is standing, and looking at Jesus walking he will say: Behold the Lamb of God.",
+        "Again Jesus was standing, and looking at John walking he says: Behold the Lamb of God.",
+        "Again John was standing, and looking at Jesus walking he says: Behold the Lamb of God.",
+        "Again John stood, and walking toward Jesus he looked and said: Behold the Lamb of God."
+      ],
+      "answer": "Again John was standing, and looking at Jesus walking he says: Behold the Lamb of God.",
+      "yes": "Exact! Nominative respiciens agrees with subject Joannes, accusative ambulantem agrees with object Jesum, and dicit is the vivid historical present ('he says').",
+      "no": "Match each participle to its noun: nominative respiciens goes with Joannes, accusative ambulantem goes with Jesum, and stabat is imperfect while dicit is historical present."
+    },
+    {
+      "id": "hl16_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“The two disciples heard him speaking and followed Jesus.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "loquentem",
+        "duo",
+        "et",
+        "eum",
+        "sunt",
+        "discipuli",
+        "secuti",
+        "Jesum",
+        "audierunt"
+      ],
+      "target": [
+        "duo",
+        "discipuli",
+        "audierunt",
+        "eum",
+        "loquentem",
+        "et",
+        "secuti",
+        "sunt",
+        "Jesum"
+      ],
+      "yes": "Clean! Syncopated perfect audierunt + accusative participle loquentem + deponent perfect secuti sunt.",
+      "no": "Order: duo discipuli audierunt eum loquentem et secuti sunt Jesum."
+    },
+    {
+      "id": "hl16_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“The Teacher turned around and says to them: What do you seek?”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "dicit",
+        "conversus",
+        "quaeritis",
+        "Magister",
+        "eis",
+        "quid"
+      ],
+      "target": [
+        "conversus",
+        "Magister",
+        "dicit",
+        "eis",
+        "quid",
+        "quaeritis"
+      ],
+      "yes": "Well done! Participle conversus agrees with Magister, historical present dicit takes dative eis, and quaeritis is 2nd-person plural.",
+      "no": "Order: conversus Magister dicit eis quid quaeritis."
+    },
+    {
+      "id": "hl16_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“The disciples say to the Teacher: Where do you dwell?”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "ubi",
+        "dicunt",
+        "discipuli",
+        "habitas",
+        "Magistro"
+      ],
+      "target": [
+        "discipuli",
+        "dicunt",
+        "Magistro",
+        "ubi",
+        "habitas"
+      ],
+      "yes": "Exact! Dative singular Magistro ('to the Teacher') + direct question ubi habitas.",
+      "no": "Order: discipuli dicunt Magistro ubi habitas."
+    },
+    {
+      "id": "hl16_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Looking at the Teacher walking, they followed him.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "secuti",
+        "eum",
+        "ambulantem",
+        "sunt",
+        "Magistrum",
+        "respicientes"
+      ],
+      "target": [
+        "respicientes",
+        "Magistrum",
+        "ambulantem",
+        "secuti",
+        "sunt",
+        "eum"
+      ],
+      "yes": "Spot on! Nominative plural respicientes agrees with the subject ('they'), accusative ambulantem agrees with Magistrum, and deponent secuti sunt means 'they followed'.",
+      "no": "Order: respicientes Magistrum ambulantem secuti sunt eum."
+    }
+  ],
+  "17": [
+    {
+      "id": "hl17_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Discipuli venerunt et viderunt ubi Magister ___.",
+      "prompt": "Complete the Latin for \"The disciples came and saw where the Teacher was staying\":",
+      "options": [
+        "manet",
+        "maneret",
+        "manebat",
+        "mansit"
+      ],
+      "answer": "maneret",
+      "yes": "Correct! An indirect question ('where he was staying') after a past verb (viderunt) requires the imperfect subjunctive: maneret.",
+      "no": "In Latin, indirect questions take the subjunctive: after past viderunt, use imperfect subjunctive maneret (infinitive manere + -t), not indicative manebat, manet, or mansit."
+    },
+    {
+      "id": "hl17_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Dicit eis Magister: ___ et videte ubi habito.",
+      "prompt": "Complete the command to two disciples (\"Come and see where I dwell!\"):",
+      "options": [
+        "Veni",
+        "Venerunt",
+        "Venitis",
+        "Venite"
+      ],
+      "answer": "Venite",
+      "yes": "Yes! Addressing more than one person (eis), Latin uses the plural imperative ending in -te: Venite ('Come!'), matching videte.",
+      "no": "Because the Teacher addresses multiple disciples (eis), use plural imperative Venite — not singular Veni, present indicative Venitis, or perfect Venerunt."
+    },
+    {
+      "id": "hl17_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Duo discipuli qui verba Joannis ___ secuti sunt Jesum.",
+      "prompt": "Complete the Latin for \"The two disciples who had heard the words of John followed Jesus\":",
+      "options": [
+        "audierant",
+        "audierunt",
+        "audiverat",
+        "audiunt"
+      ],
+      "answer": "audierant",
+      "yes": "Spot on! Pluperfect active audierant (syncopated for audiverant, 'they had heard') marks the action completed before secuti sunt.",
+      "no": "For plural 'had heard', use 3rd-person plural pluperfect audierant — not perfect audierunt ('heard'), present audiunt ('hear'), or singular audiverat ('he had heard')."
+    },
+    {
+      "id": "hl17_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Frater meus unus erat ex duobus qui Magistrum secuti fuerant.",
+      "prompt": "Translate into English:",
+      "options": [
+        "My brothers were two of those who had followed the Teacher.",
+        "My brother was one of the two who had been followed by the Teacher.",
+        "My brother is one of the two who follow the Teacher.",
+        "My brother was one of the two who had followed the Teacher."
+      ],
+      "answer": "My brother was one of the two who had followed the Teacher.",
+      "yes": "Right! Pluperfect deponent secuti fuerant has active meaning ('had followed'), taking accusative direct object Magistrum.",
+      "no": "Remember that sequor is deponent: pluperfect secuti fuerant means 'had followed' (active), not 'had been followed', and Frater meus unus erat is singular past."
+    },
+    {
+      "id": "hl17_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Invenimus fratrem nostrum et diximus ei ubi Dominus maneret.",
+      "prompt": "Translate into English:",
+      "options": [
+        "We found our brother and told him where the Lord was staying.",
+        "Our brother found us and told us where the Lord was staying.",
+        "We found our brother and told him where the Lord will stay.",
+        "We find our brother and tell him where the Lord stays."
+      ],
+      "answer": "We found our brother and told him where the Lord was staying.",
+      "yes": "Exact! Perfect invenimus and diximus ('we found ... and told') introduce the indirect question ubi Dominus maneret (imperfect subjunctive: 'where the Lord was staying').",
+      "no": "Check the tenses and subject: diximus is unmistakably perfect ('we told'), so invenimus is also past ('we found'), and imperfect subjunctive maneret means 'was staying'."
+    },
+    {
+      "id": "hl17_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“They came and saw where the Teacher was staying.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Magister",
+        "maneret",
+        "et",
+        "viderunt",
+        "venerunt",
+        "ubi"
+      ],
+      "target": [
+        "venerunt",
+        "et",
+        "viderunt",
+        "ubi",
+        "Magister",
+        "maneret"
+      ],
+      "yes": "Clean! Past viderunt governs the indirect question ubi Magister maneret (imperfect subjunctive).",
+      "no": "Order: venerunt et viderunt ubi Magister maneret."
+    },
+    {
+      "id": "hl17_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“They remained with him on that day.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "illo",
+        "manserunt",
+        "apud",
+        "eum",
+        "die"
+      ],
+      "target": [
+        "apud",
+        "eum",
+        "manserunt",
+        "die",
+        "illo"
+      ],
+      "yes": "Well done! apud + accusative eum + perfect manserunt + ablative of time die illo.",
+      "no": "Order: apud eum manserunt die illo."
+    },
+    {
+      "id": "hl17_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“First he found his own brother and said: We have found the Messiah.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "suum",
+        "et",
+        "fratrem",
+        "invenit",
+        "invenimus",
+        "dixit",
+        "primum",
+        "Messiam"
+      ],
+      "target": [
+        "primum",
+        "invenit",
+        "fratrem",
+        "suum",
+        "et",
+        "dixit",
+        "invenimus",
+        "Messiam"
+      ],
+      "yes": "Exact! Compound verb invenio (in + venio = 'find') appears in both 3rd sg. invenit and 1st pl. invenimus.",
+      "no": "Order: primum invenit fratrem suum et dixit invenimus Messiam."
+    },
+    {
+      "id": "hl17_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“It was the tenth hour, and they had heard John.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "audierant",
+        "Joannem",
+        "erat",
+        "decima",
+        "et",
+        "hora"
+      ],
+      "target": [
+        "hora",
+        "erat",
+        "decima",
+        "et",
+        "audierant",
+        "Joannem"
+      ],
+      "yes": "Spot on! Feminine decima agrees with hora, and syncopated pluperfect audierant means 'they had heard'.",
+      "no": "Order: hora erat decima et audierant Joannem."
+    }
+  ],
+  "18": [
+    {
+      "id": "hl18_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Intuitus eum Magister dixit: Tu filius Dei ___.",
+      "prompt": "Complete the Latin for \"You shall be called a son of God\":",
+      "options": [
+        "vocatus es",
+        "vocaris",
+        "vocaberis",
+        "vocabis"
+      ],
+      "answer": "vocaberis",
+      "yes": "Correct! 1st-conjugation future passive uses -b- + passive personal ending -eris: vocaberis ('you shall be called').",
+      "no": "For 'you shall be called' (future passive), use vocaberis — not future active vocabis ('you will call'), present passive vocaris ('you are called'), or perfect passive vocatus es ('you were called')."
+    },
+    {
+      "id": "hl18_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Invenit Jesus discipulum et dicit ei: ___ me!",
+      "prompt": "Complete Jesus's command to ONE person (\"Follow me!\"):",
+      "options": [
+        "Secutus est",
+        "Sequeris",
+        "Sequimini",
+        "Sequere"
+      ],
+      "answer": "Sequere",
+      "yes": "Yes! Deponent singular imperatives end in -re (looking like an active infinitive): Sequere! ('Follow!').",
+      "no": "To command one person with deponent sequor, use the singular imperative Sequere (not indicative Sequeris, perfect Secutus est, or plural Sequimini)."
+    },
+    {
+      "id": "hl18_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "In crastinum voluit Jesus ___ in civitatem.",
+      "prompt": "Complete the Latin for \"On the next day Jesus wanted to go forth into the city\":",
+      "options": [
+        "exibit",
+        "exit",
+        "exire",
+        "exiit"
+      ],
+      "answer": "exire",
+      "yes": "Spot on! volo ('wish, want') takes a complementary present infinitive: voluit exire ('he wanted to go forth').",
+      "no": "After voluit ('he wanted'), Latin requires the complementary infinitive exire ('to go forth'), not a finite verb like exiit, exit, or exibit."
+    },
+    {
+      "id": "hl18_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Frater meus adduxit me ad Magistrum, et intuitus me dixit: Sequere me.",
+      "prompt": "Translate into English:",
+      "options": [
+        "My brother brought me to the Teacher, and having been gazed at he said: Follow me.",
+        "I brought my brother to the Teacher, and gazing at him he said: Follow me.",
+        "My brother brought me to the Teacher, and gazing at me he said to follow him.",
+        "My brother brought me to the Teacher, and gazing at me he said: Follow me."
+      ],
+      "answer": "My brother brought me to the Teacher, and gazing at me he said: Follow me.",
+      "yes": "Right! Both intueor (perfect participle intuitus = 'gazing at', active meaning) and sequor (singular imperative Sequere = 'Follow!', not an infinitive) are deponent.",
+      "no": "Watch the two deponents: intuitus is active in meaning ('gazing at', taking object me), and Sequere is the singular imperative ('Follow!'), not an infinitive."
+    },
+    {
+      "id": "hl18_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Invenimus illum de quo Moyses in lege et prophetae scripserunt.",
+      "prompt": "Translate into English:",
+      "options": [
+        "He has found us about whom Moses in the law and the prophets wrote.",
+        "We will find him about whom Moses in the law and the prophets write.",
+        "We have found him about whom Moses in the law and the prophets wrote.",
+        "We have found him who wrote about Moses in the law and the prophets."
+      ],
+      "answer": "We have found him about whom Moses in the law and the prophets wrote.",
+      "yes": "Exact! de quo ('about whom') is ablative singular after de, while Moyses ... et prophetae are the nominative subjects of perfect scripserunt ('wrote').",
+      "no": "Check the relative pronoun and subjects: de quo means 'about whom', and Moyses et prophetae are the subjects of perfect scripserunt ('wrote')."
+    },
+    {
+      "id": "hl18_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“You shall be called the brother of the prophet.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "tu",
+        "vocaberis",
+        "prophetae",
+        "frater"
+      ],
+      "target": [
+        "tu",
+        "vocaberis",
+        "frater",
+        "prophetae"
+      ],
+      "yes": "Clean! Future passive vocaberis takes predicate nominative frater + genitive prophetae.",
+      "no": "Order: tu vocaberis frater prophetae."
+    },
+    {
+      "id": "hl18_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“On the next day he wanted to go forth from the city.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "voluit",
+        "crastinum",
+        "ex",
+        "civitate",
+        "in",
+        "exire"
+      ],
+      "target": [
+        "in",
+        "crastinum",
+        "voluit",
+        "exire",
+        "ex",
+        "civitate"
+      ],
+      "yes": "Well done! in crastinum ('on the next day') + voluit + complementary infinitive exire + ex with 3rd-declension ablative civitate.",
+      "no": "Order: in crastinum voluit exire ex civitate."
+    },
+    {
+      "id": "hl18_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“He brought his brother to Jesus, and he says: Follow me.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "ad",
+        "Jesum",
+        "sequere",
+        "fratrem",
+        "me",
+        "suum",
+        "adduxit",
+        "dicit",
+        "et"
+      ],
+      "target": [
+        "adduxit",
+        "fratrem",
+        "suum",
+        "ad",
+        "Jesum",
+        "et",
+        "dicit",
+        "sequere",
+        "me"
+      ],
+      "yes": "Exact! adduxit ... ad Jesum + historical present dicit + deponent singular imperative sequere me.",
+      "no": "Order: adduxit fratrem suum ad Jesum et dicit sequere me."
+    },
+    {
+      "id": "hl18_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Moses wrote about him in the law.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "lege",
+        "de",
+        "Moyses",
+        "scripsit",
+        "eo",
+        "in"
+      ],
+      "target": [
+        "Moyses",
+        "scripsit",
+        "de",
+        "eo",
+        "in",
+        "lege"
+      ],
+      "yes": "Spot on! Perfect scripsit + de eo ('about him') + in lege (3rd-declension ablative of lex).",
+      "no": "Order: Moyses scripsit de eo in lege."
+    }
+  ],
+  "19": [
+    {
+      "id": "hl19_1",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Dicit frater fratri suo: ___ et vide regem nostrum!",
+      "prompt": "Complete the command to ONE person (\"Come and see our king!\"):",
+      "options": [
+        "Veni",
+        "Venis",
+        "Venite",
+        "Venit"
+      ],
+      "answer": "Veni",
+      "yes": "Correct! Speaking to one brother (fratri suo), Latin uses the singular imperative Veni ('Come!'), matching singular vide.",
+      "no": "For a command to a single person, use the singular imperative Veni (not plural Venite, present indicative Venis, or 3rd-person Venit)."
+    },
+    {
+      "id": "hl19_2",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Cum ___ sub ficu, vidi te.",
+      "prompt": "Complete the Latin for \"When you were under the fig tree, I saw you\":",
+      "options": [
+        "eras",
+        "fuisti",
+        "es",
+        "esses"
+      ],
+      "answer": "esses",
+      "yes": "Yes! Circumstantial cum ('when') in past narrative takes the imperfect subjunctive: cum esses ('when you were').",
+      "no": "In past narrative, circumstantial cum requires the imperfect subjunctive esses — not imperfect indicative eras, present es, or perfect fuisti."
+    },
+    {
+      "id": "hl19_3",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "A civitate illa potest aliquid ___ exire?",
+      "prompt": "Complete the Latin for \"Can anything good come out from that city?\":",
+      "options": [
+        "boni",
+        "bonus",
+        "bonum",
+        "bono"
+      ],
+      "answer": "boni",
+      "yes": "Spot on! aliquid boni ('anything good', literally 'something of good') uses the neuter partitive genitive singular boni.",
+      "no": "Latin pairs aliquid with the partitive genitive: aliquid boni ('something of good' = 'anything good'), not bonum, bonus, or bono."
+    },
+    {
+      "id": "hl19_4",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Quia credis, majus his videbis: caelum apertum et angelos Dei ascendentes.",
+      "prompt": "Translate into English:",
+      "options": [
+        "Because you believe, you all will see greater things than these: heaven opened and the angels of God ascending.",
+        "Because you believe, you will see this great thing: heaven opening and the angels of God descending.",
+        "Because you believed, you saw greater things than these: heaven opened and the angels of God ascending.",
+        "Because you believe, you will see greater things than these: heaven opened and the angels of God ascending."
+      ],
+      "answer": "Because you believe, you will see greater things than these: heaven opened and the angels of God ascending.",
+      "yes": "Right! 2nd sg. present credis + 2nd sg. future videbis + comparative majus with ablative of comparison his ('greater than these') + perfect passive participle apertum ('opened') and present participle ascendentes ('ascending').",
+      "no": "Check person, tense, and comparison: videbis is 2nd-person singular future ('you will see'), majus his uses the ablative of comparison ('greater than these'), and ascendentes means 'ascending'."
+    },
+    {
+      "id": "hl19_5",
+      "kind": "choose",
+      "ref": "Applied Latin",
+      "greek": "Priusquam me vocavit frater tuus, cum essem in civitate, unde me nosti?",
+      "prompt": "Translate into English:",
+      "options": [
+        "Before I called your brother, when he was in the city, how did you know me?",
+        "Before your brother called me, when I was in the city, how did you know me?",
+        "Before your brother calls me, when I am in the city, how will you know me?",
+        "After your brother called me, when I was in the city, how do you know him?"
+      ],
+      "answer": "Before your brother called me, when I was in the city, how did you know me?",
+      "yes": "Exact! Nominative frater tuus is the subject of vocavit (with object me), cum essem is 1st sg. imperfect subjunctive ('when I was'), and syncopated perfect nosti (= novisti) means 'you know / knew'.",
+      "no": "Trace each subject: nominative frater tuus called accusative me, 1st-person singular cum essem means 'when I was', and priusquam means 'before'."
+    },
+    {
+      "id": "hl19_6",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Come and see! Truly there is no guile in him.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "in",
+        "vide",
+        "vere",
+        "est",
+        "non",
+        "eo",
+        "et",
+        "dolus",
+        "veni"
+      ],
+      "target": [
+        "veni",
+        "et",
+        "vide",
+        "vere",
+        "dolus",
+        "in",
+        "eo",
+        "non",
+        "est"
+      ],
+      "yes": "Clean! Singular imperatives veni et vide + adverb vere ('truly') + dolus in eo non est.",
+      "no": "Order: veni et vide vere dolus in eo non est."
+    },
+    {
+      "id": "hl19_7",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“When you were under the fig tree, I saw you.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "cum",
+        "te",
+        "sub",
+        "vidi",
+        "esses",
+        "ficu"
+      ],
+      "target": [
+        "cum",
+        "esses",
+        "sub",
+        "ficu",
+        "vidi",
+        "te"
+      ],
+      "yes": "Well done! Circumstantial cum + imperfect subjunctive esses + sub with ablative ficu.",
+      "no": "Order: cum esses sub ficu vidi te."
+    },
+    {
+      "id": "hl19_8",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“Can anything good come out from that city?”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "ex",
+        "aliquid",
+        "civitate",
+        "exire",
+        "potest",
+        "boni",
+        "illa"
+      ],
+      "target": [
+        "potest",
+        "aliquid",
+        "boni",
+        "exire",
+        "ex",
+        "civitate",
+        "illa"
+      ],
+      "yes": "Exact! potest + complementary infinitive exire + partitive genitive aliquid boni + ex civitate illa.",
+      "no": "Order: potest aliquid boni exire ex civitate illa."
+    },
+    {
+      "id": "hl19_9",
+      "kind": "tiles",
+      "ref": "Applied Latin",
+      "english": "“You will see greater things than these: the angels of God ascending.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Dei",
+        "ascendentes",
+        "majus",
+        "angelos",
+        "videbis",
+        "his"
+      ],
+      "target": [
+        "majus",
+        "his",
+        "videbis",
+        "angelos",
+        "Dei",
+        "ascendentes"
+      ],
+      "yes": "Spot on! Ablative of comparison majus his + 2nd sg. future videbis + accusative plural angelos Dei ascendentes.",
+      "no": "Order: majus his videbis angelos Dei ascendentes."
+    }
+  ],
+  "20": [
+    {
+      "id": "hl20_1",
+      "kind": "choose",
+      "ref": "1 John 1:1",
+      "greek": "Quod fuit ab initio, quod audivimus, quod vidimus oculis nostris... de verbo vitæ:",
+      "prompt": "Translate this unseen passage from 1 John 1:1:",
+      "options": [
+        "That which is from the beginning, which we hear, which we see with our eyes, concerning the word of life.",
+        "That which was from the beginning, which we have heard, which we have seen with our eyes, concerning the word of life.",
+        "That which was from the beginning, which I have heard, which I have seen with my eyes, concerning the word of life.",
+        "That which was from the beginning, which they have heard, which they have seen with their eyes, concerning the word of life."
+      ],
+      "answer": "That which was from the beginning, which we have heard, which we have seen with our eyes, concerning the word of life.",
+      "yes": "Correct! Perfect active fuit, audivimus, and vidimus ('was', 'we have heard', 'we have seen') pair with ablative of means oculis nostris ('with our eyes') and de verbo vitae.",
+      "no": "Check the verb endings: -imus on audivimus and vidimus is 1st-person plural perfect ('we have heard / seen'), and fuit is perfect ('was')."
+    },
+    {
+      "id": "hl20_2",
+      "kind": "choose",
+      "ref": "1 John 1:2",
+      "greek": "et vita manifestata est, et vidimus, et testamur, et annuntiamus vobis vitam æternam, quæ erat apud Patrem,",
+      "prompt": "Translate this unseen passage from 1 John 1:2:",
+      "options": [
+        "and the life is manifested, and we see, and we bore witness, and we declared to you the eternal life which is with the Father.",
+        "and the life manifested us, and we saw, and we bear witness, and we declare to you the eternal life which was with the Father.",
+        "and the life was manifested, and we have seen, and we bear witness, and we declare to you the eternal life which was with the Father.",
+        "and the life was manifested, and we have seen, and we are witnessed, and we declare to you the eternal life which was with the Father."
+      ],
+      "answer": "and the life was manifested, and we have seen, and we bear witness, and we declare to you the eternal life which was with the Father.",
+      "yes": "Spot on! Feminine perfect passive manifestata est ('was manifested') contrasts with deponent present testamur ('we bear witness', passive form with active meaning) and imperfect erat ('was').",
+      "no": "Watch voice and tense: manifestata est is true passive ('was manifested'), whereas testamur (from deponent testor) is active in meaning ('we bear witness'), and annuntiamus is present."
+    },
+    {
+      "id": "hl20_3",
+      "kind": "choose",
+      "ref": "1 John 1:3",
+      "greek": "quod vidimus et audivimus, annuntiamus vobis, ut et vos societatem ___ nobiscum, et societas nostra sit cum Patre.",
+      "prompt": "Complete 1 John 1:3 for \"so that you also may have fellowship with us\":",
+      "options": [
+        "habetis",
+        "habebitis",
+        "habuistis",
+        "habeatis"
+      ],
+      "answer": "habeatis",
+      "yes": "Yes! After ut ('so that') following present annuntiamus, 2nd-conjugation habeo forms the 2nd-person plural present subjunctive with -ea-: habeatis.",
+      "no": "In a purpose clause after ut, Latin requires the present subjunctive habeatis — not present indicative habetis, perfect habuistis, or future habebitis."
+    },
+    {
+      "id": "hl20_4",
+      "kind": "choose",
+      "ref": "1 John 1:5",
+      "greek": "Et hæc est annuntiatio, quam audivimus ab eo, et annuntiamus vobis: quoniam Deus lux est, et tenebræ in eo non sunt ullæ.",
+      "prompt": "Translate this unseen passage from 1 John 1:5:",
+      "options": [
+        "And these are the messages which we have heard from him and declare to you: that God is light, and in him there was no darkness at all.",
+        "And this is the message which we have heard from him and declare to you: that God is light, and in him there is no darkness at all.",
+        "And this is the message which we hear from him and declared to you: that God is light, and in him there is no darkness at all.",
+        "And this is the message which he heard from us and declares to you: that God is light, and in him there is no darkness at all."
+      ],
+      "answer": "And this is the message which we have heard from him and declare to you: that God is light, and in him there is no darkness at all.",
+      "yes": "Right! Feminine singular haec ... annuntiatio (with accusative relative quam), perfect audivimus ('we have heard') vs. present annuntiamus ('we declare'), and plural tenebrae ... sunt ('there is no darkness').",
+      "no": "Check the tenses and subjects: audivimus is 1st-person plural perfect ('we have heard'), annuntiamus is present ('we declare'), and haec annuntiatio is feminine singular."
+    },
+    {
+      "id": "hl20_5",
+      "kind": "choose",
+      "ref": "1 John 1:7",
+      "greek": "Si autem in ___ ambulamus sicut et ipse est in luce, societatem habemus ad invicem.",
+      "prompt": "Complete 1 John 1:7 for \"But if we walk in the light\":",
+      "options": [
+        "lucem",
+        "luce",
+        "lux",
+        "lucis"
+      ],
+      "answer": "luce",
+      "yes": "Correct! After in meaning location ('in'), 3rd-declension lux, lucis takes the ablative singular ending -e: in luce.",
+      "no": "With in ('in', place where), 3rd-declension lux requires the ablative singular luce — not nominative lux, accusative lucem, or genitive lucis."
+    },
+    {
+      "id": "hl20_6",
+      "kind": "tiles",
+      "ref": "Review Composition",
+      "english": "“On that day the Spirit of God gave light and life to men.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "dedit",
+        "hominibus",
+        "Spiritus",
+        "die",
+        "lucem",
+        "et",
+        "vitam",
+        "Dei",
+        "illo"
+      ],
+      "target": [
+        "die",
+        "illo",
+        "Spiritus",
+        "Dei",
+        "lucem",
+        "et",
+        "vitam",
+        "hominibus",
+        "dedit"
+      ],
+      "yes": "Masterful! All five declensions in one sentence: 5th (die), 4th (Spiritus), 2nd (Dei), 3rd (lucem, hominibus), and 1st (vitam).",
+      "no": "Order: die illo Spiritus Dei lucem et vitam hominibus dedit."
+    },
+    {
+      "id": "hl20_7",
+      "kind": "tiles",
+      "ref": "Review Composition",
+      "english": "“Follow me, brother; come and see the king of Israel.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "me",
+        "et",
+        "vide",
+        "sequere",
+        "regem",
+        "veni",
+        "frater",
+        "Israel"
+      ],
+      "target": [
+        "sequere",
+        "me",
+        "frater",
+        "veni",
+        "et",
+        "vide",
+        "regem",
+        "Israel"
+      ],
+      "yes": "Clean! Deponent singular imperative sequere pairs with active singular imperatives veni and vide.",
+      "no": "Order: sequere me frater veni et vide regem Israel."
+    },
+    {
+      "id": "hl20_8",
+      "kind": "tiles",
+      "ref": "Review Composition",
+      "english": "“The disciples confessed that Jesus is the Son of God.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "sunt",
+        "Filius",
+        "Dei",
+        "Jesus",
+        "discipuli",
+        "quia",
+        "est",
+        "confessi"
+      ],
+      "target": [
+        "discipuli",
+        "confessi",
+        "sunt",
+        "quia",
+        "Jesus",
+        "est",
+        "Filius",
+        "Dei"
+      ],
+      "yes": "Exact! Plural deponent perfect confessi sunt ('confessed') + Vulgate quia ('that') introducing indirect speech.",
+      "no": "Order: discipuli confessi sunt quia Jesus est Filius Dei."
+    },
+    {
+      "id": "hl20_9",
+      "kind": "tiles",
+      "ref": "Review Composition",
+      "english": "“You shall be called a true prophet of the Lord.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "vocaberis",
+        "propheta",
+        "verus",
+        "Domini",
+        "tu"
+      ],
+      "target": [
+        "tu",
+        "vocaberis",
+        "propheta",
+        "verus",
+        "Domini"
+      ],
+      "yes": "Yes! Future passive vocaberis + 1st-declension masculine propheta with agreeing masculine verus.",
+      "no": "Order: tu vocaberis propheta verus Domini."
+    },
+    {
+      "id": "hl20_10",
+      "kind": "tiles",
+      "ref": "Review Composition",
+      "english": "“The two disciples asked where the Lord was dwelling.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "habitaret",
+        "duo",
+        "ubi",
+        "discipuli",
+        "interrogaverunt",
+        "Dominus"
+      ],
+      "target": [
+        "duo",
+        "discipuli",
+        "interrogaverunt",
+        "ubi",
+        "Dominus",
+        "habitaret"
+      ],
+      "yes": "Well done! Past interrogaverunt governs the indirect question ubi Dominus habitaret (imperfect subjunctive).",
+      "no": "Order: duo discipuli interrogaverunt ubi Dominus habitaret."
+    },
+    {
+      "id": "hl20_11",
+      "kind": "tiles",
+      "ref": "Review Composition",
+      "english": "“When he was in the wilderness, John was baptizing in water.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "aqua",
+        "Joannes",
+        "esset",
+        "deserto",
+        "baptizabat",
+        "in",
+        "in",
+        "cum"
+      ],
+      "target": [
+        "cum",
+        "esset",
+        "in",
+        "deserto",
+        "Joannes",
+        "in",
+        "aqua",
+        "baptizabat"
+      ],
+      "yes": "Spot on! Circumstantial cum + imperfect subjunctive esset + imperfect active baptizabat (-ba-).",
+      "no": "Order: cum esset in deserto Joannes in aqua baptizabat."
+    },
+    {
+      "id": "hl20_12",
+      "kind": "tiles",
+      "ref": "Review Composition",
+      "english": "“We saw the Holy Spirit descending from heaven so that the Son of God may be revealed.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "ut",
+        "Filius",
+        "caelo",
+        "Sanctum",
+        "Spiritum",
+        "descendentem",
+        "de",
+        "vidimus",
+        "Dei",
+        "manifestetur"
+      ],
+      "target": [
+        "vidimus",
+        "Spiritum",
+        "Sanctum",
+        "de",
+        "caelo",
+        "descendentem",
+        "ut",
+        "Filius",
+        "Dei",
+        "manifestetur"
+      ],
+      "yes": "Bravo! Accusative + participle (Spiritum Sanctum ... descendentem) combined with a passive purpose clause (ut Filius Dei manifestetur).",
+      "no": "Order: vidimus Spiritum Sanctum de caelo descendentem ut Filius Dei manifestetur."
+    }
+  ]
+}

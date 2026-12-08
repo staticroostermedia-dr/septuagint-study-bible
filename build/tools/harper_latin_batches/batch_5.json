@@ -1,0 +1,2017 @@
+{
+  "41": [
+    {
+      "id": "hl41_1",
+      "kind": "choose",
+      "ref": "Applied Practice 41.1",
+      "greek": "Pastor bonus potestatem habet ___ animam suam pro ovibus.",
+      "prompt": "Complete the Latin for \"The good shepherd has power to lay down his life for the sheep\":",
+      "options": [
+        "posuit",
+        "ponens",
+        "ponitur",
+        "ponendi"
+      ],
+      "answer": "ponendi",
+      "yes": "Correct! ponendi is the genitive singular gerund ('of laying down') depending on potestatem ('power').",
+      "no": "After a noun of power like potestas, Latin uses the genitive gerund in -ndi: ponendi ('of laying down')."
+    },
+    {
+      "id": "hl41_2",
+      "kind": "choose",
+      "ref": "Applied Practice 41.2",
+      "greek": "Nemo rapiet oves nostras de ___ Patris.",
+      "prompt": "Complete the Latin for \"No one will snatch our sheep out of the hand of the Father\":",
+      "options": [
+        "manu",
+        "manum",
+        "manus",
+        "manibus"
+      ],
+      "answer": "manu",
+      "yes": "Correct! manu is the 4th-declension ablative singular feminine of manus, manus after the preposition de.",
+      "no": "The preposition de takes the ablative; the 4th-declension ablative singular of manus is manu ('hand')."
+    },
+    {
+      "id": "hl41_3",
+      "kind": "choose",
+      "ref": "Applied Practice 41.3",
+      "greek": "Non rapiet ___ ovem de manu pastoris.",
+      "prompt": "Complete the Latin for \"No one at all will snatch a sheep out of the shepherd's hand\":",
+      "options": [
+        "cuiquam",
+        "quisquam",
+        "quidquam",
+        "quemquam"
+      ],
+      "answer": "quisquam",
+      "yes": "Correct! quisquam is the masculine nominative singular indefinite pronoun used in negative sentences ('not anyone at all').",
+      "no": "The verb rapiet needs a nominative singular masculine subject in a negative clause: quisquam ('anyone at all')."
+    },
+    {
+      "id": "hl41_4",
+      "kind": "choose",
+      "ref": "Applied Practice 41.4",
+      "greek": "Potestatem sumendi vitam habemus, et non peribimus in æternum.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "We have power to take up life, and we did not perish forever.",
+        "We had power to take up life, and we are not perishing forever.",
+        "We have power to take up life, and we shall not perish forever.",
+        "They have power to take up life, and they shall not perish forever."
+      ],
+      "answer": "We have power to take up life, and we shall not perish forever.",
+      "yes": "Correct! sumendi is the genitive gerund ('of taking up'), habemus is present active indicative (1st pl.), and peribimus is future active indicative of pereo ('we shall perish').",
+      "no": "Check the verb endings: habemus ('we have', pres.) + genitive gerund sumendi ('of taking up') + future peribimus ('we shall perish')."
+    },
+    {
+      "id": "hl41_5",
+      "kind": "choose",
+      "ref": "Applied Practice 41.5",
+      "greek": "Non rapiet quisquam animam tuam de manu mea, quia nos unum sumus.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "No one snatches your life out of my hand, because we are one.",
+        "No one will snatch your life out of my hands, because we were one.",
+        "No one snatched your life out of my hand, because we are one.",
+        "No one will snatch your life out of my hand, because we are one."
+      ],
+      "answer": "No one will snatch your life out of my hand, because we are one.",
+      "yes": "Correct! non ... quisquam ('no one') + future rapiet ('will snatch') + 4th-declension ablative singular feminine manu ('hand') + neuter predicate unum with sumus ('we are one').",
+      "no": "Notice future rapiet ('will snatch'), singular ablative manu mea ('my hand'), and present sumus ('we are')."
+    },
+    {
+      "id": "hl41_6",
+      "kind": "tiles",
+      "ref": "Composition 41.6",
+      "english": "“The good shepherd lays down his life for his sheep.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "pro",
+        "animam",
+        "ovibus",
+        "ponit",
+        "bonus",
+        "suam",
+        "suis.",
+        "Pastor"
+      ],
+      "target": [
+        "Pastor",
+        "bonus",
+        "ponit",
+        "animam",
+        "suam",
+        "pro",
+        "ovibus",
+        "suis."
+      ],
+      "yes": "Well done! Pastor bonus ponit animam suam pro ovibus suis. (pro + ablative plural ovibus suis).",
+      "no": "Order: Pastor bonus ponit animam suam pro ovibus suis."
+    },
+    {
+      "id": "hl41_7",
+      "kind": "tiles",
+      "ref": "Composition 41.7",
+      "english": "“We have power to take up our life again.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "sumendi",
+        "iterum",
+        "nostram.",
+        "Potestatem",
+        "animam",
+        "habemus"
+      ],
+      "target": [
+        "Potestatem",
+        "habemus",
+        "iterum",
+        "sumendi",
+        "animam",
+        "nostram."
+      ],
+      "yes": "Well done! Potestatem habemus iterum sumendi animam nostram. (genitive gerund sumendi taking direct object animam nostram).",
+      "no": "Order: Potestatem habemus iterum sumendi animam nostram."
+    },
+    {
+      "id": "hl41_8",
+      "kind": "tiles",
+      "ref": "Composition 41.8",
+      "english": "“No one will snatch them out of the hand of the Father.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Patris.",
+        "de",
+        "eas",
+        "manu",
+        "quisquam",
+        "rapiet",
+        "Non"
+      ],
+      "target": [
+        "Non",
+        "rapiet",
+        "eas",
+        "quisquam",
+        "de",
+        "manu",
+        "Patris."
+      ],
+      "yes": "Well done! Non rapiet eas quisquam de manu Patris. (negative non ... quisquam + 4th-declension ablative singular manu).",
+      "no": "Order: Non rapiet eas quisquam de manu Patris."
+    },
+    {
+      "id": "hl41_9",
+      "kind": "tiles",
+      "ref": "Composition 41.9",
+      "english": "“My sheep hear my voice and will not perish.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Oves",
+        "et",
+        "meam",
+        "non",
+        "vocem",
+        "peribunt.",
+        "meæ",
+        "audiunt"
+      ],
+      "target": [
+        "Oves",
+        "meæ",
+        "vocem",
+        "meam",
+        "audiunt",
+        "et",
+        "non",
+        "peribunt."
+      ],
+      "yes": "Well done! Oves meæ vocem meam audiunt et non peribunt. (future 3rd pl. peribunt from pereo).",
+      "no": "Order: Oves meæ vocem meam audiunt et non peribunt."
+    }
+  ],
+  "42": [
+    {
+      "id": "hl42_1",
+      "kind": "choose",
+      "ref": "Applied Practice 42.1",
+      "greek": "___, veni foras et audi vocem meam!",
+      "prompt": "Complete the Latin for \"Friend, come forth and hear my voice!\":",
+      "options": [
+        "Amicus",
+        "Amice",
+        "Amicum",
+        "Amici"
+      ],
+      "answer": "Amice",
+      "yes": "Correct! 2nd-declension nouns in -us change to -e in the vocative singular for direct address: Amice!",
+      "no": "Direct address uses the vocative singular: 2nd-declension -us becomes -e (Amice)."
+    },
+    {
+      "id": "hl42_2",
+      "kind": "choose",
+      "ref": "Applied Practice 42.2",
+      "greek": "Qui credit in Filium, etiam si ___, vivet.",
+      "prompt": "Complete the Latin for \"He who believes in the Son, even if he shall have died, will live\":",
+      "options": [
+        "mortuus fuerit",
+        "moritur",
+        "morietur",
+        "mortuus erat"
+      ],
+      "answer": "mortuus fuerit",
+      "yes": "Correct! Deponent morior forms its future perfect with the perfect participle + fuerit: mortuus fuerit ('shall have died').",
+      "no": "With future vivet in the main clause, Latin uses the deponent future perfect mortuus fuerit ('shall have died')."
+    },
+    {
+      "id": "hl42_3",
+      "kind": "choose",
+      "ref": "Applied Practice 42.3",
+      "greek": "Statim prodiit homo qui ___ ante quattuor dies.",
+      "prompt": "Complete the Latin for \"Immediately the man who had been dead four days earlier came forth\":",
+      "options": [
+        "mortuus fuerit",
+        "morietur",
+        "moritur",
+        "fuerat mortuus"
+      ],
+      "answer": "fuerat mortuus",
+      "yes": "Correct! fuerat mortuus is the deponent pluperfect of morior ('had been dead'), prior to the perfect prodiit ('came forth').",
+      "no": "Action already completed before past prodiit requires the deponent pluperfect: fuerat mortuus ('had been dead')."
+    },
+    {
+      "id": "hl42_4",
+      "kind": "choose",
+      "ref": "Applied Practice 42.4",
+      "greek": "Amice, frater tuus qui fuerat mortuus prodiit, et discipulus lacrimatus est.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "Friend, your brother who had died will come forth, and the disciple will weep.",
+        "Friend, your brother who will die came forth, and the disciple weeps.",
+        "Friend, your brother who had died came forth, and the disciple wept.",
+        "Friend, your brother who is dying comes forth, and the disciple weeps."
+      ],
+      "answer": "Friend, your brother who had died came forth, and the disciple wept.",
+      "yes": "Correct! Vocative Amice, deponent pluperfect fuerat mortuus ('had died'), perfect prodiit ('came forth'), and deponent perfect lacrimatus est ('wept').",
+      "no": "Check the tenses: fuerat mortuus (pluperfect), prodiit (perfect of prodeo), and lacrimatus est (deponent perfect of lacrimor)."
+    },
+    {
+      "id": "hl42_5",
+      "kind": "choose",
+      "ref": "Applied Practice 42.5",
+      "greek": "Omnis qui in me credit non morietur, et etiam si mortuus fuerit, vivet.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "Everyone who believes in me will not die, and even if he shall have died, he will live.",
+        "Everyone who believes in me does not die, and even if he is dying, he lives.",
+        "Everyone who believed in me did not die, and even if he had died, he lived.",
+        "Everyone who will believe in me did not die, and even if he shall have died, he lives."
+      ],
+      "answer": "Everyone who believes in me will not die, and even if he shall have died, he will live.",
+      "yes": "Correct! Present credit ('believes'), deponent future non morietur ('will not die'), deponent future perfect mortuus fuerit ('shall have died'), and future vivet ('will live').",
+      "no": "Watch the future tenses: morietur ('will die'), mortuus fuerit (future perfect, 'shall have died'), and vivet ('will live')."
+    },
+    {
+      "id": "hl42_6",
+      "kind": "tiles",
+      "ref": "Composition 42.6",
+      "english": "“Lazarus, come forth and hear the voice of the Lord.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Lazare,",
+        "audi",
+        "veni",
+        "et",
+        "Domini.",
+        "foras",
+        "vocem"
+      ],
+      "target": [
+        "Lazare,",
+        "veni",
+        "foras",
+        "et",
+        "audi",
+        "vocem",
+        "Domini."
+      ],
+      "yes": "Well done! Lazare, veni foras et audi vocem Domini. (vocative singular Lazare + imperatives veni, audi).",
+      "no": "Order: Lazare, veni foras et audi vocem Domini."
+    },
+    {
+      "id": "hl42_7",
+      "kind": "tiles",
+      "ref": "Composition 42.7",
+      "english": "“Unbind the man and let him go away.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Solvite",
+        "et",
+        "sinite",
+        "eum",
+        "hominem",
+        "abire."
+      ],
+      "target": [
+        "Solvite",
+        "hominem",
+        "et",
+        "sinite",
+        "eum",
+        "abire."
+      ],
+      "yes": "Well done! Solvite hominem et sinite eum abire. (plural imperatives solvite, sinite + infinitive abire).",
+      "no": "Order: Solvite hominem et sinite eum abire."
+    },
+    {
+      "id": "hl42_8",
+      "kind": "tiles",
+      "ref": "Composition 42.8",
+      "english": "“The disciple wept and came forth immediately.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "statim",
+        "lacrimatus",
+        "et",
+        "Discipulus",
+        "est",
+        "prodiit."
+      ],
+      "target": [
+        "Discipulus",
+        "lacrimatus",
+        "est",
+        "et",
+        "statim",
+        "prodiit."
+      ],
+      "yes": "Well done! Discipulus lacrimatus est et statim prodiit. (deponent perfect lacrimatus est + perfect prodiit).",
+      "no": "Order: Discipulus lacrimatus est et statim prodiit."
+    },
+    {
+      "id": "hl42_9",
+      "kind": "tiles",
+      "ref": "Composition 42.9",
+      "english": "“He who believes in the Lord will not die forever.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "in",
+        "credit",
+        "æternum.",
+        "morietur",
+        "non",
+        "Qui",
+        "in",
+        "Dominum"
+      ],
+      "target": [
+        "Qui",
+        "credit",
+        "in",
+        "Dominum",
+        "non",
+        "morietur",
+        "in",
+        "æternum."
+      ],
+      "yes": "Well done! Qui credit in Dominum non morietur in æternum. (3rd-io deponent future morietur).",
+      "no": "Order: Qui credit in Dominum non morietur in æternum."
+    }
+  ],
+  "43": [
+    {
+      "id": "hl43_1",
+      "kind": "choose",
+      "ref": "Applied Practice 43.1",
+      "greek": "Qui ___ animam suam in hoc mundo, in vitam æternam custodit eam.",
+      "prompt": "Complete the Latin for \"He who hates his life in this world keeps it for eternal life\":",
+      "options": [
+        "odit",
+        "oderit",
+        "oderunt",
+        "oderat"
+      ],
+      "answer": "odit",
+      "yes": "Correct! Defective odi, odisse uses its perfect form with present meaning: odit = 'hates' (3rd sg.).",
+      "no": "Remember that defective odi has perfect forms with present meaning: 3rd sg. odit = 'hates' (oderat = 'hated', oderit = 'will hate')."
+    },
+    {
+      "id": "hl43_2",
+      "kind": "choose",
+      "ref": "Applied Practice 43.2",
+      "greek": "Granum frumenti quod cadit in terram multum fructum ___.",
+      "prompt": "Complete the Latin for \"A grain of wheat that falls into the earth bears much fruit\":",
+      "options": [
+        "affert",
+        "afferunt",
+        "afferebat",
+        "attulit"
+      ],
+      "answer": "affert",
+      "yes": "Correct! Irregular affero (ad + fero) drops the thematic vowel in 3rd sg. present active indicative: affert ('bears').",
+      "no": "The subject granum is singular and the tense is present: irregular affero forms 3rd sg. affert ('bears')."
+    },
+    {
+      "id": "hl43_3",
+      "kind": "choose",
+      "ref": "Applied Practice 43.3",
+      "greek": "Si ___ a terra, omnes homines ad me traham.",
+      "prompt": "Complete the Latin for \"If I shall have been lifted up from the earth, I will draw all people to myself\":",
+      "options": [
+        "exaltatus eram",
+        "exaltatus sum",
+        "exaltatus fuero",
+        "exaltabor"
+      ],
+      "answer": "exaltatus fuero",
+      "yes": "Correct! exaltatus fuero is the 1st-sg. passive future perfect ('shall have been lifted up'), paired with future traham ('I will draw').",
+      "no": "Pair future traham with the 1st-sg. passive future perfect: exaltatus fuero ('I shall have been lifted up')."
+    },
+    {
+      "id": "hl43_4",
+      "kind": "choose",
+      "ref": "Applied Practice 43.4",
+      "greek": "Qui lucem odit in tenebris manet, sed granum quod cadit fructum affert.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "He who hated the light remained in darkness, but the grain that fell bore fruit.",
+        "He who hates the light will remain in darkness, but the grain that falls will bear fruit.",
+        "He who will hate the light remains in darkness, but the grain that had fallen bears fruit.",
+        "He who hates the light remains in darkness, but the grain that falls bears fruit."
+      ],
+      "answer": "He who hates the light remains in darkness, but the grain that falls bears fruit.",
+      "yes": "Correct! Defective odit carries present meaning ('hates'), alongside present manet ('remains'), cadit ('falls'), and irregular present affert ('bears').",
+      "no": "Every verb here has present meaning: defective odit ('hates'), manet ('remains'), cadit ('falls'), and affert ('bears')."
+    },
+    {
+      "id": "hl43_5",
+      "kind": "choose",
+      "ref": "Applied Practice 43.5",
+      "greek": "Nisi granum frumenti mortuum fuerit, solum manet; si autem exaltatus fuero, omnia traham.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "Unless a grain of wheat shall have died, it remains alone; but if I shall have been lifted up, I will draw all things.",
+        "Unless a grain of wheat had died, it remained alone; but if I had been lifted up, I was drawing all things.",
+        "Unless a grain of wheat died, it remained alone; but if I was lifted up, I drew all things.",
+        "Unless a grain of wheat dies, it will remain alone; but if I lift up, I will draw all things."
+      ],
+      "answer": "Unless a grain of wheat shall have died, it remains alone; but if I shall have been lifted up, I will draw all things.",
+      "yes": "Correct! mortuum fuerit is deponent future perfect (neuter with granum), manet is present, exaltatus fuero is 1st-sg. passive future perfect, and traham is 1st-sg. future.",
+      "no": "Spot the future perfects: mortuum fuerit ('shall have died') and passive exaltatus fuero ('shall have been lifted up'), followed by future traham ('I will draw')."
+    },
+    {
+      "id": "hl43_6",
+      "kind": "tiles",
+      "ref": "Composition 43.6",
+      "english": "“If a grain of wheat falls into the earth, it bears much fruit.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "multum",
+        "affert.",
+        "fructum",
+        "cadit",
+        "terram,",
+        "granum",
+        "Si",
+        "in",
+        "frumenti"
+      ],
+      "target": [
+        "Si",
+        "granum",
+        "frumenti",
+        "cadit",
+        "in",
+        "terram,",
+        "multum",
+        "fructum",
+        "affert."
+      ],
+      "yes": "Well done! Si granum frumenti cadit in terram, multum fructum affert. (4th-declension accusative fructum + irregular affert).",
+      "no": "Order: Si granum frumenti cadit in terram, multum fructum affert."
+    },
+    {
+      "id": "hl43_7",
+      "kind": "tiles",
+      "ref": "Composition 43.7",
+      "english": "“He who hates the darkness walks in the light.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "odit",
+        "ambulat.",
+        "in",
+        "tenebras",
+        "luce",
+        "Qui"
+      ],
+      "target": [
+        "Qui",
+        "odit",
+        "tenebras",
+        "in",
+        "luce",
+        "ambulat."
+      ],
+      "yes": "Well done! Qui odit tenebras in luce ambulat. (defective odit with present meaning 'hates').",
+      "no": "Order: Qui odit tenebras in luce ambulat."
+    },
+    {
+      "id": "hl43_8",
+      "kind": "tiles",
+      "ref": "Composition 43.8",
+      "english": "“If I shall have been lifted up, I will draw all things to myself.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Si",
+        "meipsum.",
+        "fuero,",
+        "ad",
+        "traham",
+        "exaltatus",
+        "omnia"
+      ],
+      "target": [
+        "Si",
+        "exaltatus",
+        "fuero,",
+        "omnia",
+        "traham",
+        "ad",
+        "meipsum."
+      ],
+      "yes": "Well done! Si exaltatus fuero, omnia traham ad meipsum. (passive future perfect exaltatus fuero + future traham).",
+      "no": "Order: Si exaltatus fuero, omnia traham ad meipsum."
+    },
+    {
+      "id": "hl43_9",
+      "kind": "tiles",
+      "ref": "Composition 43.9",
+      "english": "“I came as light into the world, so that we may not remain in darkness.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "maneamus.",
+        "mundum",
+        "in",
+        "ut",
+        "veni,",
+        "Ego",
+        "tenebris",
+        "lux",
+        "in",
+        "non"
+      ],
+      "target": [
+        "Ego",
+        "lux",
+        "in",
+        "mundum",
+        "veni,",
+        "ut",
+        "in",
+        "tenebris",
+        "non",
+        "maneamus."
+      ],
+      "yes": "Well done! Ego lux in mundum veni, ut in tenebris non maneamus. (purpose clause ut ... non + present subjunctive maneamus).",
+      "no": "Order: Ego lux in mundum veni, ut in tenebris non maneamus."
+    }
+  ],
+  "44": [
+    {
+      "id": "hl44_1",
+      "kind": "choose",
+      "ref": "Applied Practice 44.1",
+      "greek": "Mandatum novum do vobis, ut ___ invicem.",
+      "prompt": "Complete the Latin for \"I give you a new commandment, that you love one another\":",
+      "options": [
+        "dilexistis",
+        "diligitis",
+        "diligetis",
+        "diligatis"
+      ],
+      "answer": "diligatis",
+      "yes": "Correct! A substantive (appositive) ut-clause explaining mandatum takes the present subjunctive: diligatis ('that you love').",
+      "no": "After mandatum ... ut, Latin requires the present subjunctive: 3rd-conjugation diligatis (not indicative diligitis)."
+    },
+    {
+      "id": "hl44_2",
+      "kind": "choose",
+      "ref": "Applied Practice 44.2",
+      "greek": "Exemplum dedi vobis, ut quemadmodum ego feci, ita et vos ___.",
+      "prompt": "Complete the Latin for \"I have given you an example, that just as I have done, so you also should do\":",
+      "options": [
+        "facitis",
+        "faciatis",
+        "facietis",
+        "fecistis"
+      ],
+      "answer": "faciatis",
+      "yes": "Correct! Substantive ut explaining exemplum takes the present subjunctive: faciatis (3rd-io of facio).",
+      "no": "The ut-clause spelling out exemplum requires the present subjunctive: faciatis (not indicative facitis)."
+    },
+    {
+      "id": "hl44_3",
+      "kind": "choose",
+      "ref": "Applied Practice 44.3",
+      "greek": "Vos debetis alter ___ lavare pedes.",
+      "prompt": "Complete the Latin for \"You ought to wash one another's feet\":",
+      "options": [
+        "alterius",
+        "alterum",
+        "alteri",
+        "altero"
+      ],
+      "answer": "alterius",
+      "yes": "Correct! Latin expresses reciprocal possession with doubled alter: alter (nom.) alterius (gen., 'of the other') lavare pedes.",
+      "no": "In the reciprocal idiom 'one another's feet', the second alter is genitive singular: alterius ('the other's')."
+    },
+    {
+      "id": "hl44_4",
+      "kind": "choose",
+      "ref": "Applied Practice 44.4",
+      "greek": "Magister exemplum dedit discipulis, ut quemadmodum ipse lavit pedes eorum, ita et ipsi lavent pedes invicem.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "The Teacher will give an example to the disciples, that just as he will wash their feet, so they also wash one another's feet.",
+        "The Teacher gave an example to the disciples, that just as he washed their feet, so they also should wash one another's feet.",
+        "The Teacher gives an example to the disciples, that just as he washes their feet, so they also washed one another's feet.",
+        "The Teacher gave an example to the disciples, because just as he washed their feet, so they also have washed one another's feet."
+      ],
+      "answer": "The Teacher gave an example to the disciples, that just as he washed their feet, so they also should wash one another's feet.",
+      "yes": "Correct! Perfect dedit ('gave') and lavit ('washed') pair with substantive ut ... lavent (present subjunctive, 'should wash') and reciprocal invicem ('one another').",
+      "no": "Check the tenses and mood: dedit and lavit are perfect indicative, while ut ... lavent is a substantive present subjunctive clause."
+    },
+    {
+      "id": "hl44_5",
+      "kind": "choose",
+      "ref": "Applied Practice 44.5",
+      "greek": "In hoc cognoscent fratres quia veritatem audistis, si dilectionem habueritis ad invicem.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "By this the brothers will know that you were hearing the truth, if you had love for one another.",
+        "By this the brothers will know that you have heard the truth, if you have love for one another.",
+        "By this the brothers knew that you hear the truth, if you had love for one another.",
+        "By this the brothers know that you will hear the truth, if you have love for one another."
+      ],
+      "answer": "By this the brothers will know that you have heard the truth, if you have love for one another.",
+      "yes": "Correct! Future cognoscent ('will know'), syncopated perfect audistis ('have heard'), and future perfect habueritis in the si-clause with reciprocal ad invicem ('for one another').",
+      "no": "Look closely at future cognoscent ('will know') and perfect audistis ('you have heard') with future perfect habueritis."
+    },
+    {
+      "id": "hl44_6",
+      "kind": "tiles",
+      "ref": "Composition 44.6",
+      "english": "“I give you a new commandment, that you love one another.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "invicem.",
+        "Mandatum",
+        "novum",
+        "do",
+        "vobis,",
+        "diligatis",
+        "ut"
+      ],
+      "target": [
+        "Mandatum",
+        "novum",
+        "do",
+        "vobis,",
+        "ut",
+        "diligatis",
+        "invicem."
+      ],
+      "yes": "Well done! Mandatum novum do vobis, ut diligatis invicem. (substantive ut + present subjunctive diligatis).",
+      "no": "Order: Mandatum novum do vobis, ut diligatis invicem."
+    },
+    {
+      "id": "hl44_7",
+      "kind": "tiles",
+      "ref": "Composition 44.7",
+      "english": "“We ought to wash one another's feet.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "lavare",
+        "pedes.",
+        "alterius",
+        "debemus",
+        "alter",
+        "Nos"
+      ],
+      "target": [
+        "Nos",
+        "debemus",
+        "alter",
+        "alterius",
+        "lavare",
+        "pedes."
+      ],
+      "yes": "Well done! Nos debemus alter alterius lavare pedes. (debeo + infinitive lavare + reciprocal alter alterius).",
+      "no": "Order: Nos debemus alter alterius lavare pedes."
+    },
+    {
+      "id": "hl44_8",
+      "kind": "tiles",
+      "ref": "Composition 44.8",
+      "english": "“Just as the Master did for us, so let us also do.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "nos",
+        "ita",
+        "et",
+        "Quemadmodum",
+        "faciamus.",
+        "nobis,",
+        "fecit",
+        "Magister"
+      ],
+      "target": [
+        "Quemadmodum",
+        "Magister",
+        "fecit",
+        "nobis,",
+        "ita",
+        "et",
+        "nos",
+        "faciamus."
+      ],
+      "yes": "Well done! Quemadmodum Magister fecit nobis, ita et nos faciamus. (correlative quemadmodum ... ita + hortatory subjunctive faciamus).",
+      "no": "Order: Quemadmodum Magister fecit nobis, ita et nos faciamus."
+    },
+    {
+      "id": "hl44_9",
+      "kind": "tiles",
+      "ref": "Composition 44.9",
+      "english": "“If you have love for one another, all will know.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "omnes",
+        "invicem,",
+        "habueritis",
+        "dilectionem",
+        "Si",
+        "cognoscent.",
+        "ad"
+      ],
+      "target": [
+        "Si",
+        "dilectionem",
+        "habueritis",
+        "ad",
+        "invicem,",
+        "omnes",
+        "cognoscent."
+      ],
+      "yes": "Well done! Si dilectionem habueritis ad invicem, omnes cognoscent. (future perfect habueritis + future cognoscent).",
+      "no": "Order: Si dilectionem habueritis ad invicem, omnes cognoscent."
+    }
+  ],
+  "45": [
+    {
+      "id": "hl45_1",
+      "kind": "choose",
+      "ref": "Applied Practice 45.1",
+      "greek": "Non ___ cor tuum, neque timeas.",
+      "prompt": "Complete the Latin for \"Let not your heart be troubled, nor be afraid\":",
+      "options": [
+        "turbabitur",
+        "turbetur",
+        "turbatur",
+        "turbet"
+      ],
+      "answer": "turbetur",
+      "yes": "Correct! turbetur is the 3rd-sg. present passive subjunctive of turbo used as a negative jussive ('let it not be troubled').",
+      "no": "A negative passive jussive command uses the present passive subjunctive: 1st-conjugation turbo -> turbetur ('let it be troubled')."
+    },
+    {
+      "id": "hl45_2",
+      "kind": "choose",
+      "ref": "Applied Practice 45.2",
+      "greek": "Pacem meam relinquo vobis: non turbetur cor vestrum, neque ___.",
+      "prompt": "Complete the Latin for \"I leave my peace with you: let not your heart be troubled, nor let it be afraid\":",
+      "options": [
+        "formidet",
+        "formidabit",
+        "formidat",
+        "formidavit"
+      ],
+      "answer": "formidet",
+      "yes": "Correct! formidet is the 3rd-sg. present active subjunctive of 1st-conjugation formido, issuing a negative jussive ('nor let it be afraid').",
+      "no": "1st-conjugation present subjunctive shifts -a- to -e-: formidet ('let it be afraid', matching jussive turbetur)."
+    },
+    {
+      "id": "hl45_3",
+      "kind": "choose",
+      "ref": "Applied Practice 45.3",
+      "greek": "Majorem ___ pacem mundus dare non potest.",
+      "prompt": "Complete the Latin for \"Greater peace than this the world cannot give\":",
+      "options": [
+        "hujus",
+        "hanc",
+        "hæc",
+        "hac"
+      ],
+      "answer": "hac",
+      "yes": "Correct! After comparative majorem, Latin uses the ablative of comparison without quam: hac (abl. sg. f., 'than this').",
+      "no": "With a comparative like majorem, 'than this' is expressed by the ablative of comparison: feminine ablative singular hac."
+    },
+    {
+      "id": "hl45_4",
+      "kind": "choose",
+      "ref": "Applied Practice 45.4",
+      "greek": "Non turbetur cor discipuli, quia majorem hac pace Dominus relinquit ei.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "The disciple's heart was not troubled, because the Lord leaves him a peace greater than this.",
+        "Let not the disciple's heart be troubled, because the Lord will leave him a peace greater than this.",
+        "The disciple's heart is not troubled, because the Lord left him a peace greater than this.",
+        "Let not the disciple's heart be troubled, because the Lord leaves him a peace greater than this."
+      ],
+      "answer": "Let not the disciple's heart be troubled, because the Lord leaves him a peace greater than this.",
+      "yes": "Correct! Passive jussive subjunctive non turbetur ('let not ... be troubled'), ablative of comparison hac pace ('than this peace'), and present indicative relinquit ('leaves').",
+      "no": "Watch the mood and tense: turbetur is a passive jussive subjunctive ('let ... be troubled') and relinquit is present indicative ('leaves')."
+    },
+    {
+      "id": "hl45_5",
+      "kind": "choose",
+      "ref": "Applied Practice 45.5",
+      "greek": "Palmes qui in vite manet fructum multum fert, nec relinquitur a Patre.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "The branch that remained in the vine bore much fruit, and was not left behind by the Father.",
+        "The branch that remains in the vine bears much fruit, and does not leave the Father behind.",
+        "The branch that will remain in the vine will bear much fruit, and is not left behind by the Father.",
+        "The branch that remains in the vine bears much fruit, and is not left behind by the Father."
+      ],
+      "answer": "The branch that remains in the vine bears much fruit, and is not left behind by the Father.",
+      "yes": "Correct! Present manet ('remains'), present fert ('bears'), and present passive relinquitur a Patre ('is left behind by the Father').",
+      "no": "Note the present passive ending -tur in relinquitur with ablative of agent a Patre ('is left behind by the Father')."
+    },
+    {
+      "id": "hl45_6",
+      "kind": "tiles",
+      "ref": "Composition 45.6",
+      "english": "“Let not your heart be troubled, nor let it be afraid.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "formidet.",
+        "Non",
+        "vestrum,",
+        "turbetur",
+        "cor",
+        "neque"
+      ],
+      "target": [
+        "Non",
+        "turbetur",
+        "cor",
+        "vestrum,",
+        "neque",
+        "formidet."
+      ],
+      "yes": "Well done! Non turbetur cor vestrum, neque formidet. (passive jussive turbetur + active jussive formidet).",
+      "no": "Order: Non turbetur cor vestrum, neque formidet."
+    },
+    {
+      "id": "hl45_7",
+      "kind": "tiles",
+      "ref": "Composition 45.7",
+      "english": "“No one has greater love than this.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "dilectionem",
+        "Majorem",
+        "habet.",
+        "hac",
+        "nemo"
+      ],
+      "target": [
+        "Majorem",
+        "hac",
+        "dilectionem",
+        "nemo",
+        "habet."
+      ],
+      "yes": "Well done! Majorem hac dilectionem nemo habet. (ablative of comparison hac without quam).",
+      "no": "Order: Majorem hac dilectionem nemo habet."
+    },
+    {
+      "id": "hl45_8",
+      "kind": "tiles",
+      "ref": "Composition 45.8",
+      "english": "“I leave peace with you, and I give my peace to you.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Pacem",
+        "vobis.",
+        "relinquo",
+        "do",
+        "et",
+        "meam",
+        "vobis,",
+        "pacem"
+      ],
+      "target": [
+        "Pacem",
+        "relinquo",
+        "vobis,",
+        "et",
+        "pacem",
+        "meam",
+        "do",
+        "vobis."
+      ],
+      "yes": "Well done! Pacem relinquo vobis, et pacem meam do vobis.",
+      "no": "Order: Pacem relinquo vobis, et pacem meam do vobis."
+    },
+    {
+      "id": "hl45_9",
+      "kind": "tiles",
+      "ref": "Composition 45.9",
+      "english": "“The branch cannot bear fruit without the vine.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "non",
+        "fructum",
+        "sine",
+        "potest.",
+        "vite",
+        "Palmes",
+        "ferre"
+      ],
+      "target": [
+        "Palmes",
+        "sine",
+        "vite",
+        "fructum",
+        "ferre",
+        "non",
+        "potest."
+      ],
+      "yes": "Well done! Palmes sine vite fructum ferre non potest. (sine + ablative vite + complementary infinitive ferre).",
+      "no": "Order: Palmes sine vite fructum ferre non potest."
+    }
+  ],
+  "46": [
+    {
+      "id": "hl46_1",
+      "kind": "choose",
+      "ref": "Applied Practice 46.1",
+      "greek": "In pressura discipuli in Domino ___ et pacem habuerunt.",
+      "prompt": "Complete the Latin for \"In distress the disciples trusted in the Lord and had peace\":",
+      "options": [
+        "confidunt",
+        "confident",
+        "confidite",
+        "confisi sunt"
+      ],
+      "answer": "confisi sunt",
+      "yes": "Correct! confido, confidere, confisus sum is semi-deponent: passive in form in the perfect system (confisi sunt), active in meaning ('trusted').",
+      "no": "Semi-deponent confido uses passive-looking forms in the perfect: 3rd pl. confisi sunt ('trusted', matching past habuerunt)."
+    },
+    {
+      "id": "hl46_2",
+      "kind": "choose",
+      "ref": "Applied Practice 46.2",
+      "greek": "Nolite timere: ego ___ mundum et pacem do vobis.",
+      "prompt": "Complete the Latin for \"Do not fear: I have overcome the world and I give you peace\":",
+      "options": [
+        "vici",
+        "vinco",
+        "vincebam",
+        "vincam"
+      ],
+      "answer": "vici",
+      "yes": "Correct! vinco forms its perfect by dropping the nasal -n- and lengthening the stem vowel: vici ('I have overcome').",
+      "no": "The perfect active indicative of vinco drops the -n- and lengthens the vowel: vici ('I have overcome')."
+    },
+    {
+      "id": "hl46_3",
+      "kind": "choose",
+      "ref": "Applied Practice 46.3",
+      "greek": "Hæc locutus sum vobis, ut in me pacem ___.",
+      "prompt": "Complete the Latin for \"I have spoken these things to you, that in me you may have peace\":",
+      "options": [
+        "habuistis",
+        "habebitis",
+        "habetis",
+        "habeatis"
+      ],
+      "answer": "habeatis",
+      "yes": "Correct! Purpose ut takes the present subjunctive: 2nd-conjugation habeo -> habeatis ('you may have').",
+      "no": "In a purpose clause after ut, 2nd-conjugation habeo adds -a- for the present subjunctive: habeatis ('you may have')."
+    },
+    {
+      "id": "hl46_4",
+      "kind": "choose",
+      "ref": "Applied Practice 46.4",
+      "greek": "In mundo pressuram habemus, sed pastor confisus est in Patre et vicit tenebras.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "In the world we had distress, but the shepherd trusts in the Father and overcomes the darkness.",
+        "In the world we have distress, but the shepherd trusted in the Father and overcame the darkness.",
+        "In the world we will have distress, but the shepherd was trusted by the Father and overcame the darkness.",
+        "In the world we have distress, but the shepherd will trust in the Father and will overcome the darkness."
+      ],
+      "answer": "In the world we have distress, but the shepherd trusted in the Father and overcame the darkness.",
+      "yes": "Correct! Present habemus ('we have'), semi-deponent perfect confisus est ('trusted'—active in meaning!), and vowel-length perfect vicit ('overcame').",
+      "no": "Remember that semi-deponent confisus est has active meaning ('trusted'), and vicit is the perfect of vinco ('overcame')."
+    },
+    {
+      "id": "hl46_5",
+      "kind": "choose",
+      "ref": "Applied Practice 46.5",
+      "greek": "Sanctifica discipulos in veritate, ut cognoscant te, solum Deum verum, et unum sint.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "You sanctified the disciples in truth, so that they knew you, the only true God, and were one.",
+        "Sanctify the disciples in truth, that they may know you, the only true God, and may be one.",
+        "He sanctifies the disciples in truth, that they may know you, the only true God, and may be one.",
+        "Sanctify the disciples in truth, because they know you, the only true God, and are one."
+      ],
+      "answer": "Sanctify the disciples in truth, that they may know you, the only true God, and may be one.",
+      "yes": "Correct! Present imperative Sanctifica ('Sanctify!') + purpose ut with present subjunctives cognoscant ('may know') and sint ('may be').",
+      "no": "Sanctifica is the 2nd-sg. imperative ('Sanctify!'), followed by purpose ut + present subjunctive cognoscant and sint."
+    },
+    {
+      "id": "hl46_6",
+      "kind": "tiles",
+      "ref": "Composition 46.6",
+      "english": "“In the world you will have distress, but take heart!”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "confidite!",
+        "sed",
+        "In",
+        "mundo",
+        "pressuram",
+        "habebitis,"
+      ],
+      "target": [
+        "In",
+        "mundo",
+        "pressuram",
+        "habebitis,",
+        "sed",
+        "confidite!"
+      ],
+      "yes": "Well done! In mundo pressuram habebitis, sed confidite! (future habebitis + active imperative confidite of semi-deponent confido).",
+      "no": "Order: In mundo pressuram habebitis, sed confidite!"
+    },
+    {
+      "id": "hl46_7",
+      "kind": "tiles",
+      "ref": "Composition 46.7",
+      "english": "“Sanctify them in truth; your word is truth.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "est.",
+        "eos",
+        "Sanctifica",
+        "veritas",
+        "sermo",
+        "tuus",
+        "in",
+        "veritate;"
+      ],
+      "target": [
+        "Sanctifica",
+        "eos",
+        "in",
+        "veritate;",
+        "sermo",
+        "tuus",
+        "veritas",
+        "est."
+      ],
+      "yes": "Well done! Sanctifica eos in veritate; sermo tuus veritas est.",
+      "no": "Order: Sanctifica eos in veritate; sermo tuus veritas est."
+    },
+    {
+      "id": "hl46_8",
+      "kind": "tiles",
+      "ref": "Composition 46.8",
+      "english": "“We have trusted in the only true God and have overcome the world.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "vero",
+        "vicimus.",
+        "Deo",
+        "solo",
+        "sumus",
+        "confisi",
+        "et",
+        "In",
+        "mundum"
+      ],
+      "target": [
+        "In",
+        "solo",
+        "Deo",
+        "vero",
+        "confisi",
+        "sumus",
+        "et",
+        "mundum",
+        "vicimus."
+      ],
+      "yes": "Well done! In solo Deo vero confisi sumus et mundum vicimus. (semi-deponent perfect confisi sumus + perfect vicimus).",
+      "no": "Order: In solo Deo vero confisi sumus et mundum vicimus."
+    },
+    {
+      "id": "hl46_9",
+      "kind": "tiles",
+      "ref": "Composition 46.9",
+      "english": "“He spoke these things so that all might be one.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "est",
+        "omnes",
+        "sint.",
+        "unum",
+        "Hæc",
+        "locutus",
+        "ut"
+      ],
+      "target": [
+        "Hæc",
+        "locutus",
+        "est",
+        "ut",
+        "omnes",
+        "unum",
+        "sint."
+      ],
+      "yes": "Well done! Hæc locutus est ut omnes unum sint. (deponent perfect locutus est + purpose ut + present subjunctive sint).",
+      "no": "Order: Hæc locutus est ut omnes unum sint."
+    }
+  ],
+  "47": [
+    {
+      "id": "hl47_1",
+      "kind": "choose",
+      "ref": "Applied Practice 47.1",
+      "greek": "Si ex hoc mundo ___ regnum meum, ministri mei decertarent.",
+      "prompt": "Complete the Latin for \"If my kingdom were of this world, my servants would be fighting\":",
+      "options": [
+        "erit",
+        "erat",
+        "esset",
+        "est"
+      ],
+      "answer": "esset",
+      "yes": "Correct! A present contrary-to-fact condition uses the imperfect subjunctive in both clauses: Si ... esset ... decertarent.",
+      "no": "When the condition is contrary to present fact ('If it were...'), Latin uses the imperfect subjunctive: esset."
+    },
+    {
+      "id": "hl47_2",
+      "kind": "choose",
+      "ref": "Applied Practice 47.2",
+      "greek": "Si rex de hoc mundo esset, ministri ejus utique ___.",
+      "prompt": "Complete the Latin for \"If the king were of this world, his servants would surely be fighting\":",
+      "options": [
+        "decertant",
+        "decertabant",
+        "decertarent",
+        "decertaverunt"
+      ],
+      "answer": "decertarent",
+      "yes": "Correct! decertarent is the 3rd-pl. imperfect active subjunctive (infinitive decertare + -nt), completing the present contrary-to-fact condition.",
+      "no": "Pair imperfect subjunctive esset in the si-clause with imperfect subjunctive decertarent ('would be fighting') in the main clause."
+    },
+    {
+      "id": "hl47_3",
+      "kind": "choose",
+      "ref": "Applied Practice 47.3",
+      "greek": "Ministri decertarent ut rex non ___ inimicis.",
+      "prompt": "Complete the Latin for \"The servants would fight so that the king might not be handed over to enemies\":",
+      "options": [
+        "traditur",
+        "traditus est",
+        "traderet",
+        "traderetur"
+      ],
+      "answer": "traderetur",
+      "yes": "Correct! Adding passive -tur to the infinitive tradere forms the imperfect passive subjunctive traderetur ('might be handed over').",
+      "no": "Imperfect passive subjunctive = present infinitive + passive endings: tradere + -tur = traderetur ('might be handed over')."
+    },
+    {
+      "id": "hl47_4",
+      "kind": "choose",
+      "ref": "Applied Practice 47.4",
+      "greek": "Si regnum nostrum hinc esset, fratres utique decertarent ut non traderemur.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "If our kingdom was from here, the brothers surely fought so that we were not handed over.",
+        "If our kingdom is from here, the brothers surely fight so that we are not handed over.",
+        "If our kingdom were from here, the brothers would surely fight so that we might not be handed over.",
+        "If our kingdom were from here, the brothers would surely fight so that they might not hand us over."
+      ],
+      "answer": "If our kingdom were from here, the brothers would surely fight so that we might not be handed over.",
+      "yes": "Correct! Present contrary-to-fact esset ... decertarent ('were ... would fight') + 1st-pl. imperfect passive subjunctive traderemur ('we might be handed over').",
+      "no": "Notice the imperfect subjunctives esset and decertarent (contrary-to-fact) and the passive ending -mur in traderemur ('we might be handed over')."
+    },
+    {
+      "id": "hl47_5",
+      "kind": "choose",
+      "ref": "Applied Practice 47.5",
+      "greek": "Ad hoc veni in mundum, ut testimonium perhibeam veritati, nec ullam in me invenitis causam.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "For this I will come into the world, that I might bear witness to the truth, and you were finding no charge in me.",
+        "For this I came into the world, that I might bear witness to the truth, and you will find no charge in me.",
+        "For this I come into the world, because I bear witness to the truth, and you found no charge in me.",
+        "For this I came into the world, that I might bear witness to the truth, and you find no charge in me."
+      ],
+      "answer": "For this I came into the world, that I might bear witness to the truth, and you find no charge in me.",
+      "yes": "Correct! Perfect veni ('I came'), purpose ut + present subjunctive perhibeam with dative veritati ('to the truth'), and present indicative invenitis ('you find').",
+      "no": "Check the tenses: perfect veni ('I came'), purpose subjunctive perhibeam ('might bear witness'), and present indicative invenitis ('you find')."
+    },
+    {
+      "id": "hl47_6",
+      "kind": "tiles",
+      "ref": "Composition 47.6",
+      "english": "“My kingdom is not of this world.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "hoc",
+        "meum",
+        "mundo.",
+        "non",
+        "Regnum",
+        "de",
+        "est"
+      ],
+      "target": [
+        "Regnum",
+        "meum",
+        "non",
+        "est",
+        "de",
+        "hoc",
+        "mundo."
+      ],
+      "yes": "Well done! Regnum meum non est de hoc mundo. (de + ablative hoc mundo).",
+      "no": "Order: Regnum meum non est de hoc mundo."
+    },
+    {
+      "id": "hl47_7",
+      "kind": "tiles",
+      "ref": "Composition 47.7",
+      "english": "“If my kingdom were from here, my servants would surely fight.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "mei",
+        "regnum",
+        "hinc",
+        "Si",
+        "ministri",
+        "decertarent.",
+        "esset,",
+        "meum",
+        "utique"
+      ],
+      "target": [
+        "Si",
+        "regnum",
+        "meum",
+        "hinc",
+        "esset,",
+        "ministri",
+        "mei",
+        "utique",
+        "decertarent."
+      ],
+      "yes": "Well done! Si regnum meum hinc esset, ministri mei utique decertarent. (present contrary-to-fact condition).",
+      "no": "Order: Si regnum meum hinc esset, ministri mei utique decertarent."
+    },
+    {
+      "id": "hl47_8",
+      "kind": "tiles",
+      "ref": "Composition 47.8",
+      "english": "“I find no charge in this man.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Ego",
+        "causam.",
+        "invenio",
+        "in",
+        "nullam",
+        "hoc",
+        "homine"
+      ],
+      "target": [
+        "Ego",
+        "nullam",
+        "invenio",
+        "in",
+        "hoc",
+        "homine",
+        "causam."
+      ],
+      "yes": "Well done! Ego nullam invenio in hoc homine causam. (accusative nullam ... causam + ablative in hoc homine).",
+      "no": "Order: Ego nullam invenio in hoc homine causam."
+    },
+    {
+      "id": "hl47_9",
+      "kind": "tiles",
+      "ref": "Composition 47.9",
+      "english": "“Everyone who is of the truth hears my voice.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Omnis",
+        "qui",
+        "ex",
+        "veritate",
+        "vocem",
+        "meam.",
+        "audit",
+        "est"
+      ],
+      "target": [
+        "Omnis",
+        "qui",
+        "est",
+        "ex",
+        "veritate",
+        "audit",
+        "vocem",
+        "meam."
+      ],
+      "yes": "Well done! Omnis qui est ex veritate audit vocem meam.",
+      "no": "Order: Omnis qui est ex veritate audit vocem meam."
+    }
+  ],
+  "48": [
+    {
+      "id": "hl48_1",
+      "kind": "choose",
+      "ref": "Applied Practice 48.1",
+      "greek": "___ capite, servus pacifice tradidit spiritum.",
+      "prompt": "Complete the Latin for \"Having bowed his head, the servant peacefully gave up his spirit\":",
+      "options": [
+        "Inclinato",
+        "Inclinata",
+        "Inclinatum",
+        "Inclinatus"
+      ],
+      "answer": "Inclinato",
+      "yes": "Correct! Inclinato capite is an ablative absolute with a perfect passive participle agreeing with neuter ablative singular capite ('with his head bowed').",
+      "no": "An ablative absolute puts both noun and participle in the ablative: neuter singular capite requires ablative Inclinato."
+    },
+    {
+      "id": "hl48_2",
+      "kind": "choose",
+      "ref": "Applied Practice 48.2",
+      "greek": "Scripto ___, Pilatus posuit eum super crucem.",
+      "prompt": "Complete the Latin for \"When the title had been written, Pilate placed it upon the cross\":",
+      "options": [
+        "titulo",
+        "titulum",
+        "tituli",
+        "titulus"
+      ],
+      "answer": "titulo",
+      "yes": "Correct! Scripto titulo is an ablative absolute ('with the title having been written'), both in the masculine ablative singular.",
+      "no": "To complete the ablative absolute with ablative participle Scripto, titulus must also be ablative singular: titulo."
+    },
+    {
+      "id": "hl48_3",
+      "kind": "choose",
+      "ref": "Applied Practice 48.3",
+      "greek": "Opus Patris tandem ___ est.",
+      "prompt": "Complete the Latin for \"The work of the Father has at last been finished\":",
+      "options": [
+        "consummata",
+        "consummati",
+        "consummatum",
+        "consummatus"
+      ],
+      "answer": "consummatum",
+      "yes": "Correct! Neuter singular opus ('work') takes the neuter singular perfect passive participle: consummatum est ('has been finished').",
+      "no": "The subject opus is neuter singular, so the perfect passive participle must be neuter singular: consummatum est."
+    },
+    {
+      "id": "hl48_4",
+      "kind": "choose",
+      "ref": "Applied Practice 48.4",
+      "greek": "Aceto accepto et capite inclinato, opus Patris consummatum est.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "When the vinegar had been received and his head had been bowed, the Father finished the work.",
+        "While receiving the vinegar and bowing his head, the work of the Father is being finished.",
+        "When the vinegar had been received and his head had been bowed, the work of the Father was finished.",
+        "After the vinegar will be received and his head bowed, the work of the Father will be finished."
+      ],
+      "answer": "When the vinegar had been received and his head had been bowed, the work of the Father was finished.",
+      "yes": "Correct! Two ablative absolutes with perfect passive participles (Aceto accepto, capite inclinato) precede the neuter perfect passive consummatum est ('was finished').",
+      "no": "Both ablative absolutes use perfect passive participles (completed prior action), and consummatum est is perfect passive ('was finished')."
+    },
+    {
+      "id": "hl48_5",
+      "kind": "choose",
+      "ref": "Applied Practice 48.5",
+      "greek": "Cum vidisset matrem stantem juxta crucem, recordatus est quid erat scriptum.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "When he sees his mother standing near the cross, he remembers what is written.",
+        "When he had seen his mother standing near the cross, he remembered what he had written.",
+        "When he had seen his mother standing near the cross, he remembered what had been written.",
+        "When he saw his mother standing near the cross, he will remember what had been written."
+      ],
+      "answer": "When he had seen his mother standing near the cross, he remembered what had been written.",
+      "yes": "Correct! Cum + pluperfect subjunctive vidisset ('when he had seen'), deponent perfect recordatus est ('remembered'), and neuter pluperfect passive erat scriptum ('had been written').",
+      "no": "Notice pluperfect subjunctive vidisset ('had seen'), perfect recordatus est ('remembered'), and passive erat scriptum ('had been written')."
+    },
+    {
+      "id": "hl48_6",
+      "kind": "tiles",
+      "ref": "Composition 48.6",
+      "english": "“Having bowed his head, he gave up his spirit.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "spiritum.",
+        "capite,",
+        "Inclinato",
+        "tradidit"
+      ],
+      "target": [
+        "Inclinato",
+        "capite,",
+        "tradidit",
+        "spiritum."
+      ],
+      "yes": "Well done! Inclinato capite, tradidit spiritum. (classic ablative absolute with perfect passive participle).",
+      "no": "Order: Inclinato capite, tradidit spiritum."
+    },
+    {
+      "id": "hl48_7",
+      "kind": "tiles",
+      "ref": "Composition 48.7",
+      "english": "“Behold the man wearing a crown upon his head.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "homo",
+        "caput",
+        "super",
+        "suum.",
+        "coronam",
+        "portans",
+        "Ecce"
+      ],
+      "target": [
+        "Ecce",
+        "homo",
+        "portans",
+        "coronam",
+        "super",
+        "caput",
+        "suum."
+      ],
+      "yes": "Well done! Ecce homo portans coronam super caput suum. (ecce + nominative homo + present participle portans).",
+      "no": "Order: Ecce homo portans coronam super caput suum."
+    },
+    {
+      "id": "hl48_8",
+      "kind": "tiles",
+      "ref": "Composition 48.8",
+      "english": "“When he had received the vinegar, he said: It is finished.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "est.",
+        "acetum,",
+        "accepisset",
+        "dixit:",
+        "Cum",
+        "Consummatum"
+      ],
+      "target": [
+        "Cum",
+        "accepisset",
+        "acetum,",
+        "dixit:",
+        "Consummatum",
+        "est."
+      ],
+      "yes": "Well done! Cum accepisset acetum, dixit: Consummatum est. (cum + pluperfect subjunctive + impersonal neuter perfect passive).",
+      "no": "Order: Cum accepisset acetum, dixit: Consummatum est."
+    },
+    {
+      "id": "hl48_9",
+      "kind": "tiles",
+      "ref": "Composition 48.9",
+      "english": "“Now the title had been written and placed upon the cross.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "erat",
+        "Titulus",
+        "crucem.",
+        "scriptus",
+        "positus",
+        "super",
+        "autem",
+        "et"
+      ],
+      "target": [
+        "Titulus",
+        "autem",
+        "erat",
+        "scriptus",
+        "et",
+        "positus",
+        "super",
+        "crucem."
+      ],
+      "yes": "Well done! Titulus autem erat scriptus et positus super crucem. (pluperfect passive erat scriptus et positus).",
+      "no": "Order: Titulus autem erat scriptus et positus super crucem."
+    }
+  ],
+  "49": [
+    {
+      "id": "hl49_1",
+      "kind": "choose",
+      "ref": "Applied Practice 49.1",
+      "greek": "Multa sunt opera quæ in libris ___ sunt.",
+      "prompt": "Complete the Latin for \"Many are the works which must be written in books\":",
+      "options": [
+        "scribenda",
+        "scribendum",
+        "scribendæ",
+        "scribendi"
+      ],
+      "answer": "scribenda",
+      "yes": "Correct! The passive periphrastic (gerundive + sum) expresses obligation, and scribenda agrees with neuter plural opera ('works which must be written').",
+      "no": "Match the gerundive to neuter plural opera: scribenda sunt ('must be written', passive periphrastic)."
+    },
+    {
+      "id": "hl49_2",
+      "kind": "choose",
+      "ref": "Applied Practice 49.2",
+      "greek": "Arbitror ___ ipsum non posse capere omnes libros.",
+      "prompt": "Complete the Latin for \"I suppose that the world itself cannot contain all the books\":",
+      "options": [
+        "mundus",
+        "mundo",
+        "mundum",
+        "mundi"
+      ],
+      "answer": "mundum",
+      "yes": "Correct! After a verb of thinking (arbitror), indirect statement puts its subject in the accusative (mundum ipsum) with an infinitive (posse capere).",
+      "no": "Indirect statement after arbitror requires an accusative subject (mundum, matching ipsum) + infinitive (posse capere)."
+    },
+    {
+      "id": "hl49_3",
+      "kind": "choose",
+      "ref": "Applied Practice 49.3",
+      "greek": "Domine, tu omnia ___, et scis quia amo te.",
+      "prompt": "Complete the Latin for \"Lord, you know all things, and you know that I love you\":",
+      "options": [
+        "novit",
+        "noscitis",
+        "noverant",
+        "nosti"
+      ],
+      "answer": "nosti",
+      "yes": "Correct! nosti is the syncopated 2nd-sg. perfect of nosco (= novisti), carrying present meaning ('you know').",
+      "no": "With singular tu ('you'), the syncopated perfect of nosco is nosti (= novisti, 'you know')."
+    },
+    {
+      "id": "hl49_4",
+      "kind": "choose",
+      "ref": "Applied Practice 49.4",
+      "greek": "Arbitror hunc mundum non posse capere libros qui scribendi sunt.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "I supposed that this world cannot contain the books that will be written.",
+        "I suppose that this world cannot contain the books that must be written.",
+        "I suppose that this world could not contain the books that have been written.",
+        "He supposes that this world cannot contain the books that must be written."
+      ],
+      "answer": "I suppose that this world cannot contain the books that must be written.",
+      "yes": "Correct! Present deponent arbitror ('I suppose') + accusative-infinitive indirect statement (hunc mundum non posse capere) + passive periphrastic qui scribendi sunt ('that must be written').",
+      "no": "Check arbitror (1st sg. present), indirect statement (hunc mundum non posse capere), and passive periphrastic scribendi sunt ('must be written')."
+    },
+    {
+      "id": "hl49_5",
+      "kind": "choose",
+      "ref": "Applied Practice 49.5",
+      "greek": "Noli me tangere, sed vade ad fratres et pasce agnos meos; beati qui crediderunt.",
+      "prompt": "Choose the most accurate English translation:",
+      "options": [
+        "He did not touch me, but went to the brothers and fed my lambs; blessed are those who have believed.",
+        "You do not touch me, but you go to the brothers and feed my lambs; blessed are those who believe.",
+        "Do not touch me, but go to the brothers and feed my lambs; blessed are those who have believed.",
+        "Do not touch me, but go to the brothers and feed my lambs; blessed are those who will believe."
+      ],
+      "answer": "Do not touch me, but go to the brothers and feed my lambs; blessed are those who have believed.",
+      "yes": "Correct! Negative command noli + infinitive tangere ('do not touch'), imperatives vade ('go') and pasce ('feed'), and perfect crediderunt ('have believed').",
+      "no": "Spot the imperatives (noli tangere, vade, pasce) and the 3rd-pl. perfect indicative crediderunt ('have believed')."
+    },
+    {
+      "id": "hl49_6",
+      "kind": "tiles",
+      "ref": "Composition 49.6",
+      "english": "“Do not touch me, for I have not yet ascended to my Father.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "enim",
+        "me",
+        "Noli",
+        "ascendi",
+        "nondum",
+        "Patrem",
+        "ad",
+        "tangere,",
+        "meum."
+      ],
+      "target": [
+        "Noli",
+        "me",
+        "tangere,",
+        "nondum",
+        "enim",
+        "ascendi",
+        "ad",
+        "Patrem",
+        "meum."
+      ],
+      "yes": "Well done! Noli me tangere, nondum enim ascendi ad Patrem meum. (noli + infinitive prohibition).",
+      "no": "Order: Noli me tangere, nondum enim ascendi ad Patrem meum."
+    },
+    {
+      "id": "hl49_7",
+      "kind": "tiles",
+      "ref": "Composition 49.7",
+      "english": "“Lord, you know all things; feed my lambs.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "meos.",
+        "tu",
+        "pasce",
+        "Domine,",
+        "agnos",
+        "omnia",
+        "nosti;"
+      ],
+      "target": [
+        "Domine,",
+        "tu",
+        "omnia",
+        "nosti;",
+        "pasce",
+        "agnos",
+        "meos."
+      ],
+      "yes": "Well done! Domine, tu omnia nosti; pasce agnos meos. (vocative Domine + syncopated perfect nosti + imperative pasce).",
+      "no": "Order: Domine, tu omnia nosti; pasce agnos meos."
+    },
+    {
+      "id": "hl49_8",
+      "kind": "tiles",
+      "ref": "Composition 49.8",
+      "english": "“Blessed are those who have not seen and have believed.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "qui",
+        "et",
+        "crediderunt.",
+        "Beati",
+        "viderunt",
+        "non"
+      ],
+      "target": [
+        "Beati",
+        "qui",
+        "non",
+        "viderunt",
+        "et",
+        "crediderunt."
+      ],
+      "yes": "Well done! Beati qui non viderunt et crediderunt.",
+      "no": "Order: Beati qui non viderunt et crediderunt."
+    },
+    {
+      "id": "hl49_9",
+      "kind": "tiles",
+      "ref": "Composition 49.9",
+      "english": "“I suppose that the world cannot contain these books.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "mundum",
+        "libros.",
+        "hos",
+        "posse",
+        "Arbitror",
+        "non",
+        "capere"
+      ],
+      "target": [
+        "Arbitror",
+        "mundum",
+        "non",
+        "posse",
+        "capere",
+        "hos",
+        "libros."
+      ],
+      "yes": "Well done! Arbitror mundum non posse capere hos libros. (indirect statement: accusative subject mundum + infinitive posse capere).",
+      "no": "Order: Arbitror mundum non posse capere hos libros."
+    }
+  ],
+  "50": [
+    {
+      "id": "hl50_1",
+      "kind": "choose",
+      "ref": "1 John 4:1",
+      "greek": "Carissimi, nolite omni spiritui credere, sed probate spiritus si ex Deo sint.",
+      "prompt": "Read this unseen verse from 1 John 4:1 and choose the most accurate translation:",
+      "options": [
+        "Beloved, do not believe every spirit, but test the spirits to see whether they are from God.",
+        "Beloved, do not believe every spirit, but test the spirits to see whether they were from God.",
+        "Beloved, you do not believe every spirit, but you test the spirits because they are from God.",
+        "Beloved, we did not believe every spirit, but we tested the spirits to see whether they are from God."
+      ],
+      "answer": "Beloved, do not believe every spirit, but test the spirits to see whether they are from God.",
+      "yes": "Correct! Negative command nolite + infinitive credere (with dative omni spiritui), plural imperative probate ('test!'), and indirect question si ex Deo sint (present subjunctive).",
+      "no": "Notice nolite credere ('do not believe!'), imperative probate ('test!'), and present subjunctive sint ('whether they are from God')."
+    },
+    {
+      "id": "hl50_2",
+      "kind": "choose",
+      "ref": "1 John 4:7",
+      "greek": "Carissimi, ___ nos invicem: quia caritas ex Deo est.",
+      "prompt": "Complete 1 John 4:7 for \"Beloved, let us love one another, because love is from God\":",
+      "options": [
+        "diligemus",
+        "diligamus",
+        "diligimus",
+        "dileximus"
+      ],
+      "answer": "diligamus",
+      "yes": "Correct! diligamus is the 1st-pl. present active subjunctive used as a hortatory subjunctive ('let us love').",
+      "no": "A 1st-plural exhortation ('let us love') uses the hortatory present subjunctive: 3rd-conjugation diligamus (not indicative diligimus)."
+    },
+    {
+      "id": "hl50_3",
+      "kind": "choose",
+      "ref": "1 John 4:15",
+      "greek": "Quisquis confessus fuerit quoniam Jesus est Filius Dei, Deus in eo manet, et ipse in Deo.",
+      "prompt": "Read this unseen verse from 1 John 4:15 and choose the most accurate translation:",
+      "options": [
+        "Whoever had confessed that Jesus is the Son of God, God will abide in him, and he in God.",
+        "Whoever shall have confessed that Jesus is the Son of God, God will abide in him, and he in God.",
+        "Whoever confesses that Jesus was the Son of God, God abode in him, and he in God.",
+        "Whoever shall have confessed that Jesus is the Son of God, God abides in him, and he in God."
+      ],
+      "answer": "Whoever shall have confessed that Jesus is the Son of God, God abides in him, and he in God.",
+      "yes": "Correct! Deponent future perfect confessus fuerit ('shall have confessed') from confiteor, present est ('is'), and present manet ('abides').",
+      "no": "Watch the tenses: deponent future perfect confessus fuerit ('shall have confessed') paired with present est ('is') and present manet ('abides')."
+    },
+    {
+      "id": "hl50_4",
+      "kind": "choose",
+      "ref": "1 John 4:20",
+      "greek": "Si quis dixerit: Quoniam diligo Deum, et fratrem suum ___, mendax est.",
+      "prompt": "Complete 1 John 4:20 for \"If anyone says, 'I love God,' and hates his brother, he is a liar\":",
+      "options": [
+        "oderat",
+        "oderit",
+        "odit",
+        "oderunt"
+      ],
+      "answer": "oderit",
+      "yes": "Correct! Defective odi uses its future perfect oderit to match dixerit in a general condition ('if anyone says ... and hates').",
+      "no": "To match 3rd-sg. future perfect dixerit in the si-clause, defective odi takes 3rd-sg. future perfect oderit."
+    },
+    {
+      "id": "hl50_5",
+      "kind": "choose",
+      "ref": "1 John 5:4",
+      "greek": "Quoniam omne quod natum est ex Deo, vincit mundum: et hæc est victoria, quæ vincit mundum, fides nostra.",
+      "prompt": "Read this unseen verse from 1 John 5:4 and choose the most accurate translation:",
+      "options": [
+        "Because everyone who is born of God will overcome the world; and this is the victory that will overcome the world, our faith.",
+        "Because everything that will be born of God overcame the world; and this was the victory that overcame the world, our faith.",
+        "Because everything that has been born of God overcomes the world; and this is the victory that overcomes the world, our faith.",
+        "Because everything that had been born of God was overcoming the world; and this is the victory that overcame the world, our faith."
+      ],
+      "answer": "Because everything that has been born of God overcomes the world; and this is the victory that overcomes the world, our faith.",
+      "yes": "Correct! Neuter omne quod ('everything that'), deponent perfect natum est ('has been born'), and present vincit ('overcomes') with feminine hæc ... victoria ... fides nostra.",
+      "no": "Check neuter omne quod natum est ('everything that has been born') and present indicative vincit ('overcomes') and est ('is')."
+    },
+    {
+      "id": "hl50_6",
+      "kind": "tiles",
+      "ref": "Capstone Composition 50.6",
+      "english": "“In the beginning was the Word, and the Word was with God.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Verbum,",
+        "In",
+        "erat",
+        "Verbum",
+        "et",
+        "Deum.",
+        "erat",
+        "principio",
+        "apud"
+      ],
+      "target": [
+        "In",
+        "principio",
+        "erat",
+        "Verbum,",
+        "et",
+        "Verbum",
+        "erat",
+        "apud",
+        "Deum."
+      ],
+      "yes": "Well done! In principio erat Verbum, et Verbum erat apud Deum. (John 1:1 — imperfect erat + apud + accusative).",
+      "no": "Order: In principio erat Verbum, et Verbum erat apud Deum."
+    },
+    {
+      "id": "hl50_7",
+      "kind": "tiles",
+      "ref": "Capstone Composition 50.7",
+      "english": "“And the Word became flesh and dwelt among us.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Et",
+        "et",
+        "in",
+        "factum",
+        "habitavit",
+        "caro",
+        "Verbum",
+        "nobis.",
+        "est"
+      ],
+      "target": [
+        "Et",
+        "Verbum",
+        "caro",
+        "factum",
+        "est",
+        "et",
+        "habitavit",
+        "in",
+        "nobis."
+      ],
+      "yes": "Well done! Et Verbum caro factum est et habitavit in nobis. (John 1:14 — irregular fio perfect factum est).",
+      "no": "Order: Et Verbum caro factum est et habitavit in nobis."
+    },
+    {
+      "id": "hl50_8",
+      "kind": "tiles",
+      "ref": "Capstone Composition 50.8",
+      "english": "“God so loved the world that he gave his only-begotten Son.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "ut",
+        "dilexit",
+        "mundum,",
+        "suum",
+        "Deus",
+        "Filium",
+        "Sic",
+        "daret.",
+        "unigenitum"
+      ],
+      "target": [
+        "Sic",
+        "Deus",
+        "dilexit",
+        "mundum,",
+        "ut",
+        "Filium",
+        "suum",
+        "unigenitum",
+        "daret."
+      ],
+      "yes": "Well done! Sic Deus dilexit mundum, ut Filium suum unigenitum daret. (John 3:16 — result clause ut + imperfect subjunctive daret).",
+      "no": "Order: Sic Deus dilexit mundum, ut Filium suum unigenitum daret."
+    },
+    {
+      "id": "hl50_9",
+      "kind": "tiles",
+      "ref": "Capstone Composition 50.9",
+      "english": "“Before Abraham came to be, I am.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "sum.",
+        "Antequam",
+        "ego",
+        "fieret,",
+        "Abraham"
+      ],
+      "target": [
+        "Antequam",
+        "Abraham",
+        "fieret,",
+        "ego",
+        "sum."
+      ],
+      "yes": "Well done! Antequam Abraham fieret, ego sum. (John 8:58 — antequam + imperfect subjunctive fieret vs. timeless present ego sum).",
+      "no": "Order: Antequam Abraham fieret, ego sum."
+    },
+    {
+      "id": "hl50_10",
+      "kind": "tiles",
+      "ref": "Capstone Composition 50.10",
+      "english": "“I am the way, and the truth, and the life; no one comes to the Father except through me.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "sum",
+        "veritas,",
+        "me.",
+        "et",
+        "venit",
+        "nemo",
+        "per",
+        "vita;",
+        "via,",
+        "ad",
+        "nisi",
+        "Patrem,",
+        "Ego",
+        "et"
+      ],
+      "target": [
+        "Ego",
+        "sum",
+        "via,",
+        "et",
+        "veritas,",
+        "et",
+        "vita;",
+        "nemo",
+        "venit",
+        "ad",
+        "Patrem,",
+        "nisi",
+        "per",
+        "me."
+      ],
+      "yes": "Well done! Ego sum via, et veritas, et vita; nemo venit ad Patrem, nisi per me. (John 14:6).",
+      "no": "Order: Ego sum via, et veritas, et vita; nemo venit ad Patrem, nisi per me."
+    },
+    {
+      "id": "hl50_11",
+      "kind": "tiles",
+      "ref": "Capstone Composition 50.11",
+      "english": "“Having bowed his head, he said: It is finished.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "Consummatum",
+        "Inclinato",
+        "capite,",
+        "dixit:",
+        "est."
+      ],
+      "target": [
+        "Inclinato",
+        "capite,",
+        "dixit:",
+        "Consummatum",
+        "est."
+      ],
+      "yes": "Well done! Inclinato capite, dixit: Consummatum est. (John 19:30 — ablative absolute + neuter perfect passive).",
+      "no": "Order: Inclinato capite, dixit: Consummatum est."
+    },
+    {
+      "id": "hl50_12",
+      "kind": "tiles",
+      "ref": "Capstone Composition 50.12",
+      "english": "“These things have been written so that believing, you may have life in his name.”",
+      "prompt": "Assemble the Latin sentence:",
+      "tiles": [
+        "scripta",
+        "in",
+        "ut",
+        "habeatis",
+        "vitam",
+        "ejus.",
+        "Hæc",
+        "credentes",
+        "nomine",
+        "sunt"
+      ],
+      "target": [
+        "Hæc",
+        "scripta",
+        "sunt",
+        "ut",
+        "credentes",
+        "vitam",
+        "habeatis",
+        "in",
+        "nomine",
+        "ejus."
+      ],
+      "yes": "Well done! Hæc scripta sunt ut credentes vitam habeatis in nomine ejus. (John 20:31 — perfect passive + purpose ut + present participle credentes + subjunctive habeatis).",
+      "no": "Order: Hæc scripta sunt ut credentes vitam habeatis in nomine ejus."
+    }
+  ]
+}

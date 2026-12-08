@@ -1,0 +1,1721 @@
+{
+  "32": [
+    {
+      "id": "hl32_1",
+      "kind": "choose",
+      "ref": "John 5:6 (applied)",
+      "greek": "Cum ___ discipulus hominem jacentem, cucurrit ad eum.",
+      "prompt": "Complete the Latin for \"When the disciple had seen the man lying there, he ran to him\":",
+      "options": [
+        "vidisset",
+        "vidit",
+        "videt",
+        "videbit"
+      ],
+      "answer": "vidisset",
+      "yes": "Correct! cum + pluperfect subjunctive (vidisset = perfect infinitive vidisse + -t) expresses an action already completed before the main past verb.",
+      "no": "After narrative cum ('when'), a prior past action ('had seen') takes the pluperfect subjunctive vidisset, not indicative vidit, videt, or videbit."
+    },
+    {
+      "id": "hl32_2",
+      "kind": "choose",
+      "ref": "John 5:17 (applied)",
+      "greek": "Pater meus usque modo ___, et ego in templo ambulo.",
+      "prompt": "Complete the Latin for \"My Father is working until now, and I walk in the temple\":",
+      "options": [
+        "operatur",
+        "operor",
+        "operatus",
+        "operari"
+      ],
+      "answer": "operatur",
+      "yes": "Correct! operor, operari is a 1st-conjugation deponent verb (passive endings, active meaning); 3rd-person singular present is operatur ('works / is working').",
+      "no": "With 3rd-singular subject Pater meus, the deponent verb operor takes the 3rd-singular passive ending -tur: operatur (operor is 1st sg., operari is infinitive)."
+    },
+    {
+      "id": "hl32_3",
+      "kind": "choose",
+      "ref": "John 5:8 (applied)",
+      "greek": "Dicit medicus homini: ___, tolle grabatum tuum et ambula.",
+      "prompt": "Complete the Latin for \"Arise, take up your pallet, and walk\":",
+      "options": [
+        "Surge",
+        "Surgit",
+        "Surrexit",
+        "Surgere"
+      ],
+      "answer": "Surge",
+      "yes": "Correct! Surge is the 2nd-person singular present active imperative of surgo, surgere, matching tolle and ambula.",
+      "no": "A direct singular command ('Arise!') uses the present active imperative Surge (present stem without -re), not indicative surgit/surrexit or infinitive surgere."
+    },
+    {
+      "id": "hl32_4",
+      "kind": "choose",
+      "ref": "Synthetic (John 5)",
+      "greek": "Cum cognovisset puer quia pater suus sanus factus esset, statim surrexit.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "When the boy had learned that his father had been made well, he immediately arose.",
+        "When the boy learns that his father is being made well, he immediately arises.",
+        "Before the boy had learned that his father had been made well, he immediately arose.",
+        "When the boy had learned that his father would be made well, he will immediately arise."
+      ],
+      "answer": "When the boy had learned that his father had been made well, he immediately arose.",
+      "yes": "Right! cum cognovisset (pluperfect subjunctive) and sanus factus esset (pluperfect passive subjunctive) set the completed past circumstance before perfect indicative surrexit.",
+      "no": "Check the verb tenses: cum cognovisset ('when he had learned') and factus esset ('had been made') are pluperfect subjunctive, and surrexit ('arose') is perfect indicative."
+    },
+    {
+      "id": "hl32_5",
+      "kind": "choose",
+      "ref": "Synthetic (John 5)",
+      "greek": "Nos usque modo operamur in templo, et vos grabatos tollitis.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "We are working until now in the temple, and you are taking up the pallets.",
+        "We are being worked until now in the temple, and you are taking up the pallets.",
+        "We were working until now in the temple, and you took up the pallets.",
+        "We worked until now in the temple, and you will take up the pallets."
+      ],
+      "answer": "We are working until now in the temple, and you are taking up the pallets.",
+      "yes": "Well done! operamur has a passive ending (-mur) because operor is deponent, so it translates actively ('we are working') alongside present indicative tollitis.",
+      "no": "operor is a deponent verb: passive in form (-mur), active in meaning ('we are working'), and both operamur and tollitis are present tense."
+    },
+    {
+      "id": "hl32_6",
+      "kind": "choose",
+      "ref": "Synthetic (John 5)",
+      "greek": "Cum homo ille multum tempus in porticu haberet, medicus suscitavit eum.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "While that man was spending a long time in the portico, the physician raised him up.",
+        "After that man had spent a long time in the portico, the physician will raise him up.",
+        "Before that man spends a long time in the portico, the physician raises him up.",
+        "Although that man will spend a long time in the portico, the physician was raising him up."
+      ],
+      "answer": "While that man was spending a long time in the portico, the physician raised him up.",
+      "yes": "Exact! cum + imperfect subjunctive (haberet) expresses an ongoing past circumstance contemporaneous with perfect indicative suscitavit ('raised up').",
+      "no": "Notice cum haberet (imperfect subjunctive = ongoing past state) paired with perfect indicative suscitavit ('raised up')."
+    },
+    {
+      "id": "hl32_7",
+      "kind": "tiles",
+      "ref": "Synthetic (John 5)",
+      "english": "When the man had taken up his pallet, he walked in the temple.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "ambulavit.",
+        "grabatum",
+        "homo",
+        "templo",
+        "Cum",
+        "sustulisset,",
+        "suum",
+        "in"
+      ],
+      "target": [
+        "Cum",
+        "homo",
+        "grabatum",
+        "suum",
+        "sustulisset,",
+        "in",
+        "templo",
+        "ambulavit."
+      ],
+      "yes": "Excellent! Cum homo grabatum suum sustulisset (pluperfect subjunctive of tollo) sets the prior action before in templo ambulavit.",
+      "no": "Open with the cum-clause (Cum homo grabatum suum sustulisset,), then add the main clause (in templo ambulavit.)."
+    },
+    {
+      "id": "hl32_8",
+      "kind": "tiles",
+      "ref": "John 5:17 (recombined)",
+      "english": "My Father works until now, and I work.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "operor.",
+        "meus",
+        "et",
+        "operatur,",
+        "Pater",
+        "modo",
+        "ego",
+        "usque"
+      ],
+      "target": [
+        "Pater",
+        "meus",
+        "usque",
+        "modo",
+        "operatur,",
+        "et",
+        "ego",
+        "operor."
+      ],
+      "yes": "Spot on! Deponent operor takes passive endings (-tur, -or) with active meaning in both clauses.",
+      "no": "Order the first clause Pater meus usque modo operatur, followed by et ego operor."
+    },
+    {
+      "id": "hl32_9",
+      "kind": "tiles",
+      "ref": "Synthetic (John 5)",
+      "english": "Arise, brother, take up your pallet and walk!",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "ambula!",
+        "tuum",
+        "Surge,",
+        "et",
+        "grabatum",
+        "frater,",
+        "tolle"
+      ],
+      "target": [
+        "Surge,",
+        "frater,",
+        "tolle",
+        "grabatum",
+        "tuum",
+        "et",
+        "ambula!"
+      ],
+      "yes": "Well done! Three 2nd-singular imperatives (Surge, tolle, ambula) with vocative frater and accusative grabatum tuum.",
+      "no": "Start with Surge, frater, then tolle grabatum tuum, and finish with et ambula!"
+    }
+  ],
+  "33": [
+    {
+      "id": "hl33_1",
+      "kind": "choose",
+      "ref": "John 5:25 (applied)",
+      "greek": "Qui vocem magistri ___, statim ad eum venient.",
+      "prompt": "Complete the Latin for \"Those who shall have heard the teacher's voice will immediately come to him\":",
+      "options": [
+        "audierint",
+        "audiunt",
+        "audiebant",
+        "audire"
+      ],
+      "answer": "audierint",
+      "yes": "Correct! Latin uses the future perfect (audierint) for a subordinate action that finishes before the main future verb (venient).",
+      "no": "For an action completed prior to a future main verb (venient), Latin requires the future perfect audierint, not present audiunt or imperfect audiebant."
+    },
+    {
+      "id": "hl33_2",
+      "kind": "choose",
+      "ref": "John 5:39 (applied)",
+      "greek": "___ Scripturas, fratres, quia testimonium de veritate perhibent!",
+      "prompt": "Complete the Latin for \"Search the Scriptures, brothers, because they bear witness concerning the truth!\":",
+      "options": [
+        "Scrutamini",
+        "Scrutatur",
+        "Scrutabor",
+        "Scrutari"
+      ],
+      "answer": "Scrutamini",
+      "yes": "Correct! Deponent verbs form their 2nd-person plural imperative in -mini: Scrutamini ('Search!').",
+      "no": "A plural command from the deponent verb scrutor uses the -mini imperative Scrutamini (not 3rd sg. scrutatur, future scrutabor, or infinitive scrutari)."
+    },
+    {
+      "id": "hl33_3",
+      "kind": "choose",
+      "ref": "John 5:24 (applied)",
+      "greek": "Qui verbum pacis audit, a morte in vitam ___.",
+      "prompt": "Complete the Latin for \"He who hears the word of peace has passed from death into life\":",
+      "options": [
+        "transiit",
+        "transit",
+        "transibit",
+        "transire"
+      ],
+      "answer": "transiit",
+      "yes": "Correct! transiit is the 3rd-person singular perfect active indicative of transeo, transire ('has passed over').",
+      "no": "For 'has passed', use the perfect indicative transiit (transit is present, transibit is future, transire is infinitive)."
+    },
+    {
+      "id": "hl33_4",
+      "kind": "choose",
+      "ref": "Synthetic (John 5)",
+      "greek": "Qui bona fecerint, in resurrectionem vitæ procedent.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "Those who shall have done good will come forth into the resurrection of life.",
+        "Those who were doing good came forth into the resurrection of life.",
+        "Those who do good have come forth into the resurrection of life.",
+        "Those who had done good were coming forth into the resurrection of life."
+      ],
+      "answer": "Those who shall have done good will come forth into the resurrection of life.",
+      "yes": "Right! Future perfect fecerint marks the prior condition before the 3rd-conjugation future procedent ('will come forth').",
+      "no": "Watch the tense pair: fecerint is future perfect ('shall have done') and procedent is future ('will come forth')."
+    },
+    {
+      "id": "hl33_5",
+      "kind": "choose",
+      "ref": "Synthetic (John 5)",
+      "greek": "Scrutamini litteras patrum, et testimonium verum perhibete.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "Search the writings of the fathers, and bear true witness!",
+        "You are being searched by the writings of the fathers, and you bear true witness.",
+        "Search the writings of the fathers, and you will bear true witness.",
+        "They are searching the writings of the fathers, and they bear true witness."
+      ],
+      "answer": "Search the writings of the fathers, and bear true witness!",
+      "yes": "Exactly! Both Scrutamini (deponent 2nd-pl. imperative) and perhibete (active 2nd-pl. imperative) are direct plural commands.",
+      "no": "Scrutamini is a deponent plural imperative (active meaning 'Search!'), paired with the active plural imperative perhibete ('bear!')."
+    },
+    {
+      "id": "hl33_6",
+      "kind": "choose",
+      "ref": "Synthetic (John 5)",
+      "greek": "Si patrem meum audiretis, vocem meam quoque crederetis.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "If you were listening to my father, you would also believe my voice.",
+        "If you listen to my father, you will also believe my voice.",
+        "When you listened to my father, you also believed my voice.",
+        "If you shall have listened to my father, you will also believe my voice."
+      ],
+      "answer": "If you were listening to my father, you would also believe my voice.",
+      "yes": "Well done! Two imperfect subjunctives (audiretis ... crederetis) in a si-clause form a present contrary-to-fact condition ('were listening ... would believe').",
+      "no": "Imperfect subjunctives audiretis and crederetis express a present contrary-to-fact condition ('If you were ..., you would ...')."
+    },
+    {
+      "id": "hl33_7",
+      "kind": "tiles",
+      "ref": "John 5:25 (recombined)",
+      "english": "Those who shall have heard the voice of the Son will live.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "vivent.",
+        "Filii",
+        "Qui",
+        "audierint,",
+        "vocem"
+      ],
+      "target": [
+        "Qui",
+        "vocem",
+        "Filii",
+        "audierint,",
+        "vivent."
+      ],
+      "yes": "Great! Future perfect audierint precedes future vivent, with genitive Filii modifying vocem.",
+      "no": "Start with Qui vocem Filii audierint, then close with the main future verb vivent."
+    },
+    {
+      "id": "hl33_8",
+      "kind": "tiles",
+      "ref": "Synthetic (John 5)",
+      "english": "Search the Scriptures, brothers, and believe the truth!",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "credite!",
+        "fratres,",
+        "Scripturas,",
+        "et",
+        "Scrutamini",
+        "veritati"
+      ],
+      "target": [
+        "Scrutamini",
+        "Scripturas,",
+        "fratres,",
+        "et",
+        "veritati",
+        "credite!"
+      ],
+      "yes": "Correct! Deponent plural imperative Scrutamini pairs with active plural imperative credite (taking dative veritati).",
+      "no": "Begin with Scrutamini Scripturas, fratres, then add et veritati credite!"
+    },
+    {
+      "id": "hl33_9",
+      "kind": "tiles",
+      "ref": "John 5:24 (recombined)",
+      "english": "He does not come into judgment, but has passed from death into life.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "vitam.",
+        "judicium",
+        "in",
+        "transiit",
+        "In",
+        "non",
+        "morte",
+        "sed",
+        "venit,",
+        "a"
+      ],
+      "target": [
+        "In",
+        "judicium",
+        "non",
+        "venit,",
+        "sed",
+        "transiit",
+        "a",
+        "morte",
+        "in",
+        "vitam."
+      ],
+      "yes": "Spot on! in + accusative (judicium, vitam) for motion into, and a + ablative (morte) for motion away from.",
+      "no": "Build In judicium non venit, then sed transiit a morte in vitam."
+    }
+  ],
+  "34": [
+    {
+      "id": "hl34_1",
+      "kind": "choose",
+      "ref": "John 6:11 (applied)",
+      "greek": "Magister accepit panes et distribuit ___.",
+      "prompt": "Complete the Latin for \"The teacher took the loaves and distributed them to those reclining\":",
+      "options": [
+        "discumbentibus",
+        "discumbens",
+        "discumbentes",
+        "discumbentem"
+      ],
+      "answer": "discumbentibus",
+      "yes": "Correct! discumbentibus is the dative plural of the substantive present participle discumbens ('to those reclining').",
+      "no": "The indirect object after distribuit ('distributed to ...') requires the dative plural substantive participle discumbentibus."
+    },
+    {
+      "id": "hl34_2",
+      "kind": "choose",
+      "ref": "John 6:35 (applied)",
+      "greek": "Qui panem vitæ accipit, non ___ umquam.",
+      "prompt": "Complete the Latin for \"He who receives the bread of life will never hunger\":",
+      "options": [
+        "esuriet",
+        "esurit",
+        "esuriebat",
+        "esurivit"
+      ],
+      "answer": "esuriet",
+      "yes": "Correct! 4th-conjugation esurio forms its future with -ie-: esuriet ('will hunger').",
+      "no": "4th-conjugation verbs form the 3rd-singular future in -iet (esuriet), not present esurit, imperfect esuriebat, or perfect esurivit."
+    },
+    {
+      "id": "hl34_3",
+      "kind": "choose",
+      "ref": "John 6:37 (applied)",
+      "greek": "Eum qui ad domum meam venit, non ___ foras.",
+      "prompt": "Complete the Latin for \"Him who comes to my house I will not cast outside\":",
+      "options": [
+        "ejiciam",
+        "ejicio",
+        "ejeci",
+        "ejiciebam"
+      ],
+      "answer": "ejiciam",
+      "yes": "Correct! 3rd-conjugation -io verb ejicio forms the 1st-person singular future in -am: ejiciam ('I will cast out').",
+      "no": "3rd- and 4th-conjugation verbs form the 1st-singular future in -am (ejiciam), whereas ejicio is present, ejeci is perfect, and ejiciebam is imperfect."
+    },
+    {
+      "id": "hl34_4",
+      "kind": "choose",
+      "ref": "Synthetic (John 6)",
+      "greek": "Puer dedit quinque panes et duos pisces esurientibus.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "The boy gave five loaves and two fish to those who were hungry.",
+        "The hungry boy gave five loaves and two fish to them.",
+        "The boy gave five loaves and two fish to the one who was hungry.",
+        "The boy who was hungry will give five loaves and two fish."
+      ],
+      "answer": "The boy gave five loaves and two fish to those who were hungry.",
+      "yes": "Right! esurientibus is a dative plural substantive present participle ('to those who are/were hungry'), serving as the indirect object of dedit.",
+      "no": "esurientibus is dative plural ('to those hungering'), not nominative singular agreeing with puer nor dative singular."
+    },
+    {
+      "id": "hl34_5",
+      "kind": "choose",
+      "ref": "Synthetic (John 6)",
+      "greek": "Qui aquam vivam bibit, non sitiet, neque in tenebris ambulabit.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "He who drinks living water will not thirst, nor will he walk in darkness.",
+        "He who drank living water did not thirst, nor did he walk in darkness.",
+        "He who drinks living water does not thirst, nor does he walk in darkness.",
+        "He who will drink living water was not thirsting, nor was he walking in darkness."
+      ],
+      "answer": "He who drinks living water will not thirst, nor will he walk in darkness.",
+      "yes": "Exact! Notice both future systems side by side: 4th-conjugation sitiet (-iet) and 1st-conjugation ambulabit (-bit).",
+      "no": "Check the two future verbs: sitiet (4th conj. future, 'will thirst') and ambulabit (1st conj. future, 'will walk')."
+    },
+    {
+      "id": "hl34_6",
+      "kind": "choose",
+      "ref": "Synthetic (John 6)",
+      "greek": "Discipuli cum signum vidissent, panem discumbentibus dederunt.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "When the disciples had seen the sign, they gave bread to those reclining.",
+        "When the disciples see the sign, they give bread to those reclining.",
+        "Those reclining saw the sign and gave bread to the disciples.",
+        "When the disciples had seen those reclining, they gave them a sign."
+      ],
+      "answer": "When the disciples had seen the sign, they gave bread to those reclining.",
+      "yes": "Well done! Nominative Discipuli is the subject of both cum vidissent (pluperfect subjunctive) and dederunt, while dative plural discumbentibus receives panem.",
+      "no": "Track the cases and tenses: Discipuli (nom.) is subject, signum (acc.) is object of pluperfect subjunctive vidissent, and discumbentibus (dat. pl.) is indirect object of dederunt."
+    },
+    {
+      "id": "hl34_7",
+      "kind": "tiles",
+      "ref": "John 6:35 (recombined)",
+      "english": "He who comes to me will never hunger nor thirst.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "umquam.",
+        "ad",
+        "non",
+        "Qui",
+        "sitiet",
+        "venit",
+        "me,",
+        "esuriet",
+        "neque"
+      ],
+      "target": [
+        "Qui",
+        "venit",
+        "ad",
+        "me,",
+        "non",
+        "esuriet",
+        "neque",
+        "sitiet",
+        "umquam."
+      ],
+      "yes": "Great! Both 4th-conjugation futures (esuriet, sitiet) take the -iet ending.",
+      "no": "Start with Qui venit ad me, then non esuriet neque sitiet umquam."
+    },
+    {
+      "id": "hl34_8",
+      "kind": "tiles",
+      "ref": "Synthetic (John 6)",
+      "english": "The teacher took the fish and gave them to those reclining.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "discumbentibus.",
+        "pisces",
+        "Magister",
+        "dedit",
+        "et",
+        "accepit"
+      ],
+      "target": [
+        "Magister",
+        "accepit",
+        "pisces",
+        "et",
+        "dedit",
+        "discumbentibus."
+      ],
+      "yes": "Excellent! Substantive dative plural participle discumbentibus stands cleanly for 'to those reclining'.",
+      "no": "Assemble Magister accepit pisces, then et dedit discumbentibus."
+    },
+    {
+      "id": "hl34_9",
+      "kind": "tiles",
+      "ref": "John 6:37 (recombined)",
+      "english": "I will not cast out the one who believes in me.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "foras.",
+        "in",
+        "ejiciam",
+        "Credentem",
+        "non",
+        "me"
+      ],
+      "target": [
+        "Credentem",
+        "in",
+        "me",
+        "non",
+        "ejiciam",
+        "foras."
+      ],
+      "yes": "Spot on! Accusative singular substantive participle Credentem ('the one believing') is the direct object of future ejiciam.",
+      "no": "Place the object phrase Credentem in me first, then non ejiciam foras."
+    }
+  ],
+  "35": [
+    {
+      "id": "hl35_1",
+      "kind": "choose",
+      "ref": "John 6:53 (applied)",
+      "greek": "Pater dedit filiis suis panem et pisces ad ___.",
+      "prompt": "Complete the Latin for \"The father gave his sons bread and fish to eat\":",
+      "options": [
+        "manducandum",
+        "manducare",
+        "manducavit",
+        "manducans"
+      ],
+      "answer": "manducandum",
+      "yes": "Correct! ad + accusative gerund (ad manducandum) is Latin's standard idiom for expressing purpose ('to eat / for eating').",
+      "no": "After ad expressing purpose ('to eat'), Latin uses the accusative gerund in -ndum (manducandum), not an infinitive, finite verb, or participle."
+    },
+    {
+      "id": "hl35_2",
+      "kind": "choose",
+      "ref": "John 6:44 (applied)",
+      "greek": "Nemo ad veritatem venire potest, nisi Pater eum ___.",
+      "prompt": "Complete the Latin for \"No one can come to the truth unless the Father shall have drawn him\":",
+      "options": [
+        "traxerit",
+        "trahit",
+        "trahebat",
+        "trahere"
+      ],
+      "answer": "traxerit",
+      "yes": "Correct! traxerit is the 3rd-singular future perfect of traho, trahere, traxi, marking the prior condition in the nisi-clause.",
+      "no": "Use the future perfect traxerit (perfect stem trax- + -erit) for 'shall have drawn', not present trahit, imperfect trahebat, or infinitive trahere."
+    },
+    {
+      "id": "hl35_3",
+      "kind": "choose",
+      "ref": "John 6:64 (applied)",
+      "greek": "Spiritus est qui vivificat; caro autem nihil ___.",
+      "prompt": "Complete the Latin for \"It is the Spirit who gives life; the flesh, however, profits nothing\":",
+      "options": [
+        "prodest",
+        "prodesse",
+        "profuit",
+        "proderit"
+      ],
+      "answer": "prodest",
+      "yes": "Correct! prosum, prodesse inserts -d- before forms of sum beginning with e-: 3rd-singular present is prodest ('profits / benefits').",
+      "no": "For present tense 'profits', use prodest (prodesse is infinitive, profuit is perfect, proderit is future)."
+    },
+    {
+      "id": "hl35_4",
+      "kind": "choose",
+      "ref": "Synthetic (John 6)",
+      "greek": "Numquid et vos, fratres, ad civitatem vultis abire?",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "Surely you do not also wish to go away to the city, brothers?",
+        "Why do you also wish to go away to the city, brothers?",
+        "You also wish to go away to the city, brothers.",
+        "Do not go away to the city, brothers!"
+      ],
+      "answer": "Surely you do not also wish to go away to the city, brothers?",
+      "yes": "Right! Numquid introduces a yes/no question expecting the answer 'No' ('Surely ... not?').",
+      "no": "Spot the opening interrogative particle Numquid: it signals a question expecting a negative answer ('Surely you do not ...?')."
+    },
+    {
+      "id": "hl35_5",
+      "kind": "choose",
+      "ref": "Synthetic (John 6)",
+      "greek": "Venerunt discipuli in templum ad audiendum verba vitæ.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "The disciples came into the temple to hear the words of life.",
+        "The disciples came into the temple while hearing the words of life.",
+        "The disciples came into the temple after they had heard the words of life.",
+        "The disciples came into the temple because they heard the words of life."
+      ],
+      "answer": "The disciples came into the temple to hear the words of life.",
+      "yes": "Well done! ad audiendum (ad + accusative gerund) expresses purpose ('in order to hear / to hear'), taking verba vitæ as its object.",
+      "no": "ad + accusative gerund (ad audiendum) always expresses purpose ('to hear / for hearing'), not time or cause."
+    },
+    {
+      "id": "hl35_6",
+      "kind": "choose",
+      "ref": "Synthetic (John 6)",
+      "greek": "Qui panem vivum manducat, non morietur, sed resuscitabitur in novissimo die.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "He who eats the living bread will not die, but will be raised up on the last day.",
+        "He who ate the living bread did not die, but was raised up on the last day.",
+        "He who eats the living bread does not die, but raises up others on the last day.",
+        "He who will eat the living bread will not die, but will raise himself up on the last day."
+      ],
+      "answer": "He who eats the living bread will not die, but will be raised up on the last day.",
+      "yes": "Exact! manducat is present, morietur is deponent future ('will die'), and resuscitabitur is future passive ('will be raised up').",
+      "no": "Check the tenses and voice: manducat (pres.), morietur (fut. deponent, 'will die'), and resuscitabitur (fut. pass., 'will be raised up')."
+    },
+    {
+      "id": "hl35_7",
+      "kind": "tiles",
+      "ref": "John 6:68 (recombined)",
+      "english": "Surely you do not also wish to go away?",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "abire?",
+        "vos",
+        "Numquid",
+        "vultis",
+        "et"
+      ],
+      "target": [
+        "Numquid",
+        "et",
+        "vos",
+        "vultis",
+        "abire?"
+      ],
+      "yes": "Spot on! Numquid opens the question expecting 'No', followed by et vos vultis abire?",
+      "no": "Begin with Numquid et vos, then add vultis abire?"
+    },
+    {
+      "id": "hl35_8",
+      "kind": "tiles",
+      "ref": "Synthetic (John 6)",
+      "english": "The father gave us bread to eat.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "manducandum.",
+        "panem",
+        "Pater",
+        "ad",
+        "nobis",
+        "dedit"
+      ],
+      "target": [
+        "Pater",
+        "dedit",
+        "nobis",
+        "panem",
+        "ad",
+        "manducandum."
+      ],
+      "yes": "Great! ad manducandum (ad + accusative gerund) expresses the purpose 'to eat'.",
+      "no": "Order Pater dedit nobis panem, then add the purpose phrase ad manducandum."
+    },
+    {
+      "id": "hl35_9",
+      "kind": "tiles",
+      "ref": "John 6:69 (recombined)",
+      "english": "Lord, to whom shall we go? You have the words of eternal life.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "habes.",
+        "quem",
+        "vitæ",
+        "Domine,",
+        "ibimus?",
+        "æternæ",
+        "ad",
+        "Verba"
+      ],
+      "target": [
+        "Domine,",
+        "ad",
+        "quem",
+        "ibimus?",
+        "Verba",
+        "vitæ",
+        "æternæ",
+        "habes."
+      ],
+      "yes": "Excellent! ad quem ibimus? (future of eo) followed by Verba vitæ æternæ habes.",
+      "no": "First build Domine, ad quem ibimus?, then Verba vitæ æternæ habes."
+    }
+  ],
+  "36": [
+    {
+      "id": "hl36_1",
+      "kind": "choose",
+      "ref": "John 7:14 (applied)",
+      "greek": "Die festo ___, ascendit magister in templum et docebat.",
+      "prompt": "Complete the Latin for \"When the feast day was halfway through, the teacher went up into the temple and was teaching\":",
+      "options": [
+        "mediante",
+        "medians",
+        "mediantem",
+        "mediantes"
+      ],
+      "answer": "mediante",
+      "yes": "Correct! Die festo mediante is an ablative absolute: noun (die festo) + present participle (mediante), both in the ablative singular.",
+      "no": "In an ablative absolute with ablative singular die festo, the participle must also be ablative singular: mediante (-e)."
+    },
+    {
+      "id": "hl36_2",
+      "kind": "choose",
+      "ref": "John 7:17 (applied)",
+      "greek": "Cognoscet de doctrina, utrum ex Deo ___, an homo a seipso loquatur.",
+      "prompt": "Complete the Latin for \"He will know concerning the teaching, whether it is from God or a man speaks from himself\":",
+      "options": [
+        "sit",
+        "est",
+        "erat",
+        "erit"
+      ],
+      "answer": "sit",
+      "yes": "Correct! Indirect questions (utrum ... an) require the subjunctive in Latin: present subjunctive sit pairs with loquatur.",
+      "no": "An indirect question introduced by utrum ... an takes the subjunctive (sit), not indicative est, erat, or erit."
+    },
+    {
+      "id": "hl36_3",
+      "kind": "choose",
+      "ref": "John 7:15 (applied)",
+      "greek": "Quomodo hic puer litteras scit, cum eas numquam ___?",
+      "prompt": "Complete the Latin for \"How does this boy know letters, although he has never learned them?\":",
+      "options": [
+        "didicerit",
+        "discit",
+        "discebat",
+        "discet"
+      ],
+      "answer": "didicerit",
+      "yes": "Correct! cum ('although') + perfect subjunctive didicerit (from disco, discere, didici) expresses a prior concessive fact under primary sequence (scit).",
+      "no": "After concessive cum under present scit, a completed past action ('has learned') takes the perfect subjunctive didicerit."
+    },
+    {
+      "id": "hl36_4",
+      "kind": "choose",
+      "ref": "Synthetic (John 7)",
+      "greek": "Magistro in templo docente, turba verba doctrinæ audiebat.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "While the teacher was teaching in the temple, the crowd was hearing the words of his teaching.",
+        "After the teacher had taught in the temple, the crowd heard the words of his teaching.",
+        "The teacher who was teaching in the temple heard the words of the crowd.",
+        "Before the teacher teaches in the temple, the crowd will hear the words of his teaching."
+      ],
+      "answer": "While the teacher was teaching in the temple, the crowd was hearing the words of his teaching.",
+      "yes": "Right! The ablative absolute Magistro ... docente uses a present participle to express an action going on at the same time as audiebat.",
+      "no": "Magistro in templo docente is an ablative absolute with a present participle ('While the teacher was teaching'), setting the simultaneous background for audiebat."
+    },
+    {
+      "id": "hl36_5",
+      "kind": "choose",
+      "ref": "Synthetic (John 7)",
+      "greek": "Interrogaverunt judices utrum testis verax esset, an falsum loqueretur.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "The judges asked whether the witness was truthful or was speaking falsehood.",
+        "The judges asked why the witness was truthful and was not speaking falsehood.",
+        "The judges asked that the truthful witness not speak falsehood.",
+        "The judges asked when the witness would be truthful or would speak falsehood."
+      ],
+      "answer": "The judges asked whether the witness was truthful or was speaking falsehood.",
+      "yes": "Exactly! utrum ... an introduces a double indirect question with imperfect subjunctives esset and loqueretur under past Interrogaverunt.",
+      "no": "utrum ... an means 'whether ... or' in a double indirect question, with imperfect subjunctives esset and loqueretur."
+    },
+    {
+      "id": "hl36_6",
+      "kind": "choose",
+      "ref": "Synthetic (John 7)",
+      "greek": "Verbis magistri auditis, discipuli justum judicium judicaverunt.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "When the teacher's words had been heard, the disciples judged a just judgment.",
+        "While the teacher was hearing the words, the disciples judged a just judgment.",
+        "Because the disciples had not heard the teacher's words, they judged a just judgment.",
+        "The teacher heard the words and judged a just judgment for the disciples."
+      ],
+      "answer": "When the teacher's words had been heard, the disciples judged a just judgment.",
+      "yes": "Well done! Verbis magistri auditis is an ablative absolute with a perfect passive participle ('with the teacher's words having been heard').",
+      "no": "Verbis ... auditis (ablative plural noun + perfect passive participle) is an ablative absolute expressing an action completed before judicaverunt."
+    },
+    {
+      "id": "hl36_7",
+      "kind": "tiles",
+      "ref": "John 7:14 (recombined)",
+      "english": "When the feast day was halfway through, Jesus went up into the temple.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "templum.",
+        "ascendit",
+        "Die",
+        "in",
+        "mediante,",
+        "Jesus",
+        "festo"
+      ],
+      "target": [
+        "Die",
+        "festo",
+        "mediante,",
+        "ascendit",
+        "Jesus",
+        "in",
+        "templum."
+      ],
+      "yes": "Spot on! Ablative absolute Die festo mediante opens the sentence, followed by ascendit Jesus in templum.",
+      "no": "Put the ablative absolute first (Die festo mediante,), then the main clause (ascendit Jesus in templum.)."
+    },
+    {
+      "id": "hl36_8",
+      "kind": "tiles",
+      "ref": "John 7:17 (recombined)",
+      "english": "He will know whether the teaching is from God or from men.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "hominibus.",
+        "ex",
+        "doctrina",
+        "an",
+        "Cognoscet",
+        "sit,",
+        "Deo",
+        "utrum",
+        "ex"
+      ],
+      "target": [
+        "Cognoscet",
+        "utrum",
+        "doctrina",
+        "ex",
+        "Deo",
+        "sit,",
+        "an",
+        "ex",
+        "hominibus."
+      ],
+      "yes": "Great! Double indirect question utrum ... an with subjunctive sit.",
+      "no": "Start with Cognoscet utrum doctrina ex Deo sit, and finish with an ex hominibus."
+    },
+    {
+      "id": "hl36_9",
+      "kind": "tiles",
+      "ref": "John 7:24 (recombined)",
+      "english": "Do not judge according to appearance, but judge a just judgment.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "judicate.",
+        "secundum",
+        "justum",
+        "Nolite",
+        "sed",
+        "judicium",
+        "faciem,",
+        "judicare"
+      ],
+      "target": [
+        "Nolite",
+        "judicare",
+        "secundum",
+        "faciem,",
+        "sed",
+        "justum",
+        "judicium",
+        "judicate."
+      ],
+      "yes": "Excellent! Negative plural command Nolite + infinitive contrasts with positive plural imperative judicate.",
+      "no": "Build Nolite judicare secundum faciem, then sed justum judicium judicate."
+    }
+  ],
+  "37": [
+    {
+      "id": "hl37_1",
+      "kind": "choose",
+      "ref": "John 7:37 (applied)",
+      "greek": "Si quis sitit, ___ ad fontem et aquam vivam bibat.",
+      "prompt": "Complete the Latin for \"If anyone thirsts, let him come to the spring and drink living water\":",
+      "options": [
+        "veniat",
+        "venit",
+        "veniebat",
+        "veniet"
+      ],
+      "answer": "veniat",
+      "yes": "Correct! veniat is a 3rd-person singular jussive subjunctive ('let him come'), parallel with bibat ('and let him drink').",
+      "no": "A 3rd-person command ('let him come') uses the present subjunctive veniat (jussive subjunctive), not indicative venit, veniebat, or veniet."
+    },
+    {
+      "id": "hl37_2",
+      "kind": "choose",
+      "ref": "John 8:7 (applied)",
+      "greek": "Cum discipuli ___ interrogantes magistrum, ille respondit eis.",
+      "prompt": "Complete the Latin for \"When the disciples kept on questioning the teacher, he answered them\":",
+      "options": [
+        "perseverarent",
+        "perseverant",
+        "perseveraverunt",
+        "perseverabunt"
+      ],
+      "answer": "perseverarent",
+      "yes": "Correct! cum + imperfect subjunctive (perseverarent) describes an ongoing past action still in progress when the main verb (respondit) occurred.",
+      "no": "For an ongoing past action after narrative cum, Latin uses the imperfect subjunctive perseverarent (infinitive perseverare + -nt)."
+    },
+    {
+      "id": "hl37_3",
+      "kind": "choose",
+      "ref": "John 8:7 (applied)",
+      "greek": "Qui sine peccato est vestrum, primus lapidem ___.",
+      "prompt": "Complete the Latin for \"He among you who is without sin, let him be the first to cast a stone\":",
+      "options": [
+        "mittat",
+        "mittit",
+        "misit",
+        "mittet"
+      ],
+      "answer": "mittat",
+      "yes": "Correct! 3rd-conjugation mitto forms its 3rd-singular present subjunctive in -at: jussive mittat ('let him cast').",
+      "no": "To express 'let him cast', use the 3rd-singular jussive subjunctive mittat (mittit is present indicative, misit is perfect, mittet is future)."
+    },
+    {
+      "id": "hl37_4",
+      "kind": "choose",
+      "ref": "Synthetic (John 7-8)",
+      "greek": "Qui aures habet ad audiendum, audiat verbum et veniat ad me.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "He who has ears to hear, let him hear the word and come to me.",
+        "He who has ears to hear hears the word and comes to me.",
+        "He who has ears to hear heard the word and came to me.",
+        "He who has ears to hear will hear the word and will come to me."
+      ],
+      "answer": "He who has ears to hear, let him hear the word and come to me.",
+      "yes": "Right! Independent 3rd-singular present subjunctives audiat and veniat are jussive ('let him hear ... and come').",
+      "no": "Spot the -a- subjunctive vowel in audiat and veniat: independent 3rd-person present subjunctives express a jussive command ('let him ...')."
+    },
+    {
+      "id": "hl37_5",
+      "kind": "choose",
+      "ref": "Synthetic (John 8)",
+      "greek": "Cum turba in templo clamaret, ministri non condemnaverunt hominem.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "While the crowd was shouting in the temple, the attendants did not condemn the man.",
+        "After the crowd had shouted in the temple, the attendants did not condemn the man.",
+        "When the crowd shouts in the temple, the attendants will not condemn the man.",
+        "Let the crowd shout in the temple, so that the attendants do not condemn the man."
+      ],
+      "answer": "While the crowd was shouting in the temple, the attendants did not condemn the man.",
+      "yes": "Exact! cum + imperfect subjunctive (clamaret) marks an ongoing past action ('while the crowd was shouting') paired with perfect condemnaverunt.",
+      "no": "cum clamaret is imperfect subjunctive (ongoing past action, 'while ... was shouting'), not pluperfect ('after ... had shouted') or jussive."
+    },
+    {
+      "id": "hl37_6",
+      "kind": "choose",
+      "ref": "John 8:10-11 (applied)",
+      "greek": "Nemo te condemnavit; nec ego te condemnabo.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "No one has condemned you; neither will I condemn you.",
+        "No one condemns you; neither do I condemn you.",
+        "No one will condemn you; neither did I condemn you.",
+        "Let no one condemn you; neither let me condemn you."
+      ],
+      "answer": "No one has condemned you; neither will I condemn you.",
+      "yes": "Well done! Perfect indicative condemnavit ('has condemned') contrasts with 1st-conjugation future condemnabo ('will condemn').",
+      "no": "Check the two endings on condemno: -avit is perfect ('has condemned') and -abo is 1st-conjugation future ('will condemn')."
+    },
+    {
+      "id": "hl37_7",
+      "kind": "tiles",
+      "ref": "John 7:37 (recombined)",
+      "english": "If anyone thirsts, let him come to me and drink.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "bibat.",
+        "me",
+        "quis",
+        "veniat",
+        "Si",
+        "et",
+        "sitit,",
+        "ad"
+      ],
+      "target": [
+        "Si",
+        "quis",
+        "sitit,",
+        "veniat",
+        "ad",
+        "me",
+        "et",
+        "bibat."
+      ],
+      "yes": "Spot on! Condition Si quis sitit followed by two jussive subjunctives: veniat ad me et bibat.",
+      "no": "Start with Si quis sitit, then assemble the jussive clause veniat ad me et bibat."
+    },
+    {
+      "id": "hl37_8",
+      "kind": "tiles",
+      "ref": "John 7:38 (recombined)",
+      "english": "Rivers of living water will flow from him.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "fluent.",
+        "vivæ",
+        "eo",
+        "Flumina",
+        "de",
+        "aquæ"
+      ],
+      "target": [
+        "Flumina",
+        "aquæ",
+        "vivæ",
+        "de",
+        "eo",
+        "fluent."
+      ],
+      "yes": "Great! 3rd-conjugation future fluent ('will flow') agrees with neuter plural subject Flumina.",
+      "no": "Group the subject phrase Flumina aquæ vivæ, then add de eo fluent."
+    },
+    {
+      "id": "hl37_9",
+      "kind": "tiles",
+      "ref": "Synthetic (John 8)",
+      "english": "While they kept on questioning him, no one cast a stone.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "misit.",
+        "eum,",
+        "Cum",
+        "lapidem",
+        "interrogantes",
+        "nemo",
+        "perseverarent"
+      ],
+      "target": [
+        "Cum",
+        "perseverarent",
+        "interrogantes",
+        "eum,",
+        "nemo",
+        "lapidem",
+        "misit."
+      ],
+      "yes": "Excellent! cum + imperfect subjunctive perseverarent sets the ongoing background before nemo lapidem misit.",
+      "no": "Open with Cum perseverarent interrogantes eum, then finish with nemo lapidem misit."
+    }
+  ],
+  "38": [
+    {
+      "id": "hl38_1",
+      "kind": "choose",
+      "ref": "John 8:58 (applied)",
+      "greek": "Antequam sol ___, servi jam in agro laborabant.",
+      "prompt": "Complete the Latin for \"Before the sun arose, the servants were already working in the field\":",
+      "options": [
+        "surgeret",
+        "surgit",
+        "surrexit",
+        "surget"
+      ],
+      "answer": "surgeret",
+      "yes": "Correct! In past narrative, antequam ('before') takes the imperfect subjunctive: surgeret (infinitive surgere + -t).",
+      "no": "Temporal antequam in past narrative takes the imperfect subjunctive surgeret, not indicative surgit, surrexit, or surget."
+    },
+    {
+      "id": "hl38_2",
+      "kind": "choose",
+      "ref": "John 8:31 (applied)",
+      "greek": "Si vos in sermone meo ___, vere discipuli mei eritis.",
+      "prompt": "Complete the Latin for \"If you shall have abided in my word, you will truly be my disciples\":",
+      "options": [
+        "manseritis",
+        "manetis",
+        "manebatis",
+        "manere"
+      ],
+      "answer": "manseritis",
+      "yes": "Correct! In a future more vivid condition, Latin uses the future perfect manseritis in the si-clause before future eritis.",
+      "no": "For the prior future condition ('shall have abided') paired with eritis, use the future perfect manseritis (perfect stem mans- + -eritis)."
+    },
+    {
+      "id": "hl38_3",
+      "kind": "choose",
+      "ref": "John 8:12 (applied)",
+      "greek": "Qui magistrum ___, non ambulat in tenebris, sed habebit lumen vitæ.",
+      "prompt": "Complete the Latin for \"He who follows the teacher does not walk in darkness, but will have the light of life\":",
+      "options": [
+        "sequitur",
+        "sequi",
+        "secutus",
+        "sequebatur"
+      ],
+      "answer": "sequitur",
+      "yes": "Correct! sequor, sequi is a 3rd-conjugation deponent verb; 3rd-singular present is sequitur ('follows').",
+      "no": "Use the 3rd-singular present deponent sequitur ('follows'); sequi is infinitive, secutus is participle, and sequebatur is imperfect."
+    },
+    {
+      "id": "hl38_4",
+      "kind": "choose",
+      "ref": "Synthetic (John 8)",
+      "greek": "Antequam discipuli ex templo abirent, magister sermonem de veritate dixit.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "Before the disciples departed from the temple, the teacher spoke a discourse about truth.",
+        "After the disciples departed from the temple, the teacher spoke a discourse about truth.",
+        "While the disciples were departing from the temple, the teacher spoke a discourse about truth.",
+        "Because the disciples departed from the temple, the teacher spoke a discourse about truth."
+      ],
+      "answer": "Before the disciples departed from the temple, the teacher spoke a discourse about truth.",
+      "yes": "Right! antequam ('before') + imperfect subjunctive abirent places the departure after the teacher's discourse (dixit).",
+      "no": "antequam means 'before' (taking subjunctive abirent), not 'after', 'while', or 'because'."
+    },
+    {
+      "id": "hl38_5",
+      "kind": "choose",
+      "ref": "Synthetic (John 8)",
+      "greek": "Si veritas servos liberaverit, vere liberi erunt.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "If the truth shall have set the servants free, they will truly be free.",
+        "If the truth were setting the servants free, they would truly be free.",
+        "Because the truth has set the servants free, they are truly free.",
+        "When the truth had set the servants free, they were truly free."
+      ],
+      "answer": "If the truth shall have set the servants free, they will truly be free.",
+      "yes": "Exact! Future perfect liberaverit in the si-clause pairs with future erunt in a future more vivid condition.",
+      "no": "Notice the future more vivid pair: si + future perfect liberaverit ('shall have set free') with future erunt ('will be')."
+    },
+    {
+      "id": "hl38_6",
+      "kind": "choose",
+      "ref": "Synthetic (John 8)",
+      "greek": "Servus qui sermonem domini servaverit, mortem non videbit.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "The servant who shall have kept his master's word will not see death.",
+        "The servant who kept his master's word did not see death.",
+        "The servant who is keeping his master's word does not see death.",
+        "Let the servant who keeps his master's word not see death."
+      ],
+      "answer": "The servant who shall have kept his master's word will not see death.",
+      "yes": "Well done! Future perfect servaverit marks the prior action before 2nd-conjugation future videbit ('will see').",
+      "no": "servaverit is future perfect ('shall have kept') and videbit is future indicative ('will see')."
+    },
+    {
+      "id": "hl38_7",
+      "kind": "tiles",
+      "ref": "John 8:58 (recombined)",
+      "english": "Before Abraham came to be, I am.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "sum.",
+        "Abraham",
+        "Antequam",
+        "ego",
+        "fieret,"
+      ],
+      "target": [
+        "Antequam",
+        "Abraham",
+        "fieret,",
+        "ego",
+        "sum."
+      ],
+      "yes": "Spot on! antequam + imperfect subjunctive fieret (from fio, fieri) contrasts sharply with present indicative ego sum.",
+      "no": "Open with the temporal clause Antequam Abraham fieret, then close with ego sum."
+    },
+    {
+      "id": "hl38_8",
+      "kind": "tiles",
+      "ref": "John 8:32 (recombined)",
+      "english": "You will know the truth, and the truth will set you free.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "vos.",
+        "et",
+        "veritatem,",
+        "liberabit",
+        "Cognoscetis",
+        "veritas"
+      ],
+      "target": [
+        "Cognoscetis",
+        "veritatem,",
+        "et",
+        "veritas",
+        "liberabit",
+        "vos."
+      ],
+      "yes": "Great! Notice both future systems: 3rd-conjugation cognoscetis (-etis) and 1st-conjugation liberabit (-bit).",
+      "no": "Build Cognoscetis veritatem, then et veritas liberabit vos."
+    },
+    {
+      "id": "hl38_9",
+      "kind": "tiles",
+      "ref": "John 8:12 (recombined)",
+      "english": "He who follows me will have the light of life.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "vitæ.",
+        "me,",
+        "lumen",
+        "Qui",
+        "habebit",
+        "sequitur"
+      ],
+      "target": [
+        "Qui",
+        "sequitur",
+        "me,",
+        "habebit",
+        "lumen",
+        "vitæ."
+      ],
+      "yes": "Excellent! Deponent sequitur takes accusative me, followed by 2nd-conjugation future habebit lumen vitæ.",
+      "no": "Start with Qui sequitur me, then add habebit lumen vitæ."
+    }
+  ],
+  "39": [
+    {
+      "id": "hl39_1",
+      "kind": "choose",
+      "ref": "John 9:25 (applied)",
+      "greek": "Unum scio: quia cæcus cum ___, modo video.",
+      "prompt": "Complete the Latin for \"One thing I know: that though I was blind, now I see\":",
+      "options": [
+        "essem",
+        "sum",
+        "eram",
+        "ero"
+      ],
+      "answer": "essem",
+      "yes": "Correct! Concessive cum ('though / although') takes the subjunctive: imperfect subjunctive essem ('though I was').",
+      "no": "Concessive cum ('though') requires the subjunctive essem (esse + -m), not indicative sum, eram, or ero."
+    },
+    {
+      "id": "hl39_2",
+      "kind": "choose",
+      "ref": "John 9:39 (applied)",
+      "greek": "Venit lux in mundum, ut qui non vident ___.",
+      "prompt": "Complete the Latin for \"The light came into the world, so that those who do not see may see\":",
+      "options": [
+        "videant",
+        "vident",
+        "videbant",
+        "videre"
+      ],
+      "answer": "videant",
+      "yes": "Correct! ut + present subjunctive (videant) expresses purpose ('so that they may see').",
+      "no": "A purpose clause with ut ('so that ... may') requires the subjunctive videant, not indicative vident/videbant or infinitive videre."
+    },
+    {
+      "id": "hl39_3",
+      "kind": "choose",
+      "ref": "John 9:2 (applied)",
+      "greek": "Quis peccavit, hic aut parentes ejus, ut cæcus ___?",
+      "prompt": "Complete the Latin for \"Who sinned, this man or his parents, that he should be born blind?\":",
+      "options": [
+        "nasceretur",
+        "nascitur",
+        "natus",
+        "nasci"
+      ],
+      "answer": "nasceretur",
+      "yes": "Correct! Deponent nascor, nasci forms its 3rd-singular imperfect subjunctive as nasceretur in the ut-clause after past peccavit.",
+      "no": "In a secondary-sequence ut-clause after peccavit, use the imperfect subjunctive nasceretur (not present nascitur, participle natus, or infinitive nasci)."
+    },
+    {
+      "id": "hl39_4",
+      "kind": "choose",
+      "ref": "Synthetic (John 9)",
+      "greek": "Pauper cum esset, panem suum cum fratribus divisit.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "Although he was poor, he shared his bread with his brothers.",
+        "Because he is poor, he shares his bread with his brothers.",
+        "Before he became poor, he shared his bread with his brothers.",
+        "So that he might not be poor, he shared his bread with his brothers."
+      ],
+      "answer": "Although he was poor, he shared his bread with his brothers.",
+      "yes": "Right! The contrast between Pauper and panem suum divisit marks cum esset as concessive ('Although he was poor'). Notice also the second cum + ablative (cum fratribus = 'with his brothers').",
+      "no": "Pauper cum esset contrasts with divisit: concessive cum + imperfect subjunctive means 'Although he was poor'."
+    },
+    {
+      "id": "hl39_5",
+      "kind": "choose",
+      "ref": "John 9:4 (applied)",
+      "greek": "Nos oportet operari opera lucis, donec dies est.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "We must work the works of light while it is day.",
+        "We worked the works of light after day had passed.",
+        "We ought to be worked by the works of light until day comes.",
+        "Let us work the works of light before it is day."
+      ],
+      "answer": "We must work the works of light while it is day.",
+      "yes": "Exact! Impersonal oportet takes accusative subject Nos + deponent infinitive operari ('We must work'), and donec dies est means 'while it is day'.",
+      "no": "oportet + accusative + infinitive means 'it is necessary for X to ...' ('We must work'), and donec with present est means 'while'."
+    },
+    {
+      "id": "hl39_6",
+      "kind": "choose",
+      "ref": "Synthetic (John 9)",
+      "greek": "Homo ille procidens adoravit eum, ut opera Dei in se manifestarentur.",
+      "prompt": "Choose the accurate translation of this Latin sentence:",
+      "options": [
+        "Falling down, that man worshiped him, so that the works of God might be manifested in him.",
+        "That man fell down and worshiped him, although the works of God were manifested in him.",
+        "When that man had fallen down, he worshiped him before the works of God were manifested.",
+        "That man falls down and worships him, because the works of God are manifested in him."
+      ],
+      "answer": "Falling down, that man worshiped him, so that the works of God might be manifested in him.",
+      "yes": "Well done! Present participle procidens ('falling down') pairs with adoravit, and ut + imperfect passive subjunctive manifestarentur expresses purpose ('so that ... might be manifested').",
+      "no": "ut + imperfect passive subjunctive manifestarentur expresses purpose ('so that ... might be manifested'), not concession, time, or cause."
+    },
+    {
+      "id": "hl39_7",
+      "kind": "tiles",
+      "ref": "John 9:25 (recombined)",
+      "english": "Though I was blind, now I see.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "video.",
+        "cum",
+        "modo",
+        "Cæcus",
+        "essem,"
+      ],
+      "target": [
+        "Cæcus",
+        "cum",
+        "essem,",
+        "modo",
+        "video."
+      ],
+      "yes": "Spot on! Concessive cum essem ('though I was') with fronted predicate Cæcus, contrasting with modo video.",
+      "no": "Front Cæcus before cum essem, then close with modo video."
+    },
+    {
+      "id": "hl39_8",
+      "kind": "tiles",
+      "ref": "John 9:4 (recombined)",
+      "english": "We must work while it is day.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "est.",
+        "operari",
+        "dies",
+        "Nos",
+        "donec",
+        "oportet"
+      ],
+      "target": [
+        "Nos",
+        "oportet",
+        "operari",
+        "donec",
+        "dies",
+        "est."
+      ],
+      "yes": "Great! Accusative Nos + impersonal oportet + deponent infinitive operari, followed by donec dies est.",
+      "no": "Build Nos oportet operari first, then add donec dies est."
+    },
+    {
+      "id": "hl39_9",
+      "kind": "tiles",
+      "ref": "John 9:39 (recombined)",
+      "english": "I came into the world so that those who do not see may see.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "videant.",
+        "mundum",
+        "non",
+        "In",
+        "ut",
+        "vident",
+        "veni",
+        "qui"
+      ],
+      "target": [
+        "In",
+        "mundum",
+        "veni",
+        "ut",
+        "qui",
+        "non",
+        "vident",
+        "videant."
+      ],
+      "yes": "Excellent! Purpose clause ut ... videant (present subjunctive) paired with indicative relative clause qui non vident.",
+      "no": "Start with In mundum veni, then build the purpose clause ut qui non vident videant."
+    }
+  ],
+  "40": [
+    {
+      "id": "hl40_1",
+      "kind": "choose",
+      "ref": "1 John 3:2",
+      "greek": "Scimus quoniam cum ___, similes ei erimus: quoniam videbimus eum sicuti est.",
+      "prompt": "Complete this unseen verse from 1 John for \"We know that when he shall have appeared, we shall be like him\":",
+      "options": [
+        "apparuerit",
+        "apparet",
+        "apparuit",
+        "apparebat"
+      ],
+      "answer": "apparuerit",
+      "yes": "Correct! Future perfect apparuerit marks the prior future event before the main future verbs erimus and videbimus.",
+      "no": "Before future erimus ('we shall be'), Latin uses the future perfect apparuerit ('when he shall have appeared'), not present apparet, perfect apparuit, or imperfect apparebat."
+    },
+    {
+      "id": "hl40_2",
+      "kind": "choose",
+      "ref": "1 John 3:5",
+      "greek": "Et scitis quia ille apparuit ut peccata nostra ___.",
+      "prompt": "Complete this unseen verse from 1 John for \"And you know that he appeared in order that he might take away our sins\":",
+      "options": [
+        "tolleret",
+        "tollit",
+        "sustulit",
+        "tollet"
+      ],
+      "answer": "tolleret",
+      "yes": "Correct! After past apparuit, the ut purpose clause takes the imperfect subjunctive tolleret (infinitive tollere + -t).",
+      "no": "A purpose clause with ut after past apparuit requires the imperfect subjunctive tolleret, not indicative tollit, sustulit, or tollet."
+    },
+    {
+      "id": "hl40_3",
+      "kind": "choose",
+      "ref": "1 John 3:1",
+      "greek": "Videte qualem caritatem dedit nobis Pater, ut filii Dei nominemur et simus.",
+      "prompt": "Read this unseen verse from 1 John and choose the accurate translation:",
+      "options": [
+        "See what kind of love the Father has given us, that we should be called and should be children of God.",
+        "See what kind of love the Father will give us, because we are called and are children of God.",
+        "You saw what kind of love the Father had given us, before we were called children of God.",
+        "See what kind of love the Father gave us, although we are not called children of God."
+      ],
+      "answer": "See what kind of love the Father has given us, that we should be called and should be children of God.",
+      "yes": "Right! Plural imperative Videte opens the verse, and ut + present subjunctives nominemur (passive) and simus express the purpose/result ('that we should be called and should be').",
+      "no": "Watch Videte (plural imperative), dedit (perfect, 'has given'), and ut nominemur et simus (present subjunctive purpose/result clause)."
+    },
+    {
+      "id": "hl40_4",
+      "kind": "choose",
+      "ref": "1 John 3:7",
+      "greek": "Filioli, nemo vos seducat. Qui facit justitiam, justus est.",
+      "prompt": "Read this unseen verse from 1 John and choose the accurate translation:",
+      "options": [
+        "Little children, let no one deceive you. He who does righteousness is righteous.",
+        "Little children, no one deceives you. He who does righteousness is righteous.",
+        "Little children, no one has deceived you. He who did righteousness was righteous.",
+        "Little children, no one will deceive you. He who will do righteousness will be righteous."
+      ],
+      "answer": "Little children, let no one deceive you. He who does righteousness is righteous.",
+      "yes": "Exact! seducat is a 3rd-person singular jussive subjunctive ('let no one deceive you'), followed by present indicative facit and est.",
+      "no": "Spot the subjunctive -a- in seducat (from seduco, 3rd conj.): nemo vos seducat is jussive ('let no one deceive you')."
+    },
+    {
+      "id": "hl40_5",
+      "kind": "choose",
+      "ref": "1 John 3:15",
+      "greek": "Et scitis quoniam omnis homicida non habet vitam æternam in semetipso manentem.",
+      "prompt": "Read this unseen verse from 1 John and choose the accurate translation:",
+      "options": [
+        "And you know that no murderer has eternal life abiding in himself.",
+        "And you know that every murderer had eternal life after abiding in himself.",
+        "And you knew that no murderer will have eternal life to abide in himself.",
+        "And you know that every murderer abides in himself without eternal life."
+      ],
+      "answer": "And you know that no murderer has eternal life abiding in himself.",
+      "yes": "Well done! Accusative present participle manentem agrees with vitam æternam ('eternal life abiding in himself'), and omnis ... non means 'no ...'.",
+      "no": "Note scitis (present, 'you know'), habet (present, 'has'), and the accusative present participle manentem modifying vitam æternam ('abiding')."
+    },
+    {
+      "id": "hl40_6",
+      "kind": "tiles",
+      "ref": "John 5:6-8 (review)",
+      "english": "When Jesus had seen him lying there, he said to him: Arise!",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "Surge!",
+        "Jesus",
+        "eum",
+        "Cum",
+        "ei:",
+        "vidisset",
+        "dixit",
+        "jacentem,"
+      ],
+      "target": [
+        "Cum",
+        "vidisset",
+        "eum",
+        "Jesus",
+        "jacentem,",
+        "dixit",
+        "ei:",
+        "Surge!"
+      ],
+      "yes": "Great! cum + pluperfect subjunctive vidisset with participle jacentem, followed by dixit ei: Surge!",
+      "no": "Open with Cum vidisset eum Jesus jacentem, then add dixit ei: Surge!"
+    },
+    {
+      "id": "hl40_7",
+      "kind": "tiles",
+      "ref": "John 5:25, 39 (review)",
+      "english": "Search the Scriptures, and those who shall have heard will live.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "vivent.",
+        "et",
+        "Scripturas,",
+        "audierint,",
+        "Scrutamini",
+        "qui"
+      ],
+      "target": [
+        "Scrutamini",
+        "Scripturas,",
+        "et",
+        "qui",
+        "audierint,",
+        "vivent."
+      ],
+      "yes": "Spot on! Deponent plural imperative Scrutamini paired with future perfect audierint and future vivent.",
+      "no": "Start with Scrutamini Scripturas, then add et qui audierint, vivent."
+    },
+    {
+      "id": "hl40_8",
+      "kind": "tiles",
+      "ref": "John 6:11, 35 (review)",
+      "english": "He who comes to me will not hunger, and I will give bread to those reclining.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "dabo.",
+        "me,",
+        "esuriet,",
+        "Qui",
+        "discumbentibus",
+        "et",
+        "ad",
+        "panem",
+        "non",
+        "venit"
+      ],
+      "target": [
+        "Qui",
+        "venit",
+        "ad",
+        "me,",
+        "non",
+        "esuriet,",
+        "et",
+        "panem",
+        "discumbentibus",
+        "dabo."
+      ],
+      "yes": "Excellent! 4th-conjugation future esuriet, substantive dative participle discumbentibus, and 1st-conjugation future dabo.",
+      "no": "Build Qui venit ad me, non esuriet, then et panem discumbentibus dabo."
+    },
+    {
+      "id": "hl40_9",
+      "kind": "tiles",
+      "ref": "John 6:53, 68 (review)",
+      "english": "Surely this man cannot give us bread to eat?",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "manducandum?",
+        "hic",
+        "dare",
+        "Numquid",
+        "ad",
+        "panem",
+        "potest",
+        "nobis"
+      ],
+      "target": [
+        "Numquid",
+        "potest",
+        "hic",
+        "nobis",
+        "panem",
+        "dare",
+        "ad",
+        "manducandum?"
+      ],
+      "yes": "Well done! Numquid expects 'No', and ad manducandum (ad + gerund) expresses purpose ('to eat').",
+      "no": "Begin with Numquid potest hic nobis, then add panem dare ad manducandum?"
+    },
+    {
+      "id": "hl40_10",
+      "kind": "tiles",
+      "ref": "John 7:14, 17 (review)",
+      "english": "While the teacher was speaking, they asked whether the teaching was from God or from men.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "hominibus.",
+        "doctrina",
+        "Magistro",
+        "ex",
+        "an",
+        "esset",
+        "loquente,",
+        "Deo",
+        "interrogaverunt",
+        "utrum",
+        "ex"
+      ],
+      "target": [
+        "Magistro",
+        "loquente,",
+        "interrogaverunt",
+        "utrum",
+        "doctrina",
+        "ex",
+        "Deo",
+        "esset",
+        "an",
+        "ex",
+        "hominibus."
+      ],
+      "yes": "Brilliant! Ablative absolute Magistro loquente + double indirect question utrum ... an with imperfect subjunctive esset.",
+      "no": "Start with the ablative absolute Magistro loquente, then interrogaverunt utrum doctrina ex Deo esset an ex hominibus."
+    },
+    {
+      "id": "hl40_11",
+      "kind": "tiles",
+      "ref": "John 7:37, 8:58 (review)",
+      "english": "Before the night comes, let him who thirsts come and drink.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "bibat.",
+        "sitit",
+        "nox",
+        "Antequam",
+        "veniat",
+        "et",
+        "veniat,",
+        "qui"
+      ],
+      "target": [
+        "Antequam",
+        "nox",
+        "veniat,",
+        "qui",
+        "sitit",
+        "veniat",
+        "et",
+        "bibat."
+      ],
+      "yes": "Superb! antequam + present subjunctive veniat (anticipatory), followed by jussive subjunctives veniat et bibat.",
+      "no": "Build Antequam nox veniat, then qui sitit veniat et bibat."
+    },
+    {
+      "id": "hl40_12",
+      "kind": "tiles",
+      "ref": "John 9:3, 25 (review)",
+      "english": "Though I was blind, now I see, so that the works of God may be manifested.",
+      "prompt": "Build the Latin sentence from the tiles:",
+      "tiles": [
+        "Dei.",
+        "essem,",
+        "manifestentur",
+        "Cæcus",
+        "modo",
+        "ut",
+        "cum",
+        "opera",
+        "video,"
+      ],
+      "target": [
+        "Cæcus",
+        "cum",
+        "essem,",
+        "modo",
+        "video,",
+        "ut",
+        "manifestentur",
+        "opera",
+        "Dei."
+      ],
+      "yes": "Masterful! Concessive cum essem ('though I was blind') + purpose clause ut manifestentur opera Dei — John 5–9 mastered!",
+      "no": "Open with Cæcus cum essem, modo video, then close with ut manifestentur opera Dei."
+    }
+  ]
+}
