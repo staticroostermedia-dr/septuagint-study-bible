@@ -1244,7 +1244,7 @@
 
     function wordSortKey(str) {
       return String(str || "")
-        .replace(/^(?:ὁ|ἡ|τό|οἱ|αἱ|τά)\s+/i, "")
+        .replace(/^(?:ὁ|ἡ|τό|τὸ|οἱ|αἱ|τά|τὰ)\s+/i, "")
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "")
         .replace(/^[^a-zA-Z\u0370-\u03FF]+/, "")
@@ -1296,7 +1296,7 @@
       // 4. Nouns
       if (
         /\((?:m\.|f\.|n\.|pl\.|m\.\/f\.|indecl\. n\.)/i.test(w) ||
-        /^(?:ὁ|ἡ|τό|οἱ|αἱ|τά)\s+/.test(w) ||
+        /^(?:ὁ|ἡ|τό|τὸ|οἱ|αἱ|τά|τὰ)\s+/.test(w) ||
         /,\s*-(?:i|ae|is|us|ei|onis|atis|inis|otis)\b/i.test(wn)
       ) {
         return "Nouns";
