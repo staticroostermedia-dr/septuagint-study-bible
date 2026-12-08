@@ -47,7 +47,7 @@
   }
 
   function status(tone, message) {
-    return el("div", { class: `status ${tone}`, role: "status" }, message);
+    return el("div", { class: `status ${tone}`, role: "status" }, ...(Array.isArray(message) ? message : [message]));
   }
 
   function callout(lead, body) {
@@ -164,6 +164,21 @@
   }
 
   const GRAMMAR_GLOSSARY = [
+    ["ablative of comparison", "Ablative of Comparison", "With a comparative adjective (like prior or major), Latin puts the thing compared in the bare ablative instead of using quam (“than”).", "Example: prior me = “before me / greater than I” (John 1:15)."],
+    ["ablative of time", "Ablative of Time When", "Using the bare ablative case (with no preposition) to state WHEN an event happened.", "Example: Altera die = “on the next day” (John 1:29); die tertia = “on the third day.”"],
+    ["ablative of agent", "Ablative of Personal Agent", "With a passive verb or participle, a/ab + ablative names the person who performed the action.", "Example: missus a Deo = “sent by God” (John 1:6)."],
+    ["dative of possession", "Dative of Possession", "Using a dative pronoun/noun with a form of sum (“to be”) to show ownership.", "Example: cui nomen erat Joannes = lit. “to whom the name was John” = “whose name was John.”"],
+    ["passive periphrastic", "Passive Periphrastic", "A Latin gerundive (-ndus, -nda, -ndum) + sum expressing necessity, obligation, or destiny (“must be / to be done”).", "Example: qui scribendi sunt = “which would have to be written” (John 21:25)."],
+    ["complementary infinitive", "Complementary Infinitive", "An infinitive that completes the meaning of a main verb like volo (“wish”), possum (“be able”), or debeo (“ought”).", "Example: voluit exire = “he wished to go forth” (John 1:43)."],
+    ["predicate nominative", "Predicate Nominative", "A noun or adjective in the nominative case linked to the subject by a linking verb (like sum or passive vocor).", "Example: Deus erat Verbum (John 1:1); tu vocaberis Cephas (John 1:42)."],
+    ["sequence of tenses", "Sequence of Tenses", "The rule matching a subordinate subjunctive’s tense to the main verb: present/future main verbs take present/perfect subjunctive; past main verbs take imperfect/pluperfect subjunctive.", "Example: venit ut perhiberet (past → impf. subj., John 1:7)."],
+    ["future perfect", "Future Perfect Tense", "An action that WILL HAVE BEEN completed prior to another future action.", "Example: qui audierint, vivent = “those who shall have heard will live” (John 5:25)."],
+    ["historical present", "Historical Present", "Using a present-tense verb to narrate a past event so the scene feels immediate and vivid.", "Example: dicit (“he says / said”) in John 1:36."],
+    ["contrary-to-fact", "Contrary-to-Fact Condition", "An “if … then” sentence whose premise is false (imperfect subjunctive for present time; pluperfect subjunctive for past time).", "Example: Si ex hoc mundo esset regnum meum… (John 18:36)."],
+    ["semi-deponent", "Semi-Deponent Verb", "A verb with active forms in the present system, but passive-looking forms (with active meaning) in the perfect system.", "Example: confido, confidere, confisus sum (“to trust”)."],
+    ["jussive", "Jussive Subjunctive", "An independent 3rd-person present subjunctive expressing a command or exhortation (“let him / let them…”).", "Example: veniat ad me et bibat = “let him come to me and drink” (John 7:37)."],
+    ["substantive", "Substantive Adjective / Participle", "An adjective or participle standing alone as a noun without an expressed noun beside it.", "Example: sui = “his own people”; discumbentibus = “to those reclining.”"],
+    ["syncopated", "Syncopated Perfect", "A shortened perfect form that drops -v- or -vi- between vowels.", "Example: audiverunt → audierunt (John 1:37); novisti → nosti (John 21:17)."],
     ["ablative absolute", "Ablative Absolute", "A noun + participle in the ablative case that sets the background time, cause, or condition of a sentence.", "English parallel: “With the bridge cut, the enemy halted.”"],
     ["partitive genitive", "Partitive Genitive", "A genitive noun naming the whole group out of which a part is taken.", "Example: “the bravest OF all these.”"],
     ["articular infinitive", "Articular Infinitive", "A Greek infinitive with a neuter article (τό, τοῦ, τῷ) in front, turning a verb action into a noun.", "Example: μετὰ τὸ ἐμπλησθῆναι = “after being filled.”"],
@@ -1342,7 +1357,7 @@
         children: [
           text(practiceItem.ref),
           practiceItem.greek && !hideGreek ? text(practiceItem.greek) : null,
-          text(practiceItem.prompt),
+          el("p", null, ...richText(practiceItem.prompt)),
           kind === "choose"
             ? wrap(
                 ...E.permute(practiceItem.options ?? [], `${practiceItem.id}:${p.attempts}`).map((opt) =>
@@ -1356,8 +1371,9 @@
             : null,
           kind === "tiles" || kind === "capstone" ? practiceTiles(practiceItem, picked) : null,
           kind === "match" ? practiceMatch(practiceItem, picked) : null,
-          picked?.correct ? status("success", practiceItem.yes) : null,
-          picked && !picked.correct ? status("warning", practiceItem.no) : null,
+          picked?.correct ? status("success", richText(practiceItem.yes)) : null,
+          picked && !picked.correct ? status("warning", richText(practiceItem.no)) : null,
+          termCard(),
           kind === "capstone" && picked
             ? showModel
               ? text(`Model: ${practiceItem.model}`)
