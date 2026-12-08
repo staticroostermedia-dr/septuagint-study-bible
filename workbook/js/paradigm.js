@@ -66,6 +66,60 @@
     return out.join(", ");
   }
 
+  const GRAM = {
+    present: 'Present: action viewed as ongoing or repeated, usually in present time ("is doing", "does").',
+    imperfect: 'Imperfect: ongoing or repeated action in the PAST ("was doing", "used to do").',
+    future: 'Future: action in the future ("will do").',
+    'future perfect': 'Future perfect: action that will have been completed before another future point ("will have done").',
+    aorist: 'Aorist: action viewed as a simple whole event, without focusing on duration — in the indicative usually a simple past ("did", "made").',
+    perfect: 'Perfect: a completed action whose result still stands ("has done", "stands written").',
+    pluperfect: 'Pluperfect: a completed past action with a past result ("had done").',
+    active: 'Active voice: the subject does the action ("he made").',
+    middle: 'Middle voice: the subject acts for or on itself, or is involved in the action. Many verbs are middle in form but active in meaning ("deponent").',
+    passive: 'Passive voice: the subject receives the action ("it was made").',
+    'middle/passive': 'Middle/passive voice: form shared by middle (acting for/on oneself, or deponent) and passive (subject receives the action); context decides which.',
+    indicative: 'Indicative mood: a statement or question about what is/was/will be.',
+    subjunctive: 'Subjunctive mood: what may/might happen — purpose (ἵνα / ut), conditions (ἐάν), "let us…", prohibitions.',
+    optative: 'Optative mood: a wish or remote possibility ("may it be…", μὴ γένοιτο "may it not be").',
+    imperative: 'Imperative mood: a command or request ("do!", "let him do!").',
+    infinitive: 'Infinitive: the verb as a noun — "to do", "doing".',
+    participle: 'Participle: a verbal adjective — "doing", "having done", "the one who does". It has case, number and gender like an adjective.',
+    nominative: 'Nominative case: usually the SUBJECT of the sentence (who/what does the action), or after "is".',
+    genitive: 'Genitive case: "of" — possession, source, part ("the word OF God").',
+    dative: 'Dative case: "to/for" (indirect object), "in/with/by" (location, means).',
+    accusative: 'Accusative case: usually the DIRECT OBJECT (who/what receives the action).',
+    vocative: 'Vocative case: direct address ("O Lord!").',
+    ablative: 'Ablative case (Latin): "by, with, from, in" — expresses means, manner, separation, time, or place.',
+    locative: 'Locative case (Latin): "at / in" for city names and domus ("home").',
+    comparative: 'Comparative degree: "more …" or "-er", comparing two things.',
+    superlative: 'Superlative degree: "most …" or "-est", the highest degree.',
+    deponent: 'Deponent verb: middle/passive in form, but ACTIVE in meaning (e.g., γίνομαι "I become", loquor "I speak").',
+    gerund: 'Gerund (Latin): a verbal noun ("-ing"), often with ad to express purpose.',
+    gerundive: 'Gerundive (Latin): a verbal adjective in -ndus expressing necessity or purpose ("to be done").',
+    supine: 'Supine (Latin): a verbal noun in -um after a verb of motion to express purpose.',
+    singular: 'Singular: one person or thing.',
+    plural: 'Plural: more than one.',
+    dual: 'Dual: exactly two.',
+    masculine: 'Masculine grammatical gender.',
+    feminine: 'Feminine grammatical gender.',
+    neuter: 'Neuter grammatical gender.',
+    '1st person': '1st person: I / we.',
+    '2nd person': '2nd person: you.',
+    '3rd person': '3rd person: he / she / it / they.',
+  };
+
+  function wbPill(txt) {
+    const low = String(txt || "").toLowerCase().replace(/[^a-z0-9/ ]/g, "").trim();
+    const key = GRAM[low] ? low
+      : low === "1st" ? "1st person"
+      : low === "2nd" ? "2nd person"
+      : low === "3rd" ? "3rd person"
+      : "";
+    return key
+      ? `<button type="button" class="wb-pill" data-g="${esc(key)}">${esc(txt)}</button>`
+      : `<span class="wb-pill">${esc(txt)}</span>`;
+  }
+
   function latinMorphBadges(surf, mstr) {
     if (!mstr) return "";
     const parts = mstr.split("|");
@@ -82,7 +136,7 @@
     }
     const pos = posMap[parts[0]] || parts[0].toLowerCase();
     const pills = [];
-    const pill = (txt) => `<span class="wb-pill">${esc(txt)}</span>`;
+    const pill = wbPill;
     if (parts[0] === "VERB" || parts[0] === "AUX") {
       const t = kv.Tense === "Past" && kv.Aspect === "Imp" ? "imperfect" : kv.Tense === "Past" ? "perfect" : kv.Tense === "Fut" && kv.Aspect === "Perf" ? "future perfect" : kv.Tense === "Fut" ? "future" : kv.Tense === "Pqp" ? "pluperfect" : kv.Tense === "Pres" ? "present" : "";
       if (t) pills.push(pill(t));
@@ -97,12 +151,12 @@
       if (kv.Number) pills.push(pill(kv.Number === "Plur" ? "plural" : "singular"));
       if (kv.Gender) pills.push(pill(kv.Gender === "Masc" ? "masculine" : kv.Gender === "Fem" ? "feminine" : "neuter"));
     } else {
-      const cMap = { Nom: "nominative", Gen: "genitive", Dat: "dative", Acc: "accusative", Abl: "ablative", Voc: "vocative" };
+      const cMap = { Nom: "nominative", Gen: "genitive", Dat: "dative", Acc: "accusative", Abl: "ablative", Voc: "vocative", Loc: "locative" };
       if (kv.Case && cMap[kv.Case]) pills.push(pill(cMap[kv.Case]));
       if (kv.Number) pills.push(pill(kv.Number === "Plur" ? "plural" : "singular"));
       if (kv.Gender) pills.push(pill(kv.Gender === "Masc" ? "masculine" : kv.Gender === "Fem" ? "feminine" : "neuter"));
     }
-    return `<div class="wb-morph-line"><strong>${esc(surf)}</strong> <span class="wb-pos">${esc(pos)}${pills.length ? ":" : ""}</span> ${pills.join(" ")}</div>`;
+    return `<div class="wb-morph-line"><strong>${esc(surf)}</strong> <span class="wb-pos">${esc(pos)}${pills.length ? ":" : ""}</span> ${pills.join(" ")}</div><div class="wb-ghelp" hidden></div>`;
   }
 
   function greekMorphBadges(surf, desc) {
@@ -114,8 +168,8 @@
       .replace(/,/g, "")
       .split(/\s+/)
       .filter(Boolean)
-      .map((w) => (w === "person" ? "person" : `<span class="wb-pill">${esc(w)}</span>`));
-    return `<div class="wb-morph-line"><strong>${esc(surf)}</strong> <span class="wb-pos">${esc(pos)}${words.length ? ":" : ""}</span> ${words.join(" ")}</div>`;
+      .map((w) => (w === "person" ? "person" : wbPill(w)));
+    return `<div class="wb-morph-line"><strong>${esc(surf)}</strong> <span class="wb-pos">${esc(pos)}${words.length ? ":" : ""}</span> ${words.join(" ")}</div><div class="wb-ghelp" hidden></div>`;
   }
 
   function buildLatinParadigm(list, latmorph, curForm, lemmaPos) {
@@ -526,6 +580,24 @@
     }
     container.innerHTML = html;
 
+    container.querySelectorAll(".wb-pill[data-g]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const box = container.querySelector(".wb-ghelp");
+        const k = btn.dataset.g;
+        const txt = GRAM[k] || "";
+        if (!box || !txt) return;
+        if (!box.hidden && box.dataset.g === k) {
+          box.hidden = true;
+          btn.classList.remove("on");
+          return;
+        }
+        container.querySelectorAll(".wb-pill.on").forEach((b) => b.classList.remove("on"));
+        btn.classList.add("on");
+        box.dataset.g = k;
+        box.textContent = txt;
+        box.hidden = false;
+      });
+    });
     container.querySelectorAll(".wb-insp-tab").forEach((btn) => {
       btn.addEventListener("click", () => {
         const next = btn.dataset.tab;

@@ -309,6 +309,7 @@
     active: 'Active voice: the subject does the action ("he made").',
     middle: 'Middle voice: the subject acts for or on itself, or is involved in the action. Many verbs are middle in form but active in meaning ("deponent").',
     passive: 'Passive voice: the subject receives the action ("it was made").',
+    'middle/passive': 'Middle/passive voice: form shared by middle (acting for/on oneself, or deponent) and passive (subject receives the action); context decides which.',
     indicative: 'Indicative mood: a statement or question about what is/was/will be.',
     subjunctive: 'Subjunctive mood: what may/might happen — purpose (ἵνα…), conditions (ἐάν…), "let us…", prohibitions with μή.',
     optative: 'Optative mood: a wish or remote possibility ("may it be…", μὴ γένοιτο "may it not be").',
@@ -324,7 +325,7 @@
     locative: 'Locative case (Latin): "at / in" for city names and domus ("home"), e.g. Romae "in Rome", domi "at home".',
     comparative: 'Comparative degree: "more …" or "-er", comparing two things (e.g., maior "greater").',
     superlative: 'Superlative degree: "most …" or "-est", the highest degree (e.g., maximus "greatest").',
-    deponent: 'Deponent verb: passive in form, but ACTIVE in meaning (e.g., loquor "I speak", sequor "I follow").',
+    deponent: 'Deponent verb: middle/passive in form, but ACTIVE in meaning (e.g., γίνομαι "I become", loquor "I speak").',
     gerund: 'Gerund (Latin): a verbal noun ("-ing"), often with ad to express purpose (e.g., ad deliberandum "for deliberating").',
     gerundive: 'Gerundive (Latin): a verbal adjective in -ndus expressing necessity or purpose ("to be done").',
     supine: 'Supine (Latin): a verbal noun in -um after a verb of motion to express purpose (e.g., rogatum "to ask").',
@@ -355,6 +356,18 @@
     return p;
   }
   function chip(term, label) { return '<button class="chip" data-g="' + esc(term) + '">' + esc(label || term) + '</button>'; }
+  function morphChips(str) {
+    if (!str) return '';
+    return str.split(/[\s,·]+/).map(function (tok) {
+      var low = tok.toLowerCase().replace(/[^a-z0-9/]/g, '');
+      var key = GRAM[low] ? low
+        : low === '1st' ? '1st person'
+        : low === '2nd' ? '2nd person'
+        : low === '3rd' ? '3rd person'
+        : '';
+      return key ? chip(key, tok) : '<span>' + esc(tok) + '</span>';
+    }).join(' ');
+  }
   function parseChips(p) {
     var h = '';
     if (p.verb) {
@@ -824,7 +837,8 @@
     var fPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, 'greek') : '';
     var h = '<div class="sum"><div class="srow"><span class="slem" lang="grc">' + esc(lemma) + '</span><span class="tr">' + esc(gPron ? '(' + gPron + ')' : L[3]) + '</span></div>' +
       (L[1] ? '<div class="sdef">' + esc(L[1]) + '</div>' : '') + (xrefs(L, true) ? '<div class="sxref small">See also ' + xrefs(L, true) + '</div>' : '') + '<div class="scx" id="scx" hidden></div>' +
-      '<div class="sparse"><span lang="grc" class="sform">' + esc(form) + '</span>' + (fPron && fPron.toLowerCase() !== gPron.toLowerCase() ? ' <span class="tr">(' + esc(fPron) + ')</span>' : '') + ' ' + esc(pl) + '</div>' +
+      '<div class="sparse"><span lang="grc" class="sform">' + esc(form) + '</span>' + (fPron && fPron.toLowerCase() !== gPron.toLowerCase() ? ' <span class="tr">(' + esc(fPron) + ')</span>' : '') + ' ' + (morphChips(pl) || esc(pl)) + '</div>' +
+      '<div class="ghelp" id="gexp" hidden></div>' +
       '<div class="sla" id="sla" hidden></div><div class="slx" id="slx" hidden></div>' +
       '<button class="more" id="moreBtn" aria-expanded="false">More ▾</button></div>' +
       '<div id="more" hidden>' +
@@ -841,9 +855,11 @@
       if (e.target.closest('#moreBtn')) { setExp($('#more').hidden); store('lxx-exp', $('#more').hidden ? '0' : '1'); return; }
       var c = e.target.closest('.chip[data-g]');
       if (c) {
-        var g = $('#gexp'), t = GRAM[c.dataset.g] || GRAM[c.dataset.g.split('/')[0]]; if (!t) return;
-        if (!g.hidden && g.dataset.k === c.dataset.g) { g.hidden = true; return; }
-        g.dataset.k = c.dataset.g; g.textContent = t.replace(/^[^:]+: /, ''); g.hidden = false; return;
+        var g = $('#gexp'), k = c.dataset.g, t = GRAM[k] || GRAM[k.split('/')[0]];
+        if (!g || !t) return;
+        if (!g.hidden && g.dataset.k === k) { g.hidden = true; c.classList.remove('on'); return; }
+        $('#panelBody').querySelectorAll('.chip.on').forEach(function (x) { x.classList.remove('on'); });
+        c.classList.add('on'); g.dataset.k = k; g.textContent = t; g.hidden = false; return;
       }
       var cw = e.target.closest('.cxw'); if (cw) { showWord(cw.dataset.f, cw.dataset.l, 0, ref, null, wi, false, true); return; }
       var tb = e.target.closest('.tab'); if (tb) { showTab(+tb.dataset.i); return; }
@@ -1279,11 +1295,7 @@
         var srcName = ls ? (ls[2] === 2 ? 'Whitaker’s Words' : 'Lewis & Short') : '';
         var hasFullDef = senses.length > 1 || (mean && shortMean && mean.length > shortMean.length + 6);
         var lpStr = latParse(LATMORPH[mi]);
-        var lpChips = lpStr ? lpStr.split(/[\s,·]+/).map(function (tok) {
-          var low = tok.toLowerCase().replace(/[^a-z0-9]/g, '');
-          var key = GRAM[low] ? low : (low === '1st' ? '1st person' : low === '2nd' ? '2nd person' : low === '3rd' ? '3rd person' : '');
-          return key ? chip(key, tok) : '<span>' + esc(tok) + '</span>';
-        }).join(' ') : '';
+        var lpChips = morphChips(lpStr);
         var lPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(ls ? ls[0] : lem, 'latin') : '';
         var lfPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(form, 'latin') : '';
         open('<div class="sum lat"><div class="srow"><span class="slem" lang="la">' + esc(lem) + '</span>' + (lPron ? '<span class="tr">(' + esc(lPron) + ')</span>' : (ls ? '<span class="tr" lang="la">' + esc(ls[0]) + '</span>' : '')) + '</div>' +
