@@ -128,7 +128,7 @@
 
   const COURSES = {
     greek: { label: "Greek · 50 Lessons", file: "data/unit1.json" },
-    latin: { label: "Latin · 50 Lessons", file: "data/latin_unit1.json?v=5" },
+    latin: { label: "Latin · 50 Lessons", file: "data/latin_unit1.json?v=6" },
   };
   let activeCourse = (() => {
     try {
