@@ -623,6 +623,85 @@ table.data tr:last-child td { border-bottom: 0; }
   border-color: var(--accent);
 }
 
+/* --- Reader-identical Word Inspector Panel (side panel on desktop, bottom sheet on mobile) --- */
+.gloss.wb-reader-panel {
+  position: fixed;
+  z-index: 70;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  max-height: 70vh;
+  overflow-y: auto;
+  border-radius: 1rem 1rem 0 0;
+  padding: 0.9rem 1.15rem calc(1.25rem + env(safe-area-inset-bottom));
+  background: #1d1b19;
+  color: #ece6dc;
+  border: 1px solid #34302b;
+  box-shadow: 0 -6px 30px rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  --text: #ece6dc;
+  --text-2: #9d958a;
+  --border: #34302b;
+  --accent: #e3a76f;
+  --surface: #26231f;
+  --surface-2: #2a2622;
+}
+.gloss.wb-reader-panel .word {
+  color: #ece6dc;
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.gloss.wb-reader-panel .tr {
+  color: #9d958a;
+  font-size: 0.9rem;
+}
+.gloss.wb-reader-panel .meaning {
+  color: #ece6dc;
+  font-size: 1.05rem;
+  margin-top: 2px;
+}
+.gloss.wb-reader-panel .wb-close-btn {
+  background: none;
+  border: 0;
+  color: #ece6dc;
+  font-size: 1.35rem;
+  line-height: 1;
+  padding: 2px 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.gloss.wb-reader-panel .wb-close-btn:hover {
+  color: #e3a76f;
+}
+.wb-toggle-more {
+  background: none;
+  border: 0;
+  padding: 6px 0 2px;
+  font: inherit;
+  font-size: 0.84rem;
+  color: #e3a76f;
+  cursor: pointer;
+}
+@media (min-width: 1000px) {
+  .gloss.wb-reader-panel {
+    left: auto;
+    top: 3.8rem;
+    right: 1rem;
+    bottom: auto;
+    width: min(30rem, 40vw);
+    max-height: calc(100vh - 4.8rem);
+    border-radius: 0.85rem;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.28);
+  }
+  body.wb-pop .page {
+    margin-left: max(1rem, calc(50vw - 23rem - 15rem));
+  }
+}
+
 .wb-morph-line {
   margin-top: 6px;
   font-size: 0.9rem;

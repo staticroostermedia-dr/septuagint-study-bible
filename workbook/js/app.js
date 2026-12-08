@@ -151,7 +151,11 @@
       })
       .then(start)
       .catch((err) => {
-        $root.replaceChildren(
+        if (typeof document !== "undefined" && document.body) {
+        document.body.classList.toggle("wb-pop", opened !== null);
+      }
+
+      $root.replaceChildren(
           el("div", { class: "error" }, text("The workbook data did not load. Open this folder through a simple static server (see README.md), or make sure js/data.js is present."), el("pre", null, String(err))),
         );
       });
@@ -245,6 +249,7 @@
     let wordView = "type";
     let wordFilter = "";
     let paradigmOpenFor = null;
+    let paradigmExpanded = true;
     let paradigmCache = new Map();
     let refOpen = false;
     let refTab = null;
@@ -717,9 +722,13 @@
       const headTitle = hasFull && pEntry.lemma ? pEntry.lemma : info.word;
       const headSub = hasFull && pEntry.headword && pEntry.headword !== headTitle ? pEntry.headword : tr;
 
+      const morphOnly = hasFull && !paradigmExpanded && pEntry.morphHtml
+        ? (() => { const d = el("div", null); d.innerHTML = pEntry.morphHtml; return d; })()
+        : null;
+
       return el(
         "div",
-        { class: "gloss" },
+        { class: "gloss wb-reader-panel" },
         el(
           "div",
           { style: "min-width:0;flex:1" },
@@ -731,9 +740,37 @@
           ),
           el("div", { class: "meaning" }, info.meaning),
           !hasFull && metaParts.length ? el("div", { class: "meta" }, metaParts.join(" · ")) : null,
-          inspBox,
+          morphOnly,
+          hasFull
+            ? el(
+                "button",
+                {
+                  type: "button",
+                  class: "wb-toggle-more",
+                  onClick: () => {
+                    paradigmExpanded = !paradigmExpanded;
+                    render();
+                  },
+                },
+                paradigmExpanded ? "Less ▴" : "More ▾",
+              )
+            : null,
+          paradigmExpanded ? inspBox : null,
         ),
-        button({ label: "×", variant: "quiet", onClick: () => { opened = null; paradigmOpenFor = null; render(); } }),
+        el(
+          "button",
+          {
+            type: "button",
+            class: "wb-close-btn",
+            "aria-label": "Close word panel",
+            onClick: () => {
+              opened = null;
+              paradigmOpenFor = null;
+              render();
+            },
+          },
+          "×",
+        ),
       );
     }
 
@@ -2017,6 +2054,10 @@
             : isLatin
               ? "Reading John · Latin"
               : "Reading John";
+
+      if (typeof document !== "undefined" && document.body) {
+        document.body.classList.toggle("wb-pop", opened !== null);
+      }
 
       $root.replaceChildren(
         el(
