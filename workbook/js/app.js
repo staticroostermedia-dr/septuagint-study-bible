@@ -128,7 +128,7 @@
 
   const COURSES = {
     greek: { label: "John Gk · 50", file: "data/unit1.json" },
-    latin: { label: "John Lat · 50", file: "data/latin_unit1.json?v=6" },
+    latin: { label: "John Lat · 50", file: "data/latin_unit1.json?v=7" },
     didache: { label: "Didache · 16", file: "data/didache_unit1.json" },
     "lp-grc": { label: "Lord’s Prayer Gk · 5", file: "data/lords_prayer_greek.json" },
     "lp-lat": { label: "Lord’s Prayer Lat · 5", file: "data/lords_prayer_latin.json" },
