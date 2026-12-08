@@ -1763,7 +1763,16 @@
      screen (visibilitychange), every minute and at 4 a.m., and a new day resets the arrows (no stale verse after the phone sleeps overnight).
      Settings: on/off ('gc-dv') and languages ('gc-dvlang': gk · gken · gkenla). */
   var VOTD = null, votdOff = 0, votdDay = null, DV_PER = 5, DV_HOUR = 4;
-  var DV_LANGS = [['gk', 'Greek'], ['gken', 'Greek + English'], ['gkenla', 'Greek + English + Latin'], ['all', 'All active languages']];
+  var DV_LANGS = [
+    ['gken', 'Greek + English'],
+    ['laen', 'Latin + English'],
+    ['gkla', 'Greek + Latin'],
+    ['gkenla', 'Greek + English + Latin'],
+    ['gk', 'Greek'],
+    ['la', 'Latin'],
+    ['en', 'English'],
+    ['all', 'All active languages']
+  ];
   var POLY_VOTD = [
     ['John', '1', '1', 'Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.', 'In the beginning was the Word, and the Word was with God, and the Word was God.', 'In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.'],
     ['Matt', '6', '9', 'Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· ἁγιασθήτω τὸ ὄνομά σου·', 'Our Father in heaven, may your name be kept holy.', 'Pater noster, qui es in cælis: sanctificetur nomen tuum.'],
@@ -1787,15 +1796,16 @@
       var x = (lang === 'all' && activePacks.length && k === 0) ? POLY_VOTD[votdDay % POLY_VOTD.length] : d[i];
       var b = BYID[x[0]];
       var href = '#/' + x[0] + '/' + x[1] + '/' + x[2];
-      var showGk = lang !== 'all' || ACTIVE_LANGS.indexOf('greek') >= 0;
-      var showLa = (lang === 'gkenla' || (lang === 'all' && ACTIVE_LANGS.indexOf('latin') >= 0)) && x[5];
+      var showGk = lang === 'gk' || lang === 'gken' || lang === 'gkla' || lang === 'gkenla' || (lang === 'all' && ACTIVE_LANGS.indexOf('greek') >= 0);
+      var showEn = lang === 'en' || lang === 'gken' || lang === 'laen' || lang === 'gkenla' || lang === 'all';
+      var showLa = (lang === 'la' || lang === 'laen' || lang === 'gkla' || lang === 'gkenla' || (lang === 'all' && ACTIVE_LANGS.indexOf('latin') >= 0)) && x[5];
       box.innerHTML = '<div class="vhd"><h2 class="vlab">Daily Verses</h2><span class="vnav"><button type="button" class="vbtn" id="votdPrev" aria-label="Previous verse">‹</button>' +
         '<span class="vcount" aria-label="Verse ' + (k + 1) + ' of ' + DV_PER + '">' + (k + 1) + '/' + DV_PER + '</span><button type="button" class="vbtn" id="votdNext" aria-label="Next verse">›</button></span></div>' +
         '<a class="vref" href="' + href + '">' + esc((b ? bookName(b) : x[0]) + ' ' + x[1] + ':' + x[2]) + '</a>' +
         '<a class="vbody" id="votdBody" href="' + href + '">' +
         (showGk ? '<span class="vgk" lang="grc">' + esc(x[3]) + '</span>' : '') +
-        (lang !== 'gk' ? '<span class="ven">' + esc(x[4]) + '</span>' : '') +
-        (showLa ? '<span class="vla" lang="la">' + esc(x[5]) + '</span>' : '') + '</a>';
+        (showLa ? '<span class="vla" lang="la">' + esc(x[5]) + '</span>' : (lang === 'la' ? '<span class="vgk" lang="grc">' + esc(x[3]) + '</span>' : '')) +
+        (showEn ? '<span class="ven">' + esc(x[4]) + '</span>' : '') + '</a>';
       box.dataset.i = i; box.dataset.day = votdDay; box.dataset.k = k; box.hidden = false;
       $('#votdPrev').onclick = function () { votdOff--; votdCard(); };
       $('#votdNext').onclick = function () { votdOff++; votdCard(); };
@@ -1848,7 +1858,8 @@
       '<div class="sopts' + (on ? '' : ' off') + '" role="radiogroup" aria-label="Languages for Daily Verses">' + DV_LANGS.map(function (o) {
         return '<label class="sopt"><input type="radio" name="dvlang" value="' + o[0] + '"' + (o[0] === lang ? ' checked' : '') + '><span>' + esc(o[1]) + '</span></label>';
       }).join('') + '</div>' +
-      '<p class="small">Five verses a day; a new set comes at about 4 a.m. by your device’s date and time. Tap a verse to open its chapter.</p></section>' +
+      '<p class="small">Five verses a day; a new set comes at about 4 a.m. by your device’s date and time. Tap a verse to open its chapter.</p>' +
+      '<p class="small"><strong>Android Home Screen Widget:</strong> When installed from Google Play, long-press your home screen → <em>Widgets</em> → <em>Gallicantus Daily Verse</em>. Tap ⚙ on the widget to pick languages, theme, and text size.</p></section>' +
       '<section class="sset"><h2>Bookmarks</h2><p class="small">Press and hold a verse to bookmark it (or a run of verses from it). A bookmark opens the chapter at that verse in the view you were using.</p>' +
       '<p><a class="obtn" href="#/bookmarks">Your bookmarks</a></p></section>' +
       '<section class="sset" id="setOff"><h2>Offline &amp; app</h2></section></div>';
