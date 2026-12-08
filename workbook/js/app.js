@@ -157,11 +157,7 @@
       });
   }
 
-  if (window.GALLICANTUS_DATA && activeCourse === "greek") {
-    start(window.GALLICANTUS_DATA);
-  } else {
-    loadCourse(activeCourse);
-  }
+  // Bootstrap runs at the bottom of the IIFE after GRAMMAR_RE and start() are initialized.
 
   const GRAMMAR_GLOSSARY = [
     ["ablative of comparison", "Ablative of Comparison", "With a comparative adjective (like prior or major), Latin puts the thing compared in the bare ablative instead of using quam (“than”).", "Example: prior me = “before me / greater than I” (John 1:15)."],
@@ -1593,5 +1589,17 @@
 
     render();
     window.__gallicantus = { data, getProgress: () => progress, openLesson, openEimi, openMap, setTab };
+  }
+
+  try {
+    if (window.GALLICANTUS_DATA && activeCourse === "greek") {
+      start(window.GALLICANTUS_DATA);
+    } else {
+      loadCourse(activeCourse);
+    }
+  } catch (err) {
+    $root.replaceChildren(
+      el("div", { class: "error" }, text("The workbook encountered a startup error."), el("pre", null, String(err))),
+    );
   }
 })();
