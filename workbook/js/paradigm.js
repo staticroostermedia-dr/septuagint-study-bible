@@ -1,6 +1,7 @@
-/* Per-word Conjugation & Declension paradigm loader for the Gallicantus Workbook.
-   Reads the exact same ../data/lforms/ (Latin) and ../data/forms/ (Greek) buckets
-   that power the Study Bible reader's word inspector. */
+/* Full Reader-parity Word Inspector for the Gallicantus Workbook.
+   Reads ../data/ls/, ../data/lsj/, ../data/letym/, ../data/etym/, ../data/ldesc/,
+   ../data/desc/, ../data/lforms/, and ../data/forms/ directly so tapping any word
+   in the Workbook gives the exact same rich card as the Study Bible Reader. */
 (function () {
   const jsonCache = new Map();
   const lookupCache = new Map();
@@ -9,10 +10,9 @@
     if (!jsonCache.has(url)) {
       jsonCache.set(
         url,
-        fetch(url).then((r) => {
-          if (!r.ok) throw new Error(url + " " + r.status);
-          return r.json();
-        }),
+        fetch(url)
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null),
       );
     }
     return jsonCache.get(url);
@@ -66,7 +66,59 @@
     return out.join(", ");
   }
 
-  function buildLatinHtml(list, latmorph, curForm, lemmaPos) {
+  function latinMorphBadges(surf, mstr) {
+    if (!mstr) return "";
+    const parts = mstr.split("|");
+    const posMap = {
+      VERB: "verb", AUX: "verb", NOUN: "noun", PROPN: "proper noun",
+      ADJ: "adjective", PRON: "pronoun", DET: "determiner", ADV: "adverb",
+      ADP: "preposition", CCONJ: "conjunction", SCONJ: "conjunction",
+      NUM: "numeral", INTJ: "interjection", PART: "particle",
+    };
+    const kv = {};
+    for (let i = 1; i < parts.length; i++) {
+      const eq = parts[i].indexOf("=");
+      if (eq > 0) kv[parts[i].slice(0, eq)] = parts[i].slice(eq + 1);
+    }
+    const pos = posMap[parts[0]] || parts[0].toLowerCase();
+    const pills = [];
+    const pill = (txt) => `<span class="wb-pill">${esc(txt)}</span>`;
+    if (parts[0] === "VERB" || parts[0] === "AUX") {
+      const t = kv.Tense === "Past" && kv.Aspect === "Imp" ? "imperfect" : kv.Tense === "Past" ? "perfect" : kv.Tense === "Fut" && kv.Aspect === "Perf" ? "future perfect" : kv.Tense === "Fut" ? "future" : kv.Tense === "Pqp" ? "pluperfect" : kv.Tense === "Pres" ? "present" : "";
+      if (t) pills.push(pill(t));
+      if (kv.Voice) pills.push(pill(kv.Voice === "Pass" ? "passive" : "active"));
+      if (kv.VerbForm === "Inf") pills.push(pill("infinitive"));
+      else if (kv.VerbForm === "Part") pills.push(pill("participle"));
+      else if (kv.VerbForm === "Ger") pills.push(pill("gerund"));
+      else if (kv.VerbForm === "Gdv") pills.push(pill("gerundive"));
+      else if (kv.Mood) pills.push(pill(kv.Mood === "Sub" ? "subjunctive" : kv.Mood === "Imp" ? "imperative" : "indicative"));
+      if (kv.Person) pills.push(pill(kv.Person === "1" ? "1st" : kv.Person === "2" ? "2nd" : "3rd") + " person");
+      if (kv.Case) pills.push(pill(kv.Case.toLowerCase()));
+      if (kv.Number) pills.push(pill(kv.Number === "Plur" ? "plural" : "singular"));
+      if (kv.Gender) pills.push(pill(kv.Gender === "Masc" ? "masculine" : kv.Gender === "Fem" ? "feminine" : "neuter"));
+    } else {
+      const cMap = { Nom: "nominative", Gen: "genitive", Dat: "dative", Acc: "accusative", Abl: "ablative", Voc: "vocative" };
+      if (kv.Case && cMap[kv.Case]) pills.push(pill(cMap[kv.Case]));
+      if (kv.Number) pills.push(pill(kv.Number === "Plur" ? "plural" : "singular"));
+      if (kv.Gender) pills.push(pill(kv.Gender === "Masc" ? "masculine" : kv.Gender === "Fem" ? "feminine" : "neuter"));
+    }
+    return `<div class="wb-morph-line"><strong>${esc(surf)}</strong> <span class="wb-pos">${esc(pos)}${pills.length ? ":" : ""}</span> ${pills.join(" ")}</div>`;
+  }
+
+  function greekMorphBadges(surf, desc) {
+    if (!desc) return "";
+    const colon = desc.indexOf(":");
+    const pos = colon > 0 ? desc.slice(0, colon).trim() : desc;
+    const rest = colon > 0 ? desc.slice(colon + 1).trim() : "";
+    const words = rest
+      .replace(/,/g, "")
+      .split(/\s+/)
+      .filter(Boolean)
+      .map((w) => (w === "person" ? "person" : `<span class="wb-pill">${esc(w)}</span>`));
+    return `<div class="wb-morph-line"><strong>${esc(surf)}</strong> <span class="wb-pos">${esc(pos)}${words.length ? ":" : ""}</span> ${words.join(" ")}</div>`;
+  }
+
+  function buildLatinParadigm(list, latmorph, curForm, lemmaPos) {
     if (!list || !list.length) return "";
     const curN = normLat(curForm);
     const parsed = list.map((x) => {
@@ -77,110 +129,127 @@
         const eq = parts[i].indexOf("=");
         if (eq > 0) kv[parts[i].slice(0, eq)] = parts[i].slice(eq + 1);
       }
-      return { f: x[0], n: x[2] || 0, kv };
+      return { f: x[0], kv };
     });
 
     const isVerb = lemmaPos === "VERB" || lemmaPos === "AUX";
     if (isVerb) {
-      const tenseLabel = (kv) => {
-        const t = kv.Tense || "";
-        const a = kv.Aspect || "";
-        const m = kv.Mood || "Ind";
-        const v = kv.Voice || "Act";
-        const vf = kv.VerbForm || "Fin";
-        if (vf === "Inf") return `Infinitive (${t === "Past" ? "Perf." : "Pres."} ${v === "Pass" ? "Pass." : "Act."})`;
-        if (vf === "Part") return `Participle (${t === "Past" ? "Perf." : t === "Fut" ? "Fut." : "Pres."} ${v === "Pass" ? "Pass." : "Act."})`;
-        if (vf === "Ger" || vf === "Gdv") return vf === "Gdv" ? "Gerundive" : "Gerund";
-        let tn = t === "Past" && a === "Imp" ? "Imperfect" : t === "Past" ? "Perfect" : t === "Fut" && a === "Perf" ? "Fut. Perf." : t === "Fut" ? "Future" : t === "Pqp" ? "Pluperfect" : "Present";
-        const mn = m === "Sub" ? "Subj." : m === "Imp" ? "Impv." : "Ind.";
-        const vn = v === "Pass" ? " Pass." : "";
-        return `${tn} ${mn}${vn}`;
+      const byVoice = { Act: [], Pass: [] };
+      for (const r of parsed) {
+        const v = r.kv.Voice === "Pass" ? "Pass" : "Act";
+        byVoice[v].push(r);
+      }
+      const voices = [
+        ["Act", "Active", byVoice.Act],
+        ["Pass", "Passive", byVoice.Pass],
+      ].filter((x) => x[2].length);
+
+      const renderVoice = (rows) => {
+        const tenseLabel = (kv) => {
+          const t = kv.Tense || "";
+          const a = kv.Aspect || "";
+          const m = kv.Mood || "Ind";
+          const vf = kv.VerbForm || "Fin";
+          if (vf === "Inf") return `Infinitive (${t === "Past" ? "Perf." : "Pres."})`;
+          if (vf === "Part") return `Participle (${t === "Past" ? "Perf." : t === "Fut" ? "Fut." : "Pres."})`;
+          if (vf === "Ger" || vf === "Gdv") return vf === "Gdv" ? "Gerundive" : "Gerund";
+          const tn = t === "Past" && a === "Imp" ? "Imperfect" : t === "Past" ? "Perfect" : t === "Fut" && a === "Perf" ? "Fut. Perf." : t === "Fut" ? "Future" : t === "Pqp" ? "Pluperfect" : "Present";
+          const mn = m === "Sub" ? "Subj." : m === "Imp" ? "Impv." : "Ind.";
+          return `${tn} ${mn}`;
+        };
+        const order = ["Present Ind.", "Imperfect Ind.", "Future Ind.", "Perfect Ind.", "Pluperfect Ind.", "Fut. Perf. Ind.", "Present Subj.", "Imperfect Subj.", "Perfect Subj.", "Pluperfect Subj.", "Present Impv."];
+        const finite = new Map();
+        const nonFinite = new Map();
+        for (const r of rows) {
+          const lbl = tenseLabel(r.kv);
+          if (r.kv.Person && r.kv.Number) {
+            const slot = (r.kv.Number === "Plur" ? 3 : 0) + (Number(r.kv.Person) - 1);
+            if (!finite.has(lbl)) finite.set(lbl, [[], [], [], [], [], []]);
+            finite.get(lbl)[slot].push(r.f);
+          } else {
+            if (!nonFinite.has(lbl)) nonFinite.set(lbl, []);
+            nonFinite.get(lbl).push(r.f);
+          }
+        }
+        const keys = [...finite.keys()].sort((a, b) => (order.indexOf(a) < 0 ? 99 : order.indexOf(a)) - (order.indexOf(b) < 0 ? 99 : order.indexOf(b)));
+        let h = "";
+        if (keys.length) {
+          h += '<div class="wb-p-scroll"><table class="data wb-p-tbl"><thead><tr><th>Tense / Mood</th><th>1 sg.</th><th>2 sg.</th><th>3 sg.</th><th>1 pl.</th><th>2 pl.</th><th>3 pl.</th></tr></thead><tbody>';
+          for (const k of keys) {
+            h += `<tr><th scope="row">${esc(k)}</th>${finite.get(k).map((arr) => `<td>${fmtCells(arr, curN, normLat)}</td>`).join("")}</tr>`;
+          }
+          h += "</tbody></table></div>";
+        }
+        if (nonFinite.size) {
+          h += '<div class="wb-p-nf">';
+          for (const [k, arr] of nonFinite.entries()) {
+            h += `<div><strong>${esc(k)}:</strong> ${fmtCells(arr.slice(0, 8), curN, normLat)}</div>`;
+          }
+          h += "</div>";
+        }
+        return h;
       };
 
-      const order = [
-        "Present Ind.", "Present Ind. Pass.",
-        "Imperfect Ind.", "Imperfect Ind. Pass.",
-        "Future Ind.", "Future Ind. Pass.",
-        "Perfect Ind.", "Perfect Ind. Pass.",
-        "Pluperfect Ind.", "Pluperfect Ind. Pass.",
-        "Fut. Perf. Ind.", "Fut. Perf. Ind. Pass.",
-        "Present Subj.", "Present Subj. Pass.",
-        "Imperfect Subj.", "Imperfect Subj. Pass.",
-        "Perfect Subj.", "Pluperfect Subj.",
-        "Present Impv.", "Present Impv. Pass.",
-      ];
-      const finite = new Map();
-      const nonFinite = new Map();
-      for (const r of parsed) {
-        const lbl = tenseLabel(r.kv);
-        const p = r.kv.Person;
-        const num = r.kv.Number;
-        if (p && num) {
-          const slot = (num === "Plur" ? 3 : 0) + (Number(p) - 1);
-          if (!finite.has(lbl)) finite.set(lbl, [[], [], [], [], [], []]);
-          finite.get(lbl)[slot].push(r.f);
-        } else {
-          if (!nonFinite.has(lbl)) nonFinite.set(lbl, []);
-          nonFinite.get(lbl).push(r.f);
-        }
-      }
-
-      const keys = [...finite.keys()].sort((a, b) => {
-        const ia = order.indexOf(a);
-        const ib = order.indexOf(b);
-        return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
+      if (voices.length <= 1) return voices.length ? renderVoice(voices[0][2]) : "";
+      const activeIdx = voices.findIndex((v) => v[2].some((r) => normLat(r.f) === curN));
+      const def = activeIdx >= 0 ? activeIdx : 0;
+      let out = '<div class="wb-subtabs">';
+      voices.forEach((v, idx) => {
+        out += `<button type="button" class="wb-subtab${idx === def ? " on" : ""}" data-sub="${idx}">${v[1]}</button>`;
       });
-
-      let html = "";
-      if (keys.length) {
-        html += '<div class="wb-p-scroll"><table class="data wb-p-tbl"><thead><tr><th>Tense / Mood</th><th>1 sg.</th><th>2 sg.</th><th>3 sg.</th><th>1 pl.</th><th>2 pl.</th><th>3 pl.</th></tr></thead><tbody>';
-        for (const k of keys) {
-          const slots = finite.get(k);
-          html += `<tr><th scope="row">${esc(k)}</th>${slots.map((arr) => `<td>${fmtCells(arr, curN, normLat)}</td>`).join("")}</tr>`;
-        }
-        html += "</tbody></table></div>";
-      }
-      if (nonFinite.size) {
-        html += '<div class="wb-p-nf">';
-        for (const [k, arr] of nonFinite.entries()) {
-          html += `<div><strong>${esc(k)}:</strong> ${fmtCells(arr.slice(0, 6), curN, normLat)}</div>`;
-        }
-        html += "</div>";
-      }
-      return html;
+      out += "</div>";
+      voices.forEach((v, idx) => {
+        out += `<div class="wb-subpane" data-sub="${idx}"${idx === def ? "" : " hidden"}>${renderVoice(v[2])}</div>`;
+      });
+      return out;
     }
 
-    // Noun / Pronoun / Adjective declension
-    const cases = [
-      ["Nom", "Nom."],
-      ["Gen", "Gen."],
-      ["Dat", "Dat."],
-      ["Acc", "Acc."],
-      ["Abl", "Abl."],
-      ["Voc", "Voc."],
-    ];
-    const grid = new Map(cases.map(([k]) => [k, { Sing: [], Plur: [] }]));
-    let hasAny = false;
+    // Declension with Gender sub-tabs when multiple genders exist (e.g., is, bonus, hic)
+    const genders = ["Masc", "Fem", "Neut"];
+    const gLabels = { Masc: "Masculine", Fem: "Feminine", Neut: "Neuter" };
+    const byG = new Map();
     for (const r of parsed) {
-      const c = r.kv.Case;
-      const num = r.kv.Number === "Plur" ? "Plur" : "Sing";
-      if (c && grid.has(c)) {
-        grid.get(c)[num].push(r.f);
-        hasAny = true;
+      const g = genders.includes(r.kv.Gender) ? r.kv.Gender : "All";
+      if (!byG.has(g)) byG.set(g, []);
+      byG.get(g).push(r);
+    }
+    const realG = genders.filter((g) => byG.has(g));
+    const cases = [["Nom", "Nom."], ["Gen", "Gen."], ["Dat", "Dat."], ["Acc", "Acc."], ["Abl", "Abl."], ["Voc", "Voc."]];
+    const renderCases = (rows) => {
+      const grid = new Map(cases.map(([k]) => [k, { Sing: [], Plur: [] }]));
+      let any = false;
+      for (const r of rows) {
+        if (r.kv.Case && grid.has(r.kv.Case)) {
+          grid.get(r.kv.Case)[r.kv.Number === "Plur" ? "Plur" : "Sing"].push(r.f);
+          any = true;
+        }
       }
+      if (!any) return "";
+      let h = '<div class="wb-p-scroll"><table class="data wb-p-tbl"><thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead><tbody>';
+      for (const [k, label] of cases) {
+        const row = grid.get(k);
+        if (!row.Sing.length && !row.Plur.length) continue;
+        h += `<tr><th scope="row">${label}</th><td>${fmtCells(row.Sing, curN, normLat)}</td><td>${fmtCells(row.Plur, curN, normLat)}</td></tr>`;
+      }
+      return h + "</tbody></table></div>";
+    };
+
+    if (realG.length > 1) {
+      const def = Math.max(0, realG.findIndex((g) => byG.get(g).some((r) => normLat(r.f) === curN)));
+      let out = '<div class="wb-subtabs">';
+      realG.forEach((g, idx) => {
+        out += `<button type="button" class="wb-subtab${idx === def ? " on" : ""}" data-sub="${idx}">${gLabels[g]}</button>`;
+      });
+      out += "</div>";
+      realG.forEach((g, idx) => {
+        out += `<div class="wb-subpane" data-sub="${idx}"${idx === def ? "" : " hidden"}>${renderCases(byG.get(g))}</div>`;
+      });
+      return out;
     }
-    if (!hasAny) return "";
-    let html = '<div class="wb-p-scroll"><table class="data wb-p-tbl"><thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead><tbody>';
-    for (const [k, label] of cases) {
-      const row = grid.get(k);
-      if (!row.Sing.length && !row.Plur.length) continue;
-      html += `<tr><th scope="row">${label}</th><td>${fmtCells(row.Sing, curN, normLat)}</td><td>${fmtCells(row.Plur, curN, normLat)}</td></tr>`;
-    }
-    html += "</tbody></table></div>";
-    return html;
+    return renderCases(parsed);
   }
 
-  function buildGreekHtml(list, morph, curForm, isVerb) {
+  function buildGreekParadigm(list, morph, curForm, isVerb) {
     if (!list || !list.length) return "";
     const curN = normGrc(curForm);
     const parsed = list.map((x) => {
@@ -190,72 +259,127 @@
 
     if (isVerb) {
       const tMap = { P: "Present", I: "Imperfect", F: "Future", A: "Aorist", X: "Perfect", Y: "Pluperfect" };
-      const vMap = { A: "Act.", M: "Mid.", P: "Pass.", D: "Dep." };
+      const vMap = { A: "Active", M: "Middle", P: "Passive", D: "Deponent" };
       const mMap = { I: "Ind.", S: "Subj.", O: "Opt.", D: "Impv.", N: "Inf.", P: "Ptcp." };
-      const finite = new Map();
-      const nonFinite = new Map();
-
+      const byV = new Map();
       for (const r of parsed) {
         const m = r.code.match(/^V\.([PIFAXY])([AMPD])([ISODNP])(?:([123])([SP]))?/);
         if (!m) continue;
-        const tn = tMap[m[1]] || m[1];
-        const vn = vMap[m[2]] || m[2];
-        const mn = mMap[m[3]] || m[3];
-        const lbl = `${tn} ${vn} ${mn}`;
-        if (m[4] && m[5]) {
-          const slot = (m[5] === "P" ? 3 : 0) + (Number(m[4]) - 1);
-          if (!finite.has(lbl)) finite.set(lbl, [[], [], [], [], [], []]);
-          finite.get(lbl)[slot].push(r.f);
-        } else {
-          if (!nonFinite.has(lbl)) nonFinite.set(lbl, []);
-          nonFinite.get(lbl).push(r.f);
-        }
+        const v = m[2];
+        if (!byV.has(v)) byV.set(v, []);
+        byV.get(v).push({ f: r.f, t: m[1], m: m[3], p: m[4], n: m[5] });
       }
-
-      let html = "";
-      if (finite.size) {
-        html += '<div class="wb-p-scroll"><table class="data wb-p-tbl"><thead><tr><th>Tense / Mood</th><th>1 sg.</th><th>2 sg.</th><th>3 sg.</th><th>1 pl.</th><th>2 pl.</th><th>3 pl.</th></tr></thead><tbody>';
-        for (const [k, slots] of finite.entries()) {
-          html += `<tr><th scope="row">${esc(k)}</th>${slots.map((arr) => `<td>${fmtCells(arr, curN, normGrc)}</td>`).join("")}</tr>`;
+      const voices = ["A", "M", "P", "D"].filter((v) => byV.has(v));
+      const renderV = (rows) => {
+        const finite = new Map();
+        const nonFinite = new Map();
+        for (const r of rows) {
+          const lbl = `${tMap[r.t] || r.t} ${mMap[r.m] || r.m}`;
+          if (r.p && r.n) {
+            const slot = (r.n === "P" ? 3 : 0) + (Number(r.p) - 1);
+            if (!finite.has(lbl)) finite.set(lbl, [[], [], [], [], [], []]);
+            finite.get(lbl)[slot].push(r.f);
+          } else {
+            if (!nonFinite.has(lbl)) nonFinite.set(lbl, []);
+            nonFinite.get(lbl).push(r.f);
+          }
         }
-        html += "</tbody></table></div>";
-      }
-      if (nonFinite.size) {
-        html += '<div class="wb-p-nf">';
-        for (const [k, arr] of nonFinite.entries()) {
-          html += `<div><strong>${esc(k)}:</strong> ${fmtCells(arr.slice(0, 6), curN, normGrc)}</div>`;
+        let h = "";
+        if (finite.size) {
+          h += '<div class="wb-p-scroll"><table class="data wb-p-tbl"><thead><tr><th>Tense / Mood</th><th>1 sg.</th><th>2 sg.</th><th>3 sg.</th><th>1 pl.</th><th>2 pl.</th><th>3 pl.</th></tr></thead><tbody>';
+          for (const [k, slots] of finite.entries()) {
+            h += `<tr><th scope="row">${esc(k)}</th>${slots.map((arr) => `<td>${fmtCells(arr, curN, normGrc)}</td>`).join("")}</tr>`;
+          }
+          h += "</tbody></table></div>";
         }
-        html += "</div>";
-      }
-      return html;
+        if (nonFinite.size) {
+          h += '<div class="wb-p-nf">';
+          for (const [k, arr] of nonFinite.entries()) {
+            h += `<div><strong>${esc(k)}:</strong> ${fmtCells(arr.slice(0, 8), curN, normGrc)}</div>`;
+          }
+          h += "</div>";
+        }
+        return h;
+      };
+      if (voices.length <= 1) return voices.length ? renderV(byV.get(voices[0])) : "";
+      const def = Math.max(0, voices.findIndex((v) => byV.get(v).some((r) => normGrc(r.f) === curN)));
+      let out = '<div class="wb-subtabs">';
+      voices.forEach((v, idx) => {
+        out += `<button type="button" class="wb-subtab${idx === def ? " on" : ""}" data-sub="${idx}">${vMap[v]}</button>`;
+      });
+      out += "</div>";
+      voices.forEach((v, idx) => {
+        out += `<div class="wb-subpane" data-sub="${idx}"${idx === def ? "" : " hidden"}>${renderV(byV.get(v))}</div>`;
+      });
+      return out;
     }
 
-    // Greek Noun / Pronoun / Adjective declension
-    const cases = [
-      ["N", "Nom."],
-      ["G", "Gen."],
-      ["D", "Dat."],
-      ["A", "Acc."],
-      ["V", "Voc."],
-    ];
-    const grid = new Map(cases.map(([k]) => [k, { S: [], P: [] }]));
-    let hasAny = false;
+    // Greek Noun / Pronoun / Adjective with Gender sub-tabs (e.g. οὗτος: Masc / Fem / Neut!)
+    const gMap = { M: "Masculine", F: "Feminine", N: "Neuter" };
+    const byG = new Map();
     for (const r of parsed) {
-      const m = r.code.match(/^[A-Z]+\.([NGDAV])([SP])/);
-      if (m && grid.has(m[1])) {
-        grid.get(m[1])[m[2]].push(r.f);
-        hasAny = true;
+      const m = r.code.match(/^[A-Z]+\.([NGDAV])([SP])([MFN])?/);
+      if (!m) continue;
+      const g = m[3] || "All";
+      if (!byG.has(g)) byG.set(g, []);
+      byG.get(g).push({ f: r.f, c: m[1], n: m[2] });
+    }
+    const realG = ["M", "F", "N"].filter((g) => byG.has(g));
+    const cases = [["N", "Nom."], ["G", "Gen."], ["D", "Dat."], ["A", "Acc."], ["V", "Voc."]];
+    const renderCases = (rows) => {
+      const grid = new Map(cases.map(([k]) => [k, { S: [], P: [] }]));
+      let any = false;
+      for (const r of rows) {
+        if (grid.has(r.c)) {
+          grid.get(r.c)[r.n].push(r.f);
+          any = true;
+        }
       }
+      if (!any) return "";
+      let h = '<div class="wb-p-scroll"><table class="data wb-p-tbl"><thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead><tbody>';
+      for (const [k, label] of cases) {
+        const row = grid.get(k);
+        if (!row.S.length && !row.P.length) continue;
+        h += `<tr><th scope="row">${label}</th><td>${fmtCells(row.S, curN, normGrc)}</td><td>${fmtCells(row.P, curN, normGrc)}</td></tr>`;
+      }
+      return h + "</tbody></table></div>";
+    };
+
+    if (realG.length > 1) {
+      const def = Math.max(0, realG.findIndex((g) => byG.get(g).some((r) => normGrc(r.f) === curN)));
+      let out = '<div class="wb-subtabs">';
+      realG.forEach((g, idx) => {
+        out += `<button type="button" class="wb-subtab${idx === def ? " on" : ""}" data-sub="${idx}">${gMap[g]}</button>`;
+      });
+      out += "</div>";
+      realG.forEach((g, idx) => {
+        out += `<div class="wb-subpane" data-sub="${idx}"${idx === def ? "" : " hidden"}>${renderCases(byG.get(g))}</div>`;
+      });
+      return out;
     }
-    if (!hasAny) return "";
-    let html = '<div class="wb-p-scroll"><table class="data wb-p-tbl"><thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead><tbody>';
-    for (const [k, label] of cases) {
-      const row = grid.get(k);
-      if (!row.S.length && !row.P.length) continue;
-      html += `<tr><th scope="row">${label}</th><td>${fmtCells(row.S, curN, normGrc)}</td><td>${fmtCells(row.P, curN, normGrc)}</td></tr>`;
+    return renderCases(realG.length ? byG.get(realG[0]) : byG.get("All") || []);
+  }
+
+  function renderEtymHtml(etymObj) {
+    const t = etymObj && etymObj.t ? String(etymObj.t).trim() : "";
+    if (!t) return "";
+    if (t.length <= 220) {
+      return `<div class="wb-insp-row"><span class="wb-insp-k">ETYM.</span> ${esc(t)}</div>`;
     }
-    html += "</tbody></table></div>";
-    return html;
+    const short = t.slice(0, 210).replace(/\s+\S*$/, "") + "…";
+    return `<div class="wb-insp-row"><span class="wb-insp-k">ETYM.</span> <span class="wb-short">${esc(short)} <button type="button" class="wb-more-btn" data-expand="etym">+ more</button></span><span class="wb-full" hidden>${esc(t)} <button type="button" class="wb-more-btn" data-collapse="etym">− less</button></span></div>`;
+  }
+
+  function renderDescHtml(descArr) {
+    if (!Array.isArray(descArr) || !descArr.length) return "";
+    const fmt = (pair) => `${esc(pair[0])} <em>${esc(pair[1])}</em>`;
+    if (descArr.length <= 4) {
+      return `<div class="wb-insp-row"><span class="wb-insp-k">DESCENDANTS</span> ${descArr.map(fmt).join(" · ")}</div>`;
+    }
+    const head = descArr.slice(0, 4).map(fmt).join(" · ");
+    const rest = descArr.length - 4;
+    const all = descArr.map(fmt).join(" · ");
+    return `<div class="wb-insp-row"><span class="wb-insp-k">DESCENDANTS</span> <span class="wb-short">${head} · <button type="button" class="wb-more-btn" data-expand="desc">+${rest} more</button></span><span class="wb-full" hidden>${all} <button type="button" class="wb-more-btn" data-collapse="desc">− less</button></span></div>`;
   }
 
   async function load(lang, ref, word) {
@@ -272,44 +396,89 @@
           fetchJson("../data/latlex.json"),
           fetchJson("../data/latmorph.json"),
         ]);
-        const vrow = chData.find((r) => Number(r[0]) === rv.v);
-        if (!vrow) return null;
+        const vrow = chData && chData.find((r) => Number(r[0]) === rv.v);
         const target = normLat(word);
-        const tok = (vrow[3] || []).find((t) => normLat(t[0]) === target);
+        const tok = vrow && (vrow[3] || []).find((t) => normLat(t[0]) === target);
         if (!tok || typeof tok[1] !== "number") return null;
         const li = tok[1];
+        const mi = tok[2];
         const lex = latlex[li] || [];
-        const bucket = await fetchJson(`../data/lforms/${Math.floor(li / 500)}.json`);
-        const list = bucket && bucket[li];
-        if (!list || !list.length) return null;
+        const lsid = lex[2];
+        const bIdx = Math.floor(li / 500);
+        const [lsBucket, lformsBucket, letymBucket, ldescBucket] = await Promise.all([
+          typeof lsid === "number" ? fetchJson(`../data/ls/${Math.floor(lsid / 500)}.json`) : Promise.resolve(null),
+          fetchJson(`../data/lforms/${bIdx}.json`),
+          fetchJson(`../data/letym/${bIdx}.json`),
+          fetchJson(`../data/ldesc/${bIdx}.json`),
+        ]);
+        const lsEntry = lsBucket && lsBucket[lsid];
+        const headword = (lsEntry && lsEntry[0]) || lex[0] || word;
+        const rawDef = (lsEntry && lsEntry[1]) || "";
+        const senses = rawDef ? rawDef.split(";").map((s) => s.trim()).filter(Boolean) : [];
+        const srcName = lsEntry && lsEntry[2] === 2 ? "Whitaker’s Words" : "Lewis & Short";
         const isVerb = lex[1] === "VERB" || lex[1] === "AUX";
-        const html = buildLatinHtml(list, latmorph, tok[0], lex[1]);
-        if (html) {
-          res = { label: isVerb ? "Conjugation" : "Declension", lemma: lex[0] || word, html };
-        }
+        const chartHtml = buildLatinParadigm(lformsBucket && lformsBucket[li], latmorph, tok[0], lex[1]);
+        const lem = lex[0] || word;
+        res = {
+          lemma: lem,
+          headword,
+          morphHtml: latinMorphBadges(tok[0], typeof mi === "number" ? latmorph[mi] : ""),
+          defLabel: srcName,
+          senses,
+          chartLabel: isVerb ? "Conjugation" : "Declension",
+          chartHtml,
+          etymHtml: renderEtymHtml(letymBucket && letymBucket[li]),
+          descHtml: renderDescHtml(ldescBucket && ldescBucket[li]),
+          links: [
+            ["Perseus", `https://www.perseus.tufts.edu/hopper/morph?la=la&l=${encodeURIComponent(tok[0])}`],
+            ["Logeion", `https://logeion.uchicago.edu/${encodeURIComponent(lem)}`],
+            ["Wiktionary", `https://en.wiktionary.org/wiki/${encodeURIComponent(lem)}#Latin`],
+          ],
+        };
       } else {
         const [chData, lexicon, morph] = await Promise.all([
           fetchJson(`../data/John/${rv.ch}.json`),
           fetchJson("../data/lexicon.json"),
           fetchJson("../data/morph.json"),
         ]);
-        const vrow = chData.find((r) => Number(r[0]) === rv.v);
-        if (!vrow) return null;
+        const vrow = chData && chData.find((r) => Number(r[0]) === rv.v);
         const target = normGrc(word);
-        const tok = (vrow[1] || []).find((t) => normGrc(t[0]) === target);
+        const tok = vrow && (vrow[1] || []).find((t) => normGrc(t[0]) === target);
         if (!tok || typeof tok[1] !== "number") return null;
         const li = tok[1];
+        const mi = tok[2];
         const lex = lexicon[li] || [];
-        const code = (morph[tok[2]] || [""])[0] || "";
-        const isVerb = code.startsWith("V.");
-        const bucket = await fetchJson(`../data/forms/${Math.floor(li / 500)}.json`);
-        const entry = bucket && bucket[li];
-        const list = entry && (Array.isArray(entry) ? entry : entry.f);
-        if (!list || !list.length) return null;
-        const html = buildGreekHtml(list, morph, tok[0], isVerb);
-        if (html) {
-          res = { label: isVerb ? "Conjugation" : "Declension", lemma: lex[0] || word, html };
-        }
+        const mEntry = (typeof mi === "number" && morph[mi]) || ["", ""];
+        const isVerb = (mEntry[0] || "").startsWith("V.");
+        const bIdx = Math.floor(li / 500);
+        const [lsjBucket, formsBucket, etymBucket, descBucket] = await Promise.all([
+          fetchJson(`../data/lsj/${bIdx}.json`),
+          fetchJson(`../data/forms/${bIdx}.json`),
+          fetchJson(`../data/etym/${bIdx}.json`),
+          fetchJson(`../data/desc/${bIdx}.json`),
+        ]);
+        const lsjEntry = lsjBucket && lsjBucket[li];
+        const senses = (lsjEntry && Array.isArray(lsjEntry.s) ? lsjEntry.s : []).filter(Boolean);
+        const formsEntry = formsBucket && formsBucket[li];
+        const formsList = formsEntry && (Array.isArray(formsEntry) ? formsEntry : formsEntry.f);
+        const chartHtml = buildGreekParadigm(formsList, morph, tok[0], isVerb);
+        const lem = lex[0] || word;
+        res = {
+          lemma: lem,
+          headword: "",
+          morphHtml: greekMorphBadges(tok[0], mEntry[1]),
+          defLabel: "LSJ",
+          senses,
+          chartLabel: isVerb ? "Conjugation" : "Declension",
+          chartHtml,
+          etymHtml: renderEtymHtml(etymBucket && etymBucket[li]),
+          descHtml: renderDescHtml(descBucket && descBucket[li]),
+          links: [
+            ["Perseus", `https://www.perseus.tufts.edu/hopper/morph?la=greek&l=${encodeURIComponent(tok[0])}`],
+            ["Logeion", `https://logeion.uchicago.edu/${encodeURIComponent(lem)}`],
+            ["Wiktionary", `https://en.wiktionary.org/wiki/${encodeURIComponent(lem)}#Ancient_Greek`],
+          ],
+        };
       }
     } catch {
       res = null;
@@ -318,5 +487,69 @@
     return res;
   }
 
-  window.GallicantusParadigm = { load };
+  function renderInto(container, entry, activeTab, onTabChange) {
+    const hasDefs = entry.senses && entry.senses.length > 0;
+    const hasChart = !!entry.chartHtml;
+    const tab = activeTab || (hasDefs ? "defs" : "chart");
+    let html = "";
+    if (entry.morphHtml) html += entry.morphHtml;
+    if (hasDefs || hasChart) {
+      html += '<div class="wb-insp-tabs">';
+      if (hasDefs) {
+        html += `<button type="button" class="wb-insp-tab${tab === "defs" ? " on" : ""}" data-tab="defs">${esc(entry.defLabel)}</button>`;
+      }
+      if (hasChart) {
+        html += `<button type="button" class="wb-insp-tab${tab === "chart" ? " on" : ""}" data-tab="chart">${esc(entry.chartLabel)}</button>`;
+      }
+      html += "</div>";
+      if (hasDefs) {
+        html += `<div class="wb-insp-pane" data-pane="defs"${tab === "defs" ? "" : " hidden"}><ol class="wb-senses">${entry.senses.slice(0, 6).map((s) => `<li>${esc(s)}</li>`).join("")}</ol></div>`;
+      }
+      if (hasChart) {
+        html += `<div class="wb-insp-pane" data-pane="chart"${tab === "chart" ? "" : " hidden"}>${entry.chartHtml}</div>`;
+      }
+    }
+    if (entry.etymHtml) html += entry.etymHtml;
+    if (entry.descHtml) html += entry.descHtml;
+    if (entry.links && entry.links.length) {
+      html += `<div class="wb-insp-links">${entry.links.map(([l, u]) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${esc(l)}</a>`).join("")}</div>`;
+    }
+    container.innerHTML = html;
+
+    container.querySelectorAll(".wb-insp-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const next = btn.dataset.tab;
+        onTabChange(next);
+        container.querySelectorAll(".wb-insp-tab").forEach((b) => b.classList.toggle("on", b.dataset.tab === next));
+        container.querySelectorAll(".wb-insp-pane").forEach((p) => { p.hidden = p.dataset.pane !== next; });
+      });
+    });
+    container.querySelectorAll(".wb-subtab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = btn.dataset.sub;
+        const wrap = btn.closest(".wb-insp-pane");
+        if (!wrap) return;
+        wrap.querySelectorAll(".wb-subtab").forEach((b) => b.classList.toggle("on", b.dataset.sub === idx));
+        wrap.querySelectorAll(".wb-subpane").forEach((p) => { p.hidden = p.dataset.sub !== idx; });
+      });
+    });
+    container.querySelectorAll("[data-expand]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const row = btn.closest(".wb-insp-row");
+        if (!row) return;
+        row.querySelector(".wb-short").hidden = true;
+        row.querySelector(".wb-full").hidden = false;
+      });
+    });
+    container.querySelectorAll("[data-collapse]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const row = btn.closest(".wb-insp-row");
+        if (!row) return;
+        row.querySelector(".wb-full").hidden = true;
+        row.querySelector(".wb-short").hidden = false;
+      });
+    });
+  }
+
+  window.GallicantusParadigm = { load, renderInto };
 })();

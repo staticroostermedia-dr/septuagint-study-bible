@@ -623,6 +623,126 @@ table.data tr:last-child td { border-bottom: 0; }
   border-color: var(--accent);
 }
 
+.wb-morph-line {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+.wb-pos {
+  color: var(--text-2);
+  margin-right: 3px;
+}
+.wb-pill {
+  display: inline-block;
+  padding: 1px 7px;
+  margin: 0 2px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 6px;
+  background: var(--surface-2, rgba(128,128,128,0.14));
+  border: 1px solid var(--border);
+  color: var(--text);
+  line-height: 1.45;
+}
+.wb-insp-tabs {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.wb-insp-tab {
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 6px 2px;
+  margin-bottom: -1px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+}
+.wb-insp-tab.on {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.wb-insp-pane {
+  margin-top: 8px;
+}
+.wb-senses {
+  margin: 4px 0 6px;
+  padding-left: 20px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.wb-subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 8px;
+}
+.wb-subtab {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--text-2);
+  cursor: pointer;
+}
+.wb-subtab.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+.wb-insp-row {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+.wb-insp-k {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-2);
+  margin-right: 6px;
+}
+.wb-more-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 0.84rem;
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: underline;
+}
+.wb-insp-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+.wb-insp-links a {
+  font-size: 0.8rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--accent);
+  text-decoration: none;
+}
+.wb-insp-links a:hover {
+  border-color: var(--accent);
+}
+
 .wb-p-wrap {
   margin-top: 8px;
 }

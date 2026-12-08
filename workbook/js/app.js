@@ -696,9 +696,8 @@
 
       const pKey = `${data.lang || "greek"}|${ref}|${info.word}`;
       const pEntry = paradigmCache.get(pKey);
-      const isOpen = paradigmOpenFor === pKey;
+      const activeInspTab = paradigmOpenFor && paradigmOpenFor.key === pKey ? paradigmOpenFor.tab : null;
 
-      // Kick off silent prefetch of this word's paradigm from ../data/lforms or ../data/forms
       if (ref && window.GallicantusParadigm && !paradigmCache.has(pKey)) {
         paradigmCache.set(pKey, "loading");
         window.GallicantusParadigm.load(data.lang === "latin" ? "latin" : "greek", ref, info.word).then((res) => {
@@ -707,24 +706,16 @@
         });
       }
 
-      let paradigmNode = null;
-      if (pEntry && pEntry !== "loading" && pEntry !== "none") {
-        const box = isOpen ? el("div", { class: "wb-p-box" }) : null;
-        if (box) box.innerHTML = pEntry.html;
-        paradigmNode = el(
-          "div",
-          { class: "wb-p-wrap" },
-          button({
-            label: isOpen ? `Hide ${pEntry.label} ▴` : `${pEntry.label} (${pEntry.lemma}) ▾`,
-            variant: "quiet wb-p-btn",
-            onClick: () => {
-              paradigmOpenFor = isOpen ? null : pKey;
-              render();
-            },
-          }),
-          box,
-        );
+      const hasFull = pEntry && pEntry !== "loading" && pEntry !== "none";
+      const inspBox = hasFull ? el("div", { class: "wb-p-box" }) : null;
+      if (hasFull && inspBox) {
+        window.GallicantusParadigm.renderInto(inspBox, pEntry, activeInspTab, (nextTab) => {
+          paradigmOpenFor = { key: pKey, tab: nextTab };
+        });
       }
+
+      const headTitle = hasFull && pEntry.lemma ? pEntry.lemma : info.word;
+      const headSub = hasFull && pEntry.headword && pEntry.headword !== headTitle ? pEntry.headword : tr;
 
       return el(
         "div",
@@ -735,12 +726,12 @@
           el(
             "div",
             { class: "word-row" },
-            el("span", { class: "word" }, info.word),
-            tr ? el("span", { class: "tr" }, tr) : null,
+            el("span", { class: "word" }, headTitle),
+            headSub ? el("span", { class: "tr" }, headSub) : null,
           ),
           el("div", { class: "meaning" }, info.meaning),
-          metaParts.length ? el("div", { class: "meta" }, metaParts.join(" · ")) : null,
-          paradigmNode,
+          !hasFull && metaParts.length ? el("div", { class: "meta" }, metaParts.join(" · ")) : null,
+          inspBox,
         ),
         button({ label: "×", variant: "quiet", onClick: () => { opened = null; paradigmOpenFor = null; render(); } }),
       );
