@@ -250,6 +250,8 @@
     let openedTerm = null;
     let chart = "present";
     let ruleView = "here";
+    let wordView = "type";
+    let wordFilter = "";
     let practiceDraft = [];
     let practicePairs = {};
     let matchPick = null;
@@ -1058,16 +1060,175 @@
       ];
     }
 
+    function wordSortKey(str) {
+      return String(str || "")
+        .replace(/^(?:ὁ|ἡ|τό|οἱ|αἱ|τά)\s+/i, "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/^[^a-zA-Z\u0370-\u03FF]+/, "")
+        .toLowerCase();
+    }
+
+    const WORD_CATS = [
+      "Verbs",
+      "Nouns",
+      "Adjectives & Participles",
+      "Pronouns",
+      "Prepositions, Conjunctions & Adverbs",
+    ];
+
+    function classifyWord(word, gloss) {
+      const w = String(word || "").trim();
+      const g = String(gloss || "").trim().toLowerCase();
+      const wn = wordSortKey(w);
+      const first = wn.split(/[\s,/]+/)[0];
+
+      if (
+        /\(\+\s*(?:abl|acc|gen|dat|subj)/i.test(w) ||
+        /\((?:adv|conj|prep|interj|part)\.\)/i.test(w) ||
+        /^(?:et|in|non|sed|quia|ut|ergo|autem|quod|sicut|neque|nec|enim|cum|de|ex|e|per|sine|apud|post|ante|ad|super|trans|sub|propter|umquam|quando|iterum|vere|unde|nunc|jam|iam|ibi|hinc|ecce|amen|quasi|quotquot|modo|donec|utique|invicem|foras|etiam|numquid|nonne|primum|antequam|quemadmodum|εν|και|προς|δια|χωρις|ου|ουκ|ουχ|μη|ινα|οτι|δε|αλλα|γαρ|ουν|ει|εαν|ως|περι|εκ|εξ|εις|απο|μετα|υπο|επι|παρα|κατα|πριν|νυν|αρτι|παλιν|ουδε|ουτε|ιδου|αμην|οπου|ποτε|ουτως|ετι|ηδη|καθως|ωσπερ|μεν|τε|αρα|μηδε|μητε|οπισω|εμπροσθεν|υποκατω|περαν)$/.test(first)
+      ) {
+        return "Prepositions, Conjunctions & Adverbs";
+      }
+
+      if (
+        /^(?:ego|tu|nos|vos|is|ea|id|hic|haec|hoc|ille|illa|illud|ipse|ipsa|ipsum|qui|quae|quis|quid|suus|meus|tuus|noster|vester|nemo|nihil|aliquid|quisquam|alter|se|vestrum|cujus|cui|εγω|συ|αυτος|ουτος|εκεινος|ος|τις|ουδεις|εαυτου|ημεις|υμεις|εμος|σος|οστις)$/.test(first)
+      ) {
+        return "Pronouns";
+      }
+
+      if (
+        /,\s*-a,\s*-um\b/i.test(w) ||
+        /,\s*-is,\s*-e\b/i.test(w) ||
+        /,\s*-e\b/.test(w) ||
+        /,\s*-[ηα],\s*-ον\b/i.test(w) ||
+        /,\s*-ες\b/i.test(w) ||
+        /^(?:omnis|prior|verax|dignus|plenus|medius|sanus|beatus|solus|caecus|cæcus|bonus|magnus|major|verus|proprius|unigenitus|venturus|decimus|crastinus|duo|unus|tres|πας|μονος|μεγας|καλος|αγαθος|αληθης|αληθινος|ιδιος|πρωτος|εσχατος|πολυς|εις|δυο|τρεις|αξιος|πληρης|μεσος|αγιος|αιωνιος)$/.test(first)
+      ) {
+        return "Adjectives & Participles";
+      }
+
+      if (
+        /\((?:m\.|f\.|n\.|pl\.|m\.\/f\.|indecl\. n\.)/i.test(w) ||
+        /^(?:ὁ|ἡ|τό|οἱ|αἱ|τά)\s+/.test(w) ||
+        /,\s*-(?:i|ae|is|us|ei|onis|atis|inis|otis)\b/i.test(wn)
+      ) {
+        return "Nouns";
+      }
+
+      if (
+        /,\s*-(?:are|ere|ire|ari|eri|iri)\b/i.test(wn) ||
+        /^(?:sum|volo|nolo|possum|eo|fero|fio|aio|odi|oportet|fuit|venite|veni|prosum|transeo|abeo|exeo|prodeo|affero|ειμι|ην|εστιν|εγενετο)$/.test(first) ||
+        /(?:ω|μαι|μι)$/.test(first) ||
+        /^to\s+/.test(g) ||
+        /^i\s+[a-z]/.test(g) ||
+        /^it is\s+/.test(g)
+      ) {
+        return "Verbs";
+      }
+
+      if (/^(?:the|a|an)\s+/.test(g)) return "Nouns";
+      return "Prepositions, Conjunctions & Adverbs";
+    }
+
     function wordsBody() {
       const inEimi = progress.view === "eimi";
       const built = builtLesson();
       const heading = inEimi ? "Words in this lesson" : `Words in ${built.verses}`;
       const rows = inEimi ? data.eimi.words : built.words;
       const langCol = data.langLabel || "Greek";
+
+      if (rows.length < 15) {
+        return section({
+          heading,
+          children: [
+            table([langCol, "Meaning"], rows),
+            !inEimi && built.phrases
+              ? [h2("Phrases"), table([langCol, "English"], built.phrases)]
+              : null,
+          ].flat(),
+        });
+      }
+
+      const listBox = el("div", { class: "words-list" });
+
+      function fillWordsList() {
+        const q = wordSortKey(wordFilter.trim());
+        const filtered = q
+          ? rows.filter(([w, m]) => wordSortKey(w).includes(q) || wordSortKey(m).includes(q))
+          : rows;
+
+        if (!filtered.length) {
+          listBox.replaceChildren(el("p", { class: "words-empty" }, `No words matching “${wordFilter.trim()}”.`));
+          return;
+        }
+
+        if (wordView === "order") {
+          listBox.replaceChildren(table([langCol, "Meaning"], filtered));
+          return;
+        }
+
+        if (wordView === "az") {
+          const sorted = [...filtered].sort((a, b) => wordSortKey(a[0]).localeCompare(wordSortKey(b[0])));
+          listBox.replaceChildren(table([langCol, "Meaning"], sorted));
+          return;
+        }
+
+        const buckets = new Map(WORD_CATS.map((c) => [c, []]));
+        for (const row of filtered) {
+          const cat = classifyWord(row[0], row[1]);
+          buckets.get(cat).push(row);
+        }
+        const nodes = [];
+        for (const cat of WORD_CATS) {
+          const items = buckets.get(cat);
+          if (!items.length) continue;
+          items.sort((a, b) => wordSortKey(a[0]).localeCompare(wordSortKey(b[0])));
+          nodes.push(
+            el("h3", { class: "words-cat-head" }, cat, el("span", { class: "words-cat-count" }, ` (${items.length})`)),
+            table([langCol, "Meaning"], items),
+          );
+        }
+        listBox.replaceChildren(...nodes);
+      }
+
+      const filterInput = el("input", {
+        type: "search",
+        class: "words-filter",
+        placeholder: `Filter ${rows.length} words…`,
+        value: wordFilter,
+        "aria-label": "Filter vocabulary words",
+      });
+      filterInput.addEventListener("input", () => {
+        wordFilter = filterInput.value;
+        fillWordsList();
+      });
+
+      const bar = el(
+        "div",
+        { class: "words-bar" },
+        segmented(
+          [
+            { value: "type", label: "By Type" },
+            { value: "az", label: "A–Z" },
+            { value: "order", label: "In Order" },
+          ],
+          wordView,
+          (v) => {
+            wordView = v;
+            render();
+          },
+        ),
+        filterInput,
+      );
+
+      fillWordsList();
+
       return section({
-        heading,
+        heading: `${heading} (${rows.length})`,
         children: [
-          table([langCol, "Meaning"], rows),
+          bar,
+          listBox,
           !inEimi && built.phrases
             ? [h2("Phrases"), table([langCol, "English"], built.phrases)]
             : null,
