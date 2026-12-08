@@ -623,6 +623,49 @@ table.data tr:last-child td { border-bottom: 0; }
   border-color: var(--accent);
 }
 
+.wb-p-wrap {
+  margin-top: 8px;
+}
+.wb-p-btn {
+  font-size: 0.82rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.wb-p-box {
+  margin-top: 8px;
+}
+.wb-p-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+.wb-p-tbl {
+  font-size: 0.84rem;
+  margin: 4px 0;
+}
+.wb-p-tbl th, .wb-p-tbl td {
+  padding: 4px 7px;
+  white-space: nowrap;
+}
+.wb-p-hit {
+  background: var(--accent);
+  color: #fff;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+.wb-p-empty {
+  color: var(--text-2);
+  opacity: 0.55;
+}
+.wb-p-nf {
+  margin-top: 6px;
+  font-size: 0.84rem;
+  color: var(--text-2);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
 .words-bar {
   display: flex;
   flex-wrap: wrap;

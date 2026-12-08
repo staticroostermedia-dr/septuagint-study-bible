@@ -244,8 +244,8 @@
     let ruleView = "here";
     let wordView = "type";
     let wordFilter = "";
-    let refOpen = false;
-    let refTab = null;
+    let paradigmOpenFor = null;
+    let paradigmCache = new Map();
     let practiceDraft = [];
     let practicePairs = {};
     let matchPick = null;
@@ -665,13 +665,16 @@
       return out.join("");
     }
 
-    function glossCard(groups) {
+    function glossCard(passages) {
       if (opened === null) return null;
       let cursor = 0;
       let token;
-      for (const group of groups) {
+      let ref = "";
+      for (const p of passages) {
+        const group = Array.isArray(p) ? p : p.tokens || [];
         if (opened < cursor + group.length) {
           token = group[opened - cursor];
+          ref = Array.isArray(p) ? "" : p.ref || "";
           break;
         }
         cursor += group.length;
@@ -688,12 +691,45 @@
           .replace(/[^α-ω]/g, "");
       const showFrom = info.lemma && loose(info.lemma) !== loose(info.word);
       const metaParts = [info.parse, showFrom ? `from ${info.lemma}` : ""].filter(Boolean);
+
+      const pKey = `${data.lang || "greek"}|${ref}|${info.word}`;
+      const pEntry = paradigmCache.get(pKey);
+      const isOpen = paradigmOpenFor === pKey;
+
+      // Kick off silent prefetch of this word's paradigm from ../data/lforms or ../data/forms
+      if (ref && window.GallicantusParadigm && !paradigmCache.has(pKey)) {
+        paradigmCache.set(pKey, "loading");
+        window.GallicantusParadigm.load(data.lang === "latin" ? "latin" : "greek", ref, info.word).then((res) => {
+          paradigmCache.set(pKey, res || "none");
+          if (opened !== null) render();
+        });
+      }
+
+      let paradigmNode = null;
+      if (pEntry && pEntry !== "loading" && pEntry !== "none") {
+        const box = isOpen ? el("div", { class: "wb-p-box" }) : null;
+        if (box) box.innerHTML = pEntry.html;
+        paradigmNode = el(
+          "div",
+          { class: "wb-p-wrap" },
+          button({
+            label: isOpen ? `Hide ${pEntry.label} ▴` : `${pEntry.label} (${pEntry.lemma}) ▾`,
+            variant: "quiet wb-p-btn",
+            onClick: () => {
+              paradigmOpenFor = isOpen ? null : pKey;
+              render();
+            },
+          }),
+          box,
+        );
+      }
+
       return el(
         "div",
         { class: "gloss" },
         el(
           "div",
-          null,
+          { style: "min-width:0;flex:1" },
           el(
             "div",
             { class: "word-row" },
@@ -702,8 +738,9 @@
           ),
           el("div", { class: "meaning" }, info.meaning),
           metaParts.length ? el("div", { class: "meta" }, metaParts.join(" · ")) : null,
+          paradigmNode,
         ),
-        button({ label: "×", variant: "quiet", onClick: () => { opened = null; render(); } }),
+        button({ label: "×", variant: "quiet", onClick: () => { opened = null; paradigmOpenFor = null; render(); } }),
       );
     }
 
@@ -830,7 +867,7 @@
       return section({
         children: [
           ...blocks,
-          glossCard(built.passages.map((p) => p.tokens)),
+          glossCard(built.passages),
           built.rules && built.rules.length
             ? el(
                 "div",
@@ -854,7 +891,7 @@
           children: [
             text(eimi.intro),
             tapTokens(eimi.passages[0].tokens, 0),
-            glossCard([eimi.passages[0].tokens]),
+            glossCard([eimi.passages[0]]),
             text(eimi.holdText),
           ],
         });
@@ -964,282 +1001,34 @@
       });
     }
 
-    const LATIN_REF_CHARTS = [
-      {
-        value: "deponent",
-        label: "Deponent Verbs",
-        tables: [
-          {
-            title: "Deponent Indicative — All 4 Conjugations (Passive Form, Active Meaning)",
-            columns: ["Form", "1st: operor (work)", "2nd: confiteor (confess)", "3rd: sequor (follow)", "4th: orior / 3rd-io: morior"],
-            rows: [
-              ["Pres. 1 sg.", "operor", "confiteor", "sequor", "orior / morior"],
-              ["Pres. 2 sg.", "operāris (-re)", "confitēris (-re)", "sequeris (-re)", "orīris / moreris"],
-              ["Pres. 3 sg.", "operātur", "confitētur", "sequitur", "oritur / moritur"],
-              ["Pres. 1 pl.", "operāmur", "confitēmur", "sequimur", "orīmur / morimur"],
-              ["Pres. 2 pl.", "operāminī", "confitēminī", "sequiminī", "orīminī / moriminī"],
-              ["Pres. 3 pl.", "operantur", "confitentur", "sequuntur", "oriuntur / moriuntur"],
-              ["Impf. 3 sg.", "operābātur", "confitēbātur", "sequēbātur", "oriēbātur / moriēbātur"],
-              ["Fut. 1 sg.", "operābor", "confitēbor", "sequar", "oriar / moriar"],
-              ["Fut. 3 sg.", "operābitur", "confitēbitur", "sequētur", "oriētur / moriētur"],
-              ["Perf. 3 sg.", "operātus est", "confessus est", "secūtus est", "ortus est / mortuus est"],
-              ["Plup. 3 sg.", "operātus erat", "confessus erat", "secūtus erat", "ortus erat / mortuus erat"],
-              ["Fut. Perf. 3 sg.", "operātus erit/fuerit", "confessus erit/fuerit", "secūtus erit/fuerit", "ortus / mortuus fuerit"],
-            ],
-          },
-          {
-            title: "Deponent Subjunctive, Imperative, Infinitive & Participles",
-            columns: ["Form", "1st: operor", "2nd: confiteor", "3rd: sequor", "4th / 3rd-io"],
-            rows: [
-              ["Pres. Subj. 3 sg.", "operētur", "confiteātur", "sequātur", "oriātur / moriātur"],
-              ["Impf. Subj. 3 sg.", "operārētur", "confitērētur", "sequerētur", "orīrētur / morerētur"],
-              ["Impv. 2 sg.", "operāre", "confitēre", "sequere", "orīre / morere"],
-              ["Impv. 2 pl.", "operāminī", "confitēminī", "sequiminī", "orīminī / moriminī"],
-              ["Pres. Inf.", "operārī", "confitērī", "sequī", "orīrī / morī"],
-              ["Pres. Ptcp. (act.)", "operāns, -ntis", "confitēns, -ntis", "sequēns, -ntis", "oriēns / moriēns"],
-              ["Perf. Ptcp. (act.)", "operātus, -a, -um", "confessus, -a, -um", "secūtus, -a, -um", "ortus / mortuus"],
-              ["Fut. Ptcp. (act.)", "operātūrus", "confessūrus", "secūtūrus", "oritūrus / moritūrus"],
-            ],
-          },
-        ],
-      },
-      {
-        value: "active",
-        label: "Active Verbs",
-        tables: [
-          {
-            title: "Active Indicative & Subjunctive — All 4 Conjugations",
-            columns: ["Form", "1st: laudō", "2nd: habeō", "3rd: dīcō", "4th: audiō"],
-            rows: [
-              ["Pres. 1 sg.", "laudō", "habeō", "dīcō", "audiō"],
-              ["Pres. 2 sg.", "laudās", "habēs", "dīcis", "audīs"],
-              ["Pres. 3 sg.", "laudat", "habet", "dīcit", "audit"],
-              ["Pres. 1 pl.", "laudāmus", "habēmus", "dīcimus", "audīmus"],
-              ["Pres. 2 pl.", "laudātis", "habētis", "dīcitis", "audītis"],
-              ["Pres. 3 pl.", "laudant", "habent", "dīcunt", "audiunt"],
-              ["Impf. 3 sg.", "laudābat", "habēbat", "dīcēbat", "audiēbat"],
-              ["Fut. 1 sg. / 3 sg.", "laudābō / -bit", "habēbō / -bit", "dīcam / dīcet", "audiam / audiet"],
-              ["Perf. 1 sg. / 3 sg.", "laudāvī / -it", "habuī / -it", "dīxī / dīxit", "audīvī / audīvit"],
-              ["Plup. 3 sg.", "laudāverat", "habuerat", "dīxerat", "audīverat"],
-              ["Fut. Perf. 3 sg.", "laudāverit", "habuerit", "dīxerit", "audīverit"],
-              ["Pres. Subj. 3 sg.", "laudet", "habeat", "dīcat", "audiat"],
-              ["Impf. Subj. 3 sg.", "laudāret", "habēret", "dīceret", "audīret"],
-              ["Plup. Subj. 3 sg.", "laudāvisset", "habuisset", "dīxisset", "audīvisset"],
-              ["Impv. 2 sg. / pl.", "laudā / laudāte", "habē / habēte", "dīc(e) / dīcite", "audī / audīte"],
-              ["Pres. Inf.", "laudāre", "habēre", "dīcere", "audīre"],
-            ],
-          },
-        ],
-      },
-      {
-        value: "passive",
-        label: "Passive Verbs",
-        tables: [
-          {
-            title: "Passive Indicative & Subjunctive — All 4 Conjugations",
-            columns: ["Form", "1st: laudor", "2nd: habeor", "3rd: dīcor", "4th: audior"],
-            rows: [
-              ["Pres. 1 sg.", "laudor", "habeor", "dīcor", "audior"],
-              ["Pres. 2 sg.", "laudāris", "habēris", "dīceris", "audīris"],
-              ["Pres. 3 sg.", "laudātur", "habētur", "dīcitur", "audītur"],
-              ["Pres. 1 pl.", "laudāmur", "habēmur", "dīcimur", "audīmur"],
-              ["Pres. 2 pl.", "laudāminī", "habēminī", "dīciminī", "audīminī"],
-              ["Pres. 3 pl.", "laudantur", "habentur", "dīcuntur", "audiuntur"],
-              ["Impf. 3 sg.", "laudābātur", "habēbātur", "dīcēbātur", "audiēbātur"],
-              ["Fut. 2 sg. / 3 sg.", "laudāberis / -bitur", "habēberis / -bitur", "dīcēris / -ētur", "audiēris / -ētur"],
-              ["Perf. 3 sg.", "laudātus est", "habitus est", "dictus est", "audītus est"],
-              ["Plup. 3 sg.", "laudātus erat", "habitus erat", "dictus erat", "audītus erat"],
-              ["Fut. Perf. 3 sg.", "laudātus erit", "habitus erit", "dictus erit", "audītus erit"],
-              ["Pres. Subj. 3 sg.", "laudētur", "habeātur", "dīcātur", "audiātur"],
-              ["Impf. Subj. 3 sg.", "laudārētur", "habērētur", "dīcerētur", "audīrētur"],
-              ["Pres. Pass. Inf.", "laudārī", "habērī", "dīcī", "audīrī"],
-            ],
-          },
-        ],
-      },
-      {
-        value: "irregular",
-        label: "Irregular Verbs",
-        tables: [
-          {
-            title: "Core Irregular Verbs in the Vulgate",
-            columns: ["Form", "sum (be)", "possum (be able)", "volō (wish)", "eō (go)", "ferō (bear)", "fīō (become)"],
-            rows: [
-              ["Pres. 1 sg.", "sum", "possum", "volō", "eō", "ferō", "fīō"],
-              ["Pres. 2 sg.", "es", "potes", "vīs", "īs", "fers", "fīs"],
-              ["Pres. 3 sg.", "est", "potest", "vult", "it", "fert", "fit"],
-              ["Pres. 1 pl.", "sumus", "possumus", "volumus", "īmus", "ferimus", "fīmus"],
-              ["Pres. 2 pl.", "estis", "potestis", "vultis", "ītis", "fertis", "fītis"],
-              ["Pres. 3 pl.", "sunt", "possunt", "volunt", "eunt", "ferunt", "fīunt"],
-              ["Impf. 3 sg.", "erat", "poterat", "volēbat", "ībat", "ferēbat", "fīēbat"],
-              ["Fut. 3 sg.", "erit", "poterit", "volet", "ībit", "feret", "fīet"],
-              ["Perf. 3 sg.", "fuit", "potuit", "voluit", "iit / īvit", "tulit", "factus est"],
-              ["Pres. Subj. 3 sg.", "sit", "possit", "velit", "eat", "ferat", "fīat"],
-              ["Impf. Subj. 3 sg.", "esset", "posset", "vellet", "īret", "ferret", "fieret"],
-              ["Infinitive", "esse", "posse", "velle", "īre", "ferre", "fierī"],
-            ],
-          },
-        ],
-      },
-      {
-        value: "declensions",
-        label: "5 Declensions",
-        tables: [
-          {
-            title: "All Five Latin Noun Declensions (Endings)",
-            columns: ["Case", "1st (f.)", "2nd (m. / n.)", "3rd (m./f. / n.)", "4th (m./f. / n.)", "5th (f./m.)"],
-            rows: [
-              ["Nom. sg.", "-a", "-us / -um", "— / —", "-us / -ū", "-ēs"],
-              ["Gen. sg.", "-ae", "-ī", "-is", "-ūs", "-eī / -ēī"],
-              ["Dat. sg.", "-ae", "-ō", "-ī", "-uī / -ū", "-eī / -ēī"],
-              ["Acc. sg.", "-am", "-um", "-em / —", "-um / -ū", "-em"],
-              ["Abl. sg.", "-ā", "-ō", "-e (-ī)", "-ū", "-ē"],
-              ["Nom. pl.", "-ae", "-ī / -a", "-ēs / -a (-ia)", "-ūs / -ua", "-ēs"],
-              ["Gen. pl.", "-ārum", "-ōrum", "-um (-ium)", "-uum", "-ērum"],
-              ["Dat./Abl. pl.", "-īs", "-īs", "-ibus", "-ibus", "-ēbus"],
-              ["Acc. pl.", "-ās", "-ōs / -a", "-ēs / -a (-ia)", "-ūs / -ua", "-ēs"],
-            ],
-          },
-        ],
-      },
-    ];
-
-    const GREEK_REF_CHARTS = [
-      {
-        value: "mp",
-        label: "Middle / Passive & Deponent",
-        tables: [
-          {
-            title: "Middle / Passive & Deponent Forms (λύομαι / γίνομαι)",
-            columns: ["Tense / Mood", "1 sg.", "2 sg.", "3 sg.", "1 pl.", "2 pl.", "3 pl."],
-            rows: [
-              ["Pres. Ind.", "λύομαι", "λύῃ", "λύεται", "λυόμεθα", "λύεσθε", "λύονται"],
-              ["Impf. Ind.", "ἐλυόμην", "ἐλύου", "ἐλύετο", "ἐλυόμεθα", "ἐλύεσθε", "ἐλύοντο"],
-              ["Fut. Mid.", "λύσομαι", "λύσῃ", "λύσεται", "λυσόμεθα", "λύσεσθε", "λύσονται"],
-              ["Aor. Mid.", "ἐλυσάμην", "ἐλύσω", "ἐλύσατο", "ἐλυσάμεθα", "ἐλύσασθε", "ἐλύσαντο"],
-              ["Aor. Pass.", "ἐλύθην", "ἐλύθης", "ἐλύθη", "ἐλύθημεν", "ἐλύθητε", "ἐλύθησαν"],
-              ["Perf. M/P", "λέλυμαι", "λέλυσαι", "λέλυται", "λελύμεθα", "λέλυσθε", "λέλυνται"],
-              ["Pres. Subj.", "λύωμαι", "λύῃ", "λύηται", "λυώμεθα", "λύησθε", "λύωνται"],
-              ["Pres. Impv.", "—", "λύου", "λυέσθω", "—", "λύεσθε", "λυέσθωσαν"],
-            ],
-          },
-        ],
-      },
-      {
-        value: "active",
-        label: "Active Verbs",
-        tables: [
-          {
-            title: "Active Indicative & Subjunctive (λύω)",
-            columns: ["Tense / Mood", "1 sg.", "2 sg.", "3 sg.", "1 pl.", "2 pl.", "3 pl."],
-            rows: [
-              ["Pres. Ind.", "λύω", "λύεις", "λύει", "λύομεν", "λύετε", "λύουσι(ν)"],
-              ["Impf. Ind.", "ἔλυον", "ἔλυες", "ἔλυε(ν)", "ἐλύομεν", "ἐλύετε", "ἔλυον"],
-              ["Fut. Ind.", "λύσω", "λύσεις", "λύσει", "λύσομεν", "λύσετε", "λύσουσι(ν)"],
-              ["1st Aor. Ind.", "ἔλυσα", "ἔλυσας", "ἔλυσε(ν)", "ἐλύσαμεν", "ἐλύσατε", "ἔλυσαν"],
-              ["Perf. Ind.", "λέλυκα", "λέλυκας", "λέλυκε(ν)", "λελύκαμεν", "λελύκατε", "λελύκασι(ν)"],
-              ["Pres. Subj.", "λύω", "λύῃς", "λύῃ", "λύωμεν", "λύητε", "λύωσι(ν)"],
-              ["Aor. Subj.", "λύσω", "λύσῃς", "λύσῃ", "λύσωμεν", "λύσητε", "λύσωσι(ν)"],
-              ["Pres. Impv.", "—", "λῦε", "λυέτω", "—", "λύετε", "λυέτωσαν"],
-            ],
-          },
-        ],
-      },
-      {
-        value: "eimi",
-        label: "εἰμί (to be)",
-        tables: [
-          {
-            title: "Irregular Verb εἰμί",
-            columns: ["Form", "1 sg.", "2 sg.", "3 sg.", "1 pl.", "2 pl.", "3 pl."],
-            rows: [
-              ["Present", "εἰμί", "εἶ", "ἐστί(ν)", "ἐσμέν", "ἐστέ", "εἰσί(ν)"],
-              ["Imperfect", "ἤμην / ἦν", "ἦς", "ἦν", "ἦμεν / ἤμεθα", "ἦτε", "ἦσαν"],
-              ["Future", "ἔσομαι", "ἔσῃ", "ἔσται", "ἐσόμεθα", "ἔσεσθε", "ἔσονται"],
-              ["Subjunctive", "ὦ", "ᾖς", "ᾖ", "ὦμεν", "ἦτε", "ὦσι(ν)"],
-            ],
-          },
-        ],
-      },
-      {
-        value: "declensions",
-        label: "Article & Declensions",
-        tables: [
-          {
-            title: "Definite Article & Core Noun Endings",
-            columns: ["Case", "Masc. (2nd)", "Fem. (1st)", "Neut. (2nd)", "3rd (m./f. / n.)"],
-            rows: [
-              ["Nom. sg.", "ὁ (-ος)", "ἡ (-η / -α)", "τό (-ον)", "— / —"],
-              ["Gen. sg.", "τοῦ (-ου)", "τῆς (-ης / -ας)", "τοῦ (-ου)", "-ος"],
-              ["Dat. sg.", "τῷ (-ῳ)", "τῇ (-ῃ / -ᾳ)", "τῷ (-ῳ)", "-ι"],
-              ["Acc. sg.", "τόν (-ον)", "τήν (-ην / -αν)", "τό (-ον)", "-α (-ν) / —"],
-              ["Nom. pl.", "οἱ (-οι)", "αἱ (-αι)", "τά (-α)", "-ες / -α"],
-              ["Gen. pl.", "τῶν (-ων)", "τῶν (-ων)", "τῶν (-ων)", "-ων"],
-              ["Dat. pl.", "τοῖς (-οις)", "ταῖς (-αις)", "τοῖς (-οις)", "-σι(ν)"],
-              ["Acc. pl.", "τούς (-ους)", "τάς (-ας)", "τά (-α)", "-ας / -α"],
-            ],
-          },
-        ],
-      },
-    ];
-
-    function referenceParadigmsBlock() {
-      const refs = data.lang === "latin" ? LATIN_REF_CHARTS : GREEK_REF_CHARTS;
-      const activeRef = refs.some((r) => r.value === refTab) ? refTab : refs[0].value;
-      const chosen = refs.find((r) => r.value === activeRef) || refs[0];
-      const details = el(
-        "details",
-        { class: "section collapsible", open: refOpen ? true : undefined },
-        el("summary", null, "Reference Conjugations & Declensions"),
-        segmented(
-          refs.map((r) => ({ value: r.value, label: r.label })),
-          activeRef,
-          (v) => {
-            refTab = v;
-            refOpen = true;
-            render();
-          },
-        ),
-        ...chosen.tables.flatMap((t) => [h2(t.title), table(t.columns, t.rows)]),
-      );
-      details.addEventListener("toggle", () => {
-        refOpen = details.open;
-      });
-      return details;
-    }
-
     function chartsBody() {
       const inEimi = progress.view === "eimi";
       const built = builtLesson();
       const extras = inEimi ? [] : built?.chartExtra || [];
       const opts = chartOptions();
-      const blocks = [];
-      if (opts.length) {
-        const chartValue = opts.some((o) => o.value === chart) ? chart : opts[0].value;
-        const extra = extras.find((item) => item.value === chartValue);
-        const standing = !extra ? data.standingChartTables[chartValue] : null;
-        const heading = opts.length === 1 ? opts[0].label : "Forms";
-        blocks.push(
-          section({
-            heading,
-            children: [
-              opts.length > 1
-                ? segmented(opts, chartValue, (v) => {
-                    chart = v;
-                    render();
-                  })
-                : null,
-              extra ? table(extra.columns, extra.rows) : null,
-              extra?.note ? el("p", null, ...richText(extra.note)) : null,
-              standing ? table(standing.columns, standing.rows) : null,
-              standing?.note ? el("p", null, ...richText(standing.note)) : null,
-              termCard(),
-            ],
-          }),
-        );
-      }
-      blocks.push(referenceParadigmsBlock());
-      return blocks;
+      if (!opts.length) return [];
+      const chartValue = opts.some((o) => o.value === chart) ? chart : opts[0].value;
+      const extra = extras.find((item) => item.value === chartValue);
+      const standing = !extra ? data.standingChartTables[chartValue] : null;
+      const heading = opts.length === 1 ? opts[0].label : "Forms";
+      return [
+        section({
+          heading,
+          children: [
+            opts.length > 1
+              ? segmented(opts, chartValue, (v) => {
+                  chart = v;
+                  render();
+                })
+              : null,
+            extra ? table(extra.columns, extra.rows) : null,
+            extra?.note ? el("p", null, ...richText(extra.note)) : null,
+            standing ? table(standing.columns, standing.rows) : null,
+            standing?.note ? el("p", null, ...richText(standing.note)) : null,
+            termCard(),
+          ],
+        }),
+      ];
     }
 
     function wordSortKey(str) {
