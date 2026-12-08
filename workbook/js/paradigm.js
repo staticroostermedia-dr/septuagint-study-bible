@@ -419,14 +419,14 @@
         const isVerb = lex[1] === "VERB" || lex[1] === "AUX";
         const chartHtml = buildLatinParadigm(lformsBucket && lformsBucket[li], latmorph, tok[0], lex[1]);
         const lem = lex[0] || word;
+        const latTabs = [];
+        if (senses.length) latTabs.push({ key: "defs", label: srcName, senses });
+        if (chartHtml) latTabs.push({ key: "chart", label: isVerb ? "Conjugation" : "Declension", html: chartHtml });
         res = {
           lemma: lem,
           headword,
           morphHtml: latinMorphBadges(tok[0], typeof mi === "number" ? latmorph[mi] : ""),
-          defLabel: srcName,
-          senses,
-          chartLabel: isVerb ? "Conjugation" : "Declension",
-          chartHtml,
+          tabs: latTabs,
           etymHtml: renderEtymHtml(letymBucket && letymBucket[li]),
           descHtml: renderDescHtml(ldescBucket && ldescBucket[li]),
           links: [
@@ -450,34 +450,48 @@
         const lex = lexicon[li] || [];
         const mEntry = (typeof mi === "number" && morph[mi]) || ["", ""];
         const isVerb = (mEntry[0] || "").startsWith("V.");
-        const bIdx = Math.floor(li / 500);
-        const [lsjBucket, formsBucket, etymBucket, descBucket] = await Promise.all([
-          fetchJson(`../data/lsj/${bIdx}.json`),
-          fetchJson(`../data/forms/${bIdx}.json`),
-          fetchJson(`../data/etym/${bIdx}.json`),
-          fetchJson(`../data/desc/${bIdx}.json`),
+        const b100 = Math.floor(li / 100);
+        const b500 = Math.floor(li / 500);
+        const [dictBucket, lsjBucket, formsBucket, etymBucket, descBucket] = await Promise.all([
+          fetchJson(`../data/dict/${b100}.json`),
+          fetchJson(`../data/lsj/${b100}.json`),
+          fetchJson(`../data/forms/${b100}.json`),
+          fetchJson(`../data/etym/${b500}.json`),
+          fetchJson(`../data/desc/${b100}.json`),
         ]);
+        const dictEntry = dictBucket && dictBucket[li];
+        const asSenses = dictEntry && Array.isArray(dictEntry.s) && dictEntry.s.length
+          ? dictEntry.s.filter(Boolean)
+          : (dictEntry && dictEntry.g ? [dictEntry.g] : []);
         const lsjEntry = lsjBucket && lsjBucket[li];
-        const senses = (lsjEntry && Array.isArray(lsjEntry.s) ? lsjEntry.s : []).filter(Boolean);
+        const lsjSenses = (lsjEntry && Array.isArray(lsjEntry.s) ? lsjEntry.s : []).filter(Boolean);
         const formsEntry = formsBucket && formsBucket[li];
-        const formsList = formsEntry && (Array.isArray(formsEntry) ? formsEntry : formsEntry.f);
+        const formsList = formsEntry
+          ? (Array.isArray(formsEntry) ? formsEntry : (formsEntry.f || []).concat(formsEntry.nf || []))
+          : [];
         const chartHtml = buildGreekParadigm(formsList, morph, tok[0], isVerb);
         const lem = lex[0] || word;
+        const strongsId = (lsjEntry && lsjEntry.id) || (dictEntry && dictEntry.id) || "";
+        const links = [
+          ["Perseus", `https://www.perseus.tufts.edu/hopper/morph?la=greek&l=${encodeURIComponent(tok[0])}`],
+          ["Logeion", `https://logeion.uchicago.edu/${encodeURIComponent(lem)}`],
+        ];
+        if (strongsId && /^G\d+$/i.test(strongsId)) {
+          links.push([strongsId.toUpperCase(), `https://biblehub.com/greek/${strongsId.slice(1)}.htm`]);
+        }
+        links.push(["Wiktionary", `https://en.wiktionary.org/wiki/${encodeURIComponent(lem)}#Ancient_Greek`]);
+        const tabs = [];
+        if (asSenses.length) tabs.push({ key: "as", label: "Abbott-Smith", senses: asSenses });
+        if (lsjSenses.length) tabs.push({ key: "lsj", label: "LSJ", senses: lsjSenses });
+        if (chartHtml) tabs.push({ key: "chart", label: isVerb ? "Conjugation" : "Declension", html: chartHtml });
         res = {
           lemma: lem,
           headword: "",
           morphHtml: greekMorphBadges(tok[0], mEntry[1]),
-          defLabel: "LSJ",
-          senses,
-          chartLabel: isVerb ? "Conjugation" : "Declension",
-          chartHtml,
+          tabs,
           etymHtml: renderEtymHtml(etymBucket && etymBucket[li]),
           descHtml: renderDescHtml(descBucket && descBucket[li]),
-          links: [
-            ["Perseus", `https://www.perseus.tufts.edu/hopper/morph?la=greek&l=${encodeURIComponent(tok[0])}`],
-            ["Logeion", `https://logeion.uchicago.edu/${encodeURIComponent(lem)}`],
-            ["Wiktionary", `https://en.wiktionary.org/wiki/${encodeURIComponent(lem)}#Ancient_Greek`],
-          ],
+          links,
         };
       }
     } catch {
@@ -488,25 +502,21 @@
   }
 
   function renderInto(container, entry, activeTab, onTabChange) {
-    const hasDefs = entry.senses && entry.senses.length > 0;
-    const hasChart = !!entry.chartHtml;
-    const tab = activeTab || (hasDefs ? "defs" : "chart");
+    const tabs = entry.tabs || [];
+    const tab = tabs.some((t) => t.key === activeTab) ? activeTab : (tabs[0] ? tabs[0].key : null);
     let html = "";
     if (entry.morphHtml) html += entry.morphHtml;
-    if (hasDefs || hasChart) {
+    if (tabs.length) {
       html += '<div class="wb-insp-tabs">';
-      if (hasDefs) {
-        html += `<button type="button" class="wb-insp-tab${tab === "defs" ? " on" : ""}" data-tab="defs">${esc(entry.defLabel)}</button>`;
-      }
-      if (hasChart) {
-        html += `<button type="button" class="wb-insp-tab${tab === "chart" ? " on" : ""}" data-tab="chart">${esc(entry.chartLabel)}</button>`;
+      for (const t of tabs) {
+        html += `<button type="button" class="wb-insp-tab${tab === t.key ? " on" : ""}" data-tab="${esc(t.key)}">${esc(t.label)}</button>`;
       }
       html += "</div>";
-      if (hasDefs) {
-        html += `<div class="wb-insp-pane" data-pane="defs"${tab === "defs" ? "" : " hidden"}><ol class="wb-senses">${entry.senses.slice(0, 6).map((s) => `<li>${esc(s)}</li>`).join("")}</ol></div>`;
-      }
-      if (hasChart) {
-        html += `<div class="wb-insp-pane" data-pane="chart"${tab === "chart" ? "" : " hidden"}>${entry.chartHtml}</div>`;
+      for (const t of tabs) {
+        const inner = t.html
+          ? t.html
+          : `<ol class="wb-senses">${(t.senses || []).slice(0, 6).map((s) => `<li>${esc(s)}</li>`).join("")}</ol>`;
+        html += `<div class="wb-insp-pane" data-pane="${esc(t.key)}"${tab === t.key ? "" : " hidden"}>${inner}</div>`;
       }
     }
     if (entry.etymHtml) html += entry.etymHtml;
