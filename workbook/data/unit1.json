@@ -2492,32 +2492,6 @@
           "yes": "Yes. ἄνθρωπος γίνεται, ἄνθρωπος ἐγένετο, ἄνθρωπος γέγονεν.",
           "no": "Order: ἄνθρωπος γίνεται, ἄνθρωπος ἐγένετο, ἄνθρωπος γέγονεν."
         }
-      ],
-      "phrases": [
-        [
-          "γίνομαι",
-          "I am, become, am made"
-        ],
-        [
-          "γίνεται",
-          "he is, becomes, is made"
-        ],
-        [
-          "ἐγενόμην",
-          "I became, was made"
-        ],
-        [
-          "ἐγένετο",
-          "he became, was made"
-        ],
-        [
-          "γέγονα",
-          "I have become, been made"
-        ],
-        [
-          "γέγονε(ν)",
-          "he (it) has become, been made"
-        ]
       ]
     },
     "3": {
@@ -3255,32 +3229,6 @@
             ]
           ]
         }
-      ],
-      "phrases": [
-        [
-          "πιστεύω, πιστεύεις, πιστεύει",
-          "I believe, thou believest, he believes"
-        ],
-        [
-          "πιστεύομεν, πιστεύετε, πιστεύουσι(ν)",
-          "we believe, you believe, they believe"
-        ],
-        [
-          "ἔλαβον, ἔλαβες, ἔλαβε(ν)",
-          "I took, thou tookest, he took"
-        ],
-        [
-          "ἐλάβομεν, ἐλάβετε, ἔλαβον",
-          "we took, you took, they took"
-        ],
-        [
-          "ἐγενόμην, ἐγένου, ἐγένετο",
-          "I was/became, thou wast, he was"
-        ],
-        [
-          "ἐγενόμεθα, ἐγένεσθε, ἐγένοντο",
-          "we were, you were, they were"
-        ]
       ]
     },
     "4": {
@@ -3494,30 +3442,6 @@
         [
           "τοῦτο τὸ φῶς",
           "this light"
-        ],
-        [
-          "οὗτος, αὕτη, τοῦτο",
-          "this (near)"
-        ],
-        [
-          "ἦλθεν",
-          "he came (2 aor.)"
-        ],
-        [
-          "μαρτυρήσω",
-          "I might witness (1 aor. subj.)"
-        ],
-        [
-          "πιστεύσω",
-          "I might believe"
-        ],
-        [
-          "ἐπίστευσα",
-          "I believed"
-        ],
-        [
-          "γινώσκω",
-          "I know"
         ]
       ],
       "patternHeading": "Key Patterns",
@@ -11909,32 +11833,6 @@
           "yes": "Yes. δίδωμι, ἔδωκεν, δῶμεν, ἐδόθη.",
           "no": "Order: δίδωμι, ἔδωκεν, δῶμεν, ἐδόθη."
         }
-      ],
-      "phrases": [
-        [
-          "ἠρώτησα, -ας, -ε(ν)",
-          "I asked, thou didst ask, he asked"
-        ],
-        [
-          "ἠρωτήσαμεν, -ατε, -αν",
-          "we asked, ye asked, they asked"
-        ],
-        [
-          "ἠρνησάμην, ἠρνήσω, ἠρνήσατο",
-          "I denied, thou deniedst, he denied"
-        ],
-        [
-          "ἠρνησάμεθα, ἠρνήσασθε, ἠρνήσαντο",
-          "we denied, ye denied, they denied"
-        ],
-        [
-          "ἀπεκρίθην, -ης, -η",
-          "I answered, thou didst answer, he answered"
-        ],
-        [
-          "ἀπεκρίθημεν, -ητε, -ησαν",
-          "we answered, ye answered, they answered"
-        ]
       ]
     },
     "12": {
