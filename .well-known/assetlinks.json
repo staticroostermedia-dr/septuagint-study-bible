@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.staticroostermedia.gallicantus",
+      "sha256_cert_fingerprints": [
+        "54:E8:1A:D5:C2:42:82:14:5D:0D:BF:4F:E0:1A:9C:A0:87:A2:6D:10:A9:9B:0C:0A:DF:5C:31:9D:7C:7F:C0:96"
+      ]
+    }
+  }
+]
