@@ -29,7 +29,7 @@ Phil 4:19	draft: My God shall supply all your need	draft
 Acts 2:18	auto: score 2.5	auto
 Exod 8:23	auto: score 2	auto
 Tob 3:2	auto: score 9.5	auto
-1Esdr 4:38	Truth endures and is always strong	approved
+Isa 9:5	Orthodox Nativity (Old Calendar): Unto us a child is born (LXX 9:5 / Heb 9:6)	approved
 Ps 47:11	auto: score 5.5	auto
 Acts 13:52	auto: score 3.5	auto
 Sir 1:4	auto: score 6.5	auto
@@ -89,7 +89,7 @@ Bar 4:27	auto: score 4.5	auto
 Deut 15:19	auto: score 2	auto
 1Cor 2:3	auto: score 3.5	auto
 Mark 15:37	auto: score 2.5	auto
-Matt 5:16	Let your light shine	approved
+Matt 3:17	Orthodox Theophany (Old Calendar): This is my beloved Son	approved
 Bar 3:13	auto: score 6	auto
 1Cor 5:6	auto: score 3.5	auto
 Ps 95:2	auto: score 7.5	auto
@@ -176,7 +176,7 @@ Jdt 6:19	auto: score 4.5	auto
 Acts 28:2	auto: score 2.25	auto
 Matt 11:28	Come to me, all ye that labour	approved
 Ps 118:66	auto: score 7	auto
-2Thess 2:3	auto: score 4.5	auto
+Ps 83:12	auto: score 12.5	auto
 Wis 4:11	auto: score 3.5	auto
 John 14:21	auto: score 5.5	auto
 Gen 50:20	You meant evil, God meant good	approved
@@ -224,9 +224,9 @@ Sir 26:4	auto: score 7	auto
 John 14:13	auto: score 2.5	auto
 Ezek 3:21	auto: score 7	auto
 Ps 45:1	trilingual standalone verse	swap-for-latin
-Exod 15:2	The Lord my strength and song	approved
+Luke 2:29	Orthodox Meeting of the Lord (Old Calendar): Lord, now lettest thou thy servant depart in peace	approved
 Ps 104:3	auto: score 8	auto
-Luke 12:34	draft: Where your treasure is	draft
+Prov 16:9	trilingual standalone verse	swap-for-latin
 Sir 2:9	auto: score 11.5	auto
 Heb 12:11	auto: score 4	auto
 Matt 22:37	The great commandment	approved
@@ -260,7 +260,7 @@ Heb 2:4	auto: score 5.5	auto
 Ps 84:9	auto: score 5.5	auto
 Rom 1:17	auto: score 7.5	auto
 Tob 4:7h	What thou hatest, do to no one (Eng 4:15)	approved
-Rev 22:14	auto: score 6.5	auto
+Ezek 28:17	auto: score 2.25	auto
 1Esdr 1:27	auto: score 1.5	auto
 Luke 10:9	auto: score 4.5	auto
 1Thess 5:8	auto: score 7	auto
@@ -354,8 +354,8 @@ Deut 6:5	Love the Lord thy God with all thy heart	approved
 Ps 120:2	trilingual standalone verse	swap-for-latin
 John 3:5	auto: score 3	auto
 1Cor 7:12	auto: score 5.5	auto
-Luke 1:46	Magnificat	approved
-Ps 83:12	auto: score 12.5	auto
+Eccl 12:1	Remember thy Creator in the days of thy youth	approved
+2Thess 2:3	auto: score 4.5	auto
 2Cor 1:12	auto: score 5	auto
 2Macc 3:30	auto: score 6	auto
 Prov 17:22	auto: score 4.5	auto
@@ -364,8 +364,8 @@ Sir 36:3	auto: score 6.5	auto
 Luke 18:17	auto: score 4.5	auto
 Isa 26:18	auto: score 2	auto
 John 6:27	auto: score 3.25	auto
-Luke 2:29	Nunc dimittis	approved
-Prov 16:9	trilingual standalone verse	swap-for-latin
+Exod 15:2	The Lord my strength and song	approved
+Luke 12:34	draft: Where your treasure is	draft
 1Cor 2:6	auto: score 3	auto
 Deut 19:14	auto: score 4	auto
 Wis 1:12	auto: score 4.25	auto
@@ -484,7 +484,7 @@ Prov 4:18	auto: score 5.5	auto
 Jas 4:10	auto: score 3.5	auto
 Ps 118:175	auto: score 7	auto
 Heb 10:38	auto: score 6	auto
-1Kgs 8:27	The heaven of heavens cannot contain thee	approved
+Luke 1:28	Orthodox Annunciation (Old Calendar): Hail, full of grace, the Lord is with thee	approved
 2Macc 7:29	auto: score 4.25	auto
 Luke 20:13	auto: score 3	auto
 Ps 2:2	trilingual standalone verse	swap-for-latin
@@ -899,7 +899,7 @@ Ps 30:8	auto: score 7	auto
 Mark 14:38	auto: score 3.5	auto
 Deut 19:3	auto: score 4.5	auto
 Gen 19:20	auto: score 3	auto
-Ps 117:22	The stone the builders rejected (Eng 118:22)	approved
+Matt 16:16	Sts. Peter & Paul: Thou art the Christ, the Son of the living God	approved
 Prov 16:24	auto: score 4.5	auto
 Rom 12:12	draft: Rejoicing in hope, patient in tribulation	draft
 Jer 4:14	auto: score 3.5	auto
@@ -1134,7 +1134,7 @@ Ps 33:23	auto: score 6	auto
 1Cor 3:10	auto: score 3.5	auto
 Prov 13:17	auto: score 3.5	auto
 Isa 8:20	auto: score 4.5	auto
-Eccl 12:1	Remember thy Creator in the days of thy youth	approved
+Luke 1:46	Assumption / Dormition: My soul doth magnify the Lord	approved
 Eph 2:3	auto: score 1.25	auto
 Ps 51:5	auto: score 7	auto
 2John 1:9	auto: score 3.5	auto
@@ -1154,7 +1154,7 @@ Isa 33:2	auto: score 7.5	auto
 Matt 8:25	auto: score 2	auto
 Jer 4:2	auto: score 10.5	auto
 Gal 3:12	auto: score 4.5	auto
-Eph 4:32	Be kind, forgiving one another	approved
+Mark 9:7	Orthodox Transfiguration (Old Calendar): This is my beloved Son; hear him	approved
 Exod 9:28	auto: score 2.25	auto
 1Cor 4:12	auto: score 2.25	auto
 Ezek 1:20	auto: score 1	auto
@@ -1199,7 +1199,7 @@ Prov 27:2	auto: score 5	auto
 1John 4:1	auto: score 4.5	auto
 Deut 8:18	auto: score 3	auto
 2Cor 4:11	auto: score 4.25	auto
-Sir 6:14	A faithful friend is a strong defence	approved
+Luke 1:49	Orthodox Dormition (Old Calendar): He that is mighty hath done great things to me	approved
 Prov 14:8	auto: score 4	auto
 Phil 4:5	auto: score 3.5	auto
 Zeph 3:2	auto: score 5	auto
@@ -1349,7 +1349,7 @@ Exod 30:15	auto: score 3.5	auto
 2Tim 2:22	auto: score 10	auto
 Prov 3:6	draft: In all thy ways acknowledge him	draft
 1Cor 3:19	auto: score 5	auto
-2Tim 3:16	All scripture is inspired by God	approved
+John 3:14	Orthodox Exaltation of the Cross (Old Calendar): As Moses lifted up the serpent	approved
 Ps 40:5	auto: score 5.5	auto
 Rom 11:22	auto: score 4	auto
 Prov 27:6	auto: score 3.25	auto
@@ -1479,7 +1479,7 @@ Ezek 34:15	auto: score 4	auto
 Matt 20:30	auto: score 5	auto
 Ps 48:19	auto: score 7	auto
 Deut 28:25	auto: score 3.25	auto
-Isa 9:5	Unto us a child is born (Eng 9:6)	approved
+1Esdr 4:38	Truth endures and is always strong	approved
 Heb 11:7	auto: score 3.5	auto
 2Esdr 19:31	auto: score 5.5	auto
 Rom 16:19	auto: score 2.75	auto
@@ -1515,8 +1515,8 @@ Isa 9:6	draft: Unto us a child is born (LXX 9:5)	draft
 Ps 108:12	auto: score 5.5	auto
 John 6:68	auto: score 4	auto
 Jas 1:19	Swift to hear, slow to speak	approved
-Ezek 28:17	auto: score 2.25	auto
-Luke 1:28	auto: score 4	auto
+Rev 22:14	auto: score 6.5	auto
+1Kgs 8:27	The heaven of heavens cannot contain thee	approved
 Jer 38:23	auto: score 4.5	auto
 Josh 1:7	auto: score 2	auto
 Isa 40:8	The word of our God abides for ever	approved
@@ -1676,7 +1676,7 @@ Isa 51:5	auto: score 8	auto
 Prov 3:29	auto: score 4.25	auto
 Jer 36:11	Thoughts of peace (Eng 29:11)	approved
 Isa 58:1	auto: score 3.5	auto
-Matt 3:17	auto: score 2	auto
+Matt 5:16	Let your light shine	approved
 Ps 47:2	auto: score 6	auto
 1Tim 3:16	auto: score 3	auto
 Jer 38:3	Everlasting love (Eng 31:3)	approved
@@ -1816,16 +1816,16 @@ Ps 80:2	auto: score 6	auto
 Mark 14:25	auto: score 3.5	auto
 Rev 22:20	Come, Lord Jesus	approved
 Dan 4:9	auto: score 4	auto
-Phil 2:17	auto: score 5	auto
+2Tim 3:16	All scripture is inspired by God	approved
 Prov 8:1	auto: score 3.5	auto
 Deut 12:9	auto: score 4.5	auto
 Dan 12:2	Many that sleep in the dust shall awake	approved
 Isa 51:7	auto: score 5.5	auto
-Eph 6:23	auto: score 7.5	auto
-Ps 41:3	auto: score 5.5	auto
+Eph 4:32	Be kind, forgiving one another	approved
+Sir 6:14	A faithful friend is a strong defence	approved
 Gal 5:22	The fruit of the Spirit	approved
 Rev 21:5	Behold, I make all things new	approved
-Ps 20:14	auto: score 6	auto
+Ps 117:22	The stone the builders rejected (Eng 118:22)	approved
 Matt 7:12	The golden rule	approved
 Sir 7:36	Remember the end, and thou shalt never do amiss	approved
 1Sam 3:10	Speak, for thy servant hears	approved
