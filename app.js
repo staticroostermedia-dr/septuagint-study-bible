@@ -771,7 +771,7 @@
       function lnum(x) { return x[1] === +ch && L.length === 1 && x[0] === L[0][0] ? String(x[2][0]) : x[1] + ':' + x[2][0]; }
       function latHtml(x, en, byno) {
         var none = !x[2][1] && KJVAPP[x[0]];   /* 3 Esd 8:40: no Latin in Hetzenauer's Vulgate */
-        return '<span class="la' + (byno ? ' byno" title="Paired by verse number (its neighbours are paired by content)' : '') + (none ? ' lnone' : '') + '" lang="la" id="' + lid(x) + '"><span class="vn">' + esc(lnum(x)) + '</span>' +
+        return '<span class="la' + (byno ? ' byno' : '') + (none ? ' lnone' : '') + '" lang="la" id="' + lid(x) + '"><span class="vn">' + esc(lnum(x)) + '</span>' +
           (none ? '<span class="lnv" lang="en">Not in the Vulgate: this verse has no Latin text in the Vulgate appendix (Hetzenauer 1914).</span>' : latWords(x[2][1], x[2][3], x[3])) + '</span>' +
           (en && x[2][2] ? '<span class="en ' + (KJVAPP[x[0]] ? 'kjv" title="King James Version (1611), Apocrypha"' : 'dr" title="Douay-Rheims 1899"') + '>' + esc(x[2][2]) + '</span>' : '');
       }
